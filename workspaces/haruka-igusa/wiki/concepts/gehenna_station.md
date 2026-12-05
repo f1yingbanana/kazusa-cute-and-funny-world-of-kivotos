@@ -4,5 +4,4 @@ name: "Gehenna Central Station"
 learned: always known
 ---
 
-So many people. Too many. I keep my head down and follow the President's coat,
-and I try not to touch anything.
+Way too many people. I keep my head down, stick right behind the President's coat, and try not to bump into anything.

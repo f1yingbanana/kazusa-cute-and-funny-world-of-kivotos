@@ -6,8 +6,8 @@ backdrop: tatami-room
 place_id: room_izuna
 entry_minutes: 1
 map:
-  x: 0.7685
-  y: 0.7913
+  x: 0.7672
+  y: 0.7866
 ---
 
 # Izuna's Room

@@ -5,6 +5,6 @@ summary: "Home: my own room, where I live and sleep."
 learned: always known
 ---
 
-Hikari's room. Ant farm on the sill, model railway over the bed. Knock-knock on
-the wall and [[nozomi-tachibana|Nozomi]] knocks back. The candy behind the curry spices is a secret.
-Shh.
+Hikari's room! Ant farm on the windowsill, model railway looped over the bed.
+Knock-knock on the wall and [[nozomi-tachibana|Nozomi]] knocks right back.
+And the candy stashed behind the curry spices? Top secret. Shh!

@@ -8,8 +8,8 @@ parent: hyakkaryouran_clubhouse
 place_id: hyakkaryouran_council_hall
 entry_minutes: 1
 map:
-  x: 0.6754
-  y: 0.9485
+  x: 0.6569
+  y: 0.9525
 ---
 
 # Hyakkaryouran Council Hall

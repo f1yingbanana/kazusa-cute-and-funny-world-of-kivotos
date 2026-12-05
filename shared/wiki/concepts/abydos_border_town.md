@@ -17,8 +17,8 @@ connections:
         minutes: 40
     note: Local bus from the market stop, every 30 minutes until 20:00; the time includes the wait.
 map:
-  x: 2.6008
-  y: 2.6753
+  x: 2.5977
+  y: 2.6722
 ---
 
 # Abydos Border Town

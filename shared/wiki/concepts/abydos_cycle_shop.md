@@ -7,8 +7,8 @@ parent: abydos_border_town
 place_id: abydos_cycle_shop
 entry_minutes: 2
 map:
-  x: 2.5936
-  y: 2.6818
+  x: 2.5905
+  y: 2.6787
 ---
 
 # Sandwind Cycles

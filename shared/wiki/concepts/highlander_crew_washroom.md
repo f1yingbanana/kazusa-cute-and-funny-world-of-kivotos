@@ -9,8 +9,8 @@ parent: highlander_crew_quarters
 place_id: highlander_crew_washroom
 entry_minutes: 1
 map:
-  x: 1.689
-  y: 1.4226
+  x: 1.6616
+  y: 1.3619
 ---
 
 # Highlander Crew Shower Room

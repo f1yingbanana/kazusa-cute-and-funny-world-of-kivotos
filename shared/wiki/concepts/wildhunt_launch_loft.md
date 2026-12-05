@@ -7,8 +7,8 @@ parent: wildhunt_boathouse
 place_id: wildhunt_launch_loft
 entry_minutes: 1
 map:
-  x: 0.7563
-  y: 1.6046
+  x: 0.7574
+  y: 1.6040
 ---
 
 # North Moat Boathouse Loft

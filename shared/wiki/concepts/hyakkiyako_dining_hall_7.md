@@ -9,8 +9,8 @@ parent: hyakkiyako_school
 place_id: hyakkiyako_dining_hall_7
 entry_minutes: 3
 map:
-  x: 0.7429
-  y: 0.974
+  x: 0.7339
+  y: 0.9829
 ---
 
 # Student Dining Hall No. 7

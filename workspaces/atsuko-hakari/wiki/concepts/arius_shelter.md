@@ -1,6 +1,4 @@
 ---
-pageType: entity
-entityType: place
 place_id: arius_shelter
 name: "Arius Squad Shelter"
 learned: always known

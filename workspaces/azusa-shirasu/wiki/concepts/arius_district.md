@@ -1,7 +1,10 @@
 ---
 place_id: arius_district
 name: "Arius District"
+learned: always known
 ---
+
+Where I grew up - cold air, grey sky, ruins patched together until they collapse. I'd never set foot outside it before Trinity, and I haven't been back since.
 
 ## The way in
 

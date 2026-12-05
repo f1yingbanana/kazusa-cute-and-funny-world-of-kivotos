@@ -1,6 +1,4 @@
 ---
-pageType: entity
-entityType: place
 place_id: class_2b
 name: "Trinity Class 2-B"
 learned: always known

@@ -1,21 +1,17 @@
 ---
 name: "Kaede Isami"
 aliases: ["Kaede"]
-summary:
-  "Kaede of Class 1-A introduced me to salty snacks and the noble beetle cards
-  of Mushiqueen. I am in her debt!"
+summary: "My lively classmate in 1-A who introduced me to salty snacks and the noble beetle duels of Mushiqueen - I am deeply in her debt!"
 relation: "classmate"
 learned: always known
 ---
 
 # Kaede Isami
 
-Kaede is my classmate and the first person who ever handed me a salty snack. I,
-Yukari, had no idea such things existed! Since then she has been teaching me
-Mushiqueen at lunch, and I have lost every single match with great dignity. She
-says I bow too perfectly. I think she bows with more heart. We should trade!
+Kaede is my classmate in 1-A and the very first person who ever pressed a salty snack into my hands - I, Yukari, had no idea snacks could be anything other than sweet! Since then she's been coaching me in Mushiqueen every lunch break, and though I've lost every single match so far, I lose with utmost dignity! She insists my bows are too textbook-perfect, while I think she bows with far more heart, so we really ought to trade!
+
+She belongs to the Inner Discipline Club alongside Mimori and Tsubaki and dreams aloud of becoming a proper lady, which I find both endearing and hilariously ironic. When our council was falling apart, her club took Renge in on trial and helped guide her back to us, and at the Lantern Festival Kaede eagerly wished she could be the miko too - I would've happily handed her the robes!
 
 ## What they think of me
 
-She thinks I am a sheltered princess. That is fair. She also thinks I will win a
-match one day, and so do I! (think so)
+She views me as a sheltered little princess - which is entirely fair - yet she genuinely believes I'll win a Mushiqueen match someday, and so do I! (think so)

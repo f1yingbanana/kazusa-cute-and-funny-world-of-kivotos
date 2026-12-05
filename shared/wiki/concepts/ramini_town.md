@@ -8,8 +8,8 @@ parent: shiratori_ward
 place_id: ramini_town
 entry_minutes: 8
 map:
-  x: 1.9123
-  y: 1.5009
+  x: 1.9330
+  y: 1.4628
 ---
 
 # Ramini Town

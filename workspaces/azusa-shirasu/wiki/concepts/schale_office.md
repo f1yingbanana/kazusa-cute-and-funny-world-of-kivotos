@@ -1,10 +1,7 @@
 ---
-pageType: entity
-entityType: place
 place_id: schale_office
 name: "SCHALE Office"
 learned: always known
 ---
 
-Sensei's office. Its security is unacceptable: no traps, the door unlocked,
-anyone can walk in. I have offered to correct this. [[sensei]] keeps declining.
+Sensei's office. Its perimeter security is unacceptable - zero traps, unlocked door, anybody can just walk inside. I've offered to fix that, and [[sensei]] keeps declining.

@@ -5,8 +5,8 @@ parent: gehenna_hotaru_building
 place_id: gehenna_hotaru_washroom
 entry_minutes: 1
 map:
-  x: 1.6113
-  y: 2.6502
+  x: 1.6121
+  y: 2.6482
 known:
   gehenna_school: knows
 ---

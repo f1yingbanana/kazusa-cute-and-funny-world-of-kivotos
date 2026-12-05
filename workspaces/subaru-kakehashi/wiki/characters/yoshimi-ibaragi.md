@@ -1,20 +1,15 @@
 ---
 name: "Yoshimi Ibaragi"
 aliases: ["Ibaragi-san"]
-summary:
-  "First in line every launch day at Mille-Feuille. Argues the per-person limit.
-  Says thank you anyway."
+summary: "First in line every launch day at Mille-Feuille, argues the per-person limit every single time, and still says thank you."
 relation: "café regular"
 learned: always known
 ---
 
 # Yoshimi Ibaragi
 
-Ibaragi-san is a Trinity girl, first in line at [[trinity_patisserie]] every time
-there's a new menu. She argues the per-person limit with me every single time,
-and then she says thank you and means it. She's so small and fierce. She reminds
-me of the kids. I shouldn't have said that out loud once.
+Ibaragi-san is a Trinity girl who stands first in line outside [[trinity_patisserie]] every single time a new menu drops. She argues with me over the per-person purchase limit like clockwork, and then thanks me sincerely anyway. She's so tiny and fierce she reminds me of my own juniors, though I definitely shouldn't have let that slip out loud once.
 
 ## What they think of me
 
-She thinks I'm a stubborn clerk with no heart for sweets. (think so)
+Probably a stubborn store clerk with zero appreciation for fine sweets. (think so)

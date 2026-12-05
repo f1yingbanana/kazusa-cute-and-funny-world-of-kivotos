@@ -4,5 +4,4 @@ name: "Pandemonium Break Room"
 learned: always known
 ---
 
-[[ibuki-tanga|Ibuki]]'s playroom and my photo studio! The window light in the afternoon gives
-the absolute right angle of cuteness. Proven fact!
+[[ibuki-tanga|Ibuki]]'s playroom and my unofficial photo studio! Afternoon light through these windows hits the absolute right angle of cuteness - proven fact!

@@ -6,8 +6,8 @@ backdrop: student-room
 place_id: room_hikari
 entry_minutes: 1
 map:
-  x: 1.6847
-  y: 1.4338
+  x: 1.6573
+  y: 1.3731
 ---
 
 # Hikari's Room

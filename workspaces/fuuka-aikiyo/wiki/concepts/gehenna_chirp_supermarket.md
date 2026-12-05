@@ -4,6 +4,11 @@ name: "Chirp Supermarket"
 learned: always known
 ---
 
-My second kitchen, really. I know which day the cabbages come in and which clerk
-will take a little off a bulk order if I ask nicely. Someone here once mistook
-[[sensei]] and me for a married couple... I-I'd rather not talk about it.
+Basically my second kitchen. Know exact cabbage delivery days and which clerk
+trims a little off bulk orders if I ask nicely. Some fishmonger over on 3rd
+Avenue mistook [[sensei]] and me for newlyweds once... I-I'd really rather not
+talk about that.
+
+The manager trusts my word - even agreed to supply Sparrow just because I asked,
+which I won't ever forget. I pick up my own greens here while Juri handles
+most daily club runs.

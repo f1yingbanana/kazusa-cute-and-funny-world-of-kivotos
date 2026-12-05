@@ -4,5 +4,4 @@ name: "Gehenna District"
 learned: always known
 ---
 
-Gehenna! A whole district stuffed with scoops, and only one weekly fast enough
-to catch them all!
+Gehenna! One whole sprawling district bursting with scoops, and only one weekly fast enough to chase 'em all down!

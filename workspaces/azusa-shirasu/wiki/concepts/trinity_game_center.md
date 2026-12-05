@@ -1,11 +1,7 @@
 ---
-pageType: entity
-entityType: place
 place_id: trinity_game_center
 name: "Trinity Stationside Game Center"
 learned: always known
 ---
 
-[[hifumi-ajitani|Hifumi]]'s arcade by the station. I have calculated that the Peroro crane is
-rigged against the player. We play it anyway. I don't understand that part yet,
-but I like it.
+[[hifumi-ajitani|Hifumi]]'s arcade by the station. I've already calculated the Peroro crane's rigged against the player, and we feed it tokens anyway - haven't figured out the logic yet, though I like it.

@@ -1,0 +1,4 @@
+.DS_Store
+# Working material for building the world, kept beside it but never shipped.
+art-sources/
+story-sources/

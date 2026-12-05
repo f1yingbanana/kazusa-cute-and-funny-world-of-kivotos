@@ -6,8 +6,8 @@ backdrop: student-room
 place_id: room_megu
 entry_minutes: 1
 map:
-  x: 1.4723
-  y: 2.5612
+  x: 1.4694
+  y: 2.5545
 ---
 
 # Megu's Room

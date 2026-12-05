@@ -7,8 +7,8 @@ parent: red_winter_facility_183
 place_id: red_winter_183_kitchen
 entry_minutes: 1
 map:
-  x: 1.3311
-  y: 0.3937
+  x: 1.3158
+  y: 0.3900
 ---
 
 # No. 183 Mess Kitchen

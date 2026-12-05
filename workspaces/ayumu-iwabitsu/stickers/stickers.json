@@ -1,0 +1,37 @@
+{
+  "stickers": {
+    "annoyed": {
+      "look": "annoyed, one brow lowered, a flat mouth"
+    },
+    "confused": {
+      "look": "confused, a small open mouth, eyes wide"
+    },
+    "content": {
+      "look": "content, eyes closed, a soft smile and a blush"
+    },
+    "flustered": {
+      "look": "flustered, brows up, mouth open with a sweat drop"
+    },
+    "happy": {
+      "look": "happy, a faint gentle smile"
+    },
+    "neutral": {
+      "look": "neutral, head turned slightly, eyes looking aside, lips closed"
+    },
+    "sad": {
+      "look": "sad, brows drawn up, lips slightly parted"
+    },
+    "sheepish": {
+      "look": "sheepish, blushing, small mouth, a sweat drop and eyes looking aside"
+    },
+    "sleepy": {
+      "look": "sleepy, eyes closed, lips slightly parted"
+    },
+    "surprised": {
+      "look": "surprised, eyes wide, mouth open wide with a sweat drop"
+    },
+    "worried": {
+      "look": "worried, brows drawn up, a small frown"
+    }
+  }
+}

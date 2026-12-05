@@ -9,8 +9,8 @@ backdrop: game-dev-room
 place_id: game_development_room
 entry_minutes: 1
 map:
-  x: 2.6411
-  y: 1.5727
+  x: 2.6409
+  y: 1.5726
 ---
 
 # Game Development Department Club Room
@@ -34,3 +34,10 @@ and to hear the room without being seen.
 The club owes [[seminar]] money, and everyone in the building knows it. The club
 once faced being shut down for good, the start of
 [[game_development_department_crisis]].
+
+## What the room has been through
+
+The room is old and the roof leaks, and the club would not trade it for any
+other. Sniper fire came through it once, when C&C came calling after the raid on
+Seminar's storage; Seminar ruled the damage a sanctioned club accident. Later, when
+[[rio-tsukatsuki|Rio]] came for Aris, she confronted the club here.

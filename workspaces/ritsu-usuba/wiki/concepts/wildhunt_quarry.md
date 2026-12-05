@@ -1,6 +1,4 @@
 ---
-pageType: entity
-entityType: place
 place_id: wildhunt_quarry
 name: "Wild Hunt Marble Quarry"
 learned: always known

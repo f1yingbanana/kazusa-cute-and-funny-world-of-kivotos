@@ -8,8 +8,8 @@ backdrop: student-room
 place_id: dorm_room_yoshimi
 entry_minutes: 1
 map:
-  x: 0.8045
-  y: 2.3232
+  x: 0.8068
+  y: 2.2929
 ---
 
 # Yoshimi's Room

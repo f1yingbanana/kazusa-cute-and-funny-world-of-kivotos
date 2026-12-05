@@ -4,5 +4,4 @@ name: "Black Market District"
 learned: always known
 ---
 
-We go there for jobs and for... supplies. [[mutsuki-asagi|Mutsuki]] knows all the best stalls for
-explosives. I'm always scared I'll get lost and slow everyone down.
+We come out here for contracts and... supplies. [[mutsuki-asagi|Mutsuki]] knows all the best stalls for explosives. I'm always terrified I'll take a wrong turn and slow everybody down.

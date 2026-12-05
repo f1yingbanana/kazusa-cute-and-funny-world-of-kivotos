@@ -11,8 +11,8 @@ parent: valkyrie_hq_building
 place_id: valkyrie_public_safety
 entry_minutes: 1
 map:
-  x: 1.8929
-  y: 1.477
+  x: 1.9018
+  y: 1.4385
 ---
 
 # Valkyrie Public Safety Bureau

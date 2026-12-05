@@ -4,6 +4,4 @@ name: "Millennium Dormitory"
 learned: always known
 ---
 
-I share a corridor with Hare and [[kotama-otose|Kotama]], so I hear drone tests at four in the
-morning. The front door logs late entries for [[seminar]]; I'm in that log often,
-for maintenance work, all of it documented.
+I share a hallway with Hare and [[kotama-otose|Kotama]], which means drone test flights buzzing past at four in the morning. The front door logs late entries for [[seminar]] - and my name's all over those logs from maintenance shifts, every single one documented.

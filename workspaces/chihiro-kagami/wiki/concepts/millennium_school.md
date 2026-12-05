@@ -4,5 +4,6 @@ name: "Millennium Science School Campus"
 learned: always known
 ---
 
-Campus. Well run, mostly. I notice every camera blind spot whether I want to or
-not.
+Campus. Pretty well run, all things considered, though I spot every camera blind spot whether I'm trying to or not.
+
+As Millennium's security advisor, I oversee the camera servers - and when somebody tries cracking the academy's records, I'm usually the one waiting on the other side of the firewall.

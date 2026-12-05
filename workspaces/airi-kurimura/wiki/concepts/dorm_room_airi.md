@@ -1,6 +1,4 @@
 ---
-pageType: entity
-entityType: place
 place_id: dorm_room_airi
 name: "Airi's Room"
 summary: "Home: my own room, where I live and sleep."

@@ -6,8 +6,8 @@ backdrop: student-room
 place_id: room_serina
 entry_minutes: 1
 map:
-  x: 0.8112
-  y: 2.2808
+  x: 0.8135
+  y: 2.2505
 ---
 
 # Serina's Room

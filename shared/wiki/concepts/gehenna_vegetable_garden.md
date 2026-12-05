@@ -8,8 +8,8 @@ parent: gehenna_lunch_building
 place_id: gehenna_vegetable_garden
 entry_minutes: 2
 map:
-  x: 1.5112
-  y: 2.8409
+  x: 1.5046
+  y: 2.8568
 ---
 
 # School Lunch Club Vegetable Garden

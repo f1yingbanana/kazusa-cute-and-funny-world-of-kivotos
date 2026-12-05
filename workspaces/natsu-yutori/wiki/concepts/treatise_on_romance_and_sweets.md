@@ -1,8 +1,7 @@
 ---
-wiki_id: treatise_on_romance_and_sweets
-title: Treatise on Romance & Sweets
-category: philosophy
-tags: [philosophy, romance, sweets, youth, metaphysics]
+name: Treatise on Romance & Sweets
+summary: "My working theory of why sweetness and the human heart belong together."
+learned: always known
 ---
 
 # Treatise on Romance & Sweets

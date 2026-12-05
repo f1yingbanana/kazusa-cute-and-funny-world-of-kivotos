@@ -1,6 +1,4 @@
 ---
-pageType: entity
-entityType: place
 place_id: wildhunt_sculpture_workshop
 name: "Wild Hunt Sculpture Workshop"
 learned: always known

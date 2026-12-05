@@ -11,8 +11,8 @@ parent: trinity_outskirts
 place_id: trinity_makeup_room
 entry_minutes: 6
 map:
-  x: 0.804
-  y: 2.4164
+  x: 0.7610
+  y: 2.4282
 ---
 
 # Make-Up Work Club Annex
@@ -22,6 +22,12 @@ the base of the [[make_up_work_club]]. Inside are a study hall with desks
 pushed together and mock exams pinned up, bedrooms upstairs and, in the yard,
 an outdoor pool and a laundry line that still has the members' pegs on it. The
 place is clean and lived in, though it stands empty most of the week.
+
+The building is old but sound, a comfortable walk from the main campus, with
+two entrances. Besides the study hall there are a shared dormitory room full of
+beds, a gym, a small cafeteria, a cooking kitchen in the basement, showers and
+a laundry room with a machine. The pool is filled with cold water from the lake
+nearby, and the power tends to fail in thunderstorms.
 
 ## The boot camp
 

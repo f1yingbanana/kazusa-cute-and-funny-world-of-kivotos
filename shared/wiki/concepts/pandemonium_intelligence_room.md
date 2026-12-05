@@ -8,8 +8,8 @@ parent: pandemonium_headquarters
 place_id: pandemonium_intelligence_room
 entry_minutes: 1
 map:
-  x: 1.4762
-  y: 2.893
+  x: 1.4661
+  y: 2.9056
 ---
 
 # Pandemonium Intelligence Room

@@ -1,6 +1,4 @@
 ---
-pageType: entity
-entityType: place
 place_id: room_hinata
 name: "Hinata's Room"
 summary: "Home: my own room, where I live and sleep."

@@ -6,8 +6,8 @@ backdrop: student-room
 place_id: room_satsuki
 entry_minutes: 1
 map:
-  x: 1.5091
-  y: 2.6375
+  x: 1.5062
+  y: 2.6308
 ---
 
 # Satsuki's Room

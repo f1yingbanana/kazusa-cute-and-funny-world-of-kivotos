@@ -18,8 +18,8 @@ connections:
         minutes: 8
     note: Down the hill road; the family keeps a rickshaw.
 map:
-  x: 0.7974
-  y: 0.8805
+  x: 0.7959
+  y: 0.8764
 ---
 
 # Kadenokouji Estate
@@ -27,7 +27,9 @@ map:
 A walled compound on the hill above town, its gate staffed day and night: an
 old main house, a moss garden, a family shrine and servants' quarters. This is
 the home of the [[kadenokouji_family]], a venerable miko lineage, and the
-servants move through it quietly and on schedule.
+servants move through it quietly and on schedule. The family lodges
+well-known visitors as honoured guests, in return for the connections they
+bring.
 
 ## The household
 

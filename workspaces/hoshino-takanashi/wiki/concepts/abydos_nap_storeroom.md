@@ -1,6 +1,4 @@
 ---
-pageType: entity
-entityType: place
 place_id: abydos_nap_storeroom
 name: "Third-Floor Storeroom, Abydos Main Building"
 learned: always known

@@ -7,8 +7,8 @@ parent: trinity_tea_residence
 place_id: trinity_residence_conservatory
 entry_minutes: 1
 map:
-  x: 0.8283
-  y: 2.4332
+  x: 0.7854
+  y: 2.4450
 ---
 
 # Tea Party Residence Conservatory

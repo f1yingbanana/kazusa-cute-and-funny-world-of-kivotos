@@ -10,8 +10,8 @@ parent: shiratori_ward
 place_id: du_abandoned_park
 entry_minutes: 25
 map:
-  x: 1.8568
-  y: 1.5695
+  x: 1.8733
+  y: 1.5351
 ---
 
 # Slumpia Amusement Park
@@ -26,3 +26,8 @@ it, and stories say there is something underneath.
 
 The [[splash_helmet_gang]] has made its home in the old
 [[slumpia_haunted_mansion|haunted-house ride]].
+
+## The third tower
+
+In the [[chroma_crisis|Chroma crisis]] one of the six towers came down here,
+and the park was a battlefield until it fell.

@@ -5,8 +5,8 @@ parent: wildhunt_rampart
 place_id: wildhunt_cistern
 entry_minutes: 6
 map:
-  x: 0.6656
-  y: 1.6758
+  x: 0.6612
+  y: 1.6792
 ---
 
 # Wild Hunt Cistern Ruins

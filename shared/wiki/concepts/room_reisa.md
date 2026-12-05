@@ -6,8 +6,8 @@ backdrop: student-room
 place_id: room_reisa
 entry_minutes: 1
 map:
-  x: 0.812
-  y: 2.3037
+  x: 0.8143
+  y: 2.2734
 ---
 
 # Reisa's Room

@@ -6,8 +6,8 @@ backdrop: tatami-room
 place_id: room_umika
 entry_minutes: 1
 map:
-  x: 0.7884
-  y: 0.7927
+  x: 0.7871
+  y: 0.7880
 ---
 
 # Umika's Room

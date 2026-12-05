@@ -15,8 +15,8 @@ connections:
         minutes: 5
     note: Over the arched bridge to the shops.
 map:
-  x: 0.8056
-  y: 0.764
+  x: 0.8043
+  y: 0.7593
 ---
 
 # Shirakawa Quarter

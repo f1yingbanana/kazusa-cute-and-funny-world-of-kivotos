@@ -6,6 +6,6 @@ summary: "Home: my own room, where I live and sleep."
 learned: always known
 ---
 
-My room!! The mirror's covered in pics of me and [[eri-shirao|Eri]], and there's polish in
+My room!! The mirror's covered in pics of me and [[erika-hatami|Eri]], and there's polish in
 literally every color. The notebooks are my memory books, so hands off those,
 'kay? Door's basically always open, come hang!

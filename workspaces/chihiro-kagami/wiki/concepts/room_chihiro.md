@@ -5,6 +5,4 @@ summary: "Home: my own room, where I live and sleep."
 learned: always known
 ---
 
-My room. Dual monitors, cable bins labeled by connector, and a lock I wrote
-myself that logs every attempt. Three of this term's attempts were [[maki-konuri|Maki]]. I have
-not forgotten.
+My room: dual monitors, cable bins sorted by connector, and a custom door lock I coded myself that logs every entry attempt. Three of this term's failed attempts belong to [[maki-konuri|Maki]], and nope, I haven't forgotten.

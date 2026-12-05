@@ -1,0 +1,85 @@
+{
+  "outfits": {
+    "swimsuit": "a green frilled bikini top and a blue-and-white swim ring around her waist, in place of the yellow kimono-style outfit"
+  },
+  "stickers": {
+    "annoyed": {
+      "look": "annoyed, brows angled down and a sulky pout"
+    },
+    "calm": {
+      "look": "calm, eyes gently closed with a soft smile"
+    },
+    "confused": {
+      "look": "confused, eyes wide and a tiny round mouth"
+    },
+    "crying": {
+      "look": "crying, tears at the eyes and a wailing open mouth"
+    },
+    "excited": {
+      "look": "excited, eyes squeezed into >< shapes and a big open smile"
+    },
+    "flustered": {
+      "look": "flustered, spiral eyes, a sweat drop and a wobbly open mouth"
+    },
+    "happy": {
+      "look": "happy, an open-mouthed smile with a small fang"
+    },
+    "laughing": {
+      "look": "laughing, eyes shut and a wide open mouth"
+    },
+    "neutral": {
+      "look": "neutral, a faint closed-mouth smile"
+    },
+    "sheepish": {
+      "look": "sheepish, eyes glancing aside with a sweat drop and a small awkward smile"
+    },
+    "smug": {
+      "look": "smug, eyes closed in a wide toothy grin"
+    },
+    "surprised": {
+      "look": "surprised, blank white eyes, blushing and a gaping mouth"
+    },
+    "swimsuit-annoyed": {
+      "look": "annoyed, brows angled down and a sulky pout"
+    },
+    "swimsuit-calm": {
+      "look": "calm, eyes gently closed with a soft smile"
+    },
+    "swimsuit-confused": {
+      "look": "confused, eyes wide and a tiny round mouth"
+    },
+    "swimsuit-crying": {
+      "look": "crying, tears at the eyes and a wailing open mouth"
+    },
+    "swimsuit-excited": {
+      "look": "excited, eyes squeezed into >< shapes and a big open smile"
+    },
+    "swimsuit-flustered": {
+      "look": "flustered, spiral eyes, a sweat drop and a wobbly open mouth"
+    },
+    "swimsuit-happy": {
+      "look": "happy, an open-mouthed smile with a small fang"
+    },
+    "swimsuit-laughing": {
+      "look": "laughing, eyes shut and a wide open mouth"
+    },
+    "swimsuit-neutral": {
+      "look": "neutral, a faint closed-mouth smile"
+    },
+    "swimsuit-sheepish": {
+      "look": "sheepish, eyes glancing aside with a sweat drop and a small awkward smile"
+    },
+    "swimsuit-smug": {
+      "look": "smug, eyes closed in a wide toothy grin"
+    },
+    "swimsuit-surprised": {
+      "look": "surprised, blank white eyes, blushing and a gaping mouth"
+    },
+    "swimsuit-worried": {
+      "look": "worried, one eye shut, teeth gritted and brows drawn up"
+    },
+    "worried": {
+      "look": "worried, one eye shut, teeth gritted and brows drawn up"
+    }
+  }
+}

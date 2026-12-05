@@ -4,5 +4,4 @@ name: "SCHALE Office"
 learned: always known
 ---
 
-Sensei's office. I have delivered several presentations there, including one
-about an email I had not, in fact, sent. We need not discuss that further.
+Sensei's office, where I've given several briefings - including my unforgettable debut presentation on a proposal email I'd forgotten to send, which I still turn red thinking about.

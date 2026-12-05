@@ -5,8 +5,8 @@ parent: trinity_dorm
 place_id: trinity_dorm_upstairs
 entry_minutes: 1
 map:
-  x: 0.8108
-  y: 2.3138
+  x: 0.8131
+  y: 2.2835
 known:
   trinity_school: knows
 ---

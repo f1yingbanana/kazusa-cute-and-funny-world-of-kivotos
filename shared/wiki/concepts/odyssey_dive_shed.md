@@ -10,8 +10,8 @@ parent: odyssey_harbor
 place_id: odyssey_dive_shed
 entry_minutes: 1
 map:
-  x: 1.9729
-  y: 1.6213
+  x: 2.0052
+  y: 1.6111
 ---
 
 # Terminal 3 Dive Shed

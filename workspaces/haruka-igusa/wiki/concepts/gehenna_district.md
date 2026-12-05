@@ -4,5 +4,4 @@ name: "Gehenna District"
 learned: always known
 ---
 
-Gehenna. Everyone shoots at everyone here, so nobody notices me much. That's...
-that's actually kind of nice.
+Gehenna. Everybody shoots at everybody else here, so nobody pays much attention to me. That's... actually kind of nice.

@@ -7,8 +7,8 @@ parent: red_winter_first_dorm_upstairs
 place_id: red_winter_dorm_washroom
 entry_minutes: 1
 map:
-  x: 1.3669
-  y: 0.3465
+  x: 1.3707
+  y: 0.3405
 ---
 
 # First Shared Dormitory Washroom

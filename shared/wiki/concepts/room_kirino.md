@@ -6,8 +6,8 @@ backdrop: valkyrie-student-room
 place_id: room_kirino
 entry_minutes: 1
 map:
-  x: 1.8831
-  y: 1.4354
+  x: 1.8918
+  y: 1.3967
 ---
 
 # Kirino's Room

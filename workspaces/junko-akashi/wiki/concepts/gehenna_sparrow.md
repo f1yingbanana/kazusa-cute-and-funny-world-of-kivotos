@@ -4,5 +4,4 @@ name: "Diner Sparrow"
 learned: always known
 ---
 
-The club's table. Everything there tastes like someone's grandmother made it on
-purpose. A chain nearly drove it out once, and I am still furious about it.
+The club's table. Everything there tastes like somebody's grandma cooked it on purpose. A megacorp chain nearly ran it out of business once, and I'm still furious about it!

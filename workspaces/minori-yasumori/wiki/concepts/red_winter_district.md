@@ -1,6 +1,4 @@
 ---
-pageType: entity
-entityType: place
 place_id: red_winter_district
 name: "Red Winter District"
 learned: always known

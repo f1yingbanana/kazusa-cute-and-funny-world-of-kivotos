@@ -11,8 +11,8 @@ backdrop: trinity-campus-plaza
 place_id: trinity_plaza
 entry_minutes: 2
 map:
-  x: 0.9053
-  y: 2.5128
+  x: 0.9258
+  y: 2.5378
 ---
 
 # Trinity Square
@@ -27,3 +27,10 @@ times a day.
 Announcements, club recruitment drives and festival stalls happen here, and
 when a rumour spreads, this is where the crowd gathers. After dark it is nearly
 empty.
+
+During the [[trinity_carnival|Trinity Carnival]] the square fills with food
+stalls, and students call it Stall Street. At one Carnival a rumour of a duel
+between the heads of the [[sisterhood]] and the
+[[knights_hospitaller|Remedial Knights]] drew a crowd to the central fountain,
+and the Tea Party arrived armed; the scuffle stopped when a Sister rode in and
+shouted for everyone to stop (see [[serenade_promenade]]).

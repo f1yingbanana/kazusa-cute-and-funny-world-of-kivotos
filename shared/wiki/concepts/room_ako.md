@@ -6,8 +6,8 @@ backdrop: student-room
 place_id: room_ako
 entry_minutes: 1
 map:
-  x: 1.4988
-  y: 2.5875
+  x: 1.4959
+  y: 2.5808
 ---
 
 # Ako Amau's Room

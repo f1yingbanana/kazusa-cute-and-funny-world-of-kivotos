@@ -6,8 +6,8 @@ backdrop: student-room
 place_id: room_otogi
 entry_minutes: 1
 map:
-  x: 1.428
-  y: 1.711
+  x: 1.3410
+  y: 1.7166
 ---
 
 # Otogi's Room

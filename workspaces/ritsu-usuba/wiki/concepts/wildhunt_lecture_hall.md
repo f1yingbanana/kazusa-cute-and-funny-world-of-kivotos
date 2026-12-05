@@ -1,6 +1,4 @@
 ---
-pageType: entity
-entityType: place
 place_id: wildhunt_lecture_hall
 name: "Wild Hunt Grand Lecture Hall"
 learned: always known

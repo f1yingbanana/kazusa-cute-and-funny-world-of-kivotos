@@ -9,8 +9,8 @@ backdrop: construction-site
 place_id: shiratori_reconstruction
 entry_minutes: 12
 map:
-  x: 1.91
-  y: 1.5104
+  x: 1.9301
+  y: 1.4717
 ---
 
 # Shiratori Reconstruction Area 5

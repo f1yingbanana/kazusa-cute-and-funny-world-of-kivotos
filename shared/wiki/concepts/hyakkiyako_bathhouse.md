@@ -7,8 +7,8 @@ parent: hyakkiyako_shirakawa_quarter
 place_id: hyakkiyako_bathhouse
 entry_minutes: 2
 map:
-  x: 0.8142
-  y: 0.7593
+  x: 0.8129
+  y: 0.7546
 ---
 
 # Sakurayu Bathhouse

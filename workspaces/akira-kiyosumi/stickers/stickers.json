@@ -1,0 +1,97 @@
+{
+  "outfits": {
+    "miria": "a dark green military-style dress with a white lace jabot, a black cape-coat over the shoulders and a black peaked cap"
+  },
+  "stickers": {
+    "amused": {
+      "look": "amused, a toothy sideways smile"
+    },
+    "confused": {
+      "look": "confused, mouth slightly open, brows lifted"
+    },
+    "content": {
+      "look": "content, eyes closed, a faint smile"
+    },
+    "excited": {
+      "look": "excited, eyes bright, a wide open grin"
+    },
+    "flustered": {
+      "look": "flustered, blushing, lips pressed"
+    },
+    "happy": {
+      "look": "happy, an open smile"
+    },
+    "laughing": {
+      "look": "laughing, eyes closed, mouth wide open"
+    },
+    "miria-amused": {
+      "look": "amused, a smirk with parted lips"
+    },
+    "miria-confused": {
+      "look": "confused, mouth a little open"
+    },
+    "miria-content": {
+      "look": "content, eyes closed, mouth closed"
+    },
+    "miria-excited": {
+      "look": "excited, eyes open, a wide smile"
+    },
+    "miria-flustered": {
+      "look": "flustered, blushing, lips pressed"
+    },
+    "miria-happy": {
+      "look": "happy, an open smile"
+    },
+    "miria-laughing": {
+      "look": "laughing, eyes closed, mouth open"
+    },
+    "miria-neutral": {
+      "look": "neutral, calm eyes, mouth closed"
+    },
+    "miria-playful": {
+      "look": "playful, a teasing smirk showing teeth"
+    },
+    "miria-serene": {
+      "look": "serene, eyes closed, a faint smirk"
+    },
+    "miria-shy": {
+      "look": "shy, eyes closed, a small bashful smile"
+    },
+    "miria-smug": {
+      "look": "smug, half-lidded eyes, a small closed smile"
+    },
+    "miria-surprised": {
+      "look": "surprised, mouth open, eyes wide"
+    },
+    "miria-thinking": {
+      "look": "thinking, a flat sidelong look"
+    },
+    "miria-worried": {
+      "look": "worried, a slight grimace"
+    },
+    "neutral": {
+      "look": "neutral, calm eyes, mouth closed"
+    },
+    "playful": {
+      "look": "playful, eyes closed, a teasing grin showing teeth"
+    },
+    "sad": {
+      "look": "sad, eyes hidden behind hair, mouth flat"
+    },
+    "sheepish": {
+      "look": "sheepish, a sweat drop, a nervous smile"
+    },
+    "shy": {
+      "look": "shy, blushing, an open smile"
+    },
+    "smug": {
+      "look": "smug, lidded eyes, a small closed-mouth smile"
+    },
+    "surprised": {
+      "look": "surprised, wide eyes, mouth open a little"
+    },
+    "worried": {
+      "look": "worried, brows drawn up, lips pressed"
+    }
+  }
+}

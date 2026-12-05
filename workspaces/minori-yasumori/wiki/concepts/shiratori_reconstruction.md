@@ -1,6 +1,4 @@
 ---
-pageType: entity
-entityType: place
 place_id: shiratori_reconstruction
 name: "Shiratori Reconstruction Area 5"
 learned: always known

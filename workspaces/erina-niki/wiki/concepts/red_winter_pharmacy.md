@@ -1,10 +1,9 @@
 ---
-pageType: entity
-entityType: place
 place_id: red_winter_pharmacy
 name: "Aurora Pharmacy"
 learned: always known
 ---
 
-I know their cold syrup better than their shelves. It comes up on the supply
-truck about three days after I needed it, which is very on brand for this place.
+Know their cough syrup way better than their actual shelves. Usually rides up
+on the supply truck about three days after my cold already peaked - very on
+brand for Red Winter.

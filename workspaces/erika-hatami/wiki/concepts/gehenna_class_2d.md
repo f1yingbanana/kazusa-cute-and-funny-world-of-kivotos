@@ -4,5 +4,6 @@ name: "Gehenna Class 2-D"
 learned: always known
 ---
 
-Homeroom. I sit by the window. [[kirara-yozakura|Kirara]] sits right behind me and narrates the
-whole morning, which honestly makes it less boring.
+Homeroom. Got the window seat, and [[kirara-yozakura|Kirara]] sits right behind
+me doing live commentary on the whole morning - which honestly keeps class from
+putting me to sleep.

@@ -1,6 +1,4 @@
 ---
-pageType: entity
-entityType: place
 place_id: trinity_makeup_room
 name: "Make-Up Work Club Annex"
 aliases: ["our secret base"]

@@ -9,8 +9,8 @@ parent: odyssey_school
 place_id: kamome_night_stall
 entry_minutes: 2
 map:
-  x: 1.9865
-  y: 1.6257
+  x: 2.0188
+  y: 1.6155
 ---
 
 # Menyu Suzu

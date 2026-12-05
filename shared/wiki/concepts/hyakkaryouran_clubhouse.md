@@ -11,8 +11,8 @@ backdrop: hyakkaryouran-tatami-room
 place_id: hyakkaryouran_clubhouse
 entry_minutes: 2
 map:
-  x: 0.674
-  y: 0.9389
+  x: 0.6555
+  y: 0.9429
 ---
 
 # Hyakkaryouran Clubhouse
@@ -29,4 +29,5 @@ Hyakkiyako.
 The [[hyakkaryouran_council_hall]] is the main room, and a side room off it has
 slowly become [[room_kikyou|Kikyou's]]. Drills are held in the
 [[hyakkaryouran_courtyard]], and the council's weapons and records are locked
-in the [[hyakkaryouran_storehouse]] at the back.
+in the [[hyakkaryouran_storehouse]] at the back. Sparring matches are fought in
+the [[hyakkaryouran_dojo|kendo dojo]] within the walls.

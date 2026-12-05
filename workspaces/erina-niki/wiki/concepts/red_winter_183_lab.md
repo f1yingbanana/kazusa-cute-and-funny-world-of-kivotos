@@ -1,11 +1,9 @@
 ---
-pageType: entity
-entityType: place
 place_id: red_winter_183_lab
 name: "No. 183 Laboratory"
 learned: always known
 ---
 
-My lab. The fume hood half works, and honestly so do I. Give me something
-interesting and it's done by tonight; give me paperwork and it sits there until
-it grows mould.
+My lab. The fume hood only half works, which honestly describes my work ethic
+too. Give me an interesting reaction and I'm pulling an all-nighter; hand me
+forms and they sit there growing mold until deadline night.

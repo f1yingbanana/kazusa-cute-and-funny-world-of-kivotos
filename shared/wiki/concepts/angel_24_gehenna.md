@@ -10,8 +10,8 @@ backdrop: convenience
 place_id: angel_24_gehenna
 entry_minutes: 2
 map:
-  x: 1.5203
-  y: 2.6106
+  x: 1.5174
+  y: 2.6039
 ---
 
 # Angel 24, Gehenna Main Gate Branch

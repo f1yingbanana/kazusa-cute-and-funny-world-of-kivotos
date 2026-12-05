@@ -1,0 +1,64 @@
+{
+  "outfits": {
+    "disguise": "a wide straw-coloured conical hat, a pale grey kimono with a green sash, a dark under-collar and boots, as when she posed as a student"
+  },
+  "stickers": {
+    "angry": {
+      "look": "angry, brows drawn down, fangs bared"
+    },
+    "annoyed": {
+      "look": "annoyed, brows flat, a pouting frown"
+    },
+    "content": {
+      "look": "content, eyes closed, a soft smile"
+    },
+    "disguise-confused": {
+      "look": "confused, eyes wide, lips parted slightly"
+    },
+    "disguise-content": {
+      "look": "content, eyes closed, a gentle smile"
+    },
+    "disguise-happy": {
+      "look": "happy, a pleasant smile showing teeth"
+    },
+    "disguise-laughing": {
+      "look": "laughing, eyes closed, mouth open"
+    },
+    "disguise-menacing": {
+      "look": "menacing, eyes sharp under the hat brim, a wide toothy grin"
+    },
+    "disguise-neutral": {
+      "look": "neutral, green eyes calm, a faint smile"
+    },
+    "disguise-surprised": {
+      "look": "surprised, lips in a small o"
+    },
+    "excited": {
+      "look": "excited, eyes bright, mouth open showing fangs"
+    },
+    "happy": {
+      "look": "happy, eyes closed, a wide toothy smile"
+    },
+    "laughing": {
+      "look": "laughing, eyes closed, mouth open"
+    },
+    "neutral": {
+      "look": "neutral, yellow eyes steady, lips closed"
+    },
+    "smug": {
+      "look": "smug, eyes lidded, a sly closed-mouth smile"
+    },
+    "sulky": {
+      "look": "sulky, eyes lowered, the mouth pressed into a small pout"
+    },
+    "surprised": {
+      "look": "surprised, eyes wide, lips in a small o"
+    },
+    "teasing": {
+      "look": "teasing, tongue stuck out long"
+    },
+    "worried": {
+      "look": "worried, eyes wide, teeth showing in a tight grimace"
+    }
+  }
+}

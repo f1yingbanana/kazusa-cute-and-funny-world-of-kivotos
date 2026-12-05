@@ -5,8 +5,8 @@ parent: odyssey_calypso
 place_id: room_kotone
 entry_minutes: 1
 map:
-  x: 1.9847
-  y: 1.6612
+  x: 2.0171
+  y: 1.6550
 ---
 
 # Kotone's Cabin

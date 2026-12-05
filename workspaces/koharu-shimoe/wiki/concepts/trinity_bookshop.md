@@ -1,6 +1,4 @@
 ---
-pageType: entity
-entityType: place
 place_id: trinity_bookshop
 name: "Vellum Books"
 learned: always known

@@ -20,8 +20,8 @@ connections:
         minutes: 14
     note: Metro outer arc. Times include the average wait.
 map:
-  x: 1.58
-  y: 1.98
+  x: 1.5754
+  y: 2.0040
 ---
 
 # Shiratori Station

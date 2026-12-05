@@ -1,20 +1,15 @@
 ---
 name: "Suzumi Morizuki"
 aliases: ["Suzumi"]
-summary:
-  "Trinity Vigilante Crew. Helped reclaim SCHALE with me. Uses far too many
-  flashbangs."
+summary: "Trinity Vigilante Crew - fought beside me to reclaim SCHALE, and throws flashbangs like they grow on trees."
 relation: "acquaintance"
 learned: always known
 ---
 
 # Suzumi Morizuki
 
-Suzumi was one of the four of us at SCHALE on the first day. She looks stern
-enough to scare people off, but she was the first to check that everyone was all
-right. And she threw stun grenades like they cost nothing. They do not cost
-nothing.
+Suzumi was one of the four of us at SCHALE on Sensei's first day. She looks intimidating enough at a glance to scare off half a block, yet she was the very first one checking that everybody was okay afterward. Still - she tossed stun grenades around like they didn't cost a single yen, and trust me, flashbangs are *not* free!
 
 ## What they think of me
 
-She thinks I'm strict. Takes one to know one. (think so)
+Probably thinks I'm overly strict - which, honestly, takes one to know one. (think so)

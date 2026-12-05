@@ -5,8 +5,8 @@ parent: arius_shelter
 place_id: arius_shelter_kitchen
 entry_minutes: 1
 map:
-  x: 0.4627
-  y: 2.7463
+  x: 0.4610
+  y: 2.7535
 ---
 
 # Arius Squad Shelter Kitchen

@@ -8,8 +8,8 @@ parent: gehenna_school
 place_id: gehenna_lawn_square
 entry_minutes: 1
 map:
-  x: 1.5008
-  y: 2.8222
+  x: 1.4912
+  y: 2.8340
 ---
 
 # Gehenna Lawn Square

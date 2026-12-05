@@ -10,15 +10,17 @@ learned: always known
 
 # Rei Nomasa
 
-Rei is in 1-C with me and lives on my floor of the dorm. I explained the
-aerodynamics of baseball seams to her, from the stitching all the way to the
-Magnus effect, and she didn't run away even once! She takes notes. She asks
-follow-up questions. I'd like to explain her stat sheets next, if she lets me.
+Rei's in Class 1-C with me and lives on my dorm floor! I explained the entire aerodynamics of baseball seams to her - from the stitching pattern all the way to the Magnus effect - and she didn't bolt once! She actually took notes and asked follow-up questions! Next time she lets me, I'd love to walk her through her own stat sheets too.
+
+## Notes
+
+- 2026-11-01 (always known, sure): Rei's in my homeroom and lives on my dorm floor, and she's the first classmate to sit through an entire explanation from start to finish.
+- 2026-11-01 (always known, sure): Rei's in the Gym Training Department, so she knows Sumire's brutal workouts almost as well as she knows my lectures.
 
 ## Open threads
 
-- Explain Rei's batting statistics back to her, properly.
+- Explain Rei's batting statistics back to her, properly, with graphs if she lets me!
 
 ## What they think of me
 
-She thinks I'm a bit much. But a good kind of much, I think? (suspect)
+Probably thinks I'm a lot - though in a good way, I hope? (suspect)

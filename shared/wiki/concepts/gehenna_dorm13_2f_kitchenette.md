@@ -5,8 +5,8 @@ parent: gehenna_dorm13_2f
 place_id: gehenna_dorm13_2f_kitchenette
 entry_minutes: 1
 map:
-  x: 1.4996
-  y: 2.6069
+  x: 1.4967
+  y: 2.6002
 known:
   gehenna_school: knows
 ---

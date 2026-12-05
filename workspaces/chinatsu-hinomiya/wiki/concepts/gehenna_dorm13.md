@@ -4,5 +4,4 @@ name: "Gehenna Dormitory No. 13"
 learned: always known
 ---
 
-It is noisy, but I have learned to read through nearly anything. My neighbours
-are my teammates, which is convenient when they need bandaging.
+It gets noisy, though I've learned to read straight through nearly anything - and having my teammates as neighbors makes things convenient whenever someone needs bandaging.

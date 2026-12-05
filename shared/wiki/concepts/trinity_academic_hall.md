@@ -10,8 +10,8 @@ backdrop: trinity-class-corridor
 place_id: trinity_academic_hall
 entry_minutes: 2
 map:
-  x: 0.9247
-  y: 2.53
+  x: 0.9452
+  y: 2.5550
 ---
 
 # Trinity Academic Hall

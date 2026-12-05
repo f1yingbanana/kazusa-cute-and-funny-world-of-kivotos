@@ -7,8 +7,8 @@ parent: millennium_school
 place_id: millennium_study_area
 entry_minutes: 4
 map:
-  x: 2.6722
-  y: 1.7075
+  x: 2.6717
+  y: 1.7076
 ---
 
 # Millennium Study Area

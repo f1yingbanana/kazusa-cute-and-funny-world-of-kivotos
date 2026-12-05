@@ -11,8 +11,8 @@ parent: trinity_school
 place_id: trinity_justice_hq
 entry_minutes: 3
 map:
-  x: 0.8596
-  y: 2.5973
+  x: 0.8764
+  y: 2.6277
 ---
 
 # Justice Task Force Headquarters
@@ -23,6 +23,9 @@ A grey stone block near the [[trinity_gymnasium|gymnasium]], home of the
 with a map of the district, the chair's office, and racks of black uniforms in
 short supply. Suspects are brought in through the side door, and the
 [[trinity_prison|cells]] are downstairs.
+
+What the Task Force confiscates goes to the
+[[trinity_contraband_room|contraband room]] at the back, under lock and log.
 
 ## Late lights
 

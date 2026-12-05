@@ -10,8 +10,8 @@ backdrop: schale-overnight-room
 place_id: schale_night_duty_room
 entry_minutes: 1
 map:
-  x: 1.4194
-  y: 1.701
+  x: 1.3324
+  y: 1.7066
 ---
 
 # SCHALE Night-Duty Room

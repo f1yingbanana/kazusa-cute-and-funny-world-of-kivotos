@@ -4,5 +4,5 @@ name: "SCHALE Office"
 learned: always known
 ---
 
-Sensei's office. [[sensei]] called me [[rei-nomasa|Rei]] here the first time we met. I have
+Sensei's office. [[sensei]] called me Rei here the first time we met. I have
 analysed this. The technique was effective.

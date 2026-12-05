@@ -7,8 +7,8 @@ parent: millennium_clubhouse
 place_id: millennium_clubhouse_annex
 entry_minutes: 2
 map:
-  x: 2.6748
-  y: 1.5724
+  x: 2.6746
+  y: 1.5723
 ---
 
 # Millennium Clubhouse Annex

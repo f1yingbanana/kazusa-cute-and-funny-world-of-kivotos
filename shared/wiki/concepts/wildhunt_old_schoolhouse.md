@@ -9,8 +9,8 @@ parent: wildhunt_school
 place_id: wildhunt_old_schoolhouse
 entry_minutes: 6
 map:
-  x: 0.6448
-  y: 1.6991
+  x: 0.6394
+  y: 1.7022
 ---
 
 # East Bastion Old Schoolhouse

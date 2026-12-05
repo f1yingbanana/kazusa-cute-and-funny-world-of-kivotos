@@ -6,8 +6,8 @@ backdrop: tent-inside
 place_id: room_miyako
 entry_minutes: 1
 map:
-  x: 1.5556
-  y: 1.5849
+  x: 1.4800
+  y: 1.5803
 ---
 
 # Miyako's Tent

@@ -7,8 +7,8 @@ parent: trinity_dorm_upstairs
 place_id: dorm_kitchenette
 entry_minutes: 1
 map:
-  x: 0.8025
-  y: 2.3054
+  x: 0.8048
+  y: 2.2751
 known:
   trinity_school: knows
 ---

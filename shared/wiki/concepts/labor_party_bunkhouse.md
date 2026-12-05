@@ -9,8 +9,8 @@ parent: shiratori_ward
 place_id: labor_party_bunkhouse
 entry_minutes: 14
 map:
-  x: 1.8926
-  y: 1.5236
+  x: 1.9127
+  y: 1.4841
 ---
 
 # Labor Party Bunkhouse

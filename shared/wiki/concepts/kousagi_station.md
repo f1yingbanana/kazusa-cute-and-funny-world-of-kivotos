@@ -38,3 +38,12 @@ size: two high-speed platforms where southbound trains leave the capital, and a
 Metro level beneath. A [[kousagi_police_box|police box]] stands out front on
 [[kousagi_station_street|the station street]], and from the exit the
 [[schale]] building is visible up the hill.
+
+## Older than it looks
+
+Behind the high-speed platforms the station is old, renovated many times over,
+with forgotten corners that only [[valkyrie_police|Valkyrie]]'s Public Safety
+officers seem to know. A band of drifting robots, the
+[[pursuers_of_non_possessive_happiness|Pursuers of Non-Possessive Happiness]],
+treat those corners as home. During [[kaya_coup|Kaya's coup]] a plot to blow
+up the station was stopped at the last moment, and Kaya was impeached for it.

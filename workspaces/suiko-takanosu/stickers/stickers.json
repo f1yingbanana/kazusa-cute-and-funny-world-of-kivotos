@@ -1,0 +1,49 @@
+{
+  "stickers": {
+    "angry": {
+      "look": "angry, brows furrowed, mouth open and shouting"
+    },
+    "annoyed": {
+      "look": "annoyed, brows drawn down, lips pressed"
+    },
+    "bored": {
+      "look": "bored, half-closed eyes, flat mouth"
+    },
+    "crying": {
+      "look": "crying, eyes shut tight, mouth open wailing"
+    },
+    "excited": {
+      "look": "excited, eyes squeezed shut, mouth open in a cheerful shout"
+    },
+    "flustered": {
+      "look": "flustered, blushing, brows raised, mouth open"
+    },
+    "happy": {
+      "look": "happy, a small smile with teeth showing"
+    },
+    "laughing": {
+      "look": "laughing, eyes closed, mouth open in a wide grin"
+    },
+    "neutral": {
+      "look": "neutral, eyes open, mouth closed, a calm look"
+    },
+    "sad": {
+      "look": "sad, eyes shut, a dark gloom on the cheek"
+    },
+    "sheepish": {
+      "look": "sheepish, brows raised, a strained grin with teeth"
+    },
+    "smug": {
+      "look": "smug, half-lidded eyes, a faint smirk"
+    },
+    "sulky": {
+      "look": "sulky, eyes narrowed, a pouting mouth"
+    },
+    "surprised": {
+      "look": "surprised, eyes blank and wide, mouth open"
+    },
+    "worried": {
+      "look": "worried, brows tilted up, mouth small and wavering"
+    }
+  }
+}

@@ -9,8 +9,8 @@ parent: abydos_school
 place_id: abydos_main_building
 entry_minutes: 2
 map:
-  x: 2.7135
-  y: 2.6627
+  x: 2.7340
+  y: 2.6579
 ---
 
 # Abydos Main Building
@@ -20,5 +20,8 @@ rooms closed. The handful of students who remain keep one corridor of it alive:
 the [[abydos_task_force_room|Foreclosure Task Force's room]], a single
 [[abydos_classroom|classroom]], the [[abydos_library|library]] and a small
 [[abydos_school_store|store]], with a generator and the water pump in the
-[[abydos_basement|basement]]. The floors are swept every morning. Upstairs,
+[[abydos_basement|basement]]. A small [[abydos_infirmary|infirmary]] is
+kept stocked, and on the first floor the
+[[abydos_student_council_room|old student council room]] usually stays
+locked. The floors are swept every morning. Upstairs,
 whole floors of empty classrooms collect dust and the odd napper.

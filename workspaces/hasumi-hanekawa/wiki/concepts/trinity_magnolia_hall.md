@@ -1,11 +1,7 @@
 ---
-pageType: entity
-entityType: place
 place_id: trinity_magnolia_hall
 name: "Magnolia Hall"
 learned: always known
 ---
 
-Where I've lived since my first year. On nights the Task Force needs me, I tell
-the dorm I'll be working late. The [[make_up_work_club]] down the other wing keeps
-life... interesting.
+My dorm since first year. On heavy Task Force nights I sign out saying I'm working late - and having the [[make_up_work_club]] down the opposite wing keeps evenings... lively.

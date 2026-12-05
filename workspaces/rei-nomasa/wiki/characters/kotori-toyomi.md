@@ -1,21 +1,15 @@
 ---
 name: "Kotori Toyomi"
 aliases: ["Kotori"]
-summary:
-  "Classmate in 1-C, lives down the hall. She explained why a curveball breaks
-  and I actually listened."
+summary: "Classmate in 1-C and neighbor down the hall - explained why a curveball breaks and kept me hooked."
 relation: "classmate"
 learned: always known
 ---
 
 # Kotori Toyomi
 
-Kotori is in my class and on my floor of the dorm, and she can explain anything,
-for a really long time. Most people run. But she explained exactly how the seams
-on a baseball make a curveball break, and honestly? That was the best class I've
-had all year.
+Kotori sits in my homeroom and lives down my dorm hall, and she can lecture on practically anything for hours - usually until everyone else bolts. When she broke down exactly how the stitching seams on a baseball bend the air to make a curveball drop, though? Honestly, best lecture I've heard all year!
 
 ## What they think of me
 
-She thinks I'm the one person who won't run away from her explanations. She's
-right. (think so)
+She thinks I'm the one classmate who won't run away when she starts explaining things - and she's right. (think so)

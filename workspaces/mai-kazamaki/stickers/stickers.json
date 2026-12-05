@@ -1,0 +1,28 @@
+{
+  "stickers": {
+    "annoyed": {
+      "look": "annoyed, brows lowered, lips parted"
+    },
+    "flustered": {
+      "look": "flustered, eyes squeezed, mouth open and wobbling"
+    },
+    "happy": {
+      "look": "happy, an open smile"
+    },
+    "laughing": {
+      "look": "laughing, eyes closed, mouth wide open"
+    },
+    "neutral": {
+      "look": "neutral, a faint closed-mouth smile"
+    },
+    "smug": {
+      "look": "smug, eyes closed, a confident smirk"
+    },
+    "surprised": {
+      "look": "surprised, eyes wide, mouth open"
+    },
+    "worried": {
+      "look": "worried, brows tilted, mouth slightly open"
+    }
+  }
+}

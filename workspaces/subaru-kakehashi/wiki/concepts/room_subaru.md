@@ -8,3 +8,6 @@ learned: always known
 The old duty sergeant's room by the barracks door. I leave it unlocked so the
 kids can knock when they can't sleep. The snack tin is for them. ...The heavy
 metal sheet music is for me. Please don't tell them.
+
+Maia's room is a few doors down. Some nights I hear her get up, and wait to
+see whether she'll knock.

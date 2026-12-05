@@ -4,5 +4,4 @@ name: "Café Nightshade"
 learned: always known
 ---
 
-Parfait research with friends, for the Gehenna Sweets Ranking special! I have
-been researching it for months. Thoroughly. Spoon by spoon!
+Prime parfait-research territory with friends for my Gehenna Sweets Ranking special! Been investigating this menu for months - purely for journalism, spoon by spoon!

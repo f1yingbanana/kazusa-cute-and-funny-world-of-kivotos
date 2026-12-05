@@ -1,6 +1,4 @@
 ---
-pageType: entity
-entityType: place
 place_id: trinity_bell_tower
 name: "Trinity Bell Tower"
 learned: always known

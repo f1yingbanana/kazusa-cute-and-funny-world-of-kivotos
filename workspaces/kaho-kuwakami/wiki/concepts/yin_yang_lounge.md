@@ -5,6 +5,4 @@ aliases: ["Yin-Yang Break Room"]
 learned: always known
 ---
 
-Where the promotional merchandise is sorted and where my certificate from the
-students hangs. I polish it at every cleaning without exception. Late nights
-among the boxes are not overtime. They are devotion.
+Where I sort our promotional merchandise and where my framed certificate from the students hangs on the wall. I polish it without fail at every cleaning, and staying late among the merch boxes never feels like overtime to me.

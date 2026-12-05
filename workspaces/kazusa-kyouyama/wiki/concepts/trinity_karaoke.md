@@ -1,6 +1,4 @@
 ---
-pageType: entity
-entityType: place
 place_id: trinity_karaoke
 name: "Galleria Karaoke Box"
 learned: always known

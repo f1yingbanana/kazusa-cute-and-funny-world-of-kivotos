@@ -1,0 +1,52 @@
+{
+  "stickers": {
+    "angry": {
+      "look": "angry, brows lowered, mouth open as if shouting"
+    },
+    "annoyed": {
+      "look": "annoyed, brows lowered, a pouting mouth"
+    },
+    "confused": {
+      "look": "confused, brows slightly drawn, a small open mouth"
+    },
+    "content": {
+      "look": "content, eyes closed, a cat-like smile and a blush"
+    },
+    "dazed": {
+      "look": "dazed, spirals in the eyes, a wobbling open mouth"
+    },
+    "excited": {
+      "look": "excited, brows up, an open toothy smile"
+    },
+    "flustered": {
+      "look": "flustered, blushing, a wobbling open mouth with teeth showing"
+    },
+    "happy": {
+      "look": "happy, a wide open-mouthed smile showing small teeth"
+    },
+    "laughing": {
+      "look": "laughing, eyes squeezed shut, a wide open grin"
+    },
+    "neutral": {
+      "look": "neutral, eyes forward, a small closed mouth"
+    },
+    "sheepish": {
+      "look": "sheepish, a nervous clenched-teeth grin and a sweat drop"
+    },
+    "sleepy": {
+      "look": "sleepy, eyes closed, a small frown"
+    },
+    "smug": {
+      "look": "smug, eyes open, a small cat-like smile and a blush"
+    },
+    "sulky": {
+      "look": "sulky, a pursed pouting mouth, a faint blush"
+    },
+    "surprised": {
+      "look": "surprised, eyes wide, a small round open mouth"
+    },
+    "worried": {
+      "look": "worried, brows raised, a small unsure mouth"
+    }
+  }
+}

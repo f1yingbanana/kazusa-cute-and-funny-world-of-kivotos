@@ -16,8 +16,8 @@ connections:
         minutes: 1
     note: Right beside the station exit.
 map:
-  x: 0.9359
-  y: 2.3496
+  x: 0.9402
+  y: 2.3144
 ---
 
 # Trinity Stationside Game Center

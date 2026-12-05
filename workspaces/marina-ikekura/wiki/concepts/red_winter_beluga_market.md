@@ -1,11 +1,7 @@
 ---
-pageType: entity
-entityType: place
 place_id: red_winter_beluga_market
 name: "Beluga Market"
 learned: always known
 ---
 
-The best cleaning supplies in the district: bleach by the litre, real scrubbing
-brushes. I go early on Saturdays. There is a cat by the fish stall. I go around
-it. Far around it.
+Best spot in the district for real scrubbing brushes and bleach by the liter! I always head over early on Saturdays, and I make sure to take a very wide detour around the cat parked by the fish stall.

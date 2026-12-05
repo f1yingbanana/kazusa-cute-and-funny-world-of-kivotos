@@ -8,8 +8,8 @@ backdrop: food-cart-ramen
 place_id: gehenna_ramen_stall
 entry_minutes: 1
 map:
-  x: 1.6326
-  y: 2.671
+  x: 1.6334
+  y: 2.6690
 ---
 
 # Kagaribi Ramen Stall

@@ -7,8 +7,8 @@ parent: wildhunt_dorm_quarter
 place_id: wildhunt_supervisory_post
 entry_minutes: 1
 map:
-  x: 0.6844
-  y: 1.7115
+  x: 0.6855
+  y: 1.7194
 ---
 
 # Dorm Supervisory Unit Post

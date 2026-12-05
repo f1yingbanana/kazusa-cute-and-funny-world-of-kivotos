@@ -5,8 +5,8 @@ parent: abydos_main_building
 place_id: abydos_nap_storeroom
 entry_minutes: 1
 map:
-  x: 2.7039
-  y: 2.6615
+  x: 2.7244
+  y: 2.6567
 ---
 
 # Third-Floor Storeroom, Abydos Main Building

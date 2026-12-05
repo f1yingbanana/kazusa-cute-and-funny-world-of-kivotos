@@ -9,8 +9,8 @@ backdrop: shopping-mall
 place_id: trinity_galleria
 entry_minutes: 2
 map:
-  x: 0.9029
-  y: 2.3675
+  x: 0.9072
+  y: 2.3323
 ---
 
 # Trinity Galleria

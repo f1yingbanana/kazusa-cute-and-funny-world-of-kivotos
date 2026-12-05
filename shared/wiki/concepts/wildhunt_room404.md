@@ -7,8 +7,8 @@ parent: wildhunt_dorm4
 place_id: wildhunt_room404
 entry_minutes: 1
 map:
-  x: 0.709
-  y: 1.7381
+  x: 0.7104
+  y: 1.7461
 ---
 
 # Dormitory No. 4, Room 404

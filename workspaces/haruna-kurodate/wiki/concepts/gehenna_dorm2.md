@@ -4,6 +4,4 @@ name: "Gehenna Dormitory No. 2"
 learned: always known
 ---
 
-An old mansion with proper ceilings, a carved staircase and no curfew, which
-suits a researcher who keeps late hours. Most of my neighbours sit on the
-council. We nod to one another in the hall. Civilised.
+A grand old mansion with proper high ceilings, a carved staircase, and zero curfew - ideal for a researcher keeping late hours. Most of my hallmates sit on the student council, and we exchange polite nods in the corridor. Very civilized.

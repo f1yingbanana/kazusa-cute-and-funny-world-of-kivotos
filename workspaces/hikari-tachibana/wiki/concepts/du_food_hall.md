@@ -4,5 +4,5 @@ name: "Central Department Store Food Hall"
 learned: always known
 ---
 
-Out the south exit, downstairs. Sweets from everywhere. Pop-Pop Candy, dango ice
-cream. Hikari only looks. ...Only looks a little.
+Out the south exit, downstairs. Sweets from everywhere - Pop-Pop Candy, dango
+ice cream, all the new stuff. Hikari only looks. ...Only looks a tiny bit!

@@ -6,8 +6,8 @@ backdrop: student-room
 place_id: room_hasumi
 entry_minutes: 1
 map:
-  x: 0.7658
-  y: 2.2593
+  x: 0.7681
+  y: 2.2290
 ---
 
 # Hasumi's Room

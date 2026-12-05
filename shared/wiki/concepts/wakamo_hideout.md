@@ -5,8 +5,8 @@ parent: kousagi_hill
 place_id: wakamo_hideout
 entry_minutes: 6
 map:
-  x: 1.5336
-  y: 1.6157
+  x: 1.4577
+  y: 1.6098
 ---
 
 # Storehouse Loft on Kousagi Hill

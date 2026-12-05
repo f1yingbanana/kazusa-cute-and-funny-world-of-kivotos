@@ -6,3 +6,5 @@ learned: always known
 
 Saturday mornings: pickpockets. I walk it slowly. There is a stall that sells
 little bird-shaped cakes. I am... monitoring it.
+
+It is where Shimiko told me about the helmet gang's meeting.

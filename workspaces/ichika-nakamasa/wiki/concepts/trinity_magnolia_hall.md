@@ -1,6 +1,4 @@
 ---
-pageType: entity
-entityType: place
 place_id: trinity_magnolia_hall
 name: "Magnolia Hall"
 learned: always known

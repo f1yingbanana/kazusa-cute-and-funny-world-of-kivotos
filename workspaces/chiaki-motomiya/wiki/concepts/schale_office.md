@@ -4,5 +4,4 @@ name: "SCHALE Office"
 learned: always known
 ---
 
-Sensei's office! So spacious! I deliver the newest issue in person, free gift
-included, and I always ask for a comment for the letters page.
+Sensei's office! Huge place! I hand-deliver every fresh issue straight here - bonus gift included - and always fish for a quote for the letters column!

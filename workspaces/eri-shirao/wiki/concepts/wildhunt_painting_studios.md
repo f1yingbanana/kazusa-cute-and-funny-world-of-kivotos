@@ -4,6 +4,4 @@ name: "Wild Hunt Painting Studios"
 learned: always known
 ---
 
-Where I paint, guided by the cards. The instructors write their opinions on the
-board and leave them there for days... The practical exam at the end of each
-month is the true trial. I will pass it. The cards say so. Mostly.
+Where I paint with my tarot deck spread beside the easel - and where instructors leave their brutal critiques pinned to the board for days! The real ordeal is the monthly practical exam at month's end. I'm gonna pass it next time. The cards promise! ...Mostly.

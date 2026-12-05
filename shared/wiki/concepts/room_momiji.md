@@ -6,8 +6,8 @@ backdrop: student-room
 place_id: room_momiji
 entry_minutes: 1
 map:
-  x: 1.3754
-  y: 0.3418
+  x: 1.3792
+  y: 0.3358
 ---
 
 # Momiji's Room

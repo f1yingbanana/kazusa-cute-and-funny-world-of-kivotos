@@ -9,8 +9,8 @@ parent: hinnom_volcano
 place_id: gehenna_hot_springs_worksite
 entry_minutes: 20
 map:
-  x: 1.6476
-  y: 2.7763
+  x: 1.6539
+  y: 2.7804
 ---
 
 # Gehenna Hot Springs Worksite

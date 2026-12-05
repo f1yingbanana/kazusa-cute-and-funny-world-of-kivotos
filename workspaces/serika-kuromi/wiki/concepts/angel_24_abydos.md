@@ -1,6 +1,4 @@
 ---
-pageType: entity
-entityType: place
 place_id: angel_24_abydos
 name: "Angel 24, Abydos Suburban Branch"
 learned: always known

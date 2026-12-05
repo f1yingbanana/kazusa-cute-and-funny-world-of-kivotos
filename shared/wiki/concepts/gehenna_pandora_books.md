@@ -7,8 +7,8 @@ parent: gehenna_shopping_district
 place_id: gehenna_pandora_books
 entry_minutes: 1
 map:
-  x: 1.5497
-  y: 2.7078
+  x: 1.5440
+  y: 2.7021
 ---
 
 # Pandora Books

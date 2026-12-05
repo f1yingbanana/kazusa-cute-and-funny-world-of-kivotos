@@ -7,8 +7,8 @@ parent: wildhunt_art_center
 place_id: wildhunt_sound_studios
 entry_minutes: 1
 map:
-  x: 0.6362
-  y: 1.6798
+  x: 0.6253
+  y: 1.6813
 ---
 
 # Wild Hunt Sound Studios

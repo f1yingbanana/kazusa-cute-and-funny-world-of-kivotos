@@ -8,8 +8,8 @@ backdrop: wildhunt-classroom
 place_id: wildhunt_literature_room
 entry_minutes: 1
 map:
-  x: 0.6331
-  y: 1.689
+  x: 0.6222
+  y: 1.6905
 ---
 
 # Wild Hunt Literature Seminar Room

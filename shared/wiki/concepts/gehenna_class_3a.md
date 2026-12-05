@@ -8,8 +8,8 @@ backdrop: gehenna-classroom
 place_id: gehenna_class_3a
 entry_minutes: 1
 map:
-  x: 1.5393
-  y: 2.8563
+  x: 1.5327
+  y: 2.8682
 ---
 
 # Gehenna Class 3-A

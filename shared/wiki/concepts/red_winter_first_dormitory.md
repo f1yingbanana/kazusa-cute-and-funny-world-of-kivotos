@@ -21,8 +21,8 @@ connections:
         minutes: 5
     note: Down the block to the shops.
 map:
-  x: 1.3876
-  y: 0.3208
+  x: 1.3914
+  y: 0.3148
 ---
 
 # First Shared Dormitory

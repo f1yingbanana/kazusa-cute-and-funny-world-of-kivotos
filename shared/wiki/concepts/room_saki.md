@@ -6,8 +6,8 @@ backdrop: tent-inside
 place_id: room_saki
 entry_minutes: 1
 map:
-  x: 1.5703
-  y: 1.5836
+  x: 1.4947
+  y: 1.5790
 ---
 
 # Saki's Tent

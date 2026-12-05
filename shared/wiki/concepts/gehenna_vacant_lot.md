@@ -7,8 +7,8 @@ parent: gehenna_backstreets
 place_id: gehenna_vacant_lot
 entry_minutes: 3
 map:
-  x: 1.6419
-  y: 2.6469
+  x: 1.6427
+  y: 2.6449
 ---
 
 # Zone 32 Vacant Lot

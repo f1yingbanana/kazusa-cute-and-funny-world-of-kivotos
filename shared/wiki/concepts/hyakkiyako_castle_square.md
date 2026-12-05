@@ -27,8 +27,8 @@ connections:
         minutes: 4
     note: Through the east gate to the festival plaza.
 map:
-  x: 0.7341
-  y: 0.9779
+  x: 0.7251
+  y: 0.9868
 ---
 
 # Castle Square

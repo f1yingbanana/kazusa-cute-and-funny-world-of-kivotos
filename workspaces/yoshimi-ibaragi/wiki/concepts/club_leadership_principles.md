@@ -1,8 +1,7 @@
 ---
-wiki_id: club_leadership_principles
-title: Club Leadership Principles
-category: club_notes
-tags: [leadership, club_management, responsibility]
+name: Club Leadership Principles
+summary: "What the leader of the Sweets Club believes a leader does."
+learned: always known
 ---
 
 # Club Leadership Principles

@@ -1,6 +1,4 @@
 ---
-pageType: entity
-entityType: place
 place_id: wildhunt_espresso
 name: "Bastion Espresso Bar"
 learned: always known

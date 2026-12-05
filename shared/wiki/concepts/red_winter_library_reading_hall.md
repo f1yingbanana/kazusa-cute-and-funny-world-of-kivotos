@@ -8,8 +8,8 @@ parent: red_winter_library
 place_id: red_winter_library_reading_hall
 entry_minutes: 1
 map:
-  x: 1.5485
-  y: 0.3289
+  x: 1.5494
+  y: 0.3284
 ---
 
 # Federal Library Reading Hall

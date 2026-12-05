@@ -8,8 +8,8 @@ backdrop: student-room
 place_id: dorm_room_kazusa
 entry_minutes: 1
 map:
-  x: 0.7997
-  y: 2.3147
+  x: 0.8020
+  y: 2.2844
 ---
 
 # Kazusa's Room

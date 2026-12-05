@@ -1,6 +1,4 @@
 ---
-pageType: entity
-entityType: place
 place_id: trinity_vestry
 name: "Trinity Cathedral Vestry"
 learned: always known

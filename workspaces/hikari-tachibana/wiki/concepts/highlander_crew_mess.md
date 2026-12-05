@@ -4,5 +4,5 @@ name: "Highlander Crew Mess"
 learned: always known
 ---
 
-Curry. Hottest one on the board, every time. Dentist said no more sweets, so:
-fire instead. Tongue goes numb. Worth it.
+Curry time! Always the hottest one on the board. Dentist banned sweets, so
+fire it is instead. Tongue goes totally numb - 500 million damage, still great!

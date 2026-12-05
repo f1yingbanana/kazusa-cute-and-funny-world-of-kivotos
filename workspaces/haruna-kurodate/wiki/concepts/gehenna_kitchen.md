@@ -4,5 +4,4 @@ name: "Gehenna Dining Hall Kitchen"
 learned: always known
 ---
 
-[[fuuka-aikiyo|Fuuka]]'s kitchen. Nothing cooked in Gehenna compares to hers, so on occasion we
-borrow her, with some enthusiasm. She has grown rather used to it.
+[[fuuka-aikiyo|Fuuka]]'s domain. Nothing in Gehenna rivals her cooking, so occasionally we borrow her - with polite enthusiasm. She's grown remarkably accustomed to it.

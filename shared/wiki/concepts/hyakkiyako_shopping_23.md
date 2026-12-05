@@ -9,8 +9,8 @@ parent: hyakkiyako_shopping_district
 place_id: hyakkiyako_shopping_23
 entry_minutes: 2
 map:
-  x: 0.891
-  y: 0.9478
+  x: 0.8966
+  y: 0.9528
 ---
 
 # Shopping District No. 23

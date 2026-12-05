@@ -12,8 +12,8 @@ backdrop: hangar
 place_id: schale_hangar
 entry_minutes: 3
 map:
-  x: 1.3936
-  y: 1.6442
+  x: 1.3021
+  y: 1.6403
 ---
 
 # SCHALE Hangar

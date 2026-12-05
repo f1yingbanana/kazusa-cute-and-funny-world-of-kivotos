@@ -4,5 +4,5 @@ name: "Kousagi Station Police Box"
 learned: always known
 ---
 
-Our beat box out by Kousagi. Gazing out the window is technically observation,
-and I observe very, very hard.
+Our little beat box out by Kousagi. Staring out the window counts as area
+observation, and I observe super, super hard.

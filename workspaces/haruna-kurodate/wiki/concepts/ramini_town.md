@@ -4,6 +4,4 @@ name: "Ramini Town"
 learned: always known
 ---
 
-The river food street in Shiratori, half an hour from SCHALE: where I take
-[[sensei]] after Thursday duty, and where the Society goes hunting on weekends. Most
-stalls pass. A few will not.
+Shiratori's riverside food strip, half an hour from SCHALE - where I take [[sensei]] after SCHALE duty and where the Society hunts on weekends. Most stalls pass inspection; a few definitely won't.

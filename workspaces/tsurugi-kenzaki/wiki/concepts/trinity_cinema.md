@@ -4,5 +4,4 @@ name: "Galleria Cinema"
 learned: always known
 ---
 
-Back row of Screen 4. Romance films, alone, late. Nobody recognises me in the
-dark. (I cry at all of them. That's... classified.)
+Back row of Screen 4. Late romance movies, all by myself. Nobody recognizes me in the dark. (I cry at every single one. That's... classified.)

@@ -7,8 +7,8 @@ parent: hyakkaryouran_clubhouse
 place_id: hyakkaryouran_storehouse
 entry_minutes: 1
 map:
-  x: 0.6835
-  y: 0.937
+  x: 0.6650
+  y: 0.9410
 ---
 
 # Hyakkaryouran Storehouse

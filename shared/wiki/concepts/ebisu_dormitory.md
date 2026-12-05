@@ -23,4 +23,5 @@ map:
 A long timber dormitory with deep eaves against the snow, home to the
 [[ebisu_school|satellite school]]'s students and to any visitor stranded by the
 weather. Stoves burn all night, and its [[ebisu_banquet_hall|banquet hall]] is
-the biggest room in the North District.
+the biggest room in the North District. Most of its rooms stand empty now, and
+an [[ebisu_dorm_hot_spring|open-air hot spring]] steams out the back.

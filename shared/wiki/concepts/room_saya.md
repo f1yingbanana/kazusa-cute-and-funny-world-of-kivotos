@@ -5,8 +5,8 @@ parent: shanhaijing_alchemy_lab
 place_id: room_saya
 entry_minutes: 1
 map:
-  x: 0.222
-  y: 1.2979
+  x: 0.2186
+  y: 1.3012
 ---
 
 # Saya's Room

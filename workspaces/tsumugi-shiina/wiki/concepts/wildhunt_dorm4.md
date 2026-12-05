@@ -1,6 +1,4 @@
 ---
-pageType: entity
-entityType: place
 place_id: wildhunt_dorm4
 name: "Dormitory No. 4"
 learned: always known

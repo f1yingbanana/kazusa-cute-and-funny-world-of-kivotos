@@ -19,22 +19,54 @@ members dress as maids and do serve as maids, but their real work is
 with [[seminar]]. They are known for winning, and for the damage they leave
 behind.
 
-The unit is led by [[neru-mikamo|Neru Mikamo]], codename Double O, one of the
-strongest fighters at Millennium.
+On the school's books it is the Environmental Beautification Club, and
+students call it the Maid Club; it calls itself a secret agency, though
+everyone knows about it. Its members are rumoured to be elite specialists,
+and gangsters fear it. Clients commission its jobs, Seminar above all; the
+contract makes the client pay for the damage, and C&C's repair bills and
+overspending are famous. It drives a truck with the C&C logo on it.
 
-## The agents
+## The numbers
 
-Every agent goes by a number:
+Every agent goes by a number. Zero-Four was long a secret: a member assigned
+only to Rio, whom the others had never met and Akane knew only as a call
+sign. Toki fought them at [[eridu]] on Rio's orders, and after Rio vanished
+she came to C&C and joined openly.
 
-- **00, Double O:** Neru, the leader, who claims a perfect mission record.
-- **01, Zero-One:** [[asuna-ichinose|Asuna Ichinose]], the veteran who wins on
-  instinct and uncanny luck.
-- **02, Zero-Two:** [[karin-kakudate|Karin Kakudate]], the sniper on the back
-  line.
-- **03, Zero-Three:** [[akane-murokasa|Akane Murokasa]], infiltration and
-  demolition, who keeps Neru at her work.
-- **04, Zero-Four:** [[toki-asuma|Toki Asuma]], the newest, once
-  [[rio-tsukatsuki|Rio]]'s personal bodyguard, with a powered exoskeleton.
+## How it works
+
+C&C began as part of Seminar, agents under the president's direct command,
+and it still reports to Seminar: expense claims go there, and complaints
+about C&C are filed there. Its budget is set by the scope of its operations.
+The maid uniform is its work wear; for infiltration it wears school
+uniforms. Its motto is that it always pays back its debts. Toki keeps her
+notes on ordinary culture in the club room, and is convinced a bunny outfit
+is proper C&C infiltration wear; Asuna likes the idea and Neru calls it
+dumb.
+
+## Missions people know about
+
+- It guarded Seminar's [[seminar_contraband_storage]] the night the
+  [[game_development_department]], [[veritas]] and the
+  [[engineering_department]] raided it for the Mirror, and lost to their
+  planning. Afterwards Neru fought Aris and wrecked a hallway of an old
+  building ([[game_development_department_crisis]]).
+- When Rio took Aris to [[eridu]], C&C attacked the city head-on as a
+  diversion so the others could reach the central tower, and Neru beat Toki
+  in her [[abi_eshuh|Abi-Eshuh]] suit. The unit threw a party for Neru when
+  she left hospital.
+- Toki's first job for C&C was tracking stolen art from a mansion auction
+  that the Benevolent Thief targeted ([[alabaster_calling_card]]).
+- At the [[millennium_expo_incident|Millennium Expo]] C&C swept the grounds
+  and rounded up a gang of helmeted gangsters and a former head of the
+  Pseudoscience Club for Valkyrie.
+- After Koyuki forged Millennium bonds, C&C dragged her to the
+  [[millennium_self_reflection_room]] ([[bunny_chasers]]).
+- In the [[chroma_crisis]] C&C parachuted into the
+  [[millennium_ruins_factory]] as the drop unit, after Neru and
+  [[tsurugi-kenzaki|Tsurugi]] had brawled over who got the front. Later it
+  flew in Millennium's fastest helicopter to Toki, who was fighting a hidden
+  sanctum alone, and brought her back.
 
 ## Where they work
 

@@ -4,5 +4,5 @@ name: "Gehenna Central Station"
 learned: always known
 ---
 
-Where jobs outside Gehenna begin. An outlaw travels with style, even on the
-cheapest ticket.
+Where every out-of-district operation kicks off! A stylish outlaw travels
+with poise, even when riding on the cheapest local ticket.

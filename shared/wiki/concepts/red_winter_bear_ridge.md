@@ -7,8 +7,8 @@ parent: red_winter_snow_mountains
 place_id: red_winter_bear_ridge
 entry_minutes: 25
 map:
-  x: 1.3389
-  y: 0.4034
+  x: 1.3289
+  y: 0.4013
 ---
 
 # Bear Ridge Lookout

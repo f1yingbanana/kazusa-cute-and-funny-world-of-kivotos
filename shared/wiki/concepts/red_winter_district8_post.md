@@ -7,8 +7,8 @@ parent: red_winter_snow_mountains
 place_id: red_winter_district8_post
 entry_minutes: 20
 map:
-  x: 1.3439
-  y: 0.3852
+  x: 1.3341
+  y: 0.3828
 ---
 
 # District 8 Security Post

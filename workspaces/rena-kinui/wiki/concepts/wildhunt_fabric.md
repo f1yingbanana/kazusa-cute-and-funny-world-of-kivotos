@@ -1,6 +1,4 @@
 ---
-pageType: entity
-entityType: place
 place_id: wildhunt_fabric
 name: "Bobbin & Bolt Fabrics"
 learned: always known

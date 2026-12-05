@@ -4,6 +4,6 @@ name: "Gehenna First School Building Roof"
 learned: always known
 ---
 
-My secret base. The stairs are chained, so it's out the storeroom window and up.
-I watch the sunset here when I need to be alone for a bit. Only [[sensei]] knows, so
-keep it that way, okay?
+My secret base. The stairs are chained shut, so you climb out the storeroom
+window and up. Great spot to watch the sunset when I need some quiet time.
+Only [[sensei]] knows about it - so keep it quiet, okay?

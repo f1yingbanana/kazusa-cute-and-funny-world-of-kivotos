@@ -13,8 +13,8 @@ backdrop: hospital-ward
 place_id: trinity_remedial_clinic
 entry_minutes: 3
 map:
-  x: 0.8656
-  y: 2.5643
+  x: 0.8850
+  y: 2.5882
 ---
 
 # Remedial Knights Central Ward

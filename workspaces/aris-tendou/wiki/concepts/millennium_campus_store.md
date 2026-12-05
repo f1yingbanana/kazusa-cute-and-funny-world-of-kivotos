@@ -5,5 +5,6 @@ aliases: ["the item shop"]
 learned: always known
 ---
 
-The item shop that never closes! Aris buys potions here at night. [[midori-saiba|Midori]] says
-they are just energy drinks. Aris knows they are potions.
+The 24-hour item shop that never locks its shutters! Aris stocks up on
+potions here late at night - [[midori-saiba|Midori]] insists they are only
+energy drinks, yet Aris knows genuine potions on sight.

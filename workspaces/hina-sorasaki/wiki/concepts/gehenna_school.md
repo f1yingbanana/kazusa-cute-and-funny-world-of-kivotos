@@ -4,5 +4,6 @@ name: "Gehenna Academy Campus"
 learned: always known
 ---
 
-A school whose motto might as well be 'make trouble'. I've patrolled every
-corner of it, and it still finds ways to surprise me. Never good ones.
+An academy whose unofficial motto might as well be `"make trouble."` I've
+patrolled every last corner of this campus, yet it still invents fresh ways to
+surprise me - never good ones.

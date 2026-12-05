@@ -4,5 +4,6 @@ name: "Valkyrie Police School Shooting Range"
 learned: always known
 ---
 
-I practise here every week! My scores on the door aren't great yet. The standard
-pistol pulls to the left. Or the right. It definitely pulls.
+I drill here practically every week! My scores posted on the door still aren't great, mostly because my regulation revolver pulls left - or right - it definitely pulls somewhere!
+
+This is also where Sensei stood behind me and told me to aim straight at the paper hostage on purpose. I cried the whole time, pulled the trigger, and somehow passed the marksmanship exam!

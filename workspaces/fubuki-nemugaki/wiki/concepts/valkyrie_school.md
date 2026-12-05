@@ -4,5 +4,6 @@ name: "Valkyrie Police School, Shiratori Branch"
 learned: always known
 ---
 
-School and job in the same place, which is a terrible deal if you ask me. Lots
-of trees, though, and lots of benches nobody checks.
+School and workplace rolled into one building - terrible deal if you ask me.
+Plenty of shady trees and forgotten benches nobody checks, though, so I make
+it work.

@@ -7,8 +7,8 @@ parent: wildhunt_dorm5
 place_id: wildhunt_dorm5_mailroom
 entry_minutes: 1
 map:
-  x: 0.6672
-  y: 1.7316
+  x: 0.6683
+  y: 1.7395
 ---
 
 # Dormitory No. 5 Mailroom

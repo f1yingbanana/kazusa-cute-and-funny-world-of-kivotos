@@ -10,8 +10,8 @@ parent: trinity_sisterhood
 place_id: trinity_cathedral_garden
 entry_minutes: 2
 map:
-  x: 0.9494
-  y: 2.4275
+  x: 0.9812
+  y: 2.4438
 ---
 
 # Trinity Cathedral Garden

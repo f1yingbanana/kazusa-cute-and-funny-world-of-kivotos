@@ -7,8 +7,8 @@ parent: trinity_remedial_clinic
 place_id: trinity_knights_storage
 entry_minutes: 1
 map:
-  x: 0.8753
-  y: 2.5642
+  x: 0.8947
+  y: 2.5881
 ---
 
 # Remedial Knights Storage Room

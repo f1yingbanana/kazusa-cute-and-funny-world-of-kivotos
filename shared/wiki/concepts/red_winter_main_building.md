@@ -9,8 +9,8 @@ parent: red_winter_school
 place_id: red_winter_main_building
 entry_minutes: 3
 map:
-  x: 1.5245
-  y: 0.3556
+  x: 1.5254
+  y: 0.3551
 ---
 
 # Red Winter Main Building

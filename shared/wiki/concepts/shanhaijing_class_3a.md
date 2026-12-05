@@ -7,8 +7,8 @@ parent: shanhaijing_lecture_hall
 place_id: shanhaijing_class_3a
 entry_minutes: 1
 map:
-  x: 0.2471
-  y: 1.2758
+  x: 0.2437
+  y: 1.2791
 ---
 
 # Shanhaijing Class 3-A

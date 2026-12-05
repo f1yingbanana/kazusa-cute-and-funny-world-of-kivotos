@@ -26,3 +26,10 @@ Trans-Desert Railway trains to [[gehenna_station|Gehenna]] and to
 out front most days, and the buses leave from the forecourt. The first station
 building, the [[abydos_old_station|Old Desert Line Station]] out in the dunes,
 was abandoned when the line was cut back here.
+
+In the district's great days dozens of railway lines met here. The
+[[abydos_station_district_office|District Office]] block stands on the
+square, with a helipad on its roof. [[highlander_railroad_academy|Highlander]]
+and the [[nephthys_group|Nephthys Group]] are restoring the old
+[[trans_desert_railway|Trans-Desert]] lines: three sections have reopened, and
+the Abydos Central line is due by winter.

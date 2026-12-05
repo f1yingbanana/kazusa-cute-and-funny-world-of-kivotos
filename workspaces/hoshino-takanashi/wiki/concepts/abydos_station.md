@@ -1,6 +1,4 @@
 ---
-pageType: entity
-entityType: place
 place_id: abydos_station
 name: "Abydos Central Station"
 learned: always known

@@ -4,5 +4,5 @@ name: "Shiratori Ward"
 learned: always known
 ---
 
-Our patch, sort of. Big, busy, full of people with complaints. Looks best
-through a van windscreen with the AC on.
+Technically our turf. Huge, busy, and full of folks filing complaints - best
+viewed through a van windshield with the AC blasting.

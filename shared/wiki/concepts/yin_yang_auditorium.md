@@ -8,8 +8,8 @@ parent: yin_yang_building
 place_id: yin_yang_auditorium
 entry_minutes: 2
 map:
-  x: 0.7606
-  y: 0.9847
+  x: 0.7516
+  y: 0.9936
 ---
 
 # Yin-Yang Club Auditorium

@@ -7,8 +7,8 @@ parent: gehenna_school
 place_id: gehenna_athletic_field
 entry_minutes: 3
 map:
-  x: 1.4862
-  y: 2.8167
+  x: 1.4766
+  y: 2.8285
 ---
 
 # Gehenna Central Athletic Field

@@ -5,8 +5,8 @@ parent: tsukimi_upstairs
 place_id: tsukimi_dining_room
 entry_minutes: 1
 map:
-  x: 0.7817
-  y: 0.6858
+  x: 0.7804
+  y: 0.6811
 known:
   hyakkiyako_school: knows
 ---

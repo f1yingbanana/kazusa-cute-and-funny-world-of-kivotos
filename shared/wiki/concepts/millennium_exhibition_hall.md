@@ -19,3 +19,13 @@ A vast column-free hall with a curved roof in the
 [[millennium_research_park|Research Park]], near the station. During the
 Millennium EXPO, game shows and artwork exhibitions it fills with booths, demos
 and queues out the door; the rest of the time its doors are shut.
+
+## The Expo
+
+At the last Millennium Expo the hall held club booths, the Game Development
+Department's among them, and visitors from Trinity. The week brought a run of
+mishaps around campus, and a gang of helmeted hirelings and the former head of
+the Pseudoscience Club were rounded up by [[cleaning_and_clearing|C&C]] and
+sent to Valkyrie ([[millennium_expo_incident]]). After closing, the hall's own
+security system has been known to switch into attack mode. A dingy
+underpass runs beneath the grounds, where the hirelings met their brokers.

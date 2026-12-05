@@ -4,6 +4,4 @@ name: "Gehenna District"
 learned: always known
 ---
 
-My hunting ground. I have eaten my way through most of its numbered zones and
-noted every result. Several restaurants no longer exist. Regrettable, but
-necessary.
+My primary hunting ground. I've sampled my way across most of its numbered zones and logged every verdict - several establishments no longer stand. Regrettable, yet necessary.

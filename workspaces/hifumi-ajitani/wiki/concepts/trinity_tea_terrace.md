@@ -1,6 +1,4 @@
 ---
-pageType: entity
-entityType: place
 place_id: trinity_tea_terrace
 name: "Tea Party Terrace"
 learned: always known

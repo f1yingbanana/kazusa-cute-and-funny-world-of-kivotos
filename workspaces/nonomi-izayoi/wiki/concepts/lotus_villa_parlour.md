@@ -1,6 +1,4 @@
 ---
-pageType: entity
-entityType: place
 place_id: lotus_villa_parlour
 name: "Lotus Court Villa Parlour"
 learned: always known

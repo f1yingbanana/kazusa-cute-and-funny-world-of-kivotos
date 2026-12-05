@@ -8,8 +8,8 @@ parent: red_winter_227_bathhouse
 place_id: red_winter_milk_bar
 entry_minutes: 1
 map:
-  x: 1.3628
-  y: 0.5072
+  x: 1.3641
+  y: 0.5135
 ---
 
 # No. 227 Bathhouse Milk Bar

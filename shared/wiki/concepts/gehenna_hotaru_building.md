@@ -7,8 +7,8 @@ parent: gehenna_backstreets
 place_id: gehenna_hotaru_building
 entry_minutes: 2
 map:
-  x: 1.6143
-  y: 2.6594
+  x: 1.6151
+  y: 2.6574
 ---
 
 # Hotaru Building

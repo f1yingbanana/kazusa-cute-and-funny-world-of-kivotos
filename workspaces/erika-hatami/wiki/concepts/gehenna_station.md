@@ -4,5 +4,5 @@ name: "Gehenna Central Station"
 learned: always known
 ---
 
-Trains out. [[kirara-yozakura|Kirara]] and I ride to D.U. when the shops here run out of new stuff.
-Which is rare, but still.
+Trains out of campus. [[kirara-yozakura|Kirara]] and I ride straight to D.U.
+whenever the local shops run out of new stock - rare, sure, but it happens.

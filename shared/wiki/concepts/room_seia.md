@@ -6,8 +6,8 @@ backdrop: student-room
 place_id: room_seia
 entry_minutes: 1
 map:
-  x: 0.8134
-  y: 2.4433
+  x: 0.7705
+  y: 2.4551
 ---
 
 # Seia's Room

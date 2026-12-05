@@ -6,8 +6,8 @@ backdrop: student-room
 place_id: room_iroha
 entry_minutes: 1
 map:
-  x: 1.47
-  y: 2.5796
+  x: 1.4671
+  y: 2.5729
 ---
 
 # Iroha's Room

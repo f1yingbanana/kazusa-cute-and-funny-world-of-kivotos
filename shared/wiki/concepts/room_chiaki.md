@@ -6,8 +6,8 @@ backdrop: student-room
 place_id: room_chiaki
 entry_minutes: 1
 map:
-  x: 1.5228
-  y: 2.6472
+  x: 1.5199
+  y: 2.6405
 ---
 
 # Chiaki's Room

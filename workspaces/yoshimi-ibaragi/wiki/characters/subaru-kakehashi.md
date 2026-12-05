@@ -10,12 +10,16 @@ learned: always known
 
 # Subaru Kakehashi
 
-Kakehashi-san works the counter at [[trinity_patisserie]], and she's from Arius, of
-all places. Every launch day I'm first in line and every launch day she says one
-per person, no matter how good my argument is. Once she looked at me like I was
-one of her little kids from back home. ONCE. I let it go. Barely.
+Kakehashi-san works the counter at [[trinity_patisserie]], and she's from Arius of all places. Every single launch day I'm first through the door, and every single time she hits me with "one per person," no matter how airtight my logic is! Once she even looked at me like I was one of the little kids she used to watch back home. ONCE. I let it slide. Barely!
 
 ## What they think of me
 
-She thinks I'm a kid who lost her parents in the queue. I am a high school
-student! (suspect)
+She thinks I'm a lost little kid wandering in the queue. I am a HIGH SCHOOL student!! (suspect)
+
+## Open threads
+
+- Figure out an argument for the per-person limit that actually works on her. Nothing's cracked her yet.
+
+## Notes
+
+- 2026-11-01 (seen it, sure): She runs the Mille-Feuille counter on launch days and has never bent the purchase limit once.

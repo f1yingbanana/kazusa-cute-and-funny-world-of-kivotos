@@ -7,8 +7,8 @@ parent: gehenna_old_bathhouse
 place_id: kasumi_hideout_86
 entry_minutes: 1
 map:
-  x: 1.6536
-  y: 2.6692
+  x: 1.6544
+  y: 2.6672
 ---
 
 # Hideout No. 86

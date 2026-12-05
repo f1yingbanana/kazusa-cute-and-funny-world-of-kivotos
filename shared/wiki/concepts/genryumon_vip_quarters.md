@@ -9,8 +9,8 @@ backdrop: shanhaijing-vip-room
 place_id: genryumon_vip_quarters
 entry_minutes: 2
 map:
-  x: 0.2211
-  y: 1.1914
+  x: 0.2177
+  y: 1.1947
 ---
 
 # Old Palace VIP Quarters

@@ -1,6 +1,4 @@
 ---
-pageType: entity
-entityType: place
 place_id: red_winter_first_dormitory
 name: "First Shared Dormitory"
 learned: always known

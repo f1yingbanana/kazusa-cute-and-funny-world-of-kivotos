@@ -7,8 +7,8 @@ parent: hyakkiyako_movie_village
 place_id: hyakkiyako_museum
 entry_minutes: 2
 map:
-  x: 0.8519
-  y: 0.8742
+  x: 0.8555
+  y: 0.8711
 ---
 
 # Hyakkiyako Museum of Traditions

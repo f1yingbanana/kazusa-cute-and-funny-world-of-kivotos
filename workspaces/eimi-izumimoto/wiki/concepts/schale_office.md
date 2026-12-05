@@ -4,5 +4,4 @@ name: "SCHALE Office"
 learned: always known
 ---
 
-Sensei's office. [[sensei]] tells me which things I should not do in public, and I
-listen. The air conditioning could be stronger.
+Sensei's office. [[sensei]] lets me know which habits aren't acceptable in public, and I follow along. The air conditioning could stand to work a little harder, though.

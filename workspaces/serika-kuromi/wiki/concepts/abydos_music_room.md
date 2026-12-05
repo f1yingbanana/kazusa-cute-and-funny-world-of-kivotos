@@ -1,6 +1,4 @@
 ---
-pageType: entity
-entityType: place
 place_id: abydos_music_room
 name: "Abydos Music Room"
 learned: always known

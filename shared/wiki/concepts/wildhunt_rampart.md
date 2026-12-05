@@ -7,8 +7,8 @@ parent: wildhunt_school
 place_id: wildhunt_rampart
 entry_minutes: 5
 map:
-  x: 0.6665
-  y: 1.6662
+  x: 0.6621
+  y: 1.6696
 ---
 
 # Wild Hunt Outer Rampart

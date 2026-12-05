@@ -4,6 +4,7 @@ name: "Valkyrie Public Safety Bureau"
 learned: always known
 ---
 
-My office. The answering machine takes the complaints, I take a nap. Lost cats,
-noise, bikes, same answer every time. [[kirino-nakatsukasa|Kirino]] handles anything big, so, y'know,
-nothing can go wrong.
+My office. The answering machine fields complaints while I catch a nap - stray
+cats, noisy neighbors, missing bikes, same automated reply every time.
+[[kirino-nakatsukasa|Kirino]] tackles anything serious, so y'know, nothing
+can go wrong.

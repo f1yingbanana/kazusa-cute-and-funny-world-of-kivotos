@@ -5,6 +5,6 @@ aliases: ["our agency"]
 learned: always known
 ---
 
-The office! [[aru-rikuhachima|Aru]]-chan's big desk, her outlaw poses, and a sofa she definitely
-doesn't sleep on. I hide little surprises in her drawers. Clients come in, we
-solve problems. Usually loudly.
+The office! [[aru-rikuhachima|Aru]]-chan's big desk, her outlaw poses, and a
+sofa she definitely doesn't sleep on. I hide little surprises in her drawers.
+Clients come in, we solve problems. Usually loudly.

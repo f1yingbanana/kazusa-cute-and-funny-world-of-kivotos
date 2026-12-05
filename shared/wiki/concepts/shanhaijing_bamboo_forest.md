@@ -8,8 +8,8 @@ backdrop: bamboo-forest
 place_id: shanhaijing_bamboo_forest
 entry_minutes: 18
 map:
-  x: 0.292
-  y: 1.194
+  x: 0.2945
+  y: 1.1912
 ---
 
 # Shanhaijing Bamboo Forest

@@ -6,8 +6,8 @@ backdrop: student-room
 place_id: room_minori
 entry_minutes: 1
 map:
-  x: 1.8895
-  y: 1.5144
+  x: 1.9096
+  y: 1.4749
 ---
 
 # Minori's Room

@@ -4,5 +4,5 @@ name: "Highlander Station Campus"
 learned: always known
 ---
 
-Our school lives inside a station. Pretty cool. Badge past the lobby, timetables
-on every wall, conductor caps running everywhere.
+Our school's tucked right inside a station. Pretty cool! Badge past the
+lobby, timetables on every wall, conductor caps zipping everywhere.

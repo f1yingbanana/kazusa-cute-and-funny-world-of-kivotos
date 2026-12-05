@@ -23,8 +23,8 @@ connections:
         minutes: 2
     note: Out of the arch onto the piazza.
 map:
-  x: 0.6873
-  y: 1.7207
+  x: 0.6884
+  y: 1.7286
 ---
 
 # Wild Hunt Dormitory Quarter

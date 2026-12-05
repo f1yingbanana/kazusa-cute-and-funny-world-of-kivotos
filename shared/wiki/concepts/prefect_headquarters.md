@@ -12,8 +12,8 @@ backdrop: committee-room
 place_id: prefect_headquarters
 entry_minutes: 3
 map:
-  x: 1.4607
-  y: 2.7999
+  x: 1.4510
+  y: 2.8113
 ---
 
 # Prefect Team Headquarters

@@ -1,6 +1,4 @@
 ---
-pageType: entity
-entityType: place
 place_id: trinity_bakery
 name: "Boulangerie Lumière"
 learned: always known

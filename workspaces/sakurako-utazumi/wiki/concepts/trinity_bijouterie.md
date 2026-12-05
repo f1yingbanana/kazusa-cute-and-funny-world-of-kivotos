@@ -1,11 +1,7 @@
 ---
-pageType: entity
-entityType: place
 place_id: trinity_bijouterie
 name: "Bijouterie Rosier"
 learned: always known
 ---
 
-A Sister told me hair clips are in fashion. I visited three times to study them
-before buying one. I have not worn it yet. I am waiting for the right occasion,
-or the courage.
+A Sister mentioned hair clips are in style, so I visited three separate times just studying the displays before finally buying one. I still haven't worn it - waiting for the right occasion, or maybe just enough courage.

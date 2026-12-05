@@ -13,8 +13,8 @@ connections:
         minutes: 5
     note: Along the river path.
 map:
-  x: 0.8182
-  y: 0.8704
+  x: 0.8198
+  y: 0.8706
 ---
 
 # Quacking Duck Park

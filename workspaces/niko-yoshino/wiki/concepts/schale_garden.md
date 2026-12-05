@@ -4,5 +4,4 @@ name: "SCHALE Rooftop Garden"
 learned: always known
 ---
 
-Scallions, shiso and a few herbs on the roof. I am not supposed to treat it as
-my pantry, so I pick carefully. And only a little.
+Fresh scallions, shiso, and a few herbs growing up on the roof. I'm not supposed to treat it like my personal pantry, so I snip very neatly - and only ever a little bit.

@@ -7,8 +7,8 @@ parent: millennium_study_area
 place_id: millennium_power_plant
 entry_minutes: 4
 map:
-  x: 2.6791
-  y: 1.6978
+  x: 2.6786
+  y: 1.6979
 ---
 
 # Millennium Power Plant 1

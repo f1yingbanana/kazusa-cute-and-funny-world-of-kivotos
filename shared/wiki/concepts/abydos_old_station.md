@@ -12,8 +12,8 @@ backdrop: desert-railway
 place_id: abydos_old_station
 entry_minutes: 30
 map:
-  x: 2.6206
-  y: 2.6905
+  x: 2.6141
+  y: 2.7008
 ---
 
 # Old Desert Line Station

@@ -1,6 +1,4 @@
 ---
-pageType: entity
-entityType: place
 place_id: trinity_refectory
 name: "Sisterhood Refectory"
 learned: always known

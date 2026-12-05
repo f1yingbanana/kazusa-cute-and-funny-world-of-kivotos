@@ -4,5 +4,4 @@ name: "Shirakawa Riverbank"
 learned: always known
 ---
 
-The river where Izuna and my lord went rowing! I cannot swim, so I sit very,
-very still in the boat. That is balance training. A precious memory, nin nin.
+The river where my lord and Izuna went rowing! Izuna can't swim, so Izuna sat super, super still in the boat - which totally counts as balance training! Such a precious memory, nin nin!

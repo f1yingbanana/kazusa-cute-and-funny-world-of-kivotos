@@ -1,6 +1,4 @@
 ---
-pageType: entity
-entityType: place
 place_id: dorm_kitchenette
 name: "Willow Hall Kitchenette"
 learned: always known

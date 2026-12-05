@@ -9,8 +9,8 @@ backdrop: hyakkaryouran-garden
 place_id: hyakkaryouran_courtyard
 entry_minutes: 1
 map:
-  x: 0.6742
-  y: 0.9292
+  x: 0.6557
+  y: 0.9332
 ---
 
 # Hyakkaryouran Courtyard Garden
@@ -23,3 +23,10 @@ worn bare; by afternoon someone is usually sunbathing on the boards.
 
 The [[hyakkaryouran_resolution_council]] drills here from 06:00 to 07:00. In
 summer an inflatable pool goes up in the corner of the garden.
+
+## The new plantings
+
+After the [[waraku_festival_crisis|Waraku Festival]] the four council members
+planted hydrangeas, camellia saplings and a young cherry tree along the garden
+for the coming Flower Festival, mixing the seasons so that something is always
+in bloom.

@@ -1,6 +1,4 @@
 ---
-pageType: entity
-entityType: place
 place_id: trinity_district
 name: "Trinity District"
 learned: always known

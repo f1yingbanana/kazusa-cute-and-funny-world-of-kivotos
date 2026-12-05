@@ -4,6 +4,4 @@ name: "Millennium Data Center"
 learned: always known
 ---
 
-My night maintenance shifts. Cold, loud, and very calm at three in the morning.
-On the way out I buy a canned coffee from the machine by the door. That part is
-non-negotiable.
+My usual night-shift haunt: freezing, loud, and oddly peaceful at three in the morning. Grabbing a canned coffee from the vending machine by the exit afterward is non-negotiable.

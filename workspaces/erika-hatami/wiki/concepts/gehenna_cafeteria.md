@@ -4,5 +4,6 @@ name: "Gehenna Dining Hall"
 learned: always known
 ---
 
-Dining hall. It's fine. I'd eat burgers every day if I could, no tomatoes
-though. I don't hate them, they're just a hazard to eat in front of people.
+Dining hall. Food's solid - honestly I'd live off burgers if I could, minus the
+tomatoes. Don't even dislike them, they're just a disaster to eat in front of
+people without looking dumb.

@@ -4,6 +4,4 @@ name: "Gehenna Central Square"
 learned: always known
 ---
 
-The stalls here change every week, which makes it excellent hunting ground. Most
-are ordinary. A few deserve a second visit. One or two deserve a small
-demonstration.
+The stalls rotate weekly, making it prime hunting territory. Most are passable, a few merit a second visit, and one or two thoroughly deserve a small explosive demonstration.

@@ -4,5 +4,6 @@ name: "Café Nightshade"
 learned: always known
 ---
 
-A café with parfaits. I bring the team for employee rewards, strictly business.
-I may also have one. As a quality check.
+A classy café known for its parfaits! I take the staff here for executive
+morale bonuses - strictly business, obviously, and if I order one myself,
+that's purely quality assurance.

@@ -8,8 +8,8 @@ parent: prefect_headquarters
 place_id: prefect_office
 entry_minutes: 1
 map:
-  x: 1.4649
-  y: 2.7912
+  x: 1.4552
+  y: 2.8026
 ---
 
 # Prefect Team Office

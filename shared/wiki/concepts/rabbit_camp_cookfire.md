@@ -10,8 +10,8 @@ parent: rabbit_camp
 place_id: rabbit_camp_cookfire
 entry_minutes: 1
 map:
-  x: 1.5826
-  y: 1.6221
+  x: 1.5070
+  y: 1.6175
 ---
 
 # RABBIT Camp Cookfire

@@ -9,8 +9,8 @@ parent: hyakkiyako_shopping_23
 place_id: hyakkiyako_department_store
 entry_minutes: 1
 map:
-  x: 0.8982
-  y: 0.9542
+  x: 0.9038
+  y: 0.9592
 ---
 
 # Hyakkiyako Department Store

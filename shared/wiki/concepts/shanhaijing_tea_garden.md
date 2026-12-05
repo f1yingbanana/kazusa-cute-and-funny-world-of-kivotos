@@ -17,3 +17,9 @@ map:
 Terraces of tea bushes climbing the hillside above the walls, with a small
 pavilion at the top where the harvest is tasted. Outside picking season it is
 almost empty, and on clear days you can see all the way to Kunlun Mountain.
+
+## The black tea workshop
+
+Its black tea workshop is famous beyond Shanhaijing. The owner leads visitors
+through the making of the tea, from the blending baskets to a tasting, and
+sells blends found nowhere else. Most visitors come up by road.

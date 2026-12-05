@@ -15,8 +15,8 @@ connections:
         minutes: 2
     note: Straight out of the station's north exit.
 map:
-  x: 1.6154
-  y: 2.7192
+  x: 1.6174
+  y: 2.7176
 ---
 
 # Gehenna Central Square

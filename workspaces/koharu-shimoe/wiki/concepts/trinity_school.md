@@ -1,6 +1,4 @@
 ---
-pageType: entity
-entityType: place
 place_id: trinity_school
 name: "Trinity General School Campus"
 learned: always known

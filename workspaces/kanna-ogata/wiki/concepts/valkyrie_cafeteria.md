@@ -4,4 +4,4 @@ name: "Valkyrie Campus Cafeteria"
 learned: always known
 ---
 
-It closes at 19:00. I am aware of this. I have yet to make it.
+Closes at 19:00 sharp. I'm well aware of the hours, and I still never look up from my desk in time to make it.

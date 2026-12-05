@@ -1,6 +1,4 @@
 ---
-pageType: entity
-entityType: place
 place_id: trinity_residence_conservatory
 name: "Tea Party Residence Conservatory"
 learned: always known

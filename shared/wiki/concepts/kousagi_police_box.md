@@ -8,8 +8,8 @@ parent: kousagi_station_street
 place_id: kousagi_police_box
 entry_minutes: 1
 map:
-  x: 1.5352
-  y: 1.6917
+  x: 1.4598
+  y: 1.6894
 ---
 
 # Kousagi Station Police Box

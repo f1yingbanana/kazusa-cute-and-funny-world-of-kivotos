@@ -6,8 +6,8 @@ backdrop: student-room
 place_id: room_aoba
 entry_minutes: 1
 map:
-  x: 1.6995
-  y: 1.423
+  x: 1.6721
+  y: 1.3623
 ---
 
 # Aoba's Room

@@ -8,8 +8,8 @@ backdrop: wildhunt-library
 place_id: wildhunt_arts_info_center
 entry_minutes: 3
 map:
-  x: 0.65
-  y: 1.6805
+  x: 0.6453
+  y: 1.6833
 ---
 
 # Wild Hunt Arts Information Center

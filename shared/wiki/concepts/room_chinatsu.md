@@ -6,8 +6,8 @@ backdrop: student-room
 place_id: room_chinatsu
 entry_minutes: 1
 map:
-  x: 1.5078
-  y: 2.6017
+  x: 1.5049
+  y: 2.5950
 ---
 
 # Chinatsu's Room

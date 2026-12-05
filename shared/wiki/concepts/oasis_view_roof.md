@@ -7,8 +7,8 @@ parent: abydos_oasis_view
 place_id: oasis_view_roof
 entry_minutes: 1
 map:
-  x: 2.6507
-  y: 2.6961
+  x: 2.6535
+  y: 2.6983
 ---
 
 # Oasis View Rooftop

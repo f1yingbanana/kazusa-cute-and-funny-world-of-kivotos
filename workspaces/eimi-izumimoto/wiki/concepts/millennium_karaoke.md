@@ -4,5 +4,4 @@ name: "Karaoke Hertz"
 learned: always known
 ---
 
-I was told that singing together in a small room is fun. I tested the
-hypothesis. It is. I am also, apparently, good at it.
+Heard singing together inside a cramped room was fun, so I ran a field test. Hypothesis confirmed - plus apparently I can actually hold a tune.

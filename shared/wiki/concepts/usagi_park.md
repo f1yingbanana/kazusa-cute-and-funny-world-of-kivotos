@@ -12,8 +12,8 @@ backdrop: park
 place_id: usagi_park
 entry_minutes: 6
 map:
-  x: 1.6238
-  y: 1.5791
+  x: 1.5482
+  y: 1.5745
 ---
 
 # Kousagi Park

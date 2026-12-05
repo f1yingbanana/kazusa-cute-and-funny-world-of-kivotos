@@ -1,6 +1,4 @@
 ---
-pageType: entity
-entityType: place
 place_id: red_winter_state_guard_room
 name: "State Guard Duty Room"
 learned: always known

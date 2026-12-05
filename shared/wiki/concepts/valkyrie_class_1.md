@@ -7,8 +7,8 @@ parent: valkyrie_lecture_building
 place_id: valkyrie_class_1
 entry_minutes: 1
 map:
-  x: 1.85
-  y: 1.4534
+  x: 1.8563
+  y: 1.4121
 ---
 
 # Valkyrie Class 1-A

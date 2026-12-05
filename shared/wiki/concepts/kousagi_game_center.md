@@ -10,8 +10,8 @@ backdrop: arcade
 place_id: kousagi_game_center
 entry_minutes: 1
 map:
-  x: 1.5475
-  y: 1.6772
+  x: 1.4721
+  y: 1.6749
 ---
 
 # Kousagi Game Center

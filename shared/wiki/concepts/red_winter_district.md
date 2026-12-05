@@ -20,7 +20,9 @@ blocks and onion-domed halls stand among the taiga, and snow-plough trams keep
 the main streets open between [[red_winter_station|Central Station]], the
 [[red_winter_3rd_street|3rd Street]] shops, the
 [[red_winter_school|academy campus]] and the
-[[red_winter_first_dormitory|dormitory]]. Beyond the last tram stop the road
+[[red_winter_first_dormitory|dormitory]]. Off the main avenue, the
+[[red_winter_used_books_district|Used Books District]] is where collectors
+haggle over rare and dubious editions. Beyond the last tram stop the road
 climbs into the [[red_winter_snow_mountains|mountains]]: the
 [[red_winter_spec227|Former Institute]] on the outskirts, and further up,
 forestry depots, security posts and the remote

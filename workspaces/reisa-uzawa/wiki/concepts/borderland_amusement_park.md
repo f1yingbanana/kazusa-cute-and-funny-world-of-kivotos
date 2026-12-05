@@ -1,6 +1,4 @@
 ---
-pageType: entity
-entityType: place
 place_id: borderland_amusement_park
 name: "Borderland Amusement Park"
 learned: always known

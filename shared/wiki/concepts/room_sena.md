@@ -6,8 +6,8 @@ backdrop: student-room
 place_id: room_sena
 entry_minutes: 1
 map:
-  x: 1.468
-  y: 2.5982
+  x: 1.4651
+  y: 2.5915
 ---
 
 # Sena's Room

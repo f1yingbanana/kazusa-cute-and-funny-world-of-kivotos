@@ -4,5 +4,5 @@ name: "D.U. City"
 learned: always known
 ---
 
-The whole city's technically our beat. Which is exactly why nobody can expect me
-to cover all of it.
+Technically our entire beat, which is the best excuse in the world for why
+nobody can reasonably expect me to patrol all of it.

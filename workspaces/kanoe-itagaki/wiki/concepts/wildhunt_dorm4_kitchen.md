@@ -1,6 +1,4 @@
 ---
-pageType: entity
-entityType: place
 place_id: wildhunt_dorm4_kitchen
 name: "Dormitory No. 4 Common Kitchen"
 learned: always known

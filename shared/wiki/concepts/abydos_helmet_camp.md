@@ -9,8 +9,8 @@ backdrop: desert-camp
 place_id: abydos_helmet_camp
 entry_minutes: 25
 map:
-  x: 2.6328
-  y: 2.6931
+  x: 2.6263
+  y: 2.7034
 ---
 
 # Kata-Kata Helmet Gang Camp

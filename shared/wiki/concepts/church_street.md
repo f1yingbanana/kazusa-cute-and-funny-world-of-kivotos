@@ -11,8 +11,8 @@ backdrop: trinity-street
 place_id: church_street
 entry_minutes: 2
 map:
-  x: 0.9259
-  y: 2.3513
+  x: 0.9302
+  y: 2.3161
 ---
 
 # Trinity Street
@@ -29,3 +29,6 @@ up are [[trinity_patisserie]], [[trinity_bakery|a bakery]], a
 Students flood it after class and on weekends, and the [[vigilante_crew]] walk
 it at night. Most shops close at 20:00, but the Angel 24 and the parfait
 parlour stay open all night.
+
+Just off the street is the [[trinity_white_mason_cafe]], the tea room that is
+famously impossible to book.

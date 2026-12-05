@@ -9,8 +9,8 @@ parent: schale_residence
 place_id: schale_night_duty_corridor
 entry_minutes: 1
 map:
-  x: 1.4291
-  y: 1.7013
+  x: 1.3421
+  y: 1.7069
 ---
 
 # SCHALE Night-Duty Corridor

@@ -1,6 +1,4 @@
 ---
-pageType: entity
-entityType: place
 place_id: trinity_aquarium
 name: "Trinity Aquarium"
 learned: always known

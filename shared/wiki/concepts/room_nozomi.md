@@ -6,8 +6,8 @@ backdrop: student-room
 place_id: room_nozomi
 entry_minutes: 1
 map:
-  x: 1.7036
-  y: 1.4323
+  x: 1.6762
+  y: 1.3716
 ---
 
 # Nozomi's Room

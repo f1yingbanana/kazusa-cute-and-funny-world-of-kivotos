@@ -8,8 +8,8 @@ backdrop: atelier
 place_id: wildhunt_painting_studios
 entry_minutes: 1
 map:
-  x: 0.6149
-  y: 1.6842
+  x: 0.6040
+  y: 1.6857
 ---
 
 # Wild Hunt Painting Studios

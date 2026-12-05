@@ -6,8 +6,8 @@ backdrop: student-room
 place_id: room_azusa
 entry_minutes: 1
 map:
-  x: 0.7268
-  y: 2.2602
+  x: 0.7291
+  y: 2.2299
 ---
 
 # Azusa Shirasu's Room

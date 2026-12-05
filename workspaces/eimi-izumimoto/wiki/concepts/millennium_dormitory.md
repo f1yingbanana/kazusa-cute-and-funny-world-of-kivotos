@@ -4,6 +4,4 @@ name: "Millennium Dormitory"
 learned: always known
 ---
 
-Where I sleep. Ambient temperature is acceptable at night and unacceptable in
-the afternoon. The ice machine downstairs would be an improvement. There isn't
-one.
+Where I sleep. Ambient heat is tolerable after dark and unbearable by afternoon. An ice dispenser downstairs would boost dorm efficiency significantly - unfortunately there isn't one.

@@ -1,6 +1,4 @@
 ---
-pageType: entity
-entityType: place
 place_id: arius_canteen
 name: "Arius Reconstruction Canteen"
 learned: always known

@@ -8,8 +8,8 @@ parent: shanhaijing_rikkagaku
 place_id: shanhaijing_school_prison
 entry_minutes: 3
 map:
-  x: 0.2127
-  y: 1.2113
+  x: 0.2093
+  y: 1.2146
 ---
 
 # Shanhaijing School Prison

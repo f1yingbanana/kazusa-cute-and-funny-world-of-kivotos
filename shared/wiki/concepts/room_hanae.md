@@ -6,8 +6,8 @@ backdrop: student-room
 place_id: room_hanae
 entry_minutes: 1
 map:
-  x: 0.8165
-  y: 2.2622
+  x: 0.8188
+  y: 2.2319
 ---
 
 # Hanae's Room

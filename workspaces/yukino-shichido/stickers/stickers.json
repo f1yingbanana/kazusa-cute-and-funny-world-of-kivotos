@@ -1,0 +1,37 @@
+{
+  "stickers": {
+    "angry": {
+      "look": "angry, brows low, mouth open wide as if shouting"
+    },
+    "annoyed": {
+      "look": "annoyed, one eye squeezed shut, a tight frown"
+    },
+    "confused": {
+      "look": "confused, eyes open, lips parted slightly"
+    },
+    "content": {
+      "look": "content, eyes closed, a soft relaxed mouth"
+    },
+    "determined": {
+      "look": "determined, eyes wide and sharp, lips pressed"
+    },
+    "happy": {
+      "look": "happy, eyes open, a small smile showing a little teeth"
+    },
+    "neutral": {
+      "look": "neutral, eyes open, lips closed, a calm level look"
+    },
+    "smug": {
+      "look": "smug, one eye winking, a lopsided open-mouthed grin"
+    },
+    "surprised": {
+      "look": "surprised, eyes wide, mouth a little open"
+    },
+    "teasing": {
+      "look": "teasing, one eye shut, a faint smile"
+    },
+    "worried": {
+      "look": "worried, brows tilted up, mouth slightly open"
+    }
+  }
+}

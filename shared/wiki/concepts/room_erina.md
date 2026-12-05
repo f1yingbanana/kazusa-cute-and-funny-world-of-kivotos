@@ -5,8 +5,8 @@ parent: red_winter_facility_183
 place_id: room_erina
 entry_minutes: 1
 map:
-  x: 1.3183
-  y: 0.3803
+  x: 1.3030
+  y: 0.3766
 ---
 
 # Erina Niki's Room

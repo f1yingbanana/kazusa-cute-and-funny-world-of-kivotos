@@ -5,8 +5,8 @@ parent: hyakkiyako_kawabata_house
 place_id: kawabata_upstairs
 entry_minutes: 1
 map:
-  x: 0.7782
-  y: 0.794
+  x: 0.7769
+  y: 0.7893
 known:
   hyakkiyako_school: knows
 ---

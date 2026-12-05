@@ -7,8 +7,8 @@ parent: arius_school
 place_id: arius_schoolhouse
 entry_minutes: 3
 map:
-  x: 0.4872
-  y: 2.797
+  x: 0.4880
+  y: 2.7999
 ---
 
 # Arius Branch Schoolhouse

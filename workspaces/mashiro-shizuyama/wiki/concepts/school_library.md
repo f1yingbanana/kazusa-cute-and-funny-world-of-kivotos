@@ -1,6 +1,4 @@
 ---
-pageType: entity
-entityType: place
 place_id: school_library
 name: "Trinity Central Library"
 learned: always known

@@ -10,8 +10,8 @@ parent: red_winter_3rd_street
 place_id: red_winter_printing_house
 entry_minutes: 2
 map:
-  x: 1.431
-  y: 0.456
+  x: 1.4352
+  y: 0.4585
 ---
 
 # Red Bear Printing House
@@ -21,3 +21,8 @@ A brick works behind [[red_winter_3rd_street|3rd Street]] where the
 magazines and licensed books. The presses thunder from early morning, rolls of
 paper stand in the yard, and a newsstand at the street front sells the day's
 issue. Upstairs is the [[red_winter_editorial_room|editorial room]].
+
+Most books printed in Red Winter come off these presses, the
+[[knowledge_liberation_front|Knowledge Liberation Front]]'s newsletter among
+them, and so do flyers for anyone who pays: copy praising the president and
+leaflets mocking her often run on the same night.

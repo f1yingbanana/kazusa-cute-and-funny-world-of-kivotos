@@ -7,8 +7,8 @@ parent: red_winter_printing_house
 place_id: red_winter_editorial_room
 entry_minutes: 1
 map:
-  x: 1.4404
-  y: 0.4584
+  x: 1.4446
+  y: 0.4609
 ---
 
 # Red Bear Editorial Room

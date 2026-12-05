@@ -7,8 +7,8 @@ parent: arius_school
 place_id: arius_drill_yard
 entry_minutes: 2
 map:
-  x: 0.5007
-  y: 2.7795
+  x: 0.5015
+  y: 2.7824
 ---
 
 # Arius Drill Yard

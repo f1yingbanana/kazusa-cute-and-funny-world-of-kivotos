@@ -4,6 +4,6 @@ name: "Hotaru Building Shared Washroom"
 learned: always known
 ---
 
-The little kitchen on the landing upstairs. A kettle, a microwave and the finest
-instant noodles our operating budget allows. Don't call it sad. It's lean
-management.
+The tiny kitchenette on the upstairs landing: one kettle, one microwave, and
+the finest instant noodles our quarterly budget permits! Nobody better call
+it pathetic - that's called lean management!

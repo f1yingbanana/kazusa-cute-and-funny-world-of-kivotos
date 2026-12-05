@@ -6,8 +6,8 @@ backdrop: tatami-room
 place_id: room_niya
 entry_minutes: 1
 map:
-  x: 0.7721
-  y: 0.6868
+  x: 0.7708
+  y: 0.6821
 ---
 
 # Niya's Room

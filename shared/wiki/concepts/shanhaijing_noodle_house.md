@@ -8,8 +8,8 @@ parent: shanhaijing_promenade
 place_id: shanhaijing_noodle_house
 entry_minutes: 1
 map:
-  x: 0.4324
-  y: 1.1897
+  x: 0.4392
+  y: 1.1884
 ---
 
 # Old Kettle Noodle House

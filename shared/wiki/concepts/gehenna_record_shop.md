@@ -7,8 +7,8 @@ parent: gehenna_backstreets
 place_id: gehenna_record_shop
 entry_minutes: 2
 map:
-  x: 1.6355
-  y: 2.6542
+  x: 1.6363
+  y: 2.6522
 ---
 
 # Hellhound Records

@@ -10,8 +10,8 @@ backdrop: convenience
 place_id: hyakkiyako_angel24
 entry_minutes: 1
 map:
-  x: 0.8754
-  y: 0.9323
+  x: 0.8810
+  y: 0.9368
 ---
 
 # Angel 24, Hyakkiyako Branch

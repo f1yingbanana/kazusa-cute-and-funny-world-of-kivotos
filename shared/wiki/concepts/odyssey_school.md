@@ -13,8 +13,8 @@ backdrop: odyssey-wharf
 place_id: odyssey_school
 entry_minutes: 6
 map:
-  x: 1.9869
-  y: 1.6355
+  x: 2.0192
+  y: 1.6253
 ---
 
 # Odyssey Fleet Berth, Port Terminal 3

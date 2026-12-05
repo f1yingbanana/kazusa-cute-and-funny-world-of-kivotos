@@ -8,8 +8,8 @@ backdrop: millennium-club
 place_id: millennium_clubhouse
 entry_minutes: 3
 map:
-  x: 2.658
-  y: 1.5873
+  x: 2.6578
+  y: 1.5872
 ---
 
 # Millennium Clubhouse

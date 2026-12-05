@@ -11,8 +11,8 @@ backdrop: trinity-old-library
 place_id: trinity_old_library
 entry_minutes: 5
 map:
-  x: 0.8977
-  y: 2.578
+  x: 0.9178
+  y: 2.6035
 ---
 
 # Old Library
@@ -26,3 +26,18 @@ Visitors are rare and not encouraged: they must sign the log, keep their voices
 down and keep their drinks far from the books. The chair of the
 [[trinity_library_committee]], [[ui-kozeki|Ui]], keeps it, and all but lives
 here.
+
+## Oldest building in Trinity
+
+It is said to be the oldest and sturdiest building in Trinity, and when the red
+sky of the [[chroma_crisis|Chroma crisis]] came, its doors were opened as a
+shelter. Ancient texts kept here were what told the [[tea_party]] and the
+[[sisterhood]] what they were facing. The Sisterhood has used its empty rooms
+before, as a meeting room and as a war room during the
+[[eden_treaty_crisis|Eden Treaty crisis]].
+
+Damaged manuscripts come here to be restored, with old glues and a great deal
+of patience; a crumbling Council map of the catacombs and an old scripture of
+the Sisterhood's have both been mended on its tables. Students say its
+basement is stacked with forbidden books, some of them confiscated by the
+[[justice_task_force]].

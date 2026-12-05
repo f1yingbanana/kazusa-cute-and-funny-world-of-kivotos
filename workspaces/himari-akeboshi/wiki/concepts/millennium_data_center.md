@@ -4,5 +4,6 @@ name: "Millennium Data Center"
 learned: always known
 ---
 
-Cold, humming, and full of everyone's secrets. I never need to go in. I visit
-anyway, under three blankets, simply to say hello to the servers.
+Freezing, humming, and stuffed to the ceiling with everyone's secrets. I have
+zero technical reason to visit in person - naturally I still drop by wrapped in
+three blankets just to pay my respects to the servers.

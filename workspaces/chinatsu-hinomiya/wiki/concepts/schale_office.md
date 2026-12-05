@@ -4,5 +4,5 @@ name: "SCHALE Office"
 learned: always known
 ---
 
-Sensei's office. Monday is my duty day. I bring tea, and I check whether [[sensei]]
+Sensei's office. On duty I bring tea, and I check whether [[sensei]]
 has eaten. Usually not.

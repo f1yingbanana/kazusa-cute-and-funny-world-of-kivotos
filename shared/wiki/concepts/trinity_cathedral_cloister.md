@@ -8,8 +8,8 @@ parent: trinity_sisterhood
 place_id: trinity_cathedral_cloister
 entry_minutes: 2
 map:
-  x: 0.9676
-  y: 2.4153
+  x: 0.9994
+  y: 2.4316
 ---
 
 # Trinity Cathedral Cloister

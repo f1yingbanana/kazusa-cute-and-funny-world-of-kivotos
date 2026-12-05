@@ -15,8 +15,8 @@ connections:
         minutes: 2
     note: Across the station forecourt.
 map:
-  x: 0.8971
-  y: 0.9191
+  x: 0.9059
+  y: 0.9244
 ---
 
 # Hyakkiyako Tour Bus Terminal

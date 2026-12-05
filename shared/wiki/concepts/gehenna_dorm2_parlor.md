@@ -5,8 +5,8 @@ parent: gehenna_dorm2
 place_id: gehenna_dorm2_parlor
 entry_minutes: 1
 map:
-  x: 1.5243
-  y: 2.6304
+  x: 1.5214
+  y: 2.6237
 known:
   gehenna_school: knows
 ---

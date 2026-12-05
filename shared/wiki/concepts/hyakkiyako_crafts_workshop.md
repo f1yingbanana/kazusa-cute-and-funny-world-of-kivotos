@@ -7,8 +7,8 @@ parent: hyakkiyako_movie_village
 place_id: hyakkiyako_crafts_workshop
 entry_minutes: 1
 map:
-  x: 0.8325
-  y: 0.8751
+  x: 0.8361
+  y: 0.8720
 ---
 
 # Hyakkiyako Traditional Crafts Workshop

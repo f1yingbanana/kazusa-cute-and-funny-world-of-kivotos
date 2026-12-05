@@ -7,8 +7,8 @@ parent: arius_district
 place_id: arius_aqueduct_steps
 entry_minutes: 10
 map:
-  x: 0.4872
-  y: 2.7435
+  x: 0.4885
+  y: 2.7461
 ---
 
 # Arius Aqueduct Steps

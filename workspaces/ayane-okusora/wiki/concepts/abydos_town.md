@@ -1,10 +1,7 @@
 ---
-pageType: entity
-entityType: place
 place_id: abydos_town
 name: "Abydos Residential Area"
 learned: always known
 ---
 
-Our district. Every month there's one less shop and a little more sand. That's
-exactly why the numbers have to work.
+Our town. Every month there seems to be one fewer open storefront and a little more sand drifting into the street - which is exactly why making our numbers add up matters so much.

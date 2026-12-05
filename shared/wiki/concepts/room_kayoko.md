@@ -5,8 +5,8 @@ parent: gehenna_hotaru_building
 place_id: room_kayoko
 entry_minutes: 1
 map:
-  x: 1.6049
-  y: 2.6575
+  x: 1.6057
+  y: 2.6555
 ---
 
 # Kayoko's Room

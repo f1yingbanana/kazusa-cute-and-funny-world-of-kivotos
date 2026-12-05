@@ -7,8 +7,8 @@ parent: hyakkiyako_shirakawa_quarter
 place_id: hyakkiyako_riverbank
 entry_minutes: 2
 map:
-  x: 0.8141
-  y: 0.769
+  x: 0.8128
+  y: 0.7643
 ---
 
 # Shirakawa Riverbank

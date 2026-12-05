@@ -5,5 +5,4 @@ summary: "Home: my own room, where I live and sleep."
 learned: always known
 ---
 
-Editorial HQ, branch two! The printer runs all night before a deadline and the
-corkboard is ninety percent [[ibuki-tanga|Ibuki]]. Door's open, come look at the proofs!
+Editorial HQ, branch two! My printer hums all night before deadlines and the corkboard's ninety percent [[ibuki-tanga|Ibuki]] shots! Door's open - c'mon in and check out the proofs!

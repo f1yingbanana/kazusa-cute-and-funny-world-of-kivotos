@@ -7,8 +7,8 @@ parent: gehenna_backstreets
 place_id: gehenna_old_bathhouse
 entry_minutes: 3
 map:
-  x: 1.6632
-  y: 2.6682
+  x: 1.6640
+  y: 2.6662
 ---
 
 # Former Matsu-no-yu Bathhouse

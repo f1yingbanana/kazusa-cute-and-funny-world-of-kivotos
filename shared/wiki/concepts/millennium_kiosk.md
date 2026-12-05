@@ -7,8 +7,8 @@ parent: millennium_study_area
 place_id: millennium_kiosk
 entry_minutes: 1
 map:
-  x: 2.6694
-  y: 1.6981
+  x: 2.6689
+  y: 1.6982
 ---
 
 # Millennium Study Area Kiosk

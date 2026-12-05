@@ -7,8 +7,8 @@ parent: red_winter_spec227
 place_id: red_winter_227_kitchen
 entry_minutes: 1
 map:
-  x: 1.3437
-  y: 0.4731
+  x: 1.3450
+  y: 0.4794
 ---
 
 # Former Institute Kitchen

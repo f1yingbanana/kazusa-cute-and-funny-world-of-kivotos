@@ -4,9 +4,7 @@ name: "Arius District"
 learned: always known
 ---
 
-Home. Everyone who wasn't 'useful' ended up here, and now we're making it a
-place where people can be glad they're alive. Little by little. It's pretty
-nice, isn't it? ...I'm still not used to saying that.
+Home. Everyone the outside world wrote off as "useless" wound up down here, and piece by piece we're turning it into somewhere kids can actually be glad they're alive. It's turning out half-decent, even if saying that out loud still catches in my throat.
 
 ## The way in
 

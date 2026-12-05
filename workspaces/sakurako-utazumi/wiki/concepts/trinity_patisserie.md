@@ -1,6 +1,4 @@
 ---
-pageType: entity
-entityType: place
 place_id: trinity_patisserie
 name: "Cafe Mille-Feuille"
 learned: always known

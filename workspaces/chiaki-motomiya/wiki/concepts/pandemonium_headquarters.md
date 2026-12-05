@@ -4,5 +4,4 @@ name: "Pandemonium Society Headquarters"
 learned: always known
 ---
 
-The [[pandemonium_society]]'s headquarters and the source of all the best news. Also
-of [[makoto-hanuma|Makoto]]'s best blunders, which I always, always get on camera.
+Home base for the [[pandemonium_society]] and ground zero for all the juiciest news - not to mention [[makoto-hanuma|Makoto]]'s best wipeouts, which I ALWAYS catch on camera!

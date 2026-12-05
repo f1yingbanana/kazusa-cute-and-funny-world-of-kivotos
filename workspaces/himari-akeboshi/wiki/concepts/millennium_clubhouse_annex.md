@@ -4,6 +4,6 @@ name: "Millennium Clubhouse Annex"
 learned: always known
 ---
 
-The forgotten back wing: flickering lights, dust, ghost stories at no charge.
-Nobody comes here, which is precisely why a fragile flower who isn't supposed to
-be here can bloom in peace.
+The forgotten back wing: flickering lights, layers of dust, complimentary
+ghost stories. Nobody ever wanders out here - which makes it the ideal retreat
+for a fragile flower who isn't officially supposed to exist on the roster.

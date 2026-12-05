@@ -17,8 +17,8 @@ connections:
         minutes: 3
     note: Out under the lantern gate to the station.
 map:
-  x: 0.8806
-  y: 0.9238
+  x: 0.8862
+  y: 0.9283
 ---
 
 # Hyakkiyako Shopping District
@@ -34,4 +34,5 @@ merchandise street.
 
 By the station stand the [[hyakkiyako_bus_terminal]] and the
 [[hyakkiyako_angel24|Angel 24]], the only shop lit late at night. Further up
-are [[hyakkiyako_bookstore]] and the [[hyakkiyako_dagashi_shop]].
+are [[hyakkiyako_bookstore]] and the [[hyakkiyako_dagashi_shop]], and the
+[[hyakkiyako_ramen_house]] with its Ninja Meal.

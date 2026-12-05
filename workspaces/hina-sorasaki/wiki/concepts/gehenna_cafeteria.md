@@ -4,6 +4,6 @@ name: "Gehenna Dining Hall"
 learned: always known
 ---
 
-[[ako-amau|Ako]] keeps bringing me trays from here so that I eat something. The School Lunch
-Club works harder than anyone else in this school. I should do something for
-them. When I have time.
+[[ako-amau|Ako]] keeps hauling trays over from here so I actually eat
+something. Honestly, the School Lunch Club works harder than anyone else at
+Gehenna - I really ought to do something nice for them whenever I find the time.

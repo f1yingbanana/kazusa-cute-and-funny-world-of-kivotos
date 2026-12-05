@@ -1,6 +1,4 @@
 ---
-pageType: entity
-entityType: place
 place_id: du_department_store
 name: "Kivotos Central Department Store"
 learned: always known

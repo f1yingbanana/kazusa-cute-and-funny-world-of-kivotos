@@ -4,5 +4,4 @@ name: "Valkyrie Assigned Dormitory 4"
 learned: always known
 ---
 
-Curfew is 23:00. I sign the night-duty exemption more often than I would like
-the house supervisor to remember.
+Curfew is 23:00, and I sign the night-duty exemption far more often than I'd like the house supervisor to keep track of.

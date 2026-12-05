@@ -6,8 +6,8 @@ backdrop: tent-inside
 place_id: room_miyu
 entry_minutes: 1
 map:
-  x: 1.5576
-  y: 1.5982
+  x: 1.4820
+  y: 1.5936
 ---
 
 # Miyu's Tent

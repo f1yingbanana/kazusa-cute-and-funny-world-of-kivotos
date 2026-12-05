@@ -7,8 +7,8 @@ parent: red_winter_snow_mountains
 place_id: red_winter_forestry_storage
 entry_minutes: 15
 map:
-  x: 1.3532
-  y: 0.3976
+  x: 1.3432
+  y: 0.3954
 ---
 
 # Red Winter Forestry Storage

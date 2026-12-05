@@ -8,8 +8,8 @@ backdrop: student-room
 place_id: dorm_room_airi
 entry_minutes: 1
 map:
-  x: 0.8215
-  y: 2.3173
+  x: 0.8238
+  y: 2.2870
 ---
 
 # Airi's Room

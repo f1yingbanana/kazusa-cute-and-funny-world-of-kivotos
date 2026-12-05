@@ -10,8 +10,8 @@ backdrop: classroom
 place_id: schale_classroom
 entry_minutes: 2
 map:
-  x: 1.3885
-  y: 1.636
+  x: 1.2927
+  y: 1.6395
 ---
 
 # SCHALE Classroom

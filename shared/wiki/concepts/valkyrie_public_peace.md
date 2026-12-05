@@ -11,8 +11,8 @@ backdrop: valkyrie-office-desks
 place_id: valkyrie_public_peace
 entry_minutes: 1
 map:
-  x: 1.8942
-  y: 1.4874
+  x: 1.9031
+  y: 1.4489
 ---
 
 # Valkyrie Public Peace Bureau

@@ -1,6 +1,4 @@
 ---
-pageType: entity
-entityType: place
 place_id: sweets_club_room
 name: "Sweets Club Room"
 learned: always known

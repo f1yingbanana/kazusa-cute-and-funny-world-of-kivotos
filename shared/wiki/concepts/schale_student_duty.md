@@ -1,6 +1,7 @@
 ---
 name: Student SCHALE Duty
-summary: Students from every academy take turns helping Sensei at the SCHALE Office, weekday evenings and Saturdays.
+aliases: [SCHALE shift]
+summary: Students take turns staffing SCHALE; Arona's dated roster gives each assigned shift's name, start time and end time.
 known:
   everyone: knows
   schale: close
@@ -10,31 +11,18 @@ known:
 
 Students from every academy take turns helping [[sensei|Sensei]] at the
 [[schale_office|SCHALE Office]]: sorting paperwork, answering requests and
-running errands across Kivotos. Weekday shifts usually run from 17:00 to 20:00,
-late enough for students from far districts to arrive after class, and a
-Saturday shift from 10:00 to 15:00 suits those who live farthest away. Shifts
-mix schools on purpose, which is either the point or the problem, depending on
-who is paired.
+running errands across Kivotos. Arona’s dated roster gives the name, start
+time and end time of each shift. A dated SCHALE shift in your plans is your
+assignment; it supersedes older weekly habits.
+Having helped before or visiting Sensei does not put you on today's roster. Who has which shift is on the [[schale_roster|SCHALE Duty Roster]].
 
-## This term's regulars
+Before your shift, finish earlier commitments and allow enough time to travel
+from your academy so you reach the office by the start.
 
-- Monday: [[yuuka-hayase|Yuuka]], [[hasumi-hanekawa|Hasumi]],
-  [[kirino-nakatsukasa|Kirino]], [[izuna-kuda|Izuna]],
-  [[chinatsu-hinomiya|Chinatsu]]
-- Tuesday: [[hina-sorasaki|Hina]], [[mika-misono|Mika]],
-  [[koyuki-kurosaki|Koyuki]], [[miyako-tsukiyuki|Miyako]],
-  [[kayoko-onikata|Kayoko]]
-- Wednesday: [[hifumi-ajitani|Hifumi]], [[aris-tendou|Aris]],
-  [[ako-amau|Ako]], [[minori-yasumori|Minori]], [[pina-asahina|Pina]]
-- Thursday: [[noa-ushio|Noa]], [[tsurugi-kenzaki|Tsurugi]],
-  [[haruna-kurodate|Haruna]], [[kokona-sunohara|Kokona]],
-  [[fubuki-nemugaki|Fubuki]]
-- Friday: [[toki-asuma|Toki]], [[serina-sumi|Serina]],
-  [[juri-ushimaki|Juri]], [[kaede-isami|Kaede]], [[saki-sorai|Saki]]
-- Saturday: [[shiroko-sunaookami|Shiroko]], [[ayane-okusora|Ayane]],
-  [[tomoe-sashiro|Tomoe]], [[nodoka-amami|Nodoka]], [[saori-joumae|Saori]],
-  [[yukari-kadenokouji|Yukari]]
+Spend the shift at the office, in person: sort the paperwork, take the requests
+that come in, run errands Sensei needs, and keep the place in order. Greet
+whoever is there, students dropping by or Sensei, and talk in your own voice as
+you normally would. A conversation does not restart or extend your shift.
 
-Everyone else helps when asked. [[fox_platoon|FOX Squad]], who live and work at
-SCHALE, cover night duty from the
-[[schale_night_duty_room|SCHALE Night-Duty Room]].
+When your shift ends, or if you leave early, say goodbye if it fits and move on
+to whatever you choose next.

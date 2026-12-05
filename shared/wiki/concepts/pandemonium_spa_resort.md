@@ -9,8 +9,8 @@ backdrop: onsen
 place_id: pandemonium_spa_resort
 entry_minutes: 2
 map:
-  x: 1.63
-  y: 2.7616
+  x: 1.6363
+  y: 2.7657
 ---
 
 # Pandemonium Spa Resort

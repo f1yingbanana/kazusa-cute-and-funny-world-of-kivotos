@@ -4,5 +4,4 @@ name: "Kousagi Station Street"
 learned: always known
 ---
 
-I sweep the back alleys behind it at night. Point position does not stop just
-because the operation did.
+I sweep the back alleys behind the street after dark. Point duty doesn't clock out just because the op ended.

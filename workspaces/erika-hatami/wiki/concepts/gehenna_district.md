@@ -4,5 +4,6 @@ name: "Gehenna District"
 learned: always known
 ---
 
-People think Gehenna's all gunfire, but there are like a hundred little shops
-nobody looks at twice. I look.
+Everyone assumes Gehenna's nothing but stray bullets, when really there are
+like a hundred weird little shops nobody bothers checking out. Except me,
+obviously.

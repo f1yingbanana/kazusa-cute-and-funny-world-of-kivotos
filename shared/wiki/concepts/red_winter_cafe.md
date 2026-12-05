@@ -7,8 +7,8 @@ parent: red_winter_3rd_street
 place_id: red_winter_cafe
 entry_minutes: 1
 map:
-  x: 1.4286
-  y: 0.4186
+  x: 1.4328
+  y: 0.4211
 ---
 
 # Café Matryoshka

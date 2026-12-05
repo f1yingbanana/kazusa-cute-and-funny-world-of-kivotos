@@ -7,8 +7,8 @@ parent: hyakkiyako_shopping_district
 place_id: hyakkiyako_dagashi_shop
 entry_minutes: 1
 map:
-  x: 0.8704
-  y: 0.924
+  x: 0.8760
+  y: 0.9285
 ---
 
 # Komachi Dagashi Shop

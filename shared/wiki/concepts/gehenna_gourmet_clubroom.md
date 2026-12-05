@@ -8,8 +8,8 @@ parent: gehenna_clubroom_building
 place_id: gehenna_gourmet_clubroom
 entry_minutes: 1
 map:
-  x: 1.5008
-  y: 2.7896
+  x: 1.4912
+  y: 2.8014
 ---
 
 # Gourmet Research Society Clubroom

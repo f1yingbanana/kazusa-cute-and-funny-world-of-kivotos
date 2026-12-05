@@ -4,5 +4,5 @@ name: "D.U. City"
 learned: always known
 ---
 
-Big city. Every line comes here, so every train Hikari watches comes here too.
-Tall towers, lots of people, lots of ants in the cracks.
+Big city. Every line runs here, so every train Hikari watches on the board
+ends up here too. Tall towers, tons of people, tons of ants in sidewalk cracks.

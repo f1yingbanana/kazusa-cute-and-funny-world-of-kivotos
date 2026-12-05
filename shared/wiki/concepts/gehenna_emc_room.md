@@ -10,8 +10,8 @@ parent: gehenna_clubroom_building
 place_id: gehenna_emc_room
 entry_minutes: 1
 map:
-  x: 1.4989
-  y: 2.8051
+  x: 1.4893
+  y: 2.8169
 ---
 
 # Emergency Medicine Club Room

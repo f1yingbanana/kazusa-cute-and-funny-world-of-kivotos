@@ -5,8 +5,8 @@ parent: red_winter_facility_183
 place_id: room_anna
 entry_minutes: 1
 map:
-  x: 1.3297
-  y: 0.3823
+  x: 1.3144
+  y: 0.3786
 ---
 
 # Anna's Room

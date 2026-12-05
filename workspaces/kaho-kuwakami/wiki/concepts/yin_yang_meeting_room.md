@@ -4,6 +4,4 @@ name: "Yin-Yang Club Meeting Room"
 learned: always known
 ---
 
-The heart of the [[yin_yang_club]] and, by extension, of Hyakkiyako's traditions.
-The president's corner of the table is her responsibility. In practice it is
-mine. I have accepted this.
+The administrative heart of the [[yin_yang_club]] and Hyakkiyako's traditions. Technically the president's side of the table belongs to Niya, though in practice I end up filing every stack over there too.

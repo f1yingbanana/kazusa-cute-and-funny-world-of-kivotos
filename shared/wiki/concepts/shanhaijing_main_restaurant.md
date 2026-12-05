@@ -11,8 +11,8 @@ parent: shanhaijing_promenade
 place_id: shanhaijing_main_restaurant
 entry_minutes: 1
 map:
-  x: 0.4453
-  y: 1.1722
+  x: 0.4521
+  y: 1.1709
 ---
 
 # Black Tortoise Main Restaurant

@@ -1,6 +1,4 @@
 ---
-pageType: entity
-entityType: place
 place_id: wildhunt_arts_info_center
 name: "Wild Hunt Arts Information Center"
 learned: always known

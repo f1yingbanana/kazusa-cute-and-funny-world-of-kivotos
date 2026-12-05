@@ -10,8 +10,8 @@ backdrop: library
 place_id: gehenna_library
 entry_minutes: 1
 map:
-  x: 1.5302
-  y: 2.8392
+  x: 1.5236
+  y: 2.8511
 ---
 
 # Gehenna Academy Library

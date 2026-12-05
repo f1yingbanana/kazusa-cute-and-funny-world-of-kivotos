@@ -11,8 +11,8 @@ backdrop: train-restaurant
 place_id: signal_lamp_diner
 entry_minutes: 2
 map:
-  x: 1.6461
-  y: 1.4228
+  x: 1.6143
+  y: 1.3610
 ---
 
 # Signal Lamp Diner

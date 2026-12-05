@@ -13,8 +13,8 @@ backdrop: train-freight-station
 place_id: highlander_rail_yard
 entry_minutes: 10
 map:
-  x: 1.6516
-  y: 1.4308
+  x: 1.6198
+  y: 1.3690
 ---
 
 # Highlander Freight Yard

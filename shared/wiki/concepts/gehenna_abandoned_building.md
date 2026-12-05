@@ -8,8 +8,8 @@ backdrop: ruined-school-corridor
 place_id: gehenna_abandoned_building
 entry_minutes: 4
 map:
-  x: 1.5216
-  y: 2.8162
+  x: 1.5120
+  y: 2.8280
 ---
 
 # Gehenna Abandoned School Building

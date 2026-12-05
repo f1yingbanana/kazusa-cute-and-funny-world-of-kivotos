@@ -16,8 +16,8 @@ connections:
         minutes: 5
     note: Across the forecourt to the platform.
 map:
-  x: 2.6331
-  y: 2.6665
+  x: 2.6300
+  y: 2.6635
 ---
 
 # Abydos Suburban Town

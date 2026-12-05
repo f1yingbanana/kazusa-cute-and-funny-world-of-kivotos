@@ -4,5 +4,5 @@ name: "Gehenna District"
 learned: always known
 ---
 
-Every numbered zone in it has given me a headache at least once. Still, it's
-mine to keep in one piece.
+Every single numbered zone here has given me a migraine at least once. Still,
+it's mine to keep in one piece.

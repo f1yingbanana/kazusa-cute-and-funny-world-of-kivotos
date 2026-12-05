@@ -1,6 +1,4 @@
 ---
-pageType: entity
-entityType: place
 place_id: red_winter_cafe
 name: "Café Matryoshka"
 learned: always known

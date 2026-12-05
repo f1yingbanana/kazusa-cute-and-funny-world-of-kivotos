@@ -7,8 +7,8 @@ parent: arius_schoolhouse
 place_id: arius_council_room
 entry_minutes: 1
 map:
-  x: 0.4859
-  y: 2.7874
+  x: 0.4867
+  y: 2.7903
 ---
 
 # Arius Interim Council Room

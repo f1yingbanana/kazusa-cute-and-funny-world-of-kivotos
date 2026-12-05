@@ -9,8 +9,8 @@ parent: abydos_school
 place_id: abydos_annex
 entry_minutes: 3
 map:
-  x: 2.6705
-  y: 2.6573
+  x: 2.6840
+  y: 2.6505
 ---
 
 # Abydos School Annex

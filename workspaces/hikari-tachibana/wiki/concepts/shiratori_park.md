@@ -4,5 +4,5 @@ name: "Shiratori Neighborhood Park"
 learned: always known
 ---
 
-Quiet paths, good dirt. Best ant wars in the city. Black team has the muscles,
-red team has the numbers. Hikari keeps score.
+Quiet paths, awesome dirt - prime ant-war turf in the city! Black team's got
+muscle, red team's got numbers. Hikari keeps the official scoreboard.

@@ -4,5 +4,4 @@ name: "Hyakkiyako Central Plaza"
 learned: always known
 ---
 
-Hero shows on the big outdoor stage at weekends!! I know all the poses. A proper
-lady does not shout at hero shows but sometimes it just comes out
+Weekend hero shows on the huge outdoor stage!! I've got every single pose memorized! A proper lady isn't supposed to shout at hero shows, though sometimes my cheers just burst right out!

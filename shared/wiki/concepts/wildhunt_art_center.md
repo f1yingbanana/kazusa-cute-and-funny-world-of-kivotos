@@ -13,8 +13,8 @@ connections:
         minutes: 2
     note: Down the arcade steps onto the piazza.
 map:
-  x: 0.626
-  y: 1.6791
+  x: 0.6151
+  y: 1.6806
 ---
 
 # Wild Hunt Art Center

@@ -12,8 +12,8 @@ backdrop: school-cafeteria
 place_id: gehenna_cafeteria
 entry_minutes: 1
 map:
-  x: 1.5004
-  y: 2.8342
+  x: 1.4938
+  y: 2.8501
 ---
 
 # Gehenna Dining Hall

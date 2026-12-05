@@ -1,6 +1,4 @@
 ---
-pageType: entity
-entityType: place
 place_id: red_winter_used_books
 name: "Samovar Used Books"
 learned: always known

@@ -7,8 +7,8 @@ parent: trinity_outskirts
 place_id: trinity_glebe_field
 entry_minutes: 6
 map:
-  x: 0.801
-  y: 2.4423
+  x: 0.7587
+  y: 2.4542
 ---
 
 # Glebe Field

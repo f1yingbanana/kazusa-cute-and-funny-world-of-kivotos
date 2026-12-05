@@ -5,8 +5,8 @@ parent: schale_residence
 place_id: schale_sensei_room
 entry_minutes: 1
 map:
-  x: 1.4285
-  y: 1.6703
+  x: 1.3422
+  y: 1.6729
 known:
   schale: close
 ---

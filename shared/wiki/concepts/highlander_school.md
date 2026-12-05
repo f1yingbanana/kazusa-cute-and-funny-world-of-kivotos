@@ -16,8 +16,8 @@ connections:
         minutes: 2
     note: A staff corridor straight onto the concourse.
 map:
-  x: 1.6728
-  y: 1.4253
+  x: 1.6410
+  y: 1.3635
 ---
 
 # Highlander Station Campus
@@ -36,3 +36,12 @@ network from its [[highlander_control|operations floor]], the
 and the [[highlander_freight_logistics]] keeps everything running from the
 [[highlander_rail_yard|freight yard]] down the tracks. The academy is owned by a
 corporate group, and its factions compete for lines on a points system.
+
+## The document storeroom
+
+Down a back corridor is a dusty storeroom of old papers from the academy's
+industry-academia cooperation deals, shelved by the decade and rarely opened.
+Students sent to clear it out once had a shelf give way under them and found
+among the spilled files an old contract signed by the Abydos Student Council,
+the paper that later came to matter in the
+[[abydos_train_cannon_affair|Train Cannon affair]].

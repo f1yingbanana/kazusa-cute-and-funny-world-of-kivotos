@@ -6,8 +6,8 @@ backdrop: fireplace-dormitory
 place_id: trinity_old_quarters_fireplace
 entry_minutes: 1
 map:
-  x: 0.8044
-  y: 2.2739
+  x: 0.8067
+  y: 2.2436
 known:
   trinity_school: knows
 ---

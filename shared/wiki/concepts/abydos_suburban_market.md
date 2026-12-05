@@ -7,8 +7,8 @@ parent: abydos_suburban_town
 place_id: abydos_suburban_market
 entry_minutes: 1
 map:
-  x: 2.6234
-  y: 2.666
+  x: 2.6203
+  y: 2.6630
 ---
 
 # Abydos Suburban Market

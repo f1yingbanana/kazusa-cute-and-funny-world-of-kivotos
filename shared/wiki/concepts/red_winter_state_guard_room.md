@@ -7,8 +7,8 @@ parent: red_winter_secretariat
 place_id: red_winter_state_guard_room
 entry_minutes: 1
 map:
-  x: 1.4851
-  y: 0.2909
+  x: 1.4860
+  y: 0.2904
 ---
 
 # State Guard Duty Room

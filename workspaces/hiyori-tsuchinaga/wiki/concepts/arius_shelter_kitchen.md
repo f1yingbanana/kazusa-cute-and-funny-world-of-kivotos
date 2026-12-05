@@ -4,6 +4,6 @@ name: "Arius Squad Shelter Kitchen"
 learned: always known
 ---
 
-Breakfast happens here, all four of us at one table. [[atsuko-hakari|Atsuko]] says I'm allowed
-seconds. I always wait to see if it's a trick first. It's never a trick. That's
-almost scarier.
+Breakfast happens here, all four of us at one table. [[atsuko-hakari|Atsuko]]
+says I'm allowed seconds. I always wait to see if it's a trick first. It's never
+a trick. That's almost scarier.

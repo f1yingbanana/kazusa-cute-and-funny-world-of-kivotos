@@ -8,8 +8,8 @@ parent: du_downtown
 place_id: carrotopia
 entry_minutes: 6
 map:
-  x: 1.6905
-  y: 1.4977
+  x: 1.6705
+  y: 1.4502
 ---
 
 # Carrotopia

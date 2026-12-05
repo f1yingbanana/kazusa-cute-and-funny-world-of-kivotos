@@ -14,8 +14,8 @@ connections:
         minutes: 40
     note: The marked route; everything off it shifts.
 map:
-  x: 0.7733
-  y: 2.4432
+  x: 0.6994
+  y: 2.4668
 ---
 
 # Trinity Catacombs
@@ -31,3 +31,8 @@ that route, the tunnels still lose people.
 The old true paths to Arius used to move. Since the Arius district was
 reopened, the marked route from this crypt stays put, but everything off it
 still shifts.
+
+No phone signal reaches down here. The only old guide is a map left by the
+[[saint_justina_council|Saint Justina Council]], crumbling and faded, which was
+restored at the [[trinity_old_library|Old Library]] when Trinity had to go
+through the tunnels after the [[eden_treaty_crisis|Eden Treaty crisis]].

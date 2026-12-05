@@ -7,8 +7,8 @@ parent: wildhunt_district
 place_id: wildhunt_quarry
 entry_minutes: 25
 map:
-  x: 0.7109
-  y: 1.6167
+  x: 0.7117
+  y: 1.6157
 ---
 
 # Wild Hunt Marble Quarry

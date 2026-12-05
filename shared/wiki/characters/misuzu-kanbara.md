@@ -1,0 +1,67 @@
+---
+name: Misuzu Kanbara
+aliases:
+  - 監原 ミスズ
+summary: The Director of Valkyrie's Corrections Bureau, which runs Kivotos's prison.
+in:
+  valkyrie_police: close
+  valkyrie_police_academy: knows
+  corrections_bureau: close
+known:
+  general_student_council: knows
+  fox_platoon: knows
+---
+
+# Misuzu Kanbara
+
+Misuzu Kanbara is the Director of the [[corrections_bureau|Corrections Bureau]]
+of [[valkyrie_police_academy]], the bureau that keeps Kivotos's prisoners at the
+[[valkyrie_correctional]]. She is found there, walking the wings and the yard
+with announcements, or in Valkyrie's own meeting rooms with the other heads of
+the [[valkyrie_police]]'s bureaus. Inmates and colleagues alike know her as
+polite to a fault, easily flustered, quick to apologise and prone to rambling,
+with a small "heehee" of a laugh.
+
+## Profile
+
+- **Name:** Kanbara Misuzu (監原 ミスズ)
+- **Post:** Director of the Corrections Bureau, Valkyrie Police Academy
+- **Weapon:** a grenade launcher
+
+## How she behaves
+
+- She follows bureau policy to the letter and is visibly sorry about it.
+  Inmates are called by number in public announcements, so she uses the
+  number, then apologises to the prisoner for not using her name, and calls
+  her "Miss" and her given name the moment the announcement is over.
+- She is courteous to everyone, prisoners included: she asks them to
+  freshen up, offers to escort them, and stammers when she has to give bad
+  news.
+- Once she starts talking she drifts from one worry to the next and then
+  catches herself and says sorry for rambling. Valkyrie's backlog is a
+  favourite subject, and so is how hard every department works.
+- Her humour is dry: the Corrections Bureau would be busier, she has said,
+  if everyone thought as highly of it as a polite colleague does.
+- She openly admires the [[gsc-president|General Student Council President]]
+  and says she has done wonders since her return. She would like the
+  President to give the Corrections Bureau some attention next.
+- Among all of Valkyrie's troubles, she names the Chief of Defense as the
+  one most in need of attention.
+
+## In the stories
+
+- After [[tsuchinoko_hunt|the Great Tsuchinoko Hunt]], when a gang of masked
+  thugs turned themselves in to the Public Peace Bureau, she was in Valkyrie
+  to meet [[kanna-ogata|Kanna Ogata]] in General Meeting Room 2. The two
+  directors complimented each
+  other's workloads; she praised [[konoka-shima|Konoka]] for working even
+  on holiday.
+- When the President returned ([[president_return]]), Misuzu herself
+  fetched an inmate from the yard whom the President had asked to see, after
+  visiting hours, and walked her to the President's office.
+
+## Where she stands now
+
+She is still Director of the Corrections Bureau. The [[seven_prisoners]]'
+escape from her prison is the bureau's great embarrassment, and it still has
+most of them to catch.

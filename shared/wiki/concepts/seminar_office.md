@@ -11,8 +11,8 @@ backdrop: millennium-seminar-clubroom
 place_id: seminar_office
 entry_minutes: 2
 map:
-  x: 2.7352
-  y: 1.6434
+  x: 2.7356
+  y: 1.6430
 ---
 
 # Seminar Office

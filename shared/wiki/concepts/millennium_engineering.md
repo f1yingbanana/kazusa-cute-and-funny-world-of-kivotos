@@ -11,8 +11,8 @@ parent: millennium_school
 place_id: millennium_engineering
 entry_minutes: 4
 map:
-  x: 2.6759
-  y: 1.6433
+  x: 2.6757
+  y: 1.6432
 ---
 
 # Millennium Engineering Hangar

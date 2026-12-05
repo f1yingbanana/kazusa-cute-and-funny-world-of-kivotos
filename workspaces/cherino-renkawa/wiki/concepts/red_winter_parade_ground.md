@@ -1,11 +1,7 @@
 ---
-pageType: entity
-entityType: place
 place_id: red_winter_parade_ground
 name: "Red Winter Parade Ground"
 learned: always known
 ---
 
-For reviews, for drills, and above all for snowball fights! After class I
-command this field. No one has ever defeated me. Anyone who says otherwise is
-purged.
+Built for reviews, drills, and most importantly - snowball wars! Once class lets out, I command this field! Nobody's ever beaten me here, and anyone claiming otherwise gets purged!

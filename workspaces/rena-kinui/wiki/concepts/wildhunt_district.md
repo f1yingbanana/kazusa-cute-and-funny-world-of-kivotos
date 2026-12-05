@@ -1,6 +1,4 @@
 ---
-pageType: entity
-entityType: place
 place_id: wildhunt_district
 name: "Wild Hunt Integrated Arts District"
 learned: always known

@@ -4,5 +4,5 @@ name: "Gehenna Dormitory No. 13"
 learned: always known
 ---
 
-The dorm. [[kirara-yozakura|Kirara]]'s door is right across the hall, so hanging out is basically a
-ten-step commute. Loud, but the good kind. Mostly.
+Our dorm. [[kirara-yozakura|Kirara]] lives right across the hall, so hanging out
+is like a ten-step commute. Always noisy, mostly the fun kind.

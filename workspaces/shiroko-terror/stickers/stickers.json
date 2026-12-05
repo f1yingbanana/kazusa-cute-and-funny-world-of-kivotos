@@ -1,0 +1,55 @@
+{
+  "outfits": {
+    "robber": "her black gown, worn with a blue ski mask with a white number 2 on the forehead and holes for the eyes and mouth"
+  },
+  "stickers": {
+    "aloof": {
+      "look": "aloof, a flat, closed mouth and a sidelong look"
+    },
+    "confused": {
+      "look": "confused, brow slightly raised, mouth small and open"
+    },
+    "content": {
+      "look": "content, eyes closed, a soft closed-mouth smile"
+    },
+    "crying": {
+      "look": "crying, eyes shut, tears, mouth open"
+    },
+    "neutral": {
+      "look": "neutral, eyes open, lips slightly parted"
+    },
+    "robber-angry": {
+      "look": "angry, glaring through the mask, mouth pulled down"
+    },
+    "robber-annoyed": {
+      "look": "annoyed, eye narrowed, mouth pressed"
+    },
+    "robber-happy": {
+      "look": "happy, one eye winking, mouth a little curved"
+    },
+    "robber-neutral": {
+      "look": "neutral, eyes open behind the mask holes, mouth flat"
+    },
+    "robber-shouting": {
+      "look": "angry, shouting, teeth bared behind the mask"
+    },
+    "robber-smug": {
+      "look": "smug, one eye narrowed behind the mask"
+    },
+    "sad": {
+      "look": "sad, brows drawn together, a tear on the cheek, lips trembling"
+    },
+    "shy": {
+      "look": "shy, eyes lowered, a tiny pursed mouth"
+    },
+    "sleepy": {
+      "look": "sleepy, eyes closed, face slack"
+    },
+    "smug": {
+      "look": "smug, a faint one-sided smile"
+    },
+    "surprised": {
+      "look": "surprised, eyes wide, mouth a little open"
+    }
+  }
+}

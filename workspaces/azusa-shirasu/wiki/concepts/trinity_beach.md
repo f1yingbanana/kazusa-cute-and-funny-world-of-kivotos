@@ -1,6 +1,4 @@
 ---
-pageType: entity
-entityType: place
 place_id: trinity_beach
 name: "Tea Party Beach"
 learned: always known

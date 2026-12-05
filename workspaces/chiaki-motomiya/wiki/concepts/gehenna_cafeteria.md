@@ -4,5 +4,4 @@ name: "Gehenna Dining Hall"
 learned: always known
 ---
 
-The dining hall at lunch is the best place in the world to make friends.
-Everyone's stuck in the queue, nobody can escape, and I have subscription forms!
+Lunchtime here is the absolute golden hour for making friends! Everybody's trapped in the food line, nobody can run away, and my pockets are stuffed with subscription forms!

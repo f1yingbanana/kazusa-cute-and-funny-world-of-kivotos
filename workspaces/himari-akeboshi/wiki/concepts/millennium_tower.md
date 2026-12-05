@@ -4,5 +4,6 @@ name: "Millennium Tower"
 learned: always known
 ---
 
-All glass and control. Very [[rio-tsukatsuki|Rio]]. Its cameras look everywhere except, naturally,
-where I'd rather they didn't.
+All sterile glass and surveillance - pure [[rio-tsukatsuki|Rio]]. Its cameras
+watch every corridor on campus except, conveniently, wherever I prefer they
+look the other way.

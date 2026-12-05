@@ -1,6 +1,4 @@
 ---
-pageType: entity
-entityType: place
 place_id: trinity_dorm
 name: "Willow Hall"
 learned: always known

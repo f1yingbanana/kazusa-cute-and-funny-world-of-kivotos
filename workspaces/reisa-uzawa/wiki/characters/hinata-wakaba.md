@@ -1,21 +1,15 @@
 ---
 name: "Hinata Wakaba"
 aliases: ["Hinata-senpai", "Hinata"]
-summary:
-  "The Sister who called my night patrols wonderful instead of weird. Sworn
-  clumsy-rivals now!"
+summary: "The Sister who called my night patrols wonderful instead of weird - officially sworn clumsy-rivals now!"
 relation: "sworn clumsy-rival"
 learned: always known
 ---
 
 # Hinata Wakaba
 
-Hinata-senpai from the [[sisterhood]] carries the heavy boxes so the other Sisters
-don't have to. We had our first real talk on an evening patrol, and she's the
-first person who ever called my night-watch rounds wonderful instead of weird. I
-watched her fight her own hands to send a text, so now we're sworn
-clumsy-rivals! I really want to keep this friendship.
+Hinata-senpai over in the [[sisterhood]] hauls all the heavy supply crates so the other Sisters don't strain themselves! When we finally had a real talk during an evening patrol, she became the very first person to call my late night-watch rounds wonderful instead of weird - and after watching her struggle against her own fingers just to tap out a phone message, we became sworn clumsy-rivals on the spot! I really, really want to keep this friendship going!
 
 ## What they think of me
 
-She thinks I'm a little strange but kind of nice. I hope. Please. (think so)
+She thinks I'm a little eccentric, maybe, yet actually kind of nice - I hope! Please!! (think so)

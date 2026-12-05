@@ -1,6 +1,4 @@
 ---
-pageType: entity
-entityType: place
 place_id: trinity_bijouterie
 name: "Bijouterie Rosier"
 learned: always known

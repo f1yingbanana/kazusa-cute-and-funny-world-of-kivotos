@@ -4,5 +4,4 @@ name: "Millennium District"
 learned: always known
 ---
 
-A district that runs on Millennium code. Half the systems out here have a patch
-of mine in them somewhere, and nobody needs to know which.
+A whole district humming on Millennium code. Half the systems out here have one of my patches buried inside somewhere, and nobody needs to know which ones.

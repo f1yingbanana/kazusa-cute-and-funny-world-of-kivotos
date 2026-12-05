@@ -8,8 +8,8 @@ parent: gehenna_school
 place_id: gehenna_lunch_building
 entry_minutes: 2
 map:
-  x: 1.502
-  y: 2.8438
+  x: 1.4954
+  y: 2.8597
 ---
 
 # School Lunch Club Building

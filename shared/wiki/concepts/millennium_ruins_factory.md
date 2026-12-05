@@ -7,8 +7,8 @@ parent: millennium_ruins
 place_id: millennium_ruins_factory
 entry_minutes: 15
 map:
-  x: 2.8267
-  y: 1.6979
+  x: 2.8269
+  y: 1.6980
 ---
 
 # Millennium Ruins Factory

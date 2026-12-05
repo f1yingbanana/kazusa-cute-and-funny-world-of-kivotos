@@ -6,8 +6,8 @@ backdrop: tatami-room
 place_id: room_tsubaki
 entry_minutes: 1
 map:
-  x: 0.7657
-  y: 0.6941
+  x: 0.7644
+  y: 0.6894
 ---
 
 # Tsubaki's Room

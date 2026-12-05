@@ -4,5 +4,5 @@ name: "D.U. Central Station"
 learned: always known
 ---
 
-Home station. Literally: it's under Hikari's bed. Tickets on the concourse?
-Hikari is a ticket-taking master. Done in a blink.
+Home station - literally right under Hikari's bed! Taking tickets on the
+concourse? Hikari's a ticket-punching master. Done in a blink!

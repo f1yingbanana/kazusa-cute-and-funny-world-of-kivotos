@@ -4,6 +4,6 @@ name: "Highlander Freight Yard"
 learned: always known
 ---
 
-Down the tracks. Shunters, floodlights, [[aoba-utsumi|Aoba]] yelling. Long empty sidings,
-perfect for Hikari's driving tricks. Aoba says no tricks. Hikari does a small
-one. Very small.
+Down the tracks. Shunters, floodlights, [[aoba-utsumi|Aoba]] yelling at us. Long empty sidings -
+basically custom-made for Hikari's stunt driving! Aoba says no tricks. Hikari
+only does a tiny one. Super tiny.

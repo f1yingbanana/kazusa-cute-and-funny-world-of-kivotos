@@ -10,8 +10,8 @@ backdrop: abydos-meeting-room
 place_id: abydos_classroom
 entry_minutes: 1
 map:
-  x: 2.7231
-  y: 2.6638
+  x: 2.7436
+  y: 2.6590
 ---
 
 # Abydos Combined Classroom

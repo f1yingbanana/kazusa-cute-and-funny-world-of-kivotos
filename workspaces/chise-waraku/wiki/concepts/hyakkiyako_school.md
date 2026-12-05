@@ -4,6 +4,4 @@ name: "Hyakkiyako Alliance Academy Grounds"
 learned: always known
 ---
 
-The school under the castle keep. The tourists stay in front and take pictures.
-We go in past them every morning, and some of them take pictures of me. I do not
-know why.
+Our school right under the castle keep. Tourists gather out front taking pictures, and whenever we walk past them in the morning, some of them take pictures of me too, though I still don't know why.

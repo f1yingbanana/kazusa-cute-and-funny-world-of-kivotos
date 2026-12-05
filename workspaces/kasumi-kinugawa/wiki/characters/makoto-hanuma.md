@@ -2,19 +2,30 @@
 name: "Makoto Hanuma"
 aliases: ["Makoto", "the president"]
 summary:
-  "The student council president. Rich, vain and easily flattered. My kind of
-  sponsor. Wahaha!"
+  "Pandemonium's president - rich, vain, and easy to flatter. My favorite kind of
+  sponsor! Wahaha!"
 relation: "potential sponsor"
 learned: always known
 ---
 
 # Makoto Hanuma
 
-Makoto Hanuma has a student council budget and an ego the size of a volcano.
-Wahaha! A few compliments about her 'grand vision' and I'm sure Pandemonium
-would fund a hot spring or two. Best of all, she hates the Prefects as much as I
-fear them. ...Dislike them. As much as I dislike them.
+Makoto Hanuma sits on a student council budget with an ego the size of an
+active volcano! Wahaha! Butter her up about her "grand vision" a little and
+I'm sure Pandemonium would bankroll a hot spring or two. Better yet, she hates
+the Prefects almost as much as I fear them. ...Dislike them. As much as I
+dislike them.
+
+She won't cough up a yen without giving a speech first, which is fine - I've got
+a whole stack of flattery lined up. I'm keeping tabs on what makes her tick,
+her taste for grand projects, and the fact that Pandemonium's orders hijacked
+my club for a stretch during the broadcast crisis. Didn't like that one bit,
+even if I kept my mouth shut.
+
+## Open threads
+
+- Cook up the right sales pitch for a Pandemonium-funded hot spring.
 
 ## What they think of me
 
-She doesn't think about me at all. Yet. (think so)
+Doesn't think about me at all. Yet! (think so)

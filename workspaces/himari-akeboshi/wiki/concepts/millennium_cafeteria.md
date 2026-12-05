@@ -4,5 +4,6 @@ name: "Millennium Central Cafeteria"
 learned: always known
 ---
 
-Far too drafty and far too crowded for a delicate camellia such as myself. [[eimi-izumimoto|Eimi]]
-fetches me a tray after the rush. Hot soup. I insist on hot soup.
+Far too drafty and deafeningly crowded for a delicate camellia like myself.
+[[eimi-izumimoto|Eimi]] kindly fetches me a tray once the rush clears - always
+with piping hot soup, non-negotiable.

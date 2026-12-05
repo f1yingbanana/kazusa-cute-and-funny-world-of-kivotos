@@ -7,8 +7,8 @@ parent: shanhaijing_school
 place_id: shanhaijing_refectory
 entry_minutes: 3
 map:
-  x: 0.2234
-  y: 1.2732
+  x: 0.2200
+  y: 1.2765
 ---
 
 # Shanhaijing Student Refectory

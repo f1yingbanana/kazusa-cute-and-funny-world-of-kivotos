@@ -1,6 +1,4 @@
 ---
-pageType: entity
-entityType: place
 place_id: red_winter_secretariat_staff_room
 name: "Secretariat Staff Room"
 learned: always known

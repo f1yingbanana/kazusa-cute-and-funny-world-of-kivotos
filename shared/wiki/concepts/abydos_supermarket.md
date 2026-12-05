@@ -7,8 +7,8 @@ parent: abydos_border_town
 place_id: abydos_supermarket
 entry_minutes: 2
 map:
-  x: 2.5978
-  y: 2.666
+  x: 2.5947
+  y: 2.6629
 ---
 
 # Mirage Mart Supermarket

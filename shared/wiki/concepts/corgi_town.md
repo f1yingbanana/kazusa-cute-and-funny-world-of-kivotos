@@ -8,8 +8,8 @@ parent: shiratori_ward
 place_id: corgi_town
 entry_minutes: 6
 map:
-  x: 1.9195
-  y: 1.5082
+  x: 1.9394
+  y: 1.4721
 ---
 
 # Corgi Town

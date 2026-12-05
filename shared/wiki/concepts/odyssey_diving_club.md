@@ -14,7 +14,6 @@ The Diving Club is who Odyssey students call when something has to be done
 under the water: a lost item to bring up, a cable to repair, a hull to look at.
 It works from the [[odyssey_harbor|dive pier]] at the end of Port Terminal 3 and
 keeps its tanks and wetsuits in the [[odyssey_dive_shed]] beside it.
-[[kokoro-toumi]] is its president and [[kotone-fuchigami]] its vice president.
 
 ## In the club
 
@@ -23,3 +22,6 @@ necessary is ready and checked, which makes the club slow to start and rarely
 sorry. Kotone, who can barely see without her glasses, guides the others by
 hearing and instinct when the water turns murky. Kokoro also likes to sing, and
 sings badly; when she starts, her clubmates tend to find somewhere else to be.
+
+Kotone keeps a ham radio and talks over it with students ashore, so the club
+has more friends on land than a school that lives on its ships usually does.

@@ -1,6 +1,4 @@
 ---
-pageType: entity
-entityType: place
 place_id: church_street
 name: "Trinity Street"
 learned: always known

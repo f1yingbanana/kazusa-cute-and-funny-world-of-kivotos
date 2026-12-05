@@ -7,8 +7,8 @@ parent: trinity_residential
 place_id: trinity_linden_park
 entry_minutes: 4
 map:
-  x: 0.7868
-  y: 2.3013
+  x: 0.7891
+  y: 2.2710
 ---
 
 # Linden Park

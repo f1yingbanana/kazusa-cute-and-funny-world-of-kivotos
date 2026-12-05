@@ -6,8 +6,8 @@ backdrop: tatami-room
 place_id: room_michiru
 entry_minutes: 1
 map:
-  x: 0.7732
-  y: 0.7828
+  x: 0.7719
+  y: 0.7781
 ---
 
 # Michiru's Room

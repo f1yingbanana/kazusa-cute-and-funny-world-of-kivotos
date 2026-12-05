@@ -2,6 +2,7 @@
 name: Movie Village
 aliases:
   - Historical Drama Exhibition Street
+  - Whirlpool Movie Village
 summary: "Period-drama film set turned tourist street: samurai shows, a museum, a crafts workshop, an old cinema; 09:00–18:00, cinema until late, tour groups all day."
 known:
   everyone: heard of
@@ -22,8 +23,8 @@ connections:
         minutes: 5
     note: The tour route to the plaza.
 map:
-  x: 0.8422
-  y: 0.875
+  x: 0.8458
+  y: 0.8719
 ---
 
 # Movie Village
@@ -32,12 +33,21 @@ An old period-drama film set kept as a street of samurai houses, fake
 storefronts and watchtowers. Actors stage sword fights at set hours on the
 [[hyakkiyako_movie_stage|open-air stage]], and tour guides lead flag-following
 groups past the [[hyakkiyako_museum]], the
-[[hyakkiyako_crafts_workshop|crafts workshop]] and the old
-[[hyakkiyako_cinema|cinema]]. A gate opens onto the
-[[hyakkiyako_shopping_district]], and the tour route runs on to
+[[hyakkiyako_crafts_workshop|crafts workshop]], the old
+[[hyakkiyako_cinema|cinema]] and the [[hyakkiyako_trick_house]]. A gate
+opens onto the [[hyakkiyako_shopping_district]], and the tour route runs on to
 [[hyakkiyako_plaza]].
 
 ## Back alleys
 
 Behind the fake storefronts, the narrow back alleys are the best place in town
 to lose someone chasing you.
+
+## Big shows
+
+The village hosted the [[whirlpool_exchange_meeting|exchange meeting with
+Gehenna]], whose Princess Waraku show sent the audience racing through the
+streets to rescue a kidnapped princess; a tank crashed into the village that
+day and left a trail of damage. For the
+[[waraku_festival_crisis|Waraku Festival]] a giant haiku sign was built on its
+main street.

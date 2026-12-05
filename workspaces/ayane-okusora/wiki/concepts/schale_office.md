@@ -1,10 +1,7 @@
 ---
-pageType: entity
-entityType: place
 place_id: schale_office
 name: "SCHALE Office"
 learned: always known
 ---
 
-I'm on duty here on Saturdays. [[sensei]]'s paperwork is, um, in a state. I've
-started a filing system. Quietly.
+I've pulled duty here. [[sensei]]'s desk paperwork is, um... in a pretty sorry state, so I've quietly started organizing a proper filing system for them.

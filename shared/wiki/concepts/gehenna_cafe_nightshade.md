@@ -7,8 +7,8 @@ parent: gehenna_shopping_district
 place_id: gehenna_cafe_nightshade
 entry_minutes: 1
 map:
-  x: 1.5591
-  y: 2.7232
+  x: 1.5534
+  y: 2.7175
 ---
 
 # Café Nightshade

@@ -1,10 +1,7 @@
 ---
-pageType: entity
-entityType: place
 place_id: abydos_oasis_view
 name: "Oasis View Apartments"
 learned: always known
 ---
 
-The rent is reasonable and I'm next door to [[serika-kuromi|Serika]]-chan, which helps. The water
-pressure upstairs is... a project for another day.
+The rent's reasonable, and living right next door to [[serika-kuromi|Serika]]-chan definitely helps - though the water pressure upstairs is... well, a repair project for another weekend.

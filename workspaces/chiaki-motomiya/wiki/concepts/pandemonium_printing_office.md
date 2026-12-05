@@ -4,5 +4,4 @@ name: "Pandemonium Printing Office"
 learned: always known
 ---
 
-Where Weekly [[pandemonium_society]] comes to life! I'm here every week before the
-deadline, smelling of ink and victory!
+Where *Weekly [[pandemonium_society]]* rolls off the press! I live here right before every deadline, smelling like fresh ink and pure journalistic glory!

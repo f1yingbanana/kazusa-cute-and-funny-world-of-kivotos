@@ -4,5 +4,6 @@ name: "Gehenna Old Classroom 7"
 learned: always known
 ---
 
-Our club room, kinda. Nobody gave it to us, so [[kirara-yozakura|Kirara]] and I just decorated it.
-Fairy lights make anywhere a club room, I think.
+Our clubroom, more or less. Nobody officially assigned it to us, so
+[[kirara-yozakura|Kirara]] and I just moved in and decorated it ourselves.
+Throw up some fairy lights and anywhere counts as a clubroom.

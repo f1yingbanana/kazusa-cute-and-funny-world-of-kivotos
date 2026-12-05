@@ -6,8 +6,8 @@ backdrop: valkyrie-student-room
 place_id: room_kanna
 entry_minutes: 1
 map:
-  x: 1.8889
-  y: 1.4511
+  x: 1.8976
+  y: 1.4124
 ---
 
 # Kanna Ogata's Room

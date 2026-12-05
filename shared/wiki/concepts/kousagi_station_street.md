@@ -15,8 +15,8 @@ connections:
         minutes: 5
     note: Up the hill road to SCHALE.
 map:
-  x: 1.5395
-  y: 1.6829
+  x: 1.4641
+  y: 1.6806
 ---
 
 # Kousagi Station Street

@@ -8,8 +8,8 @@ backdrop: infirmary
 place_id: millennium_infirmary
 entry_minutes: 1
 map:
-  x: 2.6493
-  y: 1.6402
+  x: 2.6491
+  y: 1.6401
 ---
 
 # Millennium Infirmary

@@ -1,6 +1,4 @@
 ---
-pageType: entity
-entityType: place
 place_id: trinity_market
 name: "Trinity Market"
 learned: always known

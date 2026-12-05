@@ -10,8 +10,8 @@ backdrop: dessert-cafe
 place_id: trinity_parfait
 entry_minutes: 1
 map:
-  x: 0.9329
-  y: 2.3588
+  x: 0.9372
+  y: 2.3236
 ---
 
 # Étoile Parfait Parlour

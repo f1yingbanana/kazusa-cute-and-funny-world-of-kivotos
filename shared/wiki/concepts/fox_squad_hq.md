@@ -1,16 +1,13 @@
 ---
 name: FOX Squad HQ
 summary: "FOX Squad's operations room in SCHALE's basement: maps, gear lockers, a coffee machine; FOX's keycard only."
-known:
-  fox_platoon: close
-  srt_training_facility: knows
 parent: schale_basement
 backdrop: fox-hq-room
 place_id: fox_squad_hq
 entry_minutes: 1
 map:
-  x: 1.3804
-  y: 1.6086
+  x: 1.2857
+  y: 1.6028
 ---
 
 # FOX Squad HQ

@@ -1,6 +1,4 @@
 ---
-pageType: entity
-entityType: place
 place_id: abydos_suburban_market
 name: "Abydos Suburban Market"
 learned: always known

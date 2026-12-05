@@ -7,8 +7,8 @@ parent: red_winter_3rd_street
 place_id: red_winter_sweets_shop
 entry_minutes: 1
 map:
-  x: 1.4213
-  y: 0.4368
+  x: 1.4255
+  y: 0.4393
 ---
 
 # Zimushka Sweet Shop

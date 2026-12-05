@@ -12,8 +12,8 @@ backdrop: trinity-prison
 place_id: trinity_prison
 entry_minutes: 2
 map:
-  x: 0.8582
-  y: 2.6069
+  x: 0.8750
+  y: 2.6373
 ---
 
 # Trinity Academy Prison
@@ -27,3 +27,8 @@ briefly famous when a member of the [[tea_party]] was held here after the
 ## The famous prisoner
 
 The Tea Party member held here was [[mika-misono|Mika Misono]].
+
+She was not kept in the basement but in the confinement rooms above ground: a
+plain room with a bed and a television that gets only the basic channels, the
+chapel broadcast among them. While she was held, a mob gathered on the campus
+demanding her head, and the room's window was stoned and bombed.

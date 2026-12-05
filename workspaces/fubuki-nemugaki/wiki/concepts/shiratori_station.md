@@ -4,5 +4,5 @@ name: "Shiratori Station"
 learned: always known
 ---
 
-The Metro under [[tri_square]]. It's a seven-minute walk from the gate, and I take
-the slowest seven minutes you've ever seen.
+Metro under [[tri_square]]. Seven-minute walk from the academy gate, and I
+stretch it into the slowest seven minutes in Valkyrie history.

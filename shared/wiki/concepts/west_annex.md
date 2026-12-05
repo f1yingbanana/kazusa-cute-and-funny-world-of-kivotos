@@ -7,8 +7,8 @@ parent: trinity_school
 place_id: west_annex
 entry_minutes: 4
 map:
-  x: 0.8903
-  y: 2.6108
+  x: 0.9104
+  y: 2.6363
 ---
 
 # Trinity West Annex

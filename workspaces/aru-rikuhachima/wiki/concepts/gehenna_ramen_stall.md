@@ -4,5 +4,6 @@ name: "Kagaribi Ramen Stall"
 learned: always known
 ---
 
-Our payday spot under the bridge. Six stools, steam and the atmosphere of the
-underworld. When a job pays, I treat the whole team. A boss rewards her people!
+Our official payday hangout beneath the bridge! Six stools, rising steam, and
+peak underworld atmosphere - whenever a contract clears, I treat the whole team,
+because a real boss rewards her people!

@@ -7,8 +7,8 @@ parent: hyakkiyako_shopping_district
 place_id: hyakkiyako_bookstore
 entry_minutes: 1
 map:
-  x: 0.8876
-  y: 0.9168
+  x: 0.8967
+  y: 0.9222
 ---
 
 # Shiorido Used Books

@@ -1,6 +1,4 @@
 ---
-pageType: entity
-entityType: place
 place_id: wildhunt_costume_workshop
 name: "Wild Hunt Costume Workshop"
 learned: always known

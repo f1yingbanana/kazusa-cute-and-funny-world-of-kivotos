@@ -1,6 +1,4 @@
 ---
-pageType: entity
-entityType: place
 place_id: wildhunt_station
 name: "Wild Hunt Station"
 learned: always known

@@ -4,6 +4,6 @@ name: "Gehenna Dining Hall"
 learned: always known
 ---
 
-Four thousand trays every morning. People say the food has no taste, and...
-they're not completely wrong, it's so hard to keep the flavour in a pot that
-big. But nobody leaves this hall hungry while I'm here. That part I'm proud of.
+Four thousand trays every morning. Students say the food's bland, and...
+they aren't totally wrong - keeping flavor in a vat that huge is tough. Still,
+nobody walks out of this hall hungry on my watch, and I'm proud of that.

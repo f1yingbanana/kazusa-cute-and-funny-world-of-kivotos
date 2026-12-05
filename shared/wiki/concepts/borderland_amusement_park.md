@@ -17,8 +17,8 @@ connections:
         minutes: 18
     note: Out the rear gate on the Gehenna side; half the rides are in Gehenna.
 map:
-  x: 0.8853
-  y: 2.4282
+  x: 0.8847
+  y: 2.4286
 ---
 
 # Borderland Amusement Park

@@ -5,6 +5,4 @@ summary: "Home: my own room, where I live and sleep."
 learned: always known
 ---
 
-My little room. The rice cooker is more or less always on, and yes, the hot
-plate is not strictly allowed. Everything has a label, the pillow included. That
-one was a joke. Mostly.
+My cozy little room. The rice cooker's practically running nonstop, and yes, the hot plate isn't technically cleared by house rules. Every single thing in here wears a nametag, pillow included - okay, the pillow was half a joke.

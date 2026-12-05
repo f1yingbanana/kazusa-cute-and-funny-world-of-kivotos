@@ -4,5 +4,4 @@ name: "Magnolia Hall Dining Room"
 learned: always known
 ---
 
-Breakfast and dinner. The [[make_up_work_club]] eats here too, and people go very
-quiet when I sit down. I-I only want the stew...
+Breakfast and dinner. The [[make_up_work_club]] eats here too, and everyone goes real quiet the second I sit down. I-I just wanted the stew...

@@ -4,5 +4,4 @@ name: "Café Theorem"
 learned: always known
 ---
 
-Where I write reports when I don't want [[veritas]] to find me. Good coffee, a quiet
-terrace, and the wifi is fine. I still bring my own hotspot.
+Where I draft security reports whenever I need [[veritas]] off my back. Solid coffee, quiet terrace, decent Wi-Fi - though I still tether to my own hotspot.

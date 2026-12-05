@@ -1,0 +1,82 @@
+{
+  "outfits": {
+    "casual": "a beige coat worn over the shoulders, a white knit sweater, a grey plaid skirt, black tights and ankle boots, with a black handbag"
+  },
+  "stickers": {
+    "annoyed": {
+      "look": "annoyed, half-lidded eyes, a flat frown and a faint blush"
+    },
+    "casual-annoyed": {
+      "look": "annoyed, brows furrowed, teeth showing slightly"
+    },
+    "casual-flustered": {
+      "look": "flustered, blushing, teeth clenched"
+    },
+    "casual-happy": {
+      "look": "happy, a faint gentle smile"
+    },
+    "casual-neutral": {
+      "look": "neutral, head turned slightly, lips pressed"
+    },
+    "casual-sad": {
+      "look": "sad, eyes closed, a small frown and a sweat drop"
+    },
+    "casual-sheepish": {
+      "look": "sheepish, eyes closed, mouth a little open, a sweat drop"
+    },
+    "casual-shy": {
+      "look": "shy, eyes closed, blushing, a small smile"
+    },
+    "casual-surprised": {
+      "look": "surprised, lips parted"
+    },
+    "casual-worried": {
+      "look": "worried, brows drawn, mouth open with a sweat drop"
+    },
+    "confused": {
+      "look": "confused, one brow raised, mouth a little open"
+    },
+    "dazed": {
+      "look": "dazed, spirals in the eyes, mouth open"
+    },
+    "determined": {
+      "look": "determined, brows low, lips pressed firmly"
+    },
+    "excited": {
+      "look": "excited, brows up, mouth wide open"
+    },
+    "flustered": {
+      "look": "flustered, blushing, brows drawn together, mouth wavering open"
+    },
+    "happy": {
+      "look": "happy, eyes open, a faint gentle smile"
+    },
+    "laughing": {
+      "look": "laughing softly, eyes closed, mouth a little open"
+    },
+    "neutral": {
+      "look": "neutral, eyes forward, lips closed"
+    },
+    "playful": {
+      "look": "playful, one eye closed in a wink, a small smile"
+    },
+    "sad": {
+      "look": "sad, brows drawn up, a small frown and a sweat drop"
+    },
+    "sheepish": {
+      "look": "sheepish, blushing, brows slightly lowered, lips pressed"
+    },
+    "shy": {
+      "look": "shy, eyes squeezed shut, blushing, a small smile"
+    },
+    "smug": {
+      "look": "smug, half-lidded eyes, a sly closed-mouth smile"
+    },
+    "surprised": {
+      "look": "surprised, eyes wide, lips parted"
+    },
+    "worried": {
+      "look": "worried, brows raised, a sweat drop, mouth open"
+    }
+  }
+}

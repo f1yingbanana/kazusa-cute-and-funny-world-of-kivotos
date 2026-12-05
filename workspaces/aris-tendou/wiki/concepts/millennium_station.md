@@ -4,5 +4,6 @@ name: "Millennium Station"
 learned: always known
 ---
 
-The warp gate! From here, trains go to the electronics town and to the capital,
-where [[sensei]] is.
+Millennium's warp gate! Trains depart from these platforms toward the
+electronics town and onward to the capital, where [[sensei]] holds down the
+guild hall.

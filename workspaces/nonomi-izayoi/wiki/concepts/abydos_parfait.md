@@ -1,6 +1,4 @@
 ---
-pageType: entity
-entityType: place
 place_id: abydos_parfait
 name: "Desert Rose Parlour"
 learned: always known

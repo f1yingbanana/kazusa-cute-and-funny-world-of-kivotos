@@ -7,8 +7,8 @@ parent: abydos_suburban_town
 place_id: abydos_suburban_park
 entry_minutes: 2
 map:
-  x: 2.6305
-  y: 2.6759
+  x: 2.6274
+  y: 2.6729
 ---
 
 # Abydos Suburban Park

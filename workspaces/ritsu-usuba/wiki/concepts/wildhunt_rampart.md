@@ -1,6 +1,4 @@
 ---
-pageType: entity
-entityType: place
 place_id: wildhunt_rampart
 name: "Wild Hunt Outer Rampart"
 learned: always known

@@ -6,8 +6,8 @@ backdrop: student-room
 place_id: room_kisaki
 entry_minutes: 1
 map:
-  x: 0.2271
-  y: 1.1838
+  x: 0.2237
+  y: 1.1871
 ---
 
 # Kisaki's Room

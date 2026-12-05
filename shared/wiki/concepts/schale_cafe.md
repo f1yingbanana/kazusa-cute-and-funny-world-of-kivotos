@@ -12,8 +12,8 @@ parent: schale_office
 place_id: schale_cafe
 entry_minutes: 1
 map:
-  x: 1.4066
-  y: 1.6303
+  x: 1.3178
+  y: 1.6269
 ---
 
 # SCHALE Café

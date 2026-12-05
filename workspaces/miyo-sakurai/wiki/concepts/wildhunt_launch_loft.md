@@ -1,6 +1,4 @@
 ---
-pageType: entity
-entityType: place
 place_id: wildhunt_launch_loft
 name: "North Moat Boathouse Loft"
 learned: always known

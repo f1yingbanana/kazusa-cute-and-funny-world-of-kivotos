@@ -1,10 +1,7 @@
 ---
-pageType: entity
-entityType: place
 place_id: school_library
 name: "Trinity Central Library"
 learned: always known
 ---
 
-There's a medical shelf with books hundreds of years old! The procedures in them
-are very, um, bold. I take notes anyway.
+There's a medical shelf tucked in here with books hundreds of years old! Some of the procedures inside are, um, super bold - still take plenty of notes, though!

@@ -12,8 +12,8 @@ backdrop: trinity-terrace
 place_id: trinity_tea_party
 entry_minutes: 4
 map:
-  x: 0.834
-  y: 2.5756
+  x: 0.8541
+  y: 2.6011
 ---
 
 # Tea Party Chamber

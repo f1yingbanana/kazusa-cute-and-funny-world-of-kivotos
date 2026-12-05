@@ -5,8 +5,8 @@ parent: trinity_old_quarters
 place_id: trinity_old_quarters_laundry
 entry_minutes: 1
 map:
-  x: 0.8071
-  y: 2.2645
+  x: 0.8094
+  y: 2.2342
 known:
   trinity_school: knows
 ---

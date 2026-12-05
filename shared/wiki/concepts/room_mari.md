@@ -5,8 +5,8 @@ parent: trinity_cathedral_cloister
 place_id: room_mari
 entry_minutes: 1
 map:
-  x: 0.9584
-  y: 2.4183
+  x: 0.9902
+  y: 2.4346
 ---
 
 # Mari's Room

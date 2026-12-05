@@ -4,5 +4,4 @@ name: "Millennium Station"
 learned: always known
 ---
 
-Gates, screens, and a public network I would never connect to. I ride out for
-consulting jobs and come back late.
+Ticket gates, departure boards, and public Wi-Fi I wouldn't touch with a ten-foot pole. Catch the train out from here for client contracts and ride back late.

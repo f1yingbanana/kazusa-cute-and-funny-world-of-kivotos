@@ -8,8 +8,8 @@ parent: wildhunt_canal_town
 place_id: wildhunt_boathouse
 entry_minutes: 3
 map:
-  x: 0.7495
-  y: 1.6115
+  x: 0.7506
+  y: 1.6109
 ---
 
 # North Moat Boathouse

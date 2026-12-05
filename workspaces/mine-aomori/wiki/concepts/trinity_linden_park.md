@@ -1,6 +1,4 @@
 ---
-pageType: entity
-entityType: place
 place_id: trinity_linden_park
 name: "Linden Park"
 learned: always known

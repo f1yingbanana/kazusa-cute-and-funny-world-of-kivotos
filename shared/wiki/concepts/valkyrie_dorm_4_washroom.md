@@ -9,8 +9,8 @@ parent: valkyrie_dorm_4
 place_id: valkyrie_dorm_4_washroom
 entry_minutes: 1
 map:
-  x: 1.8997
-  y: 1.4382
+  x: 1.9084
+  y: 1.3995
 ---
 
 # Valkyrie Dorm 4 Washroom

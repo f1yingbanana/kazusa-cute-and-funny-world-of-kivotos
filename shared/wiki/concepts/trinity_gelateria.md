@@ -7,8 +7,8 @@ parent: trinity_riverside
 place_id: trinity_gelateria
 entry_minutes: 2
 map:
-  x: 0.8702
-  y: 2.4088
+  x: 0.8738
+  y: 2.4029
 ---
 
 # Gelateria Fiume

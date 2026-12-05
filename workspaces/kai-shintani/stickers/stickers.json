@@ -1,0 +1,82 @@
+{
+  "outfits": {
+    "disguise": "the usual black qipao and white coat, with round red-tinted glasses"
+  },
+  "stickers": {
+    "amused": {
+      "look": "amused, half-lidded eyes, a crooked smile"
+    },
+    "annoyed": {
+      "look": "annoyed, brows low, mouth flat"
+    },
+    "confused": {
+      "look": "confused, eyebrows knit, lips parted"
+    },
+    "content": {
+      "look": "content, eyes closed, a gentle smile"
+    },
+    "disguise-annoyed": {
+      "look": "annoyed, mouth flat"
+    },
+    "disguise-confused": {
+      "look": "confused, lips parted"
+    },
+    "disguise-flustered": {
+      "look": "flustered, blushing, eyes wavering"
+    },
+    "disguise-happy": {
+      "look": "happy, a soft closed-mouth smile"
+    },
+    "disguise-neutral": {
+      "look": "neutral, level gaze, mouth closed"
+    },
+    "disguise-playful": {
+      "look": "playful, blushing, tongue poking out"
+    },
+    "disguise-sad": {
+      "look": "sad, a pout"
+    },
+    "disguise-shy": {
+      "look": "shy, blushing, lips pressed"
+    },
+    "disguise-smug": {
+      "look": "smug, a wide sly smile"
+    },
+    "disguise-surprised": {
+      "look": "surprised, mouth slightly open"
+    },
+    "disguise-worried": {
+      "look": "worried, brows drawn, lips pressed"
+    },
+    "flustered": {
+      "look": "flustered, blushing, eyes wavering"
+    },
+    "happy": {
+      "look": "happy, a soft closed-mouth smile"
+    },
+    "neutral": {
+      "look": "neutral, level gaze, mouth closed"
+    },
+    "playful": {
+      "look": "playful, blushing, tongue poking out"
+    },
+    "sad": {
+      "look": "sad, brows tilted up, a pout"
+    },
+    "shy": {
+      "look": "shy, blushing, lips pressed"
+    },
+    "sleepy": {
+      "look": "sleepy, one eye closed, a tired frown"
+    },
+    "smug": {
+      "look": "smug, a wide sly smile"
+    },
+    "surprised": {
+      "look": "surprised, mouth slightly open"
+    },
+    "worried": {
+      "look": "worried, brows drawn, lips pressed"
+    }
+  }
+}

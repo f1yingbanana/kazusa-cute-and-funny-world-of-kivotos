@@ -7,8 +7,8 @@ parent: red_winter_secretariat
 place_id: red_winter_punch_card_registry
 entry_minutes: 1
 map:
-  x: 1.4731
-  y: 0.2923
+  x: 1.4740
+  y: 0.2918
 ---
 
 # Red Winter Punch Card Registry

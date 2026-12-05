@@ -16,8 +16,8 @@ connections:
         minutes: 6
     note: Through the campus back gate.
 map:
-  x: 1.5904
-  y: 2.7415
+  x: 1.5979
+  y: 2.7444
 ---
 
 # Gehenna Riverside Cherry Path

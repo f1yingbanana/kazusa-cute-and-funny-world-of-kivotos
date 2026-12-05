@@ -11,8 +11,8 @@ parent: millennium_engineering
 place_id: millennium_toki_workshop
 entry_minutes: 1
 map:
-  x: 2.6663
-  y: 1.6445
+  x: 2.6661
+  y: 1.6444
 ---
 
 # C&C Equipment Bay

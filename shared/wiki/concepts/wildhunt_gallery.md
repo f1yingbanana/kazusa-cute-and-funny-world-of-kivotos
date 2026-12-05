@@ -7,8 +7,8 @@ parent: wildhunt_canal_town
 place_id: wildhunt_gallery
 entry_minutes: 1
 map:
-  x: 0.7794
-  y: 1.6349
+  x: 0.7805
+  y: 1.6343
 ---
 
 # Gallery Kinescope

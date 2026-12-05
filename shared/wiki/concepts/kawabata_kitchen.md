@@ -5,8 +5,8 @@ parent: kawabata_upstairs
 place_id: kawabata_kitchen
 entry_minutes: 1
 map:
-  x: 0.7682
-  y: 0.801
+  x: 0.7669
+  y: 0.7963
 known:
   hyakkiyako_school: knows
 ---

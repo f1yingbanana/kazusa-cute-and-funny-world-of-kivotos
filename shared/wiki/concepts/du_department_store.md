@@ -10,8 +10,8 @@ parent: du_downtown
 place_id: du_department_store
 entry_minutes: 4
 map:
-  x: 1.698
-  y: 1.4771
+  x: 1.6788
+  y: 1.4306
 ---
 
 # Kivotos Central Department Store

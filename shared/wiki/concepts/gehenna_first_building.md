@@ -8,8 +8,8 @@ backdrop: gehenna-corridor
 place_id: gehenna_first_building
 entry_minutes: 2
 map:
-  x: 1.4707
-  y: 2.8319
+  x: 1.4514
+  y: 2.8448
 ---
 
 # Gehenna First School Building

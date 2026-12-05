@@ -14,8 +14,8 @@ connections:
         minutes: 4
     note: A footpath across the cathedral grounds.
 map:
-  x: 0.7979
-  y: 2.4239
+  x: 0.7553
+  y: 2.4356
 ---
 
 # Trinity Old School Building

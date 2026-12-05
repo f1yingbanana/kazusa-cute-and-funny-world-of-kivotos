@@ -22,8 +22,8 @@ connections:
         minutes: 5
     note: Down the cathedral close onto Trinity Street.
 map:
-  x: 0.956
-  y: 2.4346
+  x: 0.9878
+  y: 2.4509
 ---
 
 # Trinity Cathedral

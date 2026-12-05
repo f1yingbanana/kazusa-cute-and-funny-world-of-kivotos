@@ -4,5 +4,4 @@ name: "Café Parabola"
 learned: always known
 ---
 
-Ice cream. The most efficient way to lower core temperature without undressing.
-[[sensei]] approved the method.
+Ice cream. Easily the most efficient way to drop core temperature without taking clothes off - [[sensei]] signed off on it too.

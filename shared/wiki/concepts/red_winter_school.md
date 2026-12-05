@@ -4,7 +4,7 @@ aliases:
   - Red Winter campus
   - Red Winter Federal Academy Campus
   - red_winter_federal_academy
-summary: "The great academy of Kivotos's frozen north, run by President Cherino and famous for a coup nearly every week; the campus gate is guarded 06:30–22:00."
+summary: "The great academy of Kivotos's frozen north, famous for a coup nearly every week; the campus gate is guarded 06:30–22:00."
 known:
   everyone: heard of
 group: true
@@ -13,20 +13,17 @@ backdrop: red-winter-campus
 place_id: red_winter_school
 entry_minutes: 8
 map:
-  x: 1.5235
-  y: 0.3329
+  x: 1.5244
+  y: 0.3324
 ---
 
 # Red Winter Federal Academy
 
 Red Winter Federal Academy is the school of the snowbound
 [[red_winter_district]], a huge academy that runs itself like a small state.
-Its student government, the [[red_winter_office]], rules by decree under
-President [[cherino-renkawa|Cherino Renkawa]], and is overthrown so often that
-coups are almost part of the timetable; somehow Cherino keeps coming back.
-[[tomoe-sashiro|Tomoe Sashiro]] assists her, and
-[[marina-ikekura|Marina Ikekura]] leads the Security Committee.
-Students it suspends are sent away to special classes on the edge of the
+Its student government, the [[red_winter_office]], rules by decree and
+is overthrown so often that coups are almost part of the timetable; somehow
+its president keeps coming back. Students it suspends are sent away to special classes on the edge of the
 district.
 
 Arriving, you pass State Guard sentries at a walled gate into a campus of heavy
@@ -50,7 +47,7 @@ until it is chained at 22:00.
 ## How the academy is run
 
 The Office governs through decrees read from the Office Building's balcony and
-broadcast over Red Bear radio. The Security Committee keeps order and the State
+broadcast over Red Bear radio. The [[red_winter_security_council|Security Council]] keeps order and the State
 Guard guards the government, loyal to whoever is president that week. Science
 and engineering students who cause trouble go to
 [[red_winter_special_class_183|No. 183 Special Class]] at a remote facility;
@@ -60,3 +57,22 @@ other suspended students are kept at the Former Institute as
 [[red_winter_public_works|Public Works Department]] and the
 [[knowledge_liberation_front|Knowledge Liberation Front]] live on what budget the
 Office allows them.
+Its rules, punishments and medals are told in [[red_winter_coups]].
+
+## Life at the academy
+
+Students live on rations: equal shares for everyone, pudding as the prized
+treat, kompot and mors to drink, and no alcohol. Red Winter's own School Lunch
+Club, not to be confused with Gehenna's, cooks them. Mors is made from Red
+Winter lingonberries, but every leaf of tea is imported. Baths are communal.
+The biggest day of the year is the
+[[ivan_kupala_festival|Ivan Kupala Festival]] at the summer solstice; the year
+of the
+[[ivan_kupala_coups|Ivan Kupala coups]] the president was overthrown both in
+the weeks before it and on the day itself. Besides the Red Bear there is New
+Pyramid Future, a journal of conspiracy articles that will print what other
+papers turned down, for a fee. Clubs range from the large and serious to joke
+clubs that exist mostly to file petitions, and fan circles such as the
+[[luna_club|Luna Club]] meet quietly in town. Elsewhere in Kivotos, Red Winter
+is known for its cold and snowfields, its coups, its president's moustache and
+bathroom cleaning as a punishment; she is called the "Red Dictator" abroad.

@@ -7,8 +7,8 @@ parent: trinity_district
 place_id: trinity_outskirts
 entry_minutes: 15
 map:
-  x: 0.8022
-  y: 2.4326
+  x: 0.7592
+  y: 2.4445
 ---
 
 # Trinity Outskirts
@@ -22,3 +22,6 @@ farmland, is where students sentenced to community service pull weeds. The road
 ends at the ruined [[trinity_old_cathedral]].
 
 Buses barely come out here; most people walk or cycle.
+
+Beyond the last fields the wooded hills begin. Somewhere up there, an hour's
+climb on no marked path, is the [[trinity_maple_cave]].

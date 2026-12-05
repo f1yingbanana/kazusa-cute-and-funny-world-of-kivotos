@@ -1,7 +1,7 @@
 # Kazusa's Personal Wiki
 
 Personal notes, sweets ratings, bass tabs, and private memos. Keep this
-quiet—nobody in the club needs to read my personal rambling.
+quiet - nobody in the club needs to read my personal rambling.
 
 ---
 

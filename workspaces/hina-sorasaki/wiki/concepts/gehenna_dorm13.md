@@ -4,5 +4,5 @@ name: "Gehenna Dormitory No. 13"
 learned: always known
 ---
 
-On paper, I live here. My own officers take the night roll call, so at least I
-know it gets done. More or less.
+On paper, this is where I live. Since my own officers handle the night roll
+call, at least I know it gets checked off - more or less.

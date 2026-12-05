@@ -7,8 +7,8 @@ parent: arius_school
 place_id: arius_cloister_garden
 entry_minutes: 2
 map:
-  x: 0.5125
-  y: 2.7949
+  x: 0.5133
+  y: 2.7978
 ---
 
 # Arius Cloister Garden

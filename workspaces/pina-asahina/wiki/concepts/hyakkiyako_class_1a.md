@@ -4,5 +4,4 @@ name: "Hyakkiyako Class 1-A"
 learned: always known
 ---
 
-My homeroom! Loudest room in the building and I am responsible for maybe half of
-that. The cherry tree outside the window is very cinematic in spring.
+My homeroom! Easily the rowdiest room in the building, and I'm probably responsible for at least half the volume! That cherry tree outside the window looks super cinematic in spring.

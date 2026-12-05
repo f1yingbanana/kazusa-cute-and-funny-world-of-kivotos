@@ -9,8 +9,8 @@ parent: red_winter_school
 place_id: red_winter_cafeteria
 entry_minutes: 2
 map:
-  x: 1.5144
-  y: 0.3365
+  x: 1.5153
+  y: 0.3360
 ---
 
 # Third Communal Cafeteria

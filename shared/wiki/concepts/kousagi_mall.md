@@ -10,8 +10,8 @@ backdrop: shopping-mall
 place_id: kousagi_mall
 entry_minutes: 2
 map:
-  x: 1.5321
-  y: 1.6621
+  x: 1.4567
+  y: 1.6598
 ---
 
 # Kousagi Station Mall

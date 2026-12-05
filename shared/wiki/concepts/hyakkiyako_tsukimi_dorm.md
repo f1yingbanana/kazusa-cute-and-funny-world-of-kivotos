@@ -13,8 +13,8 @@ connections:
         minutes: 8
     note: Along the moat path to Castle Square and the academy gate.
 map:
-  x: 0.7931
-  y: 0.7134
+  x: 0.7918
+  y: 0.7087
 ---
 
 # Tsukimi-sou Dormitory

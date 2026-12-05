@@ -10,8 +10,8 @@ backdrop: convenience
 place_id: angel_24_trinity
 entry_minutes: 1
 map:
-  x: 0.9163
-  y: 2.3504
+  x: 0.9206
+  y: 2.3152
 ---
 
 # Angel 24, Trinity Street Branch

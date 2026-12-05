@@ -5,5 +5,4 @@ aliases: ["Justice Realization Committee headquarters"]
 learned: always known
 ---
 
-Ours. Briefings, the duty desk, my office. [[hasumi-hanekawa|Hasumi]] does the speeches. I do the...
-other part. Kehehe... Ah. Sorry. The wall by the stairs was already like that.
+Ours. Briefings, the duty desk, my office. [[hasumi-hanekawa|Hasumi]] handles the speeches, and I handle the... other part. Kehehe... Ah. S-sorry. That hole in the wall by the stairs was already like that.

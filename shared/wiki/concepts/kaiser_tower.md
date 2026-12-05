@@ -10,8 +10,8 @@ parent: business_district_3
 place_id: kaiser_tower
 entry_minutes: 3
 map:
-  x: 1.9236
-  y: 1.4949
+  x: 1.9498
+  y: 1.4318
 ---
 
 # Kaiser Corporation Tower

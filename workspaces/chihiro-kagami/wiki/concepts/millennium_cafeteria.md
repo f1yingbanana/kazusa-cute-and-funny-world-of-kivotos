@@ -4,5 +4,4 @@ name: "Millennium Central Cafeteria"
 learned: always known
 ---
 
-Where I eat when I remember to eat. The set meal is the same every week.
-Reliability is underrated.
+Where I eat whenever I actually remember to eat. The set meal never changes week to week - consistency's seriously underrated.

@@ -15,6 +15,11 @@ using doors and then turns up with her jacket torn. Again. I've fixed that
 sleeve twice. Not because I care. The star patches were coming off and it was an
 eyesore.
 
+## Open threads
+
+- The star patches on her jacket keep coming off. I have a spare set of thread
+  in her colours, in case.
+
 ## What they think of me
 
 She thinks I'm the girl who fixes jackets. ...Which, fine. (think so)

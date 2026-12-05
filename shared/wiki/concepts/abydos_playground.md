@@ -9,8 +9,8 @@ parent: abydos_school
 place_id: abydos_playground
 entry_minutes: 2
 map:
-  x: 2.6986
-  y: 2.6471
+  x: 2.7119
+  y: 2.6402
 ---
 
 # Abydos Playground

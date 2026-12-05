@@ -7,8 +7,8 @@ parent: arius_lantern_street
 place_id: arius_canteen
 entry_minutes: 1
 map:
-  x: 0.5001
-  y: 2.7387
+  x: 0.5100
+  y: 2.7423
 ---
 
 # Arius Reconstruction Canteen

@@ -1,6 +1,4 @@
 ---
-pageType: entity
-entityType: place
 place_id: red_winter_library
 name: "Red Winter Federal Library"
 learned: always known

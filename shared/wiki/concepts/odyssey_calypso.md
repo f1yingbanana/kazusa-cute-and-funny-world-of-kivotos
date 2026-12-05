@@ -10,8 +10,8 @@ backdrop: odyssey-patrol-vessel
 place_id: odyssey_calypso
 entry_minutes: 3
 map:
-  x: 1.994
-  y: 1.6582
+  x: 2.0264
+  y: 1.6520
 ---
 
 # Berthing Ship Calypso

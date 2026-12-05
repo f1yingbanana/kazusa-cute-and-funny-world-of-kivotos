@@ -4,5 +4,6 @@ name: "Valkyrie Class 1-A"
 learned: always known
 ---
 
-Homeroom, with [[kirino-nakatsukasa|Kirino]] in the front row being keen. The desk by the window gets
-sun around ten. Best nap of the day.
+Homeroom, featuring [[kirino-nakatsukasa|Kirino]] sitting up front taking
+furious notes. The window desk catches morning sun around ten - best nap spot
+all day.

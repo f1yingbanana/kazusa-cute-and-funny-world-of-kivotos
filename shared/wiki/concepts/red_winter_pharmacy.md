@@ -7,8 +7,8 @@ parent: red_winter_3rd_street
 place_id: red_winter_pharmacy
 entry_minutes: 1
 map:
-  x: 1.4192
-  y: 0.4211
+  x: 1.4234
+  y: 0.4236
 ---
 
 # Aurora Pharmacy

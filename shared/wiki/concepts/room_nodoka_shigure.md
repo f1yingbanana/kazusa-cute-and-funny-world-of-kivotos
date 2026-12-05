@@ -5,8 +5,8 @@ parent: red_winter_spec227
 place_id: room_nodoka_shigure
 entry_minutes: 1
 map:
-  x: 1.3447
-  y: 0.4828
+  x: 1.3460
+  y: 0.4891
 ---
 
 # Nodoka and Shigure's Room

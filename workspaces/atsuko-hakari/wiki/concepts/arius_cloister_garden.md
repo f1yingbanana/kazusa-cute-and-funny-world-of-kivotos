@@ -1,6 +1,4 @@
 ---
-pageType: entity
-entityType: place
 place_id: arius_cloister_garden
 name: "Arius Cloister Garden"
 learned: always known

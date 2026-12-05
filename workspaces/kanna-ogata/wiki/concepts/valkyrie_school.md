@@ -4,5 +4,4 @@ name: "Valkyrie Police School, Shiratori Branch"
 learned: always known
 ---
 
-The academy that trains [[kivotos_overview]]'s officers. I have given it three years; it has
-given me a badge and a nickname I did not ask for.
+The academy that trains [[kivotos_overview]]'s police officers. I've put three years into this place, and it's handed me a director's badge and a nickname I never asked for.

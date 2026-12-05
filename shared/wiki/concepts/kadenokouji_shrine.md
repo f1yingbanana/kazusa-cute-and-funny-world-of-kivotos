@@ -8,8 +8,8 @@ backdrop: hyakkiyako-temple
 place_id: kadenokouji_shrine
 entry_minutes: 2
 map:
-  x: 0.7921
-  y: 0.8723
+  x: 0.7906
+  y: 0.8682
 ---
 
 # Kadenokouji Family Shrine

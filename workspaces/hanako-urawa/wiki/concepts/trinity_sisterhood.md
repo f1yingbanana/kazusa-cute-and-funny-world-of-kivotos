@@ -1,10 +1,7 @@
 ---
-pageType: entity
-entityType: place
 place_id: trinity_sisterhood
 name: "Trinity Cathedral"
 learned: always known
 ---
 
-I keep the [[sisterhood]] at arm's length on purpose, or they'd recruit me. [[mari-iochi|Mari]] is
-the exception. She asked me not to leave school, and I didn't.
+I keep the [[sisterhood]] politely out of reach on purpose, otherwise they'd slap a veil on me in five minutes. [[mari-iochi|Mari]]'s the sole exception - she asked me not to drop out, and I stayed.

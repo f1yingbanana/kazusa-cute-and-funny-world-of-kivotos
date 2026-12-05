@@ -6,8 +6,8 @@ backdrop: student-room
 place_id: room_kurumi
 entry_minutes: 1
 map:
-  x: 1.4387
-  y: 1.7028
+  x: 1.3517
+  y: 1.7084
 ---
 
 # Kurumi Takakura's Room

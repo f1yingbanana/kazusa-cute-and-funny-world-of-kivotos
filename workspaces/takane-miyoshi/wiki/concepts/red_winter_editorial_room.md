@@ -5,7 +5,7 @@ aliases: ["the critic's corner"]
 learned: always known
 ---
 
-My corner of the [[publishing_department|Publishing Department]], buried in books waiting for my verdict.
-[[yakumo-aramaki|Yakumo]]'s corner is buried in train timetables and invoices, which tells you
-everything about our respective priorities. Thursday nights nobody leaves before
-the proofs do.
+My corner of the [[publishing_department|Publishing Department]], buried in
+books awaiting my verdict. [[yakumo-aramaki|Yakumo]]'s corner is buried in train
+timetables and invoices, which tells you everything about our respective
+priorities. Thursday nights nobody leaves before the proofs do.

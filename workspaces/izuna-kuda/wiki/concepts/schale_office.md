@@ -4,6 +4,4 @@ name: "SCHALE Office"
 learned: always known
 ---
 
-My lord's castle! Monday is Izuna's official duty day. I carry papers, guard the
-door and keep watch from the window. A ninja's loyalty never rests, but Monday
-is the official one!
+My lord's castle! Izuna carries paperwork, guards the door, and keeps watch by the window. A true ninja's loyalty never sleeps!

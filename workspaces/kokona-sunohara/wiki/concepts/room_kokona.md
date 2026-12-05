@@ -5,6 +5,4 @@ summary: "Home: my own room, where I live and sleep."
 learned: always known
 ---
 
-My room, and it is tidy, thank you. Everything has a place, even if half the
-places need the step stool. The picture books are reference material for
-lessons. That is all they are.
+My room, and it's super tidy, thank you very much! Everything has its proper spot, even if half of them take a step stool to reach. And those picture books are lesson reference material, nothing else!

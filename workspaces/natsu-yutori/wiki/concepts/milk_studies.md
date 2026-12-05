@@ -1,21 +1,15 @@
 ---
-wiki_id: milk_studies
-title: Milk Studies
-category: gastronomy
-tags: [milk, dairy, temperature, pairings]
+name: Milk Studies
 summary: "The harmonic synthesis of milk and chocolate mint has been confirmed."
+learned: always known
 ---
 
 # Milk Studies
 
-Milk and chocolate mint are not just compatible — they are a sublime harmonic
-synthesis. Cold sweet meets warm grounding.
+Milk and chocolate mint aren't merely compatible - together they form a sublime harmonic synthesis where crisp cold meets warm grounding.
 
 ## Optimal Tasting Conditions
 
-- **Chilled (4°C - 6°C)**: The crisp chill enhances freshness, making it the
-  supreme partner for warm baked scones or bitter dark chocolate.
-- **Room Temperature (18°C)**: Accentuates milk sugars and natural lactose
-  sweetness. Excellent when enjoying delicate almond macarons.
-- **Steamed (60°C - 65°C)**: Soft foam with sweet micro-bubbles. Best enjoyed
-  during quiet autumn afternoons when rain taps against the club room window.
+- **Chilled (4°C–6°C):** Sharp chill brings out fresh clarity, making it the finest partner for warm scones or bitter dark chocolate.
+- **Room Temperature (18°C):** Rounds out the milk sugars and natural sweetness - lovely alongside delicate almond macarons.
+- **Steamed (60°C–65°C):** Silky foam full of sweet micro-bubbles, best savored on quiet autumn afternoons when rain taps the club room glass.

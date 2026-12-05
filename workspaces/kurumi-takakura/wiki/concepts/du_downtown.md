@@ -4,5 +4,4 @@ name: "D.U. City"
 learned: always known
 ---
 
-Too many doors, too many angles, too many people. I am on edge the entire time I
-am down there, which is the correct way to be.
+Way too many doors, too many blind corners, and too many crowds. I'm on edge the entire time I'm down there - which is the only smart way to stay alive.

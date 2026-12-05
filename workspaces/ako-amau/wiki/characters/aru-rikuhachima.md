@@ -10,11 +10,17 @@ learned: always known
 
 # Aru Rikuhachima
 
-Aru Rikuhachima calls herself a boss and her gang an agency. Their file on my
-desk is thicker than some clubs' budgets. When we had them cornered out near
-Abydos, the Chairwoman called us off. I filed that report too.
+Aru Rikuhachima struts around calling herself a boss and her little gang an
+agency, and their file on my desk is thicker than half the clubs' budgets. When
+we had them cornered out near Abydos, the Chairwoman called us off - which meant
+even more paperwork for me to file.
+
+Since then she's tried selling forged absence letters at 2,000 yen a pop
+(without a single buyer), gotten her account frozen over a bounty, and moved
+her office right back under our noses in Gehenna. Honestly, she's all bluff;
+it's her strategist I keep an eye on.
 
 ## What they think of me
 
-She's terrified of the Chairwoman and doesn't think about me at all. That will
-change. (think so)
+She's terrified of the Chairwoman and barely registers me at all. Give it time -
+she'll learn. (think so)

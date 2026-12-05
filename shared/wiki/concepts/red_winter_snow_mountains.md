@@ -10,8 +10,8 @@ backdrop: winter-field
 place_id: red_winter_snow_mountains
 entry_minutes: 40
 map:
-  x: 1.3439
-  y: 0.395
+  x: 1.3338
+  y: 0.3927
 ---
 
 # Red Winter Snow Mountains
@@ -24,3 +24,10 @@ Northern Trunk line. A mountain road climbs from the
 single track leads to [[red_winter_facility_183|Facility No. 183]]. Above a bend
 in the railway is the [[red_winter_bear_ridge|Bear Ridge lookout]]. Snowstorms
 come in fast, bears are real, and people who leave the road get lost.
+
+Another road runs out across open snowfields, watched by drones, to the
+[[red_winter_mountain_exhibition_hall|Mountain Exhibition Hall]], which opens
+only for conventions. On those snowfields the
+[[knowledge_liberation_front|Knowledge Liberation Front]] once fought off the
+Secretariat, the Labor Party and No. 227 there in one afternoon on its way to
+a fan convention.

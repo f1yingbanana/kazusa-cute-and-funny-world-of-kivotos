@@ -6,8 +6,8 @@ backdrop: student-room
 place_id: room_tomoe
 entry_minutes: 1
 map:
-  x: 1.3584
-  y: 0.3314
+  x: 1.3622
+  y: 0.3254
 ---
 
 # Tomoe's Room

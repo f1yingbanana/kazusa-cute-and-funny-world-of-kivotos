@@ -8,8 +8,8 @@ backdrop: gehenna-classroom
 place_id: gehenna_class_2d
 entry_minutes: 1
 map:
-  x: 1.4683
-  y: 2.8413
+  x: 1.4490
+  y: 2.8542
 ---
 
 # Gehenna Class 2-D

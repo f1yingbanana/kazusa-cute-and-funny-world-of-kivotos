@@ -10,8 +10,8 @@ backdrop: arcade
 place_id: schale_arcade
 entry_minutes: 1
 map:
-  x: 1.4403
-  y: 1.6828
+  x: 1.3549
+  y: 1.6853
 ---
 
 # SCHALE Arcade

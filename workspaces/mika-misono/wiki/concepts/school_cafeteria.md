@@ -1,6 +1,4 @@
 ---
-pageType: entity
-entityType: place
 place_id: school_cafeteria
 name: "Trinity Dining Hall"
 learned: always known

@@ -1,10 +1,7 @@
 ---
-pageType: entity
-entityType: place
 place_id: schale_office
 name: "SCHALE Office"
 learned: always known
 ---
 
-Sensei's office. Too much sitting, too much paperwork, not nearly enough sleep!
-If [[sensei]] skips stretches, I come here and fetch them personally.
+Sensei's office! Way too much sitting, mountains of paperwork, and nowhere near enough sleep! Whenever [[sensei]] skips morning stretches, I march straight over here to fetch them myself!

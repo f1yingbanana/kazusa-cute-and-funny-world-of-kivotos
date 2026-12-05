@@ -4,5 +4,4 @@ name: "Dormitory No. 2 Parlor"
 learned: always known
 ---
 
-The parlour downstairs with the piano and the tea kitchen! New issues go on the
-table here first. Free sample, satisfaction guaranteed!
+The downstairs parlor with the piano and tea kitchen! Fresh issues drop onto this coffee table before anywhere else - free sample, satisfaction guaranteed!

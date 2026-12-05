@@ -1,6 +1,4 @@
 ---
-pageType: entity
-entityType: place
 place_id: trinity_shooting_range
 name: "Trinity Shooting Range"
 learned: always known

@@ -18,8 +18,8 @@ connections:
         minutes: 8
     note: Down Hospital Lane to the top of Trinity Street.
 map:
-  x: 0.7971
-  y: 2.2852
+  x: 0.7994
+  y: 2.2549
 ---
 
 # Saint Teresa General Hospital
@@ -29,6 +29,10 @@ Quarter]], with wards, an operating floor and a children's ward on the third
 floor. The [[knights_hospitaller|Remedial Knights]] volunteer here alongside
 the regular staff, doing ward rounds, night shifts and charity events. A
 canteen on the ground floor feeds staff and visitors until 20:00.
+
+The fourth-floor ward was moved elsewhere and stands empty, its old curtains
+still up. Patients like to say a bandaged ghost walks there after the midnight
+bell. The Knights who volunteer here on weekends are the patients' favourites.
 
 ## Quiet beds
 

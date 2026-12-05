@@ -9,8 +9,8 @@ parent: highlander_school
 place_id: highlander_supervisory_office
 entry_minutes: 2
 map:
-  x: 1.668
-  y: 1.4167
+  x: 1.6362
+  y: 1.3549
 ---
 
 # Highlander Supervisory Office
@@ -24,3 +24,18 @@ dispatch desks. Visitors wait at the door with an appointment.
 The office reports to the academy's corporate board and reviews every incident
 report the [[highlander_control_center|Control Center]] files, and several it
 doesn't.
+
+## Who runs it
+
+The office belongs to the [[highlander_supervisors|Highlander Supervisors]].
+Its head is the academy's overseer, [[suou-asagiri]], who answers to the board
+and to no one in the academy, and who is the only person on staff able to
+bring the Control Center's [[nozomi-tachibana|Tachibana]]
+[[hikari-tachibana|twins]] into line. When the twins run wild at a work site,
+a nervous clerk is sent up here to fetch her.
+
+## The Abydos line
+
+When [[nephthys_group|Nephthys]] and Highlander set about restoring the
+[[trans_desert_railway]], the Supervisory Office pushed the work along far
+more keenly than anyone expected, while the Control Center hardly cared.

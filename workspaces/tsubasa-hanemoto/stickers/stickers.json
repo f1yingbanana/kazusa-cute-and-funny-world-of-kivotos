@@ -1,0 +1,40 @@
+{
+  "stickers": {
+    "alarmed": {
+      "look": "alarmed, eyes wide, mouth wide open"
+    },
+    "content": {
+      "look": "content, eyes closed, a faint smile"
+    },
+    "excited": {
+      "look": "excited, sparkling eyes, mouth slightly open"
+    },
+    "faint": {
+      "look": "faint, face shadowed and drained, mouth hanging open, about to pass out"
+    },
+    "flustered": {
+      "look": "flustered, blushing, mouth open"
+    },
+    "happy": {
+      "look": "happy, blushing, an open smile"
+    },
+    "nervous": {
+      "look": "nervous, a sweat drop, an unsteady smile"
+    },
+    "neutral": {
+      "look": "neutral, wide eyes, mouth closed"
+    },
+    "shy": {
+      "look": "shy, one eye closed, blushing"
+    },
+    "sleepy": {
+      "look": "sleepy, eyes closed, a calm face"
+    },
+    "surprised": {
+      "look": "surprised, a small round open mouth"
+    },
+    "worried": {
+      "look": "worried, brows pinched, mouth small and flat"
+    }
+  }
+}

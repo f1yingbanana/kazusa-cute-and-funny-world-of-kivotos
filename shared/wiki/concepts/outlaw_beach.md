@@ -9,8 +9,8 @@ backdrop: beachside
 place_id: outlaw_beach
 entry_minutes: 30
 map:
-  x: 1.9842
-  y: 1.5872
+  x: 2.0045
+  y: 1.5610
 ---
 
 # Outlaw Beach

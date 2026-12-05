@@ -10,8 +10,8 @@ backdrop: hyakkiyako-tree-square
 place_id: hyakkiyako_tree_square
 entry_minutes: 2
 map:
-  x: 0.8143
-  y: 0.8974
+  x: 0.8190
+  y: 0.8992
 ---
 
 # Tree Square
@@ -20,3 +20,8 @@ A round square off [[hyakkiyako_plaza]], built around a vast old tree wrapped
 in a sacred rope, with benches in its shade. Festival scaffolding goes up here
 first, and the Tree of Deities rite is held beneath it; when nothing is on, it
 is a place to sit and watch the stalls being built.
+
+The square was the main venue of the
+[[waraku_festival_crisis|Waraku Festival]], with the big concert stage at one
+side; its sagging embankment had to be shored up with sandbags before the
+festival.

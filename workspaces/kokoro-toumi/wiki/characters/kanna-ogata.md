@@ -2,21 +2,16 @@
 name: "Kanna Ogata"
 aliases: ["the officer at Menyu Suzu"]
 summary:
-  "A Valkyrie officer who eats skewers alone at Menyu Suzu by our fence most
-  nights. Nobody says who she is, so I don't."
+  "A Valkyrie officer who eats skewers by herself at Menyu Suzu near our fence most
+  nights. Nobody brings up who she is, so I don't either."
 relation: "familiar face"
 learned: always known
 ---
 
 # Kanna Ogata
 
-When I lock up the Dive Shed late, she's on the end stool at [[kamome_night_stall]] with
-oolong tea and chicken skewers, still in her [[valkyrie_police|Valkyrie]] coat. Everyone on Terminal
-3 knows the face of Valkyrie's Public Security director, and nobody at that
-stall says a word, so I don't either. She always looks tired. I wonder if anyone
-checks on her.
+Whenever I lock up the Dive Shed late, she's usually sitting on the end stool at [[kamome_night_stall]] with oolong tea and chicken skewers, still wearing her [[valkyrie_police|Valkyrie]] coat. Everyone along Terminal 3 recognizes the director of Valkyrie's Public Security bureau, and since nobody at the stall bothers her about it, I keep quiet too. She always looks exhausted, and I find myself wondering if anyone makes sure she's taking care of herself.
 
 ## What they think of me
 
-She hasn't noticed me, or she has and is being polite. I'd rather not find out
-by asking. (suspect)
+Either she hasn't noticed me at all, or she has and is kindly pretending not to, and I'd rather not interrupt her evening to find out. (suspect)

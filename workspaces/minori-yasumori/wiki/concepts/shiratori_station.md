@@ -1,6 +1,4 @@
 ---
-pageType: entity
-entityType: place
 place_id: shiratori_station
 name: "Shiratori Station"
 learned: always known

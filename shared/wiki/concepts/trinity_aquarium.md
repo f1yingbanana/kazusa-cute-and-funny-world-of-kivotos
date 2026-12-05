@@ -8,8 +8,8 @@ parent: trinity_seafront
 place_id: trinity_aquarium
 entry_minutes: 4
 map:
-  x: 0.9014
-  y: 2.4191
+  x: 0.9249
+  y: 2.4122
 ---
 
 # Trinity Aquarium

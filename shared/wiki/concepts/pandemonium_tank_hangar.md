@@ -8,8 +8,8 @@ parent: pandemonium_headquarters
 place_id: pandemonium_tank_hangar
 entry_minutes: 2
 map:
-  x: 1.4655
-  y: 2.9118
+  x: 1.4554
+  y: 2.9244
 ---
 
 # Pandemonium Tank Hangar

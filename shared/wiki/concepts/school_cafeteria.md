@@ -10,8 +10,8 @@ backdrop: school-cafeteria
 place_id: school_cafeteria
 entry_minutes: 2
 map:
-  x: 0.8959
-  y: 2.5098
+  x: 0.9164
+  y: 2.5348
 ---
 
 # Trinity Dining Hall

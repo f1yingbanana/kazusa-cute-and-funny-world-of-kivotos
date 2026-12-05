@@ -1,6 +1,4 @@
 ---
-pageType: entity
-entityType: place
 place_id: trinity_knights_storage
 name: "Remedial Knights Storage Room"
 learned: always known

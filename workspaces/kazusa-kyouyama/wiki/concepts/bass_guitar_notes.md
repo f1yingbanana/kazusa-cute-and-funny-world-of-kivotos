@@ -1,24 +1,21 @@
 ---
-wiki_id: bass_guitar_notes
-title: Bass Guitar Practice
-category: personal_notes
-tags: [music, bass, guitar, band, practice]
+name: "Bass Guitar Practice"
+summary: "My bass setup and practice routine. Private."
+learned: always known
 ---
 
 # Bass Guitar Practice
 
-Keep this private. I don't need [[yoshimi-ibaragi|Yoshimi]] or [[natsu-yutori|Natsu]] teasing me about wanting to be
-in a band.
+Keep this private - last thing I need is [[yoshimi-ibaragi|Yoshimi]] or [[natsu-yutori|Natsu]] teasing me about getting into band stuff.
 
 ## Current Setup & Tone
 
-- Solid-body 4-string electric bass, flatwound strings for warmer low-mids.
-- Tone rolled slightly off, mid-boost around 800Hz for fingerstyle punch.
-- Keep the attack clean—don't dig in too hard unless playing faster punk or
-  grunge lines.
+- Solid-body 4-string electric bass with flatwound strings so the low-mids stay warm.
+- Roll the tone slightly off and boost the mids around 800Hz for clean fingerstyle punch.
+- Keep the attack tidy - don't dig in too hard unless we're running faster punk or grunge lines.
 
 ## Practice Routine
 
-- 15 min: Metronome eighth-note grooves at 100-130 BPM.
-- 20 min: Walking bass line arpeggios over minor 7th progressions.
+- 15 min: Metronome eighth-note grooves at 100–130 BPM.
+- 20 min: Walking bass arpeggios over minor 7th progressions.
 - 15 min: Jamming over indie rock and alternative loops.

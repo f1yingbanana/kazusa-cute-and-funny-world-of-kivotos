@@ -4,6 +4,4 @@ name: "Yūgure Teahouse"
 learned: always known
 ---
 
-Posture, atmosphere, silence. Here even a cup of instant ramen can approach
-enlightenment. I reserve the inner tatami room; the staff have learned not to
-ask why I bring a thermometer.
+Posture, atmosphere, silence. In this room, even a cup of instant ramen can brush against enlightenment. I book the inner tatami room - by now the staff don't even blink when I unpack a thermometer.

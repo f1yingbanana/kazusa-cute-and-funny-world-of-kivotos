@@ -8,8 +8,8 @@ backdrop: tatami-room
 place_id: yin_yang_lounge
 entry_minutes: 1
 map:
-  x: 0.7575
-  y: 1.0015
+  x: 0.7485
+  y: 1.0104
 ---
 
 # Yin-Yang Club Tatami Lounge

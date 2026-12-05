@@ -1,6 +1,4 @@
 ---
-pageType: entity
-entityType: place
 place_id: shiba_seki
 name: "Shiba Seki Ramen"
 learned: always known

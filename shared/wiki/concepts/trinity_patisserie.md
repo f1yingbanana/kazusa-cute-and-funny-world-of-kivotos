@@ -13,8 +13,8 @@ backdrop: dessert-cafe
 place_id: trinity_patisserie
 entry_minutes: 2
 map:
-  x: 0.9299
-  y: 2.342
+  x: 0.9342
+  y: 2.3068
 ---
 
 # Cafe Mille-Feuille

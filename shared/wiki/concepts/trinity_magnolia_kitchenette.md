@@ -5,8 +5,8 @@ parent: trinity_magnolia_west
 place_id: trinity_magnolia_kitchenette
 entry_minutes: 1
 map:
-  x: 0.7587
-  y: 2.2441
+  x: 0.7610
+  y: 2.2138
 known:
   trinity_school: knows
 ---

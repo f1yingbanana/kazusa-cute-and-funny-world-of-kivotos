@@ -6,8 +6,8 @@ backdrop: student-room
 place_id: room_mashiro
 entry_minutes: 1
 map:
-  x: 0.7754
-  y: 2.2455
+  x: 0.7777
+  y: 2.2152
 ---
 
 # Mashiro's Room

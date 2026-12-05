@@ -9,8 +9,8 @@ parent: highlander_school
 place_id: highlander_lecture_wing
 entry_minutes: 2
 map:
-  x: 1.6777
-  y: 1.4168
+  x: 1.6457
+  y: 1.3548
 ---
 
 # Highlander Lecture Wing

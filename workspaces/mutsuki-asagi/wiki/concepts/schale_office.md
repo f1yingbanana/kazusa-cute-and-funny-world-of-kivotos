@@ -4,5 +4,5 @@ name: "SCHALE Office"
 learned: always known
 ---
 
-Sensei's office. I come by when I'm bored, which is a lot. [[sensei]]'s face when I
-unzip my bag is the best thing ever.
+Sensei's office. I come by when I'm bored, which is a lot. [[sensei]]'s face
+when I unzip my bag is the best thing ever.

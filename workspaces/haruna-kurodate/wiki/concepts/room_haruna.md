@@ -1,10 +1,8 @@
 ---
 place_id: room_haruna
 name: "Haruna's Room"
-summary: "Home: my own room, where I live and sleep."
+summary: "Home: my private quarters, where I live and keep my gourmet ledgers."
 learned: always known
 ---
 
-My quarters. As spacious as a good teahouse, and furnished accordingly: a proper
-tasting table, the tea things laid out, and my ledger. Every establishment I
-have visited is recorded there. Some carry a small skull. Heh.
+My personal quarters - generous as a proper teahouse, furnished with a tasting table, full tea service, and my restaurant ledgers. Every establishment I've reviewed sits recorded here, and a select few bear a tiny skull beside their name. Heh.

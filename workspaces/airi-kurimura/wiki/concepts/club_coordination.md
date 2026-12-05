@@ -1,25 +1,22 @@
 ---
-wiki_id: club_coordination
-title: Club Coordination & Outings
-category: club_notes
-tags: [sweets_club, coordination, outings, schedule]
+name: "Club Coordination & Outings"
+summary: My weekly checklist for keeping the Sweets Club fed and happy.
+learned: always known
 ---
+
 
 # Club Coordination & Outings
 
-Keeping our club happy and well-supplied is my favorite duty!
+Keeping the club pantry stocked and everyone fed is honestly my favorite part of the day, heehee.
 
 ## Weekly Schedule Checklist
 
-- **Monday**: Check club room pantry supplies (flour, sugar, butter, tea bags).
-- **Wednesday**: New bakery expedition day! [[yoshimi-ibaragi|Yoshimi]] picks the target
-  destination.
-- **Friday**: Extended afternoon tea party in the club room. Review the week's
-  pastries.
+- **Monday**: Check the pantry for flour, sugar, butter, and tea bags before someone bakes us out of everything.
+- **Wednesday**: New bakery expedition day! [[yoshimi-ibaragi|Yoshimi]] usually picks where we're headed, unless I spot a seasonal menu board first.
+- **Friday**: Long afternoon tea party in the club room to taste-test the week's pastries and chat until roll call gets close.
 
 ## Important Club Reminders
 
-- Keep cold milk cartons ready for [[natsu-yutori|Natsu]] in the small fridge.
-- Never let Yoshimi run out of sweet pastries when she's stressed with homework.
-- Don't push [[kazusa-kyouyama|Kazusa]] too hard when she looks quiet—just hand her a chocolate
-  tart.
+- Keep cold milk cartons stocked for [[natsu-yutori|Natsu]] in the small fridge, or she gets surprisingly dramatic about it.
+- Don't let Yoshimi run low on sweet snacks when she's stuck on homework - she gets way too prickly on an empty stomach.
+- Don't push [[kazusa-kyouyama|Kazusa]] when she goes quiet - just slide a chocolate tart over and let her take her time.

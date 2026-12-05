@@ -6,8 +6,8 @@ backdrop: student-room
 place_id: room_niko
 entry_minutes: 1
 map:
-  x: 1.4296
-  y: 1.6916
+  x: 1.3426
+  y: 1.6972
 ---
 
 # Niko's Room

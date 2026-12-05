@@ -4,5 +4,6 @@ name: "Millennium District"
 learned: always known
 ---
 
-The starting town of Aris's adventure. It is full of side quests: lost cats,
-trash cans with loot inside, and townspeople who need help.
+The starting town of Aris's grand adventure, packed with daily side quests:
+wandering cats, mysterious trash-can loot, and friendly townspeople seeking a
+helping hand.

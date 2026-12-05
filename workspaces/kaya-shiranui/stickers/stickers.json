@@ -1,0 +1,85 @@
+{
+  "outfits": {
+    "prisoner": "a pale blue-grey short-sleeved prison shirt with number tags over a white long-sleeved top, matching loose trousers and slip-on shoes"
+  },
+  "stickers": {
+    "annoyed": {
+      "look": "annoyed, eyes open, teeth clenched"
+    },
+    "content": {
+      "look": "content, eyes closed, a calm blushing smile"
+    },
+    "flustered": {
+      "look": "flustered, eyes shut, a small open mouth and a sweat drop"
+    },
+    "happy": {
+      "look": "happy, eyes closed, a soft blushing smile"
+    },
+    "laughing": {
+      "look": "laughing, eyes closed, mouth wide open"
+    },
+    "neutral": {
+      "look": "neutral, calm gaze, a faint smile"
+    },
+    "panicked": {
+      "look": "panicked, eyes wide, mouth open and wavering"
+    },
+    "playful": {
+      "look": "playful, eyes open, tongue poking out at the corner of the lips"
+    },
+    "prisoner-annoyed": {
+      "look": "annoyed, eyes open, lips pressed flat"
+    },
+    "prisoner-content": {
+      "look": "content, eyes closed, a calm blushing smile"
+    },
+    "prisoner-excited": {
+      "look": "excited, eyes open, mouth open in a smile"
+    },
+    "prisoner-flustered": {
+      "look": "flustered, eyes shut, a small open mouth and a sweat drop"
+    },
+    "prisoner-happy": {
+      "look": "happy, eyes closed, a gentle smile"
+    },
+    "prisoner-laughing": {
+      "look": "laughing, eyes closed, mouth wide open"
+    },
+    "prisoner-neutral": {
+      "look": "neutral, eyes open, lips pressed"
+    },
+    "prisoner-sad": {
+      "look": "sad, eyes open, a small frown"
+    },
+    "prisoner-sheepish": {
+      "look": "sheepish, eyes closed, a wobbly mouth"
+    },
+    "prisoner-sleepy": {
+      "look": "sleepy, eyes closed, lips flat"
+    },
+    "prisoner-smug": {
+      "look": "smug, eyes open, a sly smile"
+    },
+    "prisoner-surprised": {
+      "look": "surprised, eyes open, mouth a little open"
+    },
+    "prisoner-worried": {
+      "look": "worried, eyes open, a wobbly mouth"
+    },
+    "sad": {
+      "look": "sad, eyes open, mouth flat and downturned"
+    },
+    "sheepish": {
+      "look": "sheepish, eyes closed, a strained smile"
+    },
+    "smug": {
+      "look": "smug, eyes open, a sly closed-mouth smirk"
+    },
+    "surprised": {
+      "look": "surprised, eyes open, mouth a little open"
+    },
+    "worried": {
+      "look": "worried, eyes open, a wobbly mouth"
+    }
+  }
+}

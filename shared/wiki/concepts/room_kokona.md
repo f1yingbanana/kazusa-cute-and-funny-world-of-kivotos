@@ -6,8 +6,8 @@ backdrop: student-room
 place_id: room_kokona
 entry_minutes: 1
 map:
-  x: 0.2047
-  y: 1.2888
+  x: 0.2013
+  y: 1.2921
 ---
 
 # Kokona's Room

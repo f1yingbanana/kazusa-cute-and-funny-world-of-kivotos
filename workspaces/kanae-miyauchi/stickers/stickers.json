@@ -1,0 +1,61 @@
+{
+  "stickers": {
+    "annoyed": {
+      "look": "annoyed, narrowed eyes, lips pressed"
+    },
+    "confused": {
+      "look": "confused, a small open mouth"
+    },
+    "content": {
+      "look": "content, a soft closed smile"
+    },
+    "crying": {
+      "look": "crying, eyes shut, tears at the corners"
+    },
+    "embarrassed": {
+      "look": "embarrassed, deeply blushing, mouth open"
+    },
+    "excited": {
+      "look": "excited, mouth open in a wide smile"
+    },
+    "flustered": {
+      "look": "flustered, blushing, eyes wide, mouth open"
+    },
+    "grinning": {
+      "look": "grinning, teeth showing, a confident look"
+    },
+    "happy": {
+      "look": "happy, mouth open in a bright smile"
+    },
+    "laughing": {
+      "look": "laughing, eyes shut, mouth wide open"
+    },
+    "neutral": {
+      "look": "neutral, lips pressed flat, round glasses"
+    },
+    "playful": {
+      "look": "playful, eyes wide, tongue stuck out"
+    },
+    "scheming": {
+      "look": "scheming, eyes shadowed, a wide grin"
+    },
+    "shocked": {
+      "look": "shocked, eyes wide and blank, mouth open"
+    },
+    "sleepy": {
+      "look": "sleepy, eyes closed, mouth a little open"
+    },
+    "smug": {
+      "look": "smug, a sly closed smile"
+    },
+    "surprised": {
+      "look": "surprised, mouth open a little"
+    },
+    "wink": {
+      "look": "wink, one eye shut, a small smile"
+    },
+    "worried": {
+      "look": "worried, lips pressed, brows slightly drawn"
+    }
+  }
+}

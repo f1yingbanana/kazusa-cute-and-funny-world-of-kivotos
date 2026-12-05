@@ -1,8 +1,8 @@
 {
   "name": "cute-and-funny-world-of-kivotos",
   "displayName": "Cute and Funny World of Kivotos",
-  "version": "0.5.1",
-  "description": "The students of Kivotos, from Trinity to Millennium. 145 characters, with ARONA as your system admin.",
+  "version": "0.6.0",
+  "description": "The students of Kivotos, from Trinity to Millennium, and the people around them. 180 characters, with ARONA as your system admin.",
   "author": "breados17",
   "homepage": "https://openrp.ai/kazusa",
   "repository": {
@@ -52,6 +52,43 @@
     ],
     "defaultCharacters": [
       "sensei"
-    ]
+    ],
+    "plugins": {
+      "load": {
+        "paths": [
+          "./shared/schale"
+        ]
+      },
+      "entries": {
+        "schale-duty": {
+          "enabled": true,
+          "config": {
+            "intervalMs": 300000,
+            "startupDelayMs": 10000,
+            "daysAhead": 3,
+            "shifts": [
+              {
+                "key": "morning",
+                "label": "morning",
+                "start": "06:00",
+                "end": "11:00"
+              },
+              {
+                "key": "afternoon",
+                "label": "afternoon",
+                "start": "12:00",
+                "end": "17:00"
+              },
+              {
+                "key": "evening",
+                "label": "evening",
+                "start": "18:00",
+                "end": "23:00"
+              }
+            ]
+          }
+        }
+      }
+    }
   }
 }

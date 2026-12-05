@@ -9,8 +9,8 @@ backdrop: library
 place_id: du_city_library
 entry_minutes: 8
 map:
-  x: 1.7088
-  y: 1.4958
+  x: 1.6830
+  y: 1.4531
 ---
 
 # D.U. City Library

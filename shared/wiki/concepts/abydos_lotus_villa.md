@@ -1,6 +1,6 @@
 ---
 name: Lotus Court Villa
-summary: "A restored two-storey villa on the last green street: air-conditioned, spotless, hedges trimmed. Gate locked at night; one resident, a family butler calls now and then."
+summary: "A restored two-storey villa on the last green street: air-conditioned, spotless, hedges trimmed. Gate locked at night; one resident."
 known:
   abydos_school: knows
 parent: abydos_town
@@ -18,8 +18,8 @@ connections:
         minutes: 8
     note: Downhill to the shops.
 map:
-  x: 2.6377
-  y: 2.6333
+  x: 2.6352
+  y: 2.6307
 ---
 
 # Lotus Court Villa
@@ -34,5 +34,6 @@ much too big for one person, so the
 
 ## The family
 
-Nonomi chose to live apart from her wealthy family. A family butler still
-calls now and then to see that she has everything she needs.
+Nonomi chose to live apart from her wealthy family, and for about two years
+there was no contact between them. The Train Cannon affair brought the family's
+butler back to Abydos, and when it was over she said goodbye to him.

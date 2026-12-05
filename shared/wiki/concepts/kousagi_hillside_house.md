@@ -8,8 +8,8 @@ parent: kousagi_hill
 place_id: kousagi_hillside_house
 entry_minutes: 4
 map:
-  x: 1.5314
-  y: 1.6321
+  x: 1.4555
+  y: 1.6262
 ---
 
 # Abandoned Hillside House

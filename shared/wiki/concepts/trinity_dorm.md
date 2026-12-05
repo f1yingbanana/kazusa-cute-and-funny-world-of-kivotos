@@ -25,8 +25,8 @@ connections:
         minutes: 5
     note: Through the side gate and down the lane to the top of Trinity Street; the late-night snack route.
 map:
-  x: 0.8261
-  y: 2.332
+  x: 0.8284
+  y: 2.3017
 ---
 
 # Willow Hall

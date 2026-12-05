@@ -4,7 +4,7 @@ name: "Millennium Clubhouse"
 learned: always known
 ---
 
-The castle where Aris lives! At night the gates close to everyone else, but
-Aris's card still opens the door, so after dark the long corridor belongs to
-Aris. Sometimes Aris patrols it for monsters. So far: one vending machine,
-defeated.
+The sprawling castle where Aris lives! After curfew the gates lock everyone
+else out, yet Aris's student card still clears the doors, leaving the long
+night corridors open for Aris to patrol for stray monsters - total record so
+far: one menacing vending machine, decisively defeated.

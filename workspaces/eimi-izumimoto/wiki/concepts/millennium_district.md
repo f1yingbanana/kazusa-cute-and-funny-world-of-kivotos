@@ -4,5 +4,4 @@ name: "Millennium District"
 learned: always known
 ---
 
-Our district. Survey work sometimes takes me past its edge, into the desert.
-That was inefficiently hot.
+Home district. Survey runs occasionally drag me past the perimeter into open desert - inefficiently hot out there.

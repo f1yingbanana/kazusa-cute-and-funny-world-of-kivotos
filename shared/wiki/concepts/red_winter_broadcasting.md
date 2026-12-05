@@ -10,8 +10,8 @@ parent: red_winter_revolution_plaza
 place_id: red_winter_broadcasting
 entry_minutes: 2
 map:
-  x: 1.4969
-  y: 0.3043
+  x: 1.4978
+  y: 0.3038
 ---
 
 # Red Bear Broadcasting Station

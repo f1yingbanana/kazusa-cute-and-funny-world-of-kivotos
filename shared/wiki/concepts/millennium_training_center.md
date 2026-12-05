@@ -7,8 +7,8 @@ parent: millennium_study_area
 place_id: millennium_training_center
 entry_minutes: 3
 map:
-  x: 2.6781
-  y: 1.7157
+  x: 2.6785
+  y: 1.7153
 ---
 
 # Millennium Training Center

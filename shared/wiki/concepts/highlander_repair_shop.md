@@ -11,8 +11,8 @@ backdrop: train-hangar
 place_id: highlander_repair_shop
 entry_minutes: 2
 map:
-  x: 1.6478
-  y: 1.4398
+  x: 1.6160
+  y: 1.3780
 ---
 
 # Highlander Repair Shop

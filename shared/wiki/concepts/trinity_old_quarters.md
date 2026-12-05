@@ -26,8 +26,8 @@ connections:
         minutes: 10
     note: Down the back lane past the hospital wall to Trinity Street.
 map:
-  x: 0.8139
-  y: 2.2715
+  x: 0.8162
+  y: 2.2412
 ---
 
 # Old Living Quarters

@@ -7,8 +7,8 @@ parent: hyakkiyako_main_building
 place_id: hyakkiyako_class_3a
 entry_minutes: 1
 map:
-  x: 0.7169
-  y: 1.0035
+  x: 0.7083
+  y: 1.0131
 ---
 
 # Hyakkiyako Class 3-A

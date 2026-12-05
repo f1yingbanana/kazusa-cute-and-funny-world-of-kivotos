@@ -7,8 +7,8 @@ parent: red_winter_main_building
 place_id: red_winter_class_1_4
 entry_minutes: 1
 map:
-  x: 1.5275
-  y: 0.3649
+  x: 1.5284
+  y: 0.3644
 ---
 
 # Red Winter Class 1-4

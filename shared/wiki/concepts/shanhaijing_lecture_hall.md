@@ -7,8 +7,8 @@ parent: shanhaijing_school
 place_id: shanhaijing_lecture_hall
 entry_minutes: 3
 map:
-  x: 0.2459
-  y: 1.2661
+  x: 0.2425
+  y: 1.2694
 ---
 
 # Wenchang Lecture Hall

@@ -5,8 +5,8 @@ parent: gehenna_dorm13_4f
 place_id: gehenna_dorm13_4f_washroom
 entry_minutes: 1
 map:
-  x: 1.4588
-  y: 2.5827
+  x: 1.4559
+  y: 2.5760
 known:
   gehenna_school: knows
 ---

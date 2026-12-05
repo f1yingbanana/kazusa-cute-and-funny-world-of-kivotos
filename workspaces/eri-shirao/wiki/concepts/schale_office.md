@@ -4,6 +4,4 @@ name: "SCHALE Office"
 learned: always known
 ---
 
-Master's office! Our mana resonates the moment I step through the door. I bring
-my sketchbook and Master brings the snacks. That is the arrangement. Master just
-doesn't know it yet.
+Master's office! Our mana resonates the instant I step past the threshold. I bring my sketchbook, and Master supplies snacks for mana recharging - that's the official pact, even if Master hasn't quite realized they signed it yet!

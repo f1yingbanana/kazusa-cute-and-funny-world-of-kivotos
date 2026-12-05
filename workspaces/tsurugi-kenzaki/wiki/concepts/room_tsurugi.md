@@ -5,5 +5,4 @@ summary: "Home: my own room, where I live and sleep."
 learned: always known
 ---
 
-I-it's tidy! Everyone is always surprised. The novels are by author, the ticket
-stubs are in order, and the chest stays locked. (D-don't ask about the chest.)
+I-It's tidy! Everyone's always surprised by that. My novels are sorted by author, the ticket stubs are in order, and the chest stays locked. (D-don't ask about the chest.)

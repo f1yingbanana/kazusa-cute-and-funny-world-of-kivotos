@@ -1,10 +1,7 @@
 ---
-pageType: entity
-entityType: place
 place_id: trinity_linden_park
 name: "Linden Park"
 learned: always known
 ---
 
-At night in the rain the park is empty and the lamps turn everything into a
-painting. It's where I walk when something is actually on my mind.
+In the rain after dark, the park empties out and the streetlamps smear everything into a watercolor painting. That's where I wander when something's genuinely sitting heavy on my mind.

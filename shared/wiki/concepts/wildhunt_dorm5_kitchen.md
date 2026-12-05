@@ -7,8 +7,8 @@ parent: wildhunt_dorm5
 place_id: wildhunt_dorm5_kitchen
 entry_minutes: 1
 map:
-  x: 0.676
-  y: 1.7477
+  x: 0.6771
+  y: 1.7556
 ---
 
 # Dormitory No. 5 Common Kitchen

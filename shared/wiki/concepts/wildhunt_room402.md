@@ -7,8 +7,8 @@ parent: wildhunt_dorm5
 place_id: wildhunt_room402
 entry_minutes: 1
 map:
-  x: 0.6831
-  y: 1.7337
+  x: 0.6842
+  y: 1.7416
 ---
 
 # Dormitory No. 5, Room 402

@@ -9,8 +9,8 @@ backdrop: millennium-prison
 place_id: millennium_self_reflection_room
 entry_minutes: 2
 map:
-  x: 2.7446
-  y: 1.6308
+  x: 2.7450
+  y: 1.6304
 ---
 
 # Self-Reflection Room

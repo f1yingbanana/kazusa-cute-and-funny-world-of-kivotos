@@ -1,10 +1,7 @@
 ---
-pageType: entity
-entityType: place
 place_id: trinity_parfait
 name: "Étoile Parfait Parlour"
 learned: always known
 ---
 
-The parlour that never closes. I come after midnight when I can't sleep. One
-parfait. Perhaps two. ...It is a long night.
+The all-night parfait shop. I sneak over past midnight when I can't sleep - just one parfait. Maybe two. ...Look, it's been a long night.

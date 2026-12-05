@@ -9,8 +9,8 @@ backdrop: arius-basilica
 place_id: arius_basilica
 entry_minutes: 15
 map:
-  x: 0.4755
-  y: 2.7414
+  x: 0.4576
+  y: 2.7294
 ---
 
 # Arius Basilica Ruins
@@ -21,3 +21,17 @@ most Arius students won't come near it, and it is where the
 [[arius_rescue|rescue]] that ended the Eden Treaty crisis took place.
 [[trinity_school|Trinity]] keeps it roped off, investigators visit now and then,
 and patrols pass at night.
+
+## Its past
+
+Arius took over the Basilica as its chapel after it lost its own, long ago
+(see [[arius_history]]). Madame desecrated it, and after she vanished it stood
+unused. During the [[arius_rescue|rescue]], [[mika-misono|Mika Misono]] of
+Trinity made her last stand here and held out until dawn. Off one side is the
+old [[arius_schola_cantorum|choir room]], and an ancient corridor runs to it
+underground from the [[arius_former_institute|original academy]].
+
+During the [[angels_of_revelation|Trumpeting Angels]] crisis,
+[[subaru-kakehashi|Subaru Kakehashi]] gathered the students left in Arius here
+to work out what was happening; it was at that assembly that
+[[maia-tachigi|Maia Tachigi]] was cast out for speaking up for [[sensei]].

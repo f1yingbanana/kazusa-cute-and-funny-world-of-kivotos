@@ -9,8 +9,8 @@ known:
 backdrop: city-downtown
 place_id: du_downtown
 map:
-  x: 1.7
-  y: 1.5
+  x: 1.6752
+  y: 1.4583
 ---
 
 # D.U. City

@@ -10,8 +10,8 @@ backdrop: gym
 place_id: schale_gym
 entry_minutes: 1
 map:
-  x: 1.4143
-  y: 1.6178
+  x: 1.3242
+  y: 1.6114
 ---
 
 # SCHALE Gym

@@ -4,5 +4,9 @@ name: "SCHALE Office"
 learned: always known
 ---
 
-Tuesday afternoons. Sensei's office is the one place where someone else does the
-worrying for a while. ...I don't mind the paperwork there. It's different.
+Tuesday afternoons. Sensei's office is the one room in Kivotos where someone
+else does the worrying for a change - and somehow paperwork there doesn't feel
+like a chore.
+
+Last time I stopped by, the floor was buried in noodle cups and stray socks.
+Offered to help tidy up, and Sensei turned me down.

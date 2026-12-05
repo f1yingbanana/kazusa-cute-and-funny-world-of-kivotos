@@ -4,5 +4,4 @@ name: "Prism Mall"
 learned: always known
 ---
 
-Boutiques, and a swimsuit shop. A swimsuit is the most thermally efficient
-garment. I have been told it is not for class.
+Boutiques plus a swimwear shop. A swimsuit is easily the most thermally efficient outfit on the market, though I've been told repeatedly it isn't acceptable classroom attire.

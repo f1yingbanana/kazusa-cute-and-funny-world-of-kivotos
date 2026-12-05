@@ -6,8 +6,8 @@ backdrop: student-room
 place_id: room_akari
 entry_minutes: 1
 map:
-  x: 1.4791
-  y: 2.5681
+  x: 1.4762
+  y: 2.5614
 ---
 
 # Akari's Room

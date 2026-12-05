@@ -8,8 +8,8 @@ backdrop: gehenna-corridor
 place_id: gehenna_second_building
 entry_minutes: 3
 map:
-  x: 1.5353
-  y: 2.8474
+  x: 1.5287
+  y: 2.8593
 ---
 
 # Gehenna Second School Building

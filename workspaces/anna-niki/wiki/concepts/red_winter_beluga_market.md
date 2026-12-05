@@ -1,11 +1,9 @@
 ---
-pageType: entity
-entityType: place
 place_id: red_winter_beluga_market
 name: "Beluga Market"
 learned: always known
 ---
 
-The salvage stalls at the far end are the real market. Half my workshop came off
-those tables for the price of a good argument and a sharp eye for a sound
-bearing.
+Skip the front stalls - the salvage tables in the back are the real market.
+Half the tooling in my workshop came off those crates for the price of a
+stubborn haggle and knowing how to spot a true bearing.

@@ -1,12 +1,8 @@
 ---
-pageType: entity
-entityType: place
 place_id: room_ayane
 name: "Ayane's Room"
-summary: "Home: my own room, where I live and sleep."
+summary: "Home: my apartment room, where I sleep and balance the books."
 learned: always known
 ---
 
-My room, which is honestly the club's accounting office after hours. Receipts
-are in labelled envelopes, so please don't move them. The spare glasses live by
-the bed, because I can't find the first pair without them.
+My own room - which basically moonlights as the Task Force's accounting office after hours. All the receipts are sorted into labeled envelopes on the desk, so please don't shuffle them around! My spare glasses stay right on the nightstand, since I can't even find my main pair without them.

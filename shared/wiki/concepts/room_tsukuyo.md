@@ -6,8 +6,8 @@ backdrop: tatami-room
 place_id: room_tsukuyo
 entry_minutes: 1
 map:
-  x: 0.7827
-  y: 0.7848
+  x: 0.7814
+  y: 0.7801
 ---
 
 # Tsukuyo's Room

@@ -7,7 +7,7 @@ parent: millennium_school
 place_id: millennium_square
 entry_minutes: 2
 map:
-  x: 2.714
+  x: 2.7137
   y: 1.6595
 ---
 

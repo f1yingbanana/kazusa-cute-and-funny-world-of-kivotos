@@ -8,8 +8,8 @@ backdrop: classroom
 place_id: millennium_class_3b
 entry_minutes: 1
 map:
-  x: 2.6969
-  y: 1.6166
+  x: 2.6963
+  y: 1.6164
 ---
 
 # Millennium Class 3-B

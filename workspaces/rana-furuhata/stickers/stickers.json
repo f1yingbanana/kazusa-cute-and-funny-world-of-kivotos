@@ -1,0 +1,40 @@
+{
+  "stickers": {
+    "content": {
+      "look": "content, eyes closed, a gentle smile"
+    },
+    "happy": {
+      "look": "happy, a small closed-mouth smile"
+    },
+    "laughing": {
+      "look": "laughing, eyes shut, mouth wide open"
+    },
+    "neutral": {
+      "look": "neutral, a calm, steady look, lips closed"
+    },
+    "playful": {
+      "look": "playful, one eye winked, a toothy grin"
+    },
+    "sad": {
+      "look": "sad, downcast dark eyes, lips pressed"
+    },
+    "shy": {
+      "look": "shy, blushing, a faint smile"
+    },
+    "sleepy": {
+      "look": "sleepy, eyes closed, mouth a little open"
+    },
+    "smug": {
+      "look": "smug, heavy-lidded eyes, a sly closed-mouth smile"
+    },
+    "surprised": {
+      "look": "surprised, eyes wide, mouth a small open o"
+    },
+    "thinking": {
+      "look": "thinking, one eye shut, lips pursed in a small o"
+    },
+    "worried": {
+      "look": "worried, a sweat drop at the temple, mouth slightly open"
+    }
+  }
+}

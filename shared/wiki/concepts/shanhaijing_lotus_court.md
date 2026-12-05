@@ -18,8 +18,8 @@ connections:
         minutes: 5
     note: Through the alleys to the Inner Gate.
 map:
-  x: 0.288
-  y: 1.1728
+  x: 0.2867
+  y: 1.1688
 ---
 
 # Lotus Court Dormitory

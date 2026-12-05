@@ -9,8 +9,8 @@ parent: highlander_school
 place_id: highlander_crew_quarters
 entry_minutes: 2
 map:
-  x: 1.694
-  y: 1.4309
+  x: 1.6666
+  y: 1.3702
 ---
 
 # Highlander Crew Quarters

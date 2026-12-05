@@ -4,6 +4,6 @@ name: "SCHALE Office"
 learned: always known
 ---
 
-Volume 19 of Kama-Boko Gale Battle is hidden here for safekeeping. According to
-my ninja brain, it's the safest place in [[kivotos_overview]]. I also come to beg [[sensei]] for
-video ideas. Mostly that.
+Volume 19 of *Kama-Boko Gale Battle* is stashed safely here - according to my ninja brain, it's the most secure vault in [[kivotos_overview]]! Mostly I swing by to beg [[sensei]] for emergency video ideas.
+
+I even delivered my channel growth briefing here (knocking politely and everything!), right before Sensei and I suffered through watching my lens-cap video together - talk about leaving embarrassing evidence behind!

@@ -6,8 +6,8 @@ backdrop: student-room
 place_id: room_makoto
 entry_minutes: 1
 map:
-  x: 1.5147
-  y: 2.6296
+  x: 1.5118
+  y: 2.6229
 ---
 
 # Makoto's Room

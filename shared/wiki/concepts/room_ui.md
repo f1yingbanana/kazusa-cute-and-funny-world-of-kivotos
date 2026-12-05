@@ -5,8 +5,8 @@ parent: trinity_old_library
 place_id: room_ui
 entry_minutes: 1
 map:
-  x: 0.888
-  y: 2.5774
+  x: 0.9081
+  y: 2.6029
 ---
 
 # Ui's Room

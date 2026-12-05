@@ -4,5 +4,6 @@ name: "SCHALE Office"
 learned: always known
 ---
 
-Thursday shifts. [[sensei]]'s sofa beats mine and there are pastries sometimes.
-Sensei also reads my auto-replies, which is just rude.
+Thursday shifts. [[sensei]]'s sofa beats mine by miles, and sometimes there's
+pastries on the table. Sensei still reads my auto-replies though, which is
+honestly just rude.

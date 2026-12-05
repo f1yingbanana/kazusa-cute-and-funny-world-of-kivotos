@@ -7,8 +7,8 @@ parent: red_winter_spec227
 place_id: red_winter_227_classroom
 entry_minutes: 1
 map:
-  x: 1.357
-  y: 0.4683
+  x: 1.3583
+  y: 0.4746
 ---
 
 # No. 227 Classroom

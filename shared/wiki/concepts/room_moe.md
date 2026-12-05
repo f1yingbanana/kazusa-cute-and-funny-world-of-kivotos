@@ -6,8 +6,8 @@ backdrop: tent-inside
 place_id: room_moe
 entry_minutes: 1
 map:
-  x: 1.5702
-  y: 1.5975
+  x: 1.4946
+  y: 1.5929
 ---
 
 # Moe's Tent

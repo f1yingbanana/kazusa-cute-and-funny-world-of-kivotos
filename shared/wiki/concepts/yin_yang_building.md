@@ -10,8 +10,8 @@ parent: hyakkiyako_school
 place_id: yin_yang_building
 entry_minutes: 3
 map:
-  x: 0.7545
-  y: 0.9922
+  x: 0.7455
+  y: 1.0011
 ---
 
 # Yin-Yang Club Building

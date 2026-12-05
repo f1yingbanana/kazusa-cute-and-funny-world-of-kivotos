@@ -1,6 +1,4 @@
 ---
-pageType: entity
-entityType: place
 place_id: trinity_gelateria
 name: "Gelateria Fiume"
 aliases: ["the gelato stand"]

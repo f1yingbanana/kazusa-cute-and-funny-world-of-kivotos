@@ -7,8 +7,8 @@ parent: red_winter_3rd_street
 place_id: red_winter_used_books
 entry_minutes: 1
 map:
-  x: 1.4358
-  y: 0.425
+  x: 1.4400
+  y: 0.4275
 ---
 
 # Samovar Used Books

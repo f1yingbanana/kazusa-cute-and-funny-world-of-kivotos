@@ -9,8 +9,8 @@ backdrop: trinity-market
 place_id: trinity_market
 entry_minutes: 2
 map:
-  x: 0.9203
-  y: 2.3416
+  x: 0.9246
+  y: 2.3064
 ---
 
 # Trinity Market

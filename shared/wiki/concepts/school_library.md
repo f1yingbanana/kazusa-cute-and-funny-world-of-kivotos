@@ -12,8 +12,8 @@ backdrop: library
 place_id: school_library
 entry_minutes: 2
 map:
-  x: 0.9135
-  y: 2.5076
+  x: 0.9340
+  y: 2.5326
 ---
 
 # Trinity Central Library

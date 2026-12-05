@@ -7,8 +7,8 @@ parent: wildhunt_piazza
 place_id: wildhunt_espresso
 entry_minutes: 1
 map:
-  x: 0.6326
-  y: 1.7056
+  x: 0.6273
+  y: 1.7101
 ---
 
 # Bastion Espresso Bar

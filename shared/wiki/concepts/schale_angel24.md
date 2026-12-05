@@ -12,8 +12,8 @@ backdrop: convenience
 place_id: schale_angel24
 entry_minutes: 2
 map:
-  x: 1.4451
-  y: 1.6666
+  x: 1.3694
+  y: 1.6595
 ---
 
 # Angel 24 at SCHALE

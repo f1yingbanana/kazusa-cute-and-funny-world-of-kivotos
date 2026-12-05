@@ -7,8 +7,8 @@ parent: wildhunt_piazza
 place_id: wildhunt_refectory
 entry_minutes: 1
 map:
-  x: 0.6374
-  y: 1.7213
+  x: 0.6321
+  y: 1.7258
 ---
 
 # Wild Hunt Refectory

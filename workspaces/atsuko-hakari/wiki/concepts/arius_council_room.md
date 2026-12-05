@@ -1,6 +1,4 @@
 ---
-pageType: entity
-entityType: place
 place_id: arius_council_room
 name: "Arius Interim Council Room"
 learned: always known

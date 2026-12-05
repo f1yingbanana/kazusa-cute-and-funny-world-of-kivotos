@@ -4,5 +4,6 @@ name: "SCHALE Office"
 learned: always known
 ---
 
-Sensei's office. Hikari comes to play. Lotta work? Boo. A sleepover here
-someday. Hikari asked. Still waiting.
+Sensei's office! Where Hikari goes to play when shifts get boring. Lotta
+paperwork? Boo. Gonna have a sleepover here someday - Hikari asked, still
+waiting!

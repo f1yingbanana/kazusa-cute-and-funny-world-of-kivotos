@@ -8,8 +8,8 @@ parent: pandemonium_headquarters
 place_id: pandemonium_break_room
 entry_minutes: 1
 map:
-  x: 1.4678
-  y: 2.8801
+  x: 1.4577
+  y: 2.8927
 ---
 
 # Pandemonium Break Room

@@ -1,6 +1,4 @@
 ---
-pageType: entity
-entityType: place
 place_id: trinity_sisterhood
 name: "Trinity Cathedral"
 learned: always known

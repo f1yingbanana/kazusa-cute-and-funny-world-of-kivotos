@@ -1,0 +1,40 @@
+{
+  "stickers": {
+    "content": {
+      "look": "content, eyes closed, a calm look"
+    },
+    "crying": {
+      "look": "crying, eyes squeezed shut, mouth wide open"
+    },
+    "flustered": {
+      "look": "flustered, eyes wide, mouth open, brows raised"
+    },
+    "happy": {
+      "look": "happy, eyes closed, a small open smile"
+    },
+    "laughing": {
+      "look": "laughing, eyes shut, mouth wide open"
+    },
+    "masked": {
+      "look": "masked, a dark gas mask covering the face"
+    },
+    "neutral": {
+      "look": "neutral, eyes on the viewer, a faint closed-mouth line"
+    },
+    "sad": {
+      "look": "sad, brows tilted up, lips pressed"
+    },
+    "shy": {
+      "look": "shy, a faint blush, a small open mouth, eyes slightly averted"
+    },
+    "sleepy": {
+      "look": "sleepy, eyes closed, a soft closed-mouth look"
+    },
+    "surprised": {
+      "look": "surprised, eyes wide, lips parted"
+    },
+    "worried": {
+      "look": "worried, brows tilted up, mouth pulled flat"
+    }
+  }
+}

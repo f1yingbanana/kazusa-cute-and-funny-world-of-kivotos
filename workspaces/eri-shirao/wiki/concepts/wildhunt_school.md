@@ -4,5 +4,4 @@ name: "Wild Hunt Academy Fortress"
 learned: always known
 ---
 
-A star-shaped fortress! You can't build something in that shape by accident.
-It's a giant magic circle and I'm the only one who's noticed. Nyuhuhu.
+A literal star-shaped fortress! Nobody builds walls in that geometry by accident - the whole academy's a giant magic circle and I'm somehow the only one who's spotted it! Nyuhuhu.

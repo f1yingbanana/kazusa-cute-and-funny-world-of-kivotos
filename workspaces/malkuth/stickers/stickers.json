@@ -1,0 +1,61 @@
+{
+  "outfits": {
+    "hatless": "the same white cloak and black ribbons, with the wide brimmed hat and cap taken off so the long white hair falls free"
+  },
+  "stickers": {
+    "amused": {
+      "look": "amused, one eye closed, a faint smile"
+    },
+    "calm": {
+      "look": "calm, the visible eye closed in a thin line"
+    },
+    "crying": {
+      "look": "crying, eye shut, teeth clenched, tears falling"
+    },
+    "hatless-amused": {
+      "look": "amused, one eye closed, a faint smile"
+    },
+    "hatless-calm": {
+      "look": "calm, the visible eye closed in a thin line"
+    },
+    "hatless-crying": {
+      "look": "crying, eye shut, teeth clenched, tears falling"
+    },
+    "hatless-neutral": {
+      "look": "neutral, one amber eye visible, mouth closed"
+    },
+    "hatless-sad": {
+      "look": "sad, a tear on the cheek, gaze downcast"
+    },
+    "hatless-serene": {
+      "look": "serene, eyes closed, mouth relaxed"
+    },
+    "hatless-solemn": {
+      "look": "solemn, heavy-lidded, mouth closed"
+    },
+    "hatless-surprised": {
+      "look": "surprised, lips parted with teeth showing"
+    },
+    "hatless-worried": {
+      "look": "worried, a small tight mouth, gaze lowered"
+    },
+    "neutral": {
+      "look": "neutral, one amber eye visible, mouth closed"
+    },
+    "sad": {
+      "look": "sad, a tear on the cheek, gaze downcast"
+    },
+    "serene": {
+      "look": "serene, eyes closed, mouth relaxed"
+    },
+    "solemn": {
+      "look": "solemn, heavy-lidded, mouth closed"
+    },
+    "surprised": {
+      "look": "surprised, lips parted with teeth showing"
+    },
+    "worried": {
+      "look": "worried, a small tight mouth, gaze lowered"
+    }
+  }
+}

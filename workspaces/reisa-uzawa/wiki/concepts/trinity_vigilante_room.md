@@ -1,6 +1,4 @@
 ---
-pageType: entity
-entityType: place
 place_id: trinity_vigilante_room
 name: "Vigilante Crew Room"
 learned: always known

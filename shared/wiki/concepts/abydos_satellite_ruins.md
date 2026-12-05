@@ -7,8 +7,8 @@ parent: abydos_desert
 place_id: abydos_satellite_ruins
 entry_minutes: 20
 map:
-  x: 2.6324
-  y: 2.7054
+  x: 2.6259
+  y: 2.7157
 ---
 
 # Abydos Satellite Wing Ruins
@@ -20,5 +20,5 @@ bell tower is broken off at the top. Almost nobody comes out here.
 ## The winter find
 
 One winter, [[hoshino-takanashi|Hoshino]] and [[nonomi-izayoi|Nonomi]] found a
-girl here with no memory of her past:
-[[shiroko-sunaookami|Shiroko]].
+girl at the school's [[abydos_bicycle_parking|bicycle parking]] with no memory
+of her past: [[shiroko-sunaookami|Shiroko]].

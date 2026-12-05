@@ -10,8 +10,8 @@ parent: red_winter_spec227
 place_id: red_winter_227_bathhouse
 entry_minutes: 2
 map:
-  x: 1.3602
-  y: 0.4979
+  x: 1.3615
+  y: 0.5042
 ---
 
 # No. 227 Bathhouse

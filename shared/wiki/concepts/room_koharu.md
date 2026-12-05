@@ -6,8 +6,8 @@ backdrop: student-room
 place_id: room_koharu
 entry_minutes: 1
 map:
-  x: 0.743
-  y: 2.2531
+  x: 0.7453
+  y: 2.2228
 ---
 
 # Koharu's Room

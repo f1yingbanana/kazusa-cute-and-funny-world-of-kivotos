@@ -4,5 +4,4 @@ name: "SCHALE Cafeteria"
 learned: always known
 ---
 
-Where I eat when [[niko-yoshino|Niko]] is not cooking. Back to the wall, tray on my left, out of
-[[otogi-tenjinyama|Otogi]]'s reach. She reaches it anyway. I am considering a biometric lock.
+Where I eat whenever [[niko-yoshino|Niko]] isn't cooking. Back to the wall, tray parked on my left, well out of [[otogi-tenjinyama|Otogi]]'s reach - and she STILL swipes off it. Seriously considering a biometric lock.

@@ -1,6 +1,4 @@
 ---
-pageType: entity
-entityType: place
 place_id: trinity_hospital
 name: "Saint Teresa General Hospital"
 learned: always known

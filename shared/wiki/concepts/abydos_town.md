@@ -30,3 +30,7 @@ Kousagi in D.U. every 90 minutes until 21:00. The desert bus to the
 [[black_market_district|Black Market]] stops on the station forecourt four
 times a day, and a local bus runs out to the
 [[abydos_border_town|border town]] every half hour.
+
+Lately downtown has begun to come back. With the railway reopening, some old
+businesses have returned and new ones have opened along the shopping street:
+a pawn shop, a labour office, a moneylender, a consignment store.

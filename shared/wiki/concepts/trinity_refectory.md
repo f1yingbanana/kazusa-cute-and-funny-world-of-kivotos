@@ -7,8 +7,8 @@ parent: trinity_cathedral_cloister
 place_id: trinity_refectory
 entry_minutes: 1
 map:
-  x: 0.9695
-  y: 2.4248
+  x: 1.0013
+  y: 2.4411
 ---
 
 # Sisterhood Refectory

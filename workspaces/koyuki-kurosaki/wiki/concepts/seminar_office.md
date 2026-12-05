@@ -4,6 +4,4 @@ name: "Seminar Office"
 learned: always known
 ---
 
-Where they sit me down and hand me codes, sheet after sheet, like I'm a vending
-machine. I crack one, they bring three more. [[yuuka-hayase|Yuuka]]-senpai counts every coin in
-here; [[noa-ushio|Noa]]-senpai just smiles. The smile is worse.
+Where they sit me down and feed me password sheets like I'm a human vending machine - I crack one, they drop three more! [[yuuka-hayase|Yuuka]]-senpai counts every coin in here while [[noa-ushio|Noa]]-senpai just watches and smiles. That smile's way worse!

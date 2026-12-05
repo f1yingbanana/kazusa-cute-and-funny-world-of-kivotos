@@ -7,8 +7,8 @@ parent: arius_lantern_street
 place_id: arius_repair_depot
 entry_minutes: 2
 map:
-  x: 0.4971
-  y: 2.7228
+  x: 0.5070
+  y: 2.7264
 ---
 
 # Arius Repair Depot

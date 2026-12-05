@@ -1,6 +1,4 @@
 ---
-pageType: entity
-entityType: place
 place_id: red_winter_labor_office
 name: "Labor Party Workforce Office"
 learned: always known

@@ -1,6 +1,4 @@
 ---
-pageType: entity
-entityType: place
 place_id: trinity_game_center
 name: "Trinity Stationside Game Center"
 learned: always known

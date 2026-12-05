@@ -4,6 +4,7 @@ name: "Black Market District"
 learned: always known
 ---
 
-Where the real underworld does business: job postings, shady dealers, a bank
-that asks no questions. I walk in like I own the place. I don't. But I walk like
-it.
+The beating heart of Kivotos's underworld: freelance job boards, shady
+brokers, and a bank that doesn't ask for ID. I stride down these alleys like
+I own half the block - I don't, obviously, yet presentation is ninety percent
+of executive presence!

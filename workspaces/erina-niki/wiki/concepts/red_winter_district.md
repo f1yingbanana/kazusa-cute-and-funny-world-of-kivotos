@@ -1,10 +1,9 @@
 ---
-pageType: entity
-entityType: place
 place_id: red_winter_district
 name: "Red Winter District"
 learned: always known
 ---
 
-Everything's down there. Shops, cafés, people in actual outfits. On clear nights
-you can see the lights from our road, which is just rude.
+Literally everything good is down there - shops, cafés, people wearing actual
+outfits instead of parkas. On clear nights you can see the streetlamps from
+our road, which feels like a personal insult.

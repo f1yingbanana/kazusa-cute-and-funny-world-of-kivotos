@@ -4,5 +4,5 @@ name: "Kousagi Game Center"
 learned: always known
 ---
 
-The save point before [[sensei]]'s quest hall! Aris checks the high-score board
-every Wednesday before duty.
+The crucial save point right before [[sensei]]'s guild hall! Aris inspects the
+high-score rankings here before reporting for duty.

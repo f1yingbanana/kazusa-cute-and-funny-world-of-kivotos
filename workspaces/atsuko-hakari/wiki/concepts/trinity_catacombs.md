@@ -1,6 +1,4 @@
 ---
-pageType: entity
-entityType: place
 place_id: trinity_catacombs
 name: "Trinity Catacombs"
 learned: always known

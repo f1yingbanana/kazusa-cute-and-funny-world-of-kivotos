@@ -1,0 +1,34 @@
+{
+  "stickers": {
+    "content": {
+      "look": "content, eyes closed, a calm smile"
+    },
+    "happy": {
+      "look": "happy, a pleased open smile"
+    },
+    "laughing": {
+      "look": "laughing, eyes shut, mouth open"
+    },
+    "menacing": {
+      "look": "menacing, face shadowed, red eyes glinting, a thin smile"
+    },
+    "neutral": {
+      "look": "neutral, red eyes steady, lips slightly parted"
+    },
+    "sheepish": {
+      "look": "sheepish, eyes closed, a sweat drop and a strained smile"
+    },
+    "smug": {
+      "look": "smug, eyes half-lidded, a faint smirk"
+    },
+    "surprised": {
+      "look": "surprised, pupils shrunk, lips parted"
+    },
+    "teasing": {
+      "look": "teasing, one eye closed, lips parted in a small smile"
+    },
+    "worried": {
+      "look": "worried, a sweat drop at the temple"
+    }
+  }
+}

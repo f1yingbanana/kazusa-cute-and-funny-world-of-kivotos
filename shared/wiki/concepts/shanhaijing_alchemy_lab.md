@@ -10,8 +10,8 @@ parent: shanhaijing_school
 place_id: shanhaijing_alchemy_lab
 entry_minutes: 4
 map:
-  x: 0.2316
-  y: 1.2964
+  x: 0.2282
+  y: 1.2997
 ---
 
 # Eastern Alchemy Society Laboratory
@@ -24,3 +24,13 @@ left-hand counter warns that the samples are alive.
 ## Behind the lab
 
 [[saya-yakushi]] lives in the cot room at the back, [[room_saya]].
+
+## The night on Alchemy Street
+
+During the [[tyke_syndrome_outbreak|Tyke Syndrome outbreak]] a traitor among
+the members put the others to sleep with incense and let
+[[kai-shintani|Shintani Kai]], the Society's expelled former president, take
+the lab while Saya was away. Black Market mercenaries held its gate, and
+Genryumon fought them there through the night. Kai was beaten on Alchemy
+Street and sent back to the Corrections Bureau, and Saya leads the Society
+again.

@@ -17,8 +17,8 @@ connections:
         minutes: 40
     note: Seafront bus from the stop on Trinity Street, every 30 minutes until 21:00. Time includes the average wait.
 map:
-  x: 0.899
-  y: 2.4097
+  x: 0.9216
+  y: 2.4030
 ---
 
 # Trinity Seafront
@@ -26,4 +26,5 @@ map:
 Where [[trinity_district|Trinity]] meets the sea: a promenade of palms and
 ice-cream kiosks, the [[trinity_aquarium]], and a long white
 [[trinity_beach|beach]] that once belonged to the [[tea_party]]. On clear days
-an uninhabited island with old ruins can be seen offshore.
+an uninhabited island with old ruins can be seen offshore. It is the
+[[trinity_lighthouse_island]], reached only by small boat.

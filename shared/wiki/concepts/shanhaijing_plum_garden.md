@@ -11,8 +11,8 @@ backdrop: shanhaijing-plum-blossom-garden
 place_id: shanhaijing_plum_garden
 entry_minutes: 5
 map:
-  x: 0.1755
-  y: 1.2823
+  x: 0.1721
+  y: 1.2856
 ---
 
 # Plum Blossom Garden Main Building

@@ -21,8 +21,8 @@ connections:
         minutes: 7
     note: Up Zone 32 past the pawnshops to the station.
 map:
-  x: 1.6391
-  y: 2.6633
+  x: 1.6399
+  y: 2.6613
 ---
 
 # Gehenna Zone 32 Backstreets

@@ -4,5 +4,5 @@ name: "Gehenna District"
 learned: always known
 ---
 
-Home. Loud, a bit dangerous, and full of hungry people. I know it best by its
-markets and the back doors where deliveries come in.
+Home. Loud, slightly chaotic, and packed with hungry students. Know it best
+by its morning markets and loading docks where produce crates come in.

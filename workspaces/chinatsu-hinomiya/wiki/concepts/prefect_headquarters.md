@@ -4,5 +4,4 @@ name: "Prefect Team Headquarters"
 learned: always known
 ---
 
-The [[prefect_team]]'s headquarters. There is always something to be done here, and
-always someone who has not slept enough.
+The [[prefect_team]]'s headquarters - there's always another stack waiting here, and always at least one officer running on too little sleep.

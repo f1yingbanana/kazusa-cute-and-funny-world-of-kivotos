@@ -1,6 +1,4 @@
 ---
-pageType: entity
-entityType: place
 place_id: trinity_parfait
 name: "Étoile Parfait Parlour"
 learned: always known

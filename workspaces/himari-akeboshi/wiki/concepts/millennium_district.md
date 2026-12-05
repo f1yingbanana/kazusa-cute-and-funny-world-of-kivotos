@@ -4,4 +4,5 @@ name: "Millennium District"
 learned: always known
 ---
 
-The youngest and cleverest of the great districts. Fitting, since it has me.
+The youngest and cleverest of Kivotos's great districts - only natural, given
+that I reside here.

@@ -5,8 +5,8 @@ parent: slumpia_haunted_mansion
 place_id: room_rabu
 entry_minutes: 1
 map:
-  x: 1.8384
-  y: 1.5531
+  x: 1.8549
+  y: 1.5187
 ---
 
 # Rabu's Room

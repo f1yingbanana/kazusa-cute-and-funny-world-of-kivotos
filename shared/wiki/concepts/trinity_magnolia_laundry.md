@@ -5,8 +5,8 @@ parent: trinity_magnolia_east
 place_id: trinity_magnolia_laundry
 entry_minutes: 1
 map:
-  x: 0.7365
-  y: 2.2438
+  x: 0.7388
+  y: 2.2135
 known:
   trinity_school: knows
 ---

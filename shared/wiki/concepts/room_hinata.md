@@ -5,8 +5,8 @@ parent: trinity_cathedral_cloister
 place_id: room_hinata
 entry_minutes: 1
 map:
-  x: 0.9638
-  y: 2.4063
+  x: 0.9956
+  y: 2.4226
 ---
 
 # Hinata's Room

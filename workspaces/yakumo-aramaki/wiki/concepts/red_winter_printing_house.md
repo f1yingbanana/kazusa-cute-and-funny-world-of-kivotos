@@ -4,6 +4,7 @@ name: "Red Bear Printing House"
 learned: always known
 ---
 
-The [[publishing_department|Publishing Department]]'s printing works and the source of the _Red Bear_.
-Every credit Red Winter's culture runs on goes through these presses. The
-newsstand out front tells me by evening whether the week's issue was a success.
+The [[publishing_department|Publishing Department]]'s printing works and the
+source of the _Red Bear_. Every credit Red Winter's culture runs on goes through
+these presses, and the newsstand out front tells me by evening whether the
+week's issue was a success.

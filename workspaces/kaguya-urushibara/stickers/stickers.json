@@ -1,0 +1,52 @@
+{
+  "stickers": {
+    "amused": {
+      "look": "amused, eyes closed, a faint smirk"
+    },
+    "angry": {
+      "look": "angry, brows knit, mouth open as if shouting"
+    },
+    "annoyed": {
+      "look": "annoyed, half-lidded eyes, lips pressed flat"
+    },
+    "content": {
+      "look": "content, eyes closed, a gentle smile"
+    },
+    "determined": {
+      "look": "determined, eyes narrowed, teeth showing"
+    },
+    "excited": {
+      "look": "excited, eyes closed, a broad toothy grin"
+    },
+    "flustered": {
+      "look": "flustered, eyes squeezed shut, mouth open, a bead of sweat"
+    },
+    "happy": {
+      "look": "happy, a bright open-mouthed smile"
+    },
+    "laughing": {
+      "look": "laughing, eyes shut, mouth wide open"
+    },
+    "menacing": {
+      "look": "menacing, the upper face in shadow, eyes narrowed, a cold flat mouth"
+    },
+    "neutral": {
+      "look": "neutral, a soft closed-mouth smile, half-lidded eyes"
+    },
+    "serious": {
+      "look": "serious, a calm straight mouth, eyes steady"
+    },
+    "smug": {
+      "look": "smug, a small sly smile, eyes narrowed"
+    },
+    "surprised": {
+      "look": "surprised, eyes open, lips parted in a small o"
+    },
+    "tense": {
+      "look": "tense, eyes wide, teeth clenched"
+    },
+    "worried": {
+      "look": "worried, brows drawn, teeth gritted, a bead of sweat"
+    }
+  }
+}

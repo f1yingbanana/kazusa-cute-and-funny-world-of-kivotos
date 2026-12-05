@@ -15,8 +15,8 @@ connections:
         minutes: 2
     note: Through the gate into the Central Special Zone.
 map:
-  x: 0.3861
-  y: 1.1838
+  x: 0.3929
+  y: 1.1825
 ---
 
 # Shanhaijing Inner Gate

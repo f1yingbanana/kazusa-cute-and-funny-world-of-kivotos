@@ -1,9 +1,8 @@
 ---
 place_id: room_haruka
 name: "Haruka's Room"
-summary: "Home: my own room, where I live and sleep."
+summary: "Home: my tiny room upstairs where I live and sleep."
 learned: always known
 ---
 
-M-my room... it's tiny, and full of weeds in pots. I'm sorry. I can't stop
-bringing them home. They don't mind that it's dark in here, so we get along.
+M-my room... it's cramped and stuffed with weeds in pots. Sorry! I just can't stop hauling them back inside, and they don't mind how dark it gets in here, so we get along.

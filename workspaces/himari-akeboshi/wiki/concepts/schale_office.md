@@ -4,5 +4,6 @@ name: "SCHALE Office"
 learned: always known
 ---
 
-A person of deep trust works here, which is rare enough that I read their
-horoscope every week. Their heater, regrettably, is set for ordinary people.
+Home to one of the rarest souls I trust implicitly - rare enough that I check
+their horoscope every week. Regrettably, its thermostat is calibrated for
+plain, uncultured mortals.

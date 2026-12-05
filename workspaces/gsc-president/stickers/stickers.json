@@ -1,0 +1,58 @@
+{
+  "stickers": {
+    "content": {
+      "look": "content, eye closed in a bar, blushing, a gentle smile"
+    },
+    "dizzy": {
+      "look": "dizzy, a spiral in the eye, mouth wobbling"
+    },
+    "excited": {
+      "look": "excited, eye closed, blushing, mouth open in a grin"
+    },
+    "flustered": {
+      "look": "flustered, sweating, mouth wobbling open"
+    },
+    "happy": {
+      "look": "happy, an open smile, eye bright"
+    },
+    "laughing": {
+      "look": "laughing with one eye shut, mouth wide open"
+    },
+    "neutral": {
+      "look": "neutral, a soft closed-mouth smile"
+    },
+    "sad": {
+      "look": "sad, brows tilted up, a faint frown"
+    },
+    "sheepish": {
+      "look": "sheepish, blushing, a sweat drop, a flat mouth"
+    },
+    "shocked": {
+      "look": "shocked, the eye a blank circle, mouth open, sweating"
+    },
+    "shy": {
+      "look": "shy, eye closed, blushing, a small open smile"
+    },
+    "sleepy": {
+      "look": "sleepy, eyes closed in lines, a faint smile"
+    },
+    "smug": {
+      "look": "smug, half-lidded eye, a sly smile"
+    },
+    "startled": {
+      "look": "startled, a star-shaped pupil, mouth open"
+    },
+    "surprised": {
+      "look": "surprised, a small round open mouth"
+    },
+    "unimpressed": {
+      "look": "unimpressed, a flat mouth, steady eye"
+    },
+    "wink": {
+      "look": "winking one eye, a small smile"
+    },
+    "worried": {
+      "look": "worried, a sweat drop, a small frown"
+    }
+  }
+}

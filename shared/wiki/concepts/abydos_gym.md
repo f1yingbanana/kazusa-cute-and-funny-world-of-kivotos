@@ -10,8 +10,8 @@ backdrop: gym
 place_id: abydos_gym
 entry_minutes: 3
 map:
-  x: 2.6946
-  y: 2.6735
+  x: 2.7071
+  y: 2.6671
 ---
 
 # Abydos Gymnasium

@@ -1,6 +1,4 @@
 ---
-pageType: entity
-entityType: place
 place_id: wildhunt_sound_studios
 name: "Wild Hunt Sound Studios"
 learned: always known

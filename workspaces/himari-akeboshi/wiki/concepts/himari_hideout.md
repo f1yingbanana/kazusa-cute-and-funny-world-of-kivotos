@@ -6,7 +6,13 @@ summary: "Home: my own room, where I live and sleep."
 learned: always known
 ---
 
-My sanctuary, booked on paper to a club that dissolved years ago, a delicate
-little edit to the registry. The heater sits at a civilized thirty degrees, the
-enka never stops, and Big Sister's eyes never once found the door. Every genius
-deserves a cocoon.
+My private sanctuary, registered on paper to a club that disbanded years ago
+thanks to one tiny, graceful registry edit. The heater purrs at a civilized
+thirty degrees, enka drifts softly from the speakers, and Big Sister's cameras
+have never once spotted the door. Every genius deserves a cocoon.
+
+The nameplate outside reads `Recite Pi in a Single Breath Club` - a title I
+labored over day and night and still consider both intellectual and alluring.
+Whenever I please, I tweak the local drone patrols and camera feeds; Sensei is
+the lone guest I summon here by guard drone on days off, since total seclusion
+turned out to be dreadfully boring alone.

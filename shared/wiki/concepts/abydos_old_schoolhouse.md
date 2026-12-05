@@ -9,8 +9,8 @@ parent: abydos_school
 place_id: abydos_old_schoolhouse
 entry_minutes: 4
 map:
-  x: 2.6909
-  y: 2.6645
+  x: 2.7044
+  y: 2.6577
 ---
 
 # Abydos Old Schoolhouse 3

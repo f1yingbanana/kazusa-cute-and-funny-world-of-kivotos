@@ -11,8 +11,8 @@ backdrop: convenience
 place_id: angel_24_kousagi
 entry_minutes: 1
 map:
-  x: 1.5297
-  y: 1.6836
+  x: 1.4543
+  y: 1.6813
 ---
 
 # Angel 24, Kousagi Station Branch

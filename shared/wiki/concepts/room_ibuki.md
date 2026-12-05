@@ -6,8 +6,8 @@ backdrop: student-room
 place_id: room_ibuki
 entry_minutes: 1
 map:
-  x: 1.5132
-  y: 2.6463
+  x: 1.5103
+  y: 2.6396
 ---
 
 # Ibuki's Room

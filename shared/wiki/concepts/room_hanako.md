@@ -6,8 +6,8 @@ backdrop: student-room
 place_id: room_hanako
 entry_minutes: 1
 map:
-  x: 0.7374
-  y: 2.2618
+  x: 0.7397
+  y: 2.2315
 ---
 
 # Hanako's Room

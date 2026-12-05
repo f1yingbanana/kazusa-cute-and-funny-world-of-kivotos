@@ -8,8 +8,8 @@ parent: shanhaijing_promenade
 place_id: shanhaijing_dawn_market
 entry_minutes: 2
 map:
-  x: 0.4395
-  y: 1.2034
+  x: 0.4463
+  y: 1.2021
 ---
 
 # Promenade Dawn Market

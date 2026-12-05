@@ -11,8 +11,8 @@ parent: hyakkiyako_old_schoolhouse_lane
 place_id: ninjutsu_old_building
 entry_minutes: 3
 map:
-  x: 0.6944
-  y: 0.9316
+  x: 0.6798
+  y: 0.9359
 ---
 
 # Old Schoolhouse No. 38

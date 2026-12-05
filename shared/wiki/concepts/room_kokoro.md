@@ -5,8 +5,8 @@ parent: odyssey_calypso
 place_id: room_kokoro
 entry_minutes: 1
 map:
-  x: 2.0035
-  y: 1.6566
+  x: 2.0359
+  y: 1.6504
 ---
 
 # Kokoro's Cabin

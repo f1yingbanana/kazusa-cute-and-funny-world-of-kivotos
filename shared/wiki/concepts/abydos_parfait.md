@@ -7,8 +7,8 @@ parent: abydos_border_town
 place_id: abydos_parfait
 entry_minutes: 2
 map:
-  x: 2.61
-  y: 2.6783
+  x: 2.6069
+  y: 2.6752
 ---
 
 # Desert Rose Parlour

@@ -8,8 +8,8 @@ backdrop: hyakkiyako-square-stage
 place_id: hyakkiyako_movie_stage
 entry_minutes: 1
 map:
-  x: 0.8429
-  y: 0.8846
+  x: 0.8465
+  y: 0.8815
 ---
 
 # Movie Village Open-Air Stage

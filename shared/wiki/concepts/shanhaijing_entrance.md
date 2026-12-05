@@ -16,8 +16,8 @@ connections:
         minutes: 3
     note: Out through the red arch to the station.
 map:
-  x: 0.3956
-  y: 1.1822
+  x: 0.4024
+  y: 1.1809
 ---
 
 # Shanhaijing Entrance Compounds

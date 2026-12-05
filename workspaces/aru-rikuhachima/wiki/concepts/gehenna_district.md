@@ -4,5 +4,6 @@ name: "Gehenna District"
 learned: always known
 ---
 
-My territory. One day every alley in Gehenna will know the name Problem
-Solver 68. Some of them already do, for the wrong reasons.
+My home turf! Someday every back alley in Gehenna will whisper Problem Solver
+68's name in awe - okay, a few already know it right now, just not quite for
+the cool reasons yet!

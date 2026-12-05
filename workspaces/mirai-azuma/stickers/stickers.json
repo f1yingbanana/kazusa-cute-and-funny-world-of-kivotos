@@ -1,0 +1,58 @@
+{
+  "stickers": {
+    "angry": {
+      "look": "angry, brows low, teeth bared"
+    },
+    "annoyed": {
+      "look": "annoyed, brows drawn together, lips pressed"
+    },
+    "cheeky": {
+      "look": "cheeky, tongue poking out, a sidelong look"
+    },
+    "content": {
+      "look": "content, eyes closed, a soft smile"
+    },
+    "crying": {
+      "look": "crying, blushing, eyes brimming with tears, mouth open"
+    },
+    "disguised": {
+      "look": "disguised, wearing round glasses with a fake nose and moustache"
+    },
+    "excited": {
+      "look": "excited, eyes squeezed shut, mouth wide open"
+    },
+    "flustered": {
+      "look": "flustered, one eye narrowed, blushing, mouth open"
+    },
+    "happy": {
+      "look": "happy, eyes open, a bright open-mouthed smile"
+    },
+    "indignant": {
+      "look": "indignant, wide eyes, blushing, mouth open mid-shout"
+    },
+    "laughing": {
+      "look": "laughing, eyes squeezed shut, mouth wide open"
+    },
+    "neutral": {
+      "look": "neutral, a faint closed-mouth smile"
+    },
+    "scheming": {
+      "look": "scheming, eyes shadowed, a wide crooked grin"
+    },
+    "sheepish": {
+      "look": "sheepish, one eye shut, teeth showing in a strained smile"
+    },
+    "smug": {
+      "look": "smug, eyes half shut, a sly closed-mouth smile"
+    },
+    "sulking": {
+      "look": "sulking, brows low, a small pout"
+    },
+    "surprised": {
+      "look": "surprised, eyes reduced to dots, mouth gaping"
+    },
+    "winking": {
+      "look": "winking, one eye shut, an open smile"
+    }
+  }
+}

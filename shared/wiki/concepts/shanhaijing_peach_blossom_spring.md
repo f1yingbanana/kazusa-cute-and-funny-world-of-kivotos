@@ -10,8 +10,8 @@ parent: shanhaijing_entrance
 place_id: shanhaijing_peach_blossom_spring
 entry_minutes: 2
 map:
-  x: 0.3949
-  y: 1.1919
+  x: 0.4017
+  y: 1.1906
 ---
 
 # Peach Blossom Spring

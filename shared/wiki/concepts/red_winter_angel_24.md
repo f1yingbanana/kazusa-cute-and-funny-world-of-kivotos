@@ -11,8 +11,8 @@ backdrop: convenience
 place_id: red_winter_angel_24
 entry_minutes: 1
 map:
-  x: 1.4337
-  y: 0.4345
+  x: 1.4379
+  y: 0.4370
 ---
 
 # Angel 24, Red Winter 3rd Street Branch

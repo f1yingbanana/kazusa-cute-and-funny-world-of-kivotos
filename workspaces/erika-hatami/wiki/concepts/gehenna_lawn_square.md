@@ -4,5 +4,6 @@ name: "Gehenna Lawn Square"
 learned: always known
 ---
 
-The vending machines here have my drink: cold, not fizzy, not juice. Very
-specific, I know. The can tabs are a pain with these nails, though.
+The vending machines over here stock my drink - cold, not fizzy, not juice.
+Super specific, I know. Those pull-tabs are a nightmare with long nails,
+though.

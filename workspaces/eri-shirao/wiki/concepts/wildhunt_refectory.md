@@ -4,5 +4,4 @@ name: "Wild Hunt Refectory"
 learned: always known
 ---
 
-Where we refuel between spells. Room 404 has its own table, naturally. I always
-save dessert for later in my pocket. A witch needs reserves.
+Fuel stop between spells! Room 404 practically has its own reserved table by now, and I always pocket a pastry or sweet for later - a magician never lets her mana reserves hit zero.

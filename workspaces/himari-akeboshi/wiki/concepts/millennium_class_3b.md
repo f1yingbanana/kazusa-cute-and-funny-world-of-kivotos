@@ -4,6 +4,7 @@ name: "Millennium Class 3-B"
 learned: always known
 ---
 
-My homeroom, in theory. The sickly beautiful super-genius attends when her
-constitution permits, which is about as often as a comet. My classmates have
-made peace with my empty chair. It is a very elegant chair.
+My homeroom, purely in theory. This sickly, dazzling super-genius graces
+attendance whenever her delicate constitution allows - roughly with the
+frequency of a rare comet. My classmates have made peace with my empty seat;
+admittedly, it's a very graceful seat.

@@ -7,8 +7,8 @@ parent: hyakkiyako_movie_village
 place_id: hyakkiyako_cinema
 entry_minutes: 1
 map:
-  x: 0.8421
-  y: 0.8653
+  x: 0.8457
+  y: 0.8622
 ---
 
 # Kinema Hyakkiyako

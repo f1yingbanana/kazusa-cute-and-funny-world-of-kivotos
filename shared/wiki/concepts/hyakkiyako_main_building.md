@@ -11,8 +11,8 @@ parent: hyakkiyako_school
 place_id: hyakkiyako_main_building
 entry_minutes: 2
 map:
-  x: 0.7201
-  y: 0.9944
+  x: 0.7115
+  y: 1.0040
 ---
 
 # Hyakkiyako Main Academy Building

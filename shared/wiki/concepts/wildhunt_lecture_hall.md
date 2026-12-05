@@ -8,8 +8,8 @@ backdrop: wildhunt-classroom
 place_id: wildhunt_lecture_hall
 entry_minutes: 1
 map:
-  x: 0.6234
-  y: 1.6889
+  x: 0.6125
+  y: 1.6904
 ---
 
 # Wild Hunt Grand Lecture Hall

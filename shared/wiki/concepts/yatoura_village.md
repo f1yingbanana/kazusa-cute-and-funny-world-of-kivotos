@@ -11,8 +11,8 @@ backdrop: fishing-village
 place_id: yatoura_village
 entry_minutes: 35
 map:
-  x: 2.0029
-  y: 1.5904
+  x: 2.0486
+  y: 1.5695
 ---
 
 # Yatoura Fishing Village

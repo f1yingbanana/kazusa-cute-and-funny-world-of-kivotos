@@ -1,6 +1,4 @@
 ---
-pageType: entity
-entityType: place
 place_id: trinity_riverside
 name: "Trinity Riverside Path"
 learned: always known

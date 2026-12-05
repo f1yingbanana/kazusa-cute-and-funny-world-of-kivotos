@@ -10,8 +10,8 @@ backdrop: schale-cafeteria
 place_id: schale_cafeteria
 entry_minutes: 1
 map:
-  x: 1.4358
-  y: 1.6639
+  x: 1.3490
+  y: 1.6665
 ---
 
 # SCHALE Cafeteria

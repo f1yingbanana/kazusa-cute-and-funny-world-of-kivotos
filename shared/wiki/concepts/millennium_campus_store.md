@@ -7,7 +7,7 @@ parent: millennium_square
 place_id: millennium_campus_store
 entry_minutes: 1
 map:
-  x: 2.7047
+  x: 2.7044
   y: 1.6622
 ---
 

@@ -17,8 +17,8 @@ connections:
         minutes: 6
     note: The private road back to campus; a car is always waiting at the gate.
 map:
-  x: 0.8229
-  y: 2.4412
+  x: 0.7800
+  y: 2.4530
 ---
 
 # Tea Party Residence

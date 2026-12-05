@@ -5,5 +5,5 @@ summary: "Home: my own room, where I live and sleep."
 learned: always known
 ---
 
-My room. The wall planner has the Chairwoman's entire week in five colours, and
-I am the only one who keeps it current. I sleep here. Mostly.
+My room. The wall planner tracks the Chairwoman's whole week in five colors,
+and nobody touches it besides me. I actually sleep here - most nights, anyway.

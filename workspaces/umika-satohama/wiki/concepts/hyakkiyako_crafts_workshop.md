@@ -4,6 +4,4 @@ name: "Hyakkiyako Traditional Crafts Workshop"
 learned: always known
 ---
 
-Dye vats, lacquer, and festival-doll making! I bring every visiting tour group
-through here because you cannot understand a palanquin until you have watched
-someone paint one!
+Dye vats, gleaming lacquer, and traditional festival-doll making! I guide every visiting school group straight through here because you truly can't appreciate a palanquin until you've watched a craftsperson paint one!

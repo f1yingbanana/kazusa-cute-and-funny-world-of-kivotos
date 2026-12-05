@@ -4,6 +4,4 @@ name: "Hyakkaryouran Council Hall"
 learned: always known
 ---
 
-The council room. Meetings morning and evening, the patrol map on the table, and
-our President back at the head of it. I don't say how glad I am about that. I
-just show up early. Every time.
+Our council room! Morning and evening briefings, Kikyou's patrol map spread across the table, and President Nagusa right back at the head where she belongs. I'm not going to get sappy about how relieved that makes me - I just show up early without fail!

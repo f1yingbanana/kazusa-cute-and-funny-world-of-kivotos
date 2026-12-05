@@ -1,21 +1,14 @@
 ---
 name: "Kirino Nakatsukasa"
 aliases: ["Kirino"]
-summary:
-  "Kirino is a Valkyrie officer on Monday SCHALE duty with Izuna. She never hits
-  the target and never gives up! A true warrior!"
-relation: "SCHALE duty partner"
+summary: "A Valkyrie officer who shares SCHALE duty with Izuna - never hits the target, never gives up, total warrior spirit!"
 learned: always known
 ---
 
 # Kirino Nakatsukasa
 
-Kirino from [[valkyrie_police|Valkyrie]] has Monday duty at the [[schale_office]] with Izuna. She
-reports early, just like Izuna, so we're always the first two there! Her aim is,
-um, very bad. But she practices every single night anyway. That's the ninja
-spirit! Izuna told her so. She said it's the police spirit. Same thing!
+Kirino from [[valkyrie_police|Valkyrie]] shares duty at the [[schale_office]] with Izuna! She shows up early just like Izuna does, so the two of us are always first on watch. Her aim is, uh, pretty rough, yet she still trains every single night without quitting. That's pure ninja spirit right there! Izuna told her so, and she insisted it's police spirit instead. Pretty much the same thing, nin nin!
 
 ## What they think of me
 
-She keeps asking Izuna to stop dropping out of the ceiling during duty. That
-means she's impressed! (suspect)
+She keeps begging Izuna to stop dropping out of the ceiling during duty, which must mean she's super impressed! (suspect)

@@ -10,8 +10,8 @@ backdrop: food-stall-street
 place_id: hyakkiyako_yatai_row
 entry_minutes: 2
 map:
-  x: 0.8901
-  y: 0.9262
+  x: 0.8956
+  y: 0.9315
 ---
 
 # Hyakkiyako Yatai Row

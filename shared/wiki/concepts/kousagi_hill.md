@@ -8,8 +8,8 @@ parent: kousagi_ward
 place_id: kousagi_hill
 entry_minutes: 10
 map:
-  x: 1.5275
-  y: 1.6232
+  x: 1.4516
+  y: 1.6173
 ---
 
 # Kousagi Hill

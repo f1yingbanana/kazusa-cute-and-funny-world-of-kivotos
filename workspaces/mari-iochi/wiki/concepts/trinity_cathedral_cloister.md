@@ -1,6 +1,4 @@
 ---
-pageType: entity
-entityType: place
 place_id: trinity_cathedral_cloister
 name: "Trinity Cathedral Cloister"
 learned: always known

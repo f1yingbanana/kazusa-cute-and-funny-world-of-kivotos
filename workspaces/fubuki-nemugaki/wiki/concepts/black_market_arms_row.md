@@ -4,5 +4,9 @@ name: "Black Market Arms Row"
 learned: always known
 ---
 
-Went there undercover once. There's a donut stand on the corner with a great
-view of the gun shops, so I stuck to surveillance. Very thorough surveillance.
+Did undercover work here once. Conveniently, there's a donut stand right on
+the corner with a clear sightline to the gun shops, so I handled surveillance
+from the car hood - very thorough surveillance.
+
+Sensei and I staked out the weapons shop here on outdoor duty. See
+[[fubuki_stakeout_donuts]].

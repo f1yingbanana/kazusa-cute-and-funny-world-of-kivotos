@@ -11,8 +11,8 @@ parent: red_winter_school
 place_id: red_winter_labor_office
 entry_minutes: 3
 map:
-  x: 1.5305
-  y: 0.3259
+  x: 1.5314
+  y: 0.3254
 ---
 
 # Labor Party Workforce Office

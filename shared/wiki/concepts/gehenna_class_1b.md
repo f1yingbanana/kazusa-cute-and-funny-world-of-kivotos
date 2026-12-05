@@ -8,8 +8,8 @@ backdrop: gehenna-classroom
 place_id: gehenna_class_1b
 entry_minutes: 1
 map:
-  x: 1.4804
-  y: 2.8312
+  x: 1.4611
+  y: 2.8441
 ---
 
 # Gehenna Class 1-B

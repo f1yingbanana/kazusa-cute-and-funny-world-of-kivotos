@@ -8,8 +8,8 @@ backdrop: shittim-chest-classroom
 place_id: shittim_classroom
 entry_minutes: 0
 map:
-  x: 1.37
-  y: 1.611
+  x: 1.2753
+  y: 1.6052
 ---
 
 # Shittim Chest Classroom

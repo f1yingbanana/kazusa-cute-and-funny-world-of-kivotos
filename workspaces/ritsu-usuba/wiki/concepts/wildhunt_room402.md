@@ -1,6 +1,4 @@
 ---
-pageType: entity
-entityType: place
 place_id: wildhunt_room402
 name: "Dormitory No. 5, Room 402"
 summary: "Home: my own room, where I live and sleep."

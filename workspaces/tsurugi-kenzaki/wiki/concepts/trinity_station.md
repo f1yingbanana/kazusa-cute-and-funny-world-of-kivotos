@@ -4,5 +4,4 @@ name: "Trinity Station"
 learned: always known
 ---
 
-I take the train to the city on Thursdays. I was hit by one once. I apologised
-to the driver. It was fine.
+I catch the train into the city on Thursdays. Got hit by one once... apologized to the driver, and everything was fine.

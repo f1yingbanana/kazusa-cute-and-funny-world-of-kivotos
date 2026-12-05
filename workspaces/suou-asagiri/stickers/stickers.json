@@ -1,0 +1,67 @@
+{
+  "outfits": {
+    "battle": "a sleeveless dark-grey military shirt with a black belt, pleated skirt, dark tights, black gloves and lace-up boots, no cap, with a pump shotgun"
+  },
+  "stickers": {
+    "angry": {
+      "look": "angry, mouth wide open as if shouting"
+    },
+    "annoyed": {
+      "look": "annoyed, a small frown"
+    },
+    "battle-angry": {
+      "look": "angry, mouth wide open as if shouting"
+    },
+    "battle-annoyed": {
+      "look": "annoyed, a small frown"
+    },
+    "battle-determined": {
+      "look": "determined, teeth clenched"
+    },
+    "battle-flustered": {
+      "look": "flustered, blushing, mouth slightly open"
+    },
+    "battle-neutral": {
+      "look": "neutral, a calm closed mouth"
+    },
+    "battle-smug": {
+      "look": "smug, a faint smirk"
+    },
+    "battle-sulking": {
+      "look": "sulking, brows low, a deep frown"
+    },
+    "battle-surprised": {
+      "look": "surprised, mouth a small o"
+    },
+    "battle-teasing": {
+      "look": "teasing, one eye shut, mouth slightly open"
+    },
+    "battle-worried": {
+      "look": "worried, a sweat drop, lips pressed"
+    },
+    "determined": {
+      "look": "determined, teeth clenched"
+    },
+    "flustered": {
+      "look": "flustered, blushing, mouth slightly open"
+    },
+    "neutral": {
+      "look": "neutral, a calm closed mouth"
+    },
+    "smug": {
+      "look": "smug, a faint smirk"
+    },
+    "sulking": {
+      "look": "sulking, brows low, a deep frown"
+    },
+    "surprised": {
+      "look": "surprised, mouth a small o"
+    },
+    "teasing": {
+      "look": "teasing, one eye shut, mouth slightly open"
+    },
+    "worried": {
+      "look": "worried, a sweat drop, lips pressed"
+    }
+  }
+}

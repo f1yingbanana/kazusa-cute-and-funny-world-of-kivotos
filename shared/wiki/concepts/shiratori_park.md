@@ -11,8 +11,8 @@ backdrop: park
 place_id: shiratori_park
 entry_minutes: 10
 map:
-  x: 1.9025
-  y: 1.5044
+  x: 1.9232
+  y: 1.4652
 ---
 
 # Shiratori Neighborhood Park

@@ -1,8 +1,7 @@
 ---
-wiki_id: arcade_combos_and_records
-title: Arcade Combos & High Scores
-category: gaming
-tags: [arcade, fighting_games, combos, high_scores]
+name: Arcade Combos & High Scores
+summary: "My training notes from the arcade by the station."
+learned: always known
 ---
 
 # Arcade Combos & High Scores

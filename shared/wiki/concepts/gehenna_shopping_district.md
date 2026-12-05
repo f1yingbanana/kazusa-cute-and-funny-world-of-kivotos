@@ -20,8 +20,8 @@ connections:
         minutes: 10
     note: Up the hill road to the main gate.
 map:
-  x: 1.5574
-  y: 2.7136
+  x: 1.5517
+  y: 2.7079
 ---
 
 # Gehenna Shopping District
@@ -31,3 +31,9 @@ toward [[gehenna_school|the academy]]: family diners, ramen counters, a
 [[gehenna_chirp_supermarket|supermarket]], cafés and second-hand shops. Students
 fill it after school; chain restaurants and old family shops wage quiet wars for
 the corners.
+
+One market street of greengrocers, butchers and spice stalls buys most of its
+stock through [[nyao_foods|Nyao Foods]]. It was the stage of a New Year osechi
+cook-off, judged by the Merchants Guild and broadcast by Kronos, in which
+[[gehenna_sparrow|Diner Sparrow]] beat Nyao Foods, and of the street festival
+that followed ([[sparrow_osechi_cookoff]]).

@@ -7,8 +7,8 @@ parent: wildhunt_canal_town
 place_id: wildhunt_crepes
 entry_minutes: 1
 map:
-  x: 0.7703
-  y: 1.6174
+  x: 0.7714
+  y: 1.6168
 ---
 
 # Ponte Crepes

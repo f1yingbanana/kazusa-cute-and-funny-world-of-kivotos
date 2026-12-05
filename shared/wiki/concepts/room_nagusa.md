@@ -6,8 +6,8 @@ backdrop: tatami-room
 place_id: room_nagusa
 entry_minutes: 1
 map:
-  x: 0.7774
-  y: 0.8041
+  x: 0.7761
+  y: 0.7994
 ---
 
 # Nagusa's Room

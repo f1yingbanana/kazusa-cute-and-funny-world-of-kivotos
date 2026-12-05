@@ -4,6 +4,4 @@ name: "Tsukimi-sou Dormitory"
 learned: always known
 ---
 
-The old wooden house by the river. [[niya-amachi|Niya]] and [[kaho-kuwakami|Kaho]] are on my hall. The floors
-creak in a friendly way. The landlady counts us every night, and I am usually
-there to be counted. Usually.
+The old wooden dorm by the river where [[niya-amachi|Niya]] and [[kaho-kuwakami|Kaho]] live down my hall. The floorboards creak in a friendly way. The landlady does roll call every night, and I make it back in time almost every evening.

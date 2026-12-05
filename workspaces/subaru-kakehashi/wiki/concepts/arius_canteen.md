@@ -4,6 +4,4 @@ name: "Arius Reconstruction Canteen"
 learned: always known
 ---
 
-Trinity volunteers ladle out the soup, free. I'm grateful. I am. ...It's
-complicated. The kids eat well, and that's what matters, so I say thank you and
-mean most of it.
+Trinity volunteers ladle out hot soup here for free. I'm genuinely grateful, complicated as the whole arrangement feels, because the kids are eating well and that's what counts - so I say thank you and mean most of it.

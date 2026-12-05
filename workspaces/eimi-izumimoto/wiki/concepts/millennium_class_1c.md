@@ -4,5 +4,4 @@ name: "Millennium Class 1-C"
 learned: always known
 ---
 
-Homeroom. I sit by the window, because it opens. Between lessons I read
-magazines to research what girls my age like. Research is research.
+Homeroom. Claimed the window seat because it actually opens. Between lectures I skim fashion magazines to research what girls my age are into - research is research.

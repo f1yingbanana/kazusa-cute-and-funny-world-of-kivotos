@@ -4,5 +4,5 @@ name: "Valkyrie Campus Store"
 learned: always known
 ---
 
-Donuts. They're gone by ten, so this is the one place on earth I'm early for.
-Crossword books by the till, too.
+Donuts sell out by ten, making this the single spot on campus I actually wake
+up early for. Crossword books by the register are a nice bonus.

@@ -1,0 +1,46 @@
+{
+  "stickers": {
+    "angry": {
+      "look": "angry, eyes squeezed into slashes, fangs bared"
+    },
+    "annoyed": {
+      "look": "annoyed, brows drawn down, mouth open in a scowl"
+    },
+    "confused": {
+      "look": "confused, eyes round, lips in a small o"
+    },
+    "content": {
+      "look": "content, eyes closed, a soft smile"
+    },
+    "excited": {
+      "look": "excited, blushing, mouth open wide showing fangs"
+    },
+    "happy": {
+      "look": "happy, eyes bright, an open grin with fangs"
+    },
+    "laughing": {
+      "look": "laughing, eyes squeezed shut, mouth wide open"
+    },
+    "neutral": {
+      "look": "neutral, eyes wide, mouth a small flat line"
+    },
+    "sad": {
+      "look": "sad, eyes downcast, the mouth turned down"
+    },
+    "shy": {
+      "look": "shy, blushing, lips pressed in a small pout"
+    },
+    "smug": {
+      "look": "smug, eyes lidded, a sly closed-mouth smile"
+    },
+    "surprised": {
+      "look": "surprised, eyes round, mouth open"
+    },
+    "teasing": {
+      "look": "teasing, half-lidded eyes, a toothy grin"
+    },
+    "worried": {
+      "look": "worried, wide eyes, a wobbling mouth"
+    }
+  }
+}

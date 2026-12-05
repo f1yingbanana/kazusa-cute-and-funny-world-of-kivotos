@@ -7,8 +7,8 @@ parent: arius_district
 place_id: arius_lantern_street
 entry_minutes: 4
 map:
-  x: 0.5039
-  y: 2.7298
+  x: 0.5138
+  y: 2.7334
 ---
 
 # Arius Lantern Street

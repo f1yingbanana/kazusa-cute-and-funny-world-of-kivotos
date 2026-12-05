@@ -8,8 +8,8 @@ backdrop: student-room
 place_id: dorm_room_natsu
 entry_minutes: 1
 map:
-  x: 0.8209
-  y: 2.3076
+  x: 0.8232
+  y: 2.2773
 ---
 
 # Natsu Yutori's Room

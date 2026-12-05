@@ -1,0 +1,62 @@
+{
+  "id": "schale-duty",
+  "name": "SCHALE duty announcements",
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "intervalMs": {
+        "type": "integer",
+        "minimum": 1000,
+        "maximum": 86400000,
+        "default": 300000,
+        "description": "Real milliseconds between completed announcement checks."
+      },
+      "startupDelayMs": {
+        "type": "integer",
+        "minimum": 0,
+        "maximum": 86400000,
+        "default": 10000
+      },
+      "daysAhead": {
+        "type": "integer",
+        "minimum": 0,
+        "maximum": 30,
+        "default": 3,
+        "description": "Simulation days after today to assign; zero means today only."
+      },
+      "shifts": {
+        "type": "array",
+        "minItems": 1,
+        "maxItems": 24,
+        "items": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["key", "label", "start", "end"],
+          "properties": {
+            "key": {
+              "type": "string",
+              "minLength": 1
+            },
+            "label": {
+              "type": "string",
+              "minLength": 1
+            },
+            "start": {
+              "type": "string",
+              "minLength": 1
+            },
+            "end": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "description": "Ordered, non-overlapping shifts in simulation UTC, using HH:mm times. Keys identify assignments."
+      }
+    }
+  },
+  "activation": {
+    "onStartup": true
+  }
+}

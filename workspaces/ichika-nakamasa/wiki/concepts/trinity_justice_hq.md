@@ -1,6 +1,4 @@
 ---
-pageType: entity
-entityType: place
 place_id: trinity_justice_hq
 name: "Justice Task Force Headquarters"
 learned: always known

@@ -16,8 +16,8 @@ connections:
         minutes: 3
     note: Along the quay to the station.
 map:
-  x: 0.7741
-  y: 1.6263
+  x: 0.7752
+  y: 1.6257
 ---
 
 # Wild Hunt Canal Town

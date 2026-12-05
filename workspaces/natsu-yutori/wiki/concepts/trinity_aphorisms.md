@@ -1,8 +1,7 @@
 ---
-wiki_id: trinity_aphorisms
-title: Trinity Aphorisms
-category: poetry
-tags: [aphorisms, poetry, reflections, quotes]
+name: Trinity Aphorisms
+summary: "Poetic verses and aphorisms on halos, parfaits and fierce cats."
+learned: always known
 ---
 
 # Trinity Aphorisms

@@ -1,0 +1,28 @@
+{
+  "stickers": {
+    "confused": {
+      "look": "confused, mouth slightly open, eyes glancing to the side"
+    },
+    "content": {
+      "look": "content, eyes closed, lips softly closed"
+    },
+    "happy": {
+      "look": "happy, eyes closed, a gentle smile"
+    },
+    "neutral": {
+      "look": "neutral, calm gaze, lips closed"
+    },
+    "shy": {
+      "look": "shy, a faint blush, lips closed in a small smile"
+    },
+    "sleepy": {
+      "look": "sleepy, eyes closed, a flat relaxed mouth"
+    },
+    "surprised": {
+      "look": "surprised, eyes wide, mouth a little open"
+    },
+    "worried": {
+      "look": "worried, brows soft, lips parted"
+    }
+  }
+}

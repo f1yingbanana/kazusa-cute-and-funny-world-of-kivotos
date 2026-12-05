@@ -4,5 +4,5 @@ name: "SCHALE Office"
 learned: always known
 ---
 
-Sensei's office. I come by for advice, or to drag [[sensei]] shopping. I try not to
-drag too hard.
+Sensei's office. Usually drop by for advice - or to haul [[sensei]] out window
+shopping. Try not to drag them around *too* hard.

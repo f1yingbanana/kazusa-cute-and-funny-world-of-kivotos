@@ -1,6 +1,4 @@
 ---
-pageType: entity
-entityType: place
 place_id: wildhunt_crepes
 name: "Ponte Crepes"
 learned: always known

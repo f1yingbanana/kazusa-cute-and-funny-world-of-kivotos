@@ -7,8 +7,8 @@ parent: red_winter_3rd_street
 place_id: red_winter_beluga_market
 entry_minutes: 3
 map:
-  x: 1.4147
-  y: 0.4296
+  x: 1.4189
+  y: 0.4321
 ---
 
 # Beluga Market

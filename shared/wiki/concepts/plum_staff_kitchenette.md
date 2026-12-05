@@ -8,8 +8,8 @@ parent: plum_garden_staff_house
 place_id: plum_staff_kitchenette
 entry_minutes: 1
 map:
-  x: 0.1888
-  y: 1.288
+  x: 0.1854
+  y: 1.2913
 ---
 
 # Plum Blossom Staff Kitchenette

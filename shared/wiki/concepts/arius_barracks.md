@@ -8,8 +8,8 @@ parent: arius_school
 place_id: arius_barracks
 entry_minutes: 3
 map:
-  x: 0.5211
-  y: 2.7713
+  x: 0.5219
+  y: 2.7742
 ---
 
 # Nicomedia Barracks

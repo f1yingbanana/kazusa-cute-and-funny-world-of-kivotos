@@ -4,6 +4,6 @@ name: "Gehenna Class 2-D"
 learned: always known
 ---
 
-Officially, my homeroom. The officers who want to arrest me sit two rows over,
-so I keep my coat on and my exits planned. A professional attends class.
-Sometimes.
+My official homeroom! Having Prefect officers who'd love to arrest me sitting
+two rows away forces me to keep my coat draped and my escape routes mapped - a
+true professional shows up to class! Mostly.

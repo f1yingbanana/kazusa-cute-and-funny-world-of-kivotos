@@ -5,6 +5,4 @@ aliases: ["Veritas lounge"]
 learned: always known
 ---
 
-[[veritas]]'s base. I rotate the door code every week and keep telling the younger
-members that "it was easy to get in" is not a justification. The air
-conditioning is set to arctic; I keep a cardigan on my chair.
+[[veritas]]'s home base. I rotate the door code every week and keep drilling into the juniors that *"the door was unlocked"* isn't legal authorization. Air conditioning stays cranked to arctic, so I leave a cardigan draped on my chair.

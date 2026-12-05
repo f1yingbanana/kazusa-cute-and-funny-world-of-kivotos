@@ -10,8 +10,8 @@ parent: red_winter_school
 place_id: red_winter_library
 entry_minutes: 4
 map:
-  x: 1.5544
-  y: 0.3365
+  x: 1.5553
+  y: 0.3360
 ---
 
 # Red Winter Federal Library
@@ -22,7 +22,10 @@ almost no budget: one heater that works, purchase requests that come back
 rejected, and a fierce rule against dog-earing. Past the
 [[red_winter_library_reading_hall|reading hall]] the
 [[red_winter_library_stacks|closed stacks]] run deep into the building. Other
-students mostly come in to hide, nap or escape a coup.
+students mostly come in to hide, nap or escape a coup. The building stands at
+the top of a steep hill, its stacks hold rare books found nowhere else in Red
+Winter, and [[cherino-renkawa|the president]] is one of the few regular
+visitors, mostly to nap.
 
 ## At the very back
 

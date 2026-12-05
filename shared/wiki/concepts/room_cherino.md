@@ -5,8 +5,8 @@ parent: red_winter_secretariat
 place_id: room_cherino
 entry_minutes: 1
 map:
-  x: 1.4862
-  y: 0.2784
+  x: 1.4871
+  y: 0.2779
 ---
 
 # Cherino's Room

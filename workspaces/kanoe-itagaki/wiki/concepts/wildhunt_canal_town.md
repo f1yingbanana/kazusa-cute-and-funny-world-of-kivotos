@@ -1,6 +1,4 @@
 ---
-pageType: entity
-entityType: place
 place_id: wildhunt_canal_town
 name: "Wild Hunt Canal Town"
 learned: always known

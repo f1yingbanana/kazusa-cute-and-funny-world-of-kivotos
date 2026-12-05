@@ -6,8 +6,8 @@ backdrop: valkyrie-student-room
 place_id: room_fubuki
 entry_minutes: 1
 map:
-  x: 1.8815
-  y: 1.4449
+  x: 1.8902
+  y: 1.4062
 ---
 
 # Fubuki's Room

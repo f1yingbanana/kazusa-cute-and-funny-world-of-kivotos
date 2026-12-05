@@ -7,8 +7,8 @@ parent: gehenna_dorm13
 place_id: gehenna_dorm13_lobby
 entry_minutes: 1
 map:
-  x: 1.4951
-  y: 2.5757
+  x: 1.4922
+  y: 2.5690
 ---
 
 # Dormitory No. 13 Lobby

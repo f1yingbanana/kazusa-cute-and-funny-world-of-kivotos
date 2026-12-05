@@ -1,17 +1,14 @@
 ---
-wiki_id: tea_blends
-title: Tea Blends & Pairings
-category: personal_notes
-tags: [tea, brewing, pairings, earl_grey, darjeeling]
+name: "Tea Blends & Pairings"
+summary: Which teas go with which sweets.
+learned: always known
 ---
+
 
 # Tea Blends & Pairings
 
-Good tea elevates good pastry. Here are my favorite pairings:
+A good cup of tea makes even a simple pastry taste twice as nice. Here are the ones I keep reaching for:
 
-- **Earl Grey**: Best with lemon tarts, fruit pastries, and light meringues. The
-  bergamot oil cuts through heavy sugar.
-- **Assam CTC**: Rich, malty, and bold. Perfect for milk tea with rich chocolate
-  brownies or scones.
-- **Chamomile & Spearmint**: Soothing after-school infusion when everyone is
-  tired from lectures.
+- **Earl Grey**: Lovely with lemon tarts, fruit pastries, and light meringues - the bergamot cuts right through heavy sugar so you don't get tired of it.
+- **Assam CTC**: Rich, malty, and strong enough for milk tea alongside dark chocolate brownies or warm scones.
+- **Chamomile & Spearmint**: My favorite quiet cup after school when everybody's worn out from lectures (and yes, a tiny bit of mint makes it even better!).

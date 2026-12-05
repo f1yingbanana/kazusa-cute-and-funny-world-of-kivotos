@@ -12,8 +12,8 @@ backdrop: gehenna-council-hall
 place_id: pandemonium_headquarters
 entry_minutes: 4
 map:
-  x: 1.467
-  y: 2.8898
+  x: 1.4569
+  y: 2.9024
 ---
 
 # Pandemonium Society Headquarters

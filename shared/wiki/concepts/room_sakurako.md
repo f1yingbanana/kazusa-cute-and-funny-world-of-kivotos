@@ -5,8 +5,8 @@ parent: trinity_cathedral_cloister
 place_id: room_sakurako
 entry_minutes: 1
 map:
-  x: 0.9769
-  y: 2.4127
+  x: 1.0087
+  y: 2.4290
 ---
 
 # Sakurako's Room

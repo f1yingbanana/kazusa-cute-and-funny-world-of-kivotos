@@ -5,8 +5,8 @@ parent: momoyodou
 place_id: room_shizuko
 entry_minutes: 1
 map:
-  x: 0.8762
-  y: 0.8935
+  x: 0.8785
+  y: 0.8942
 ---
 
 # Shizuko's Room

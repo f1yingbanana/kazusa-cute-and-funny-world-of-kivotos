@@ -4,5 +4,6 @@ name: "Atelier Lilith"
 learned: always known
 ---
 
-Pricey. But they had leopard print last season and I'm still thinking about it.
-I just come to look. And try on. And look again.
+Pricey as heck. Still, they had a leopard-print piece last season I can't stop
+thinking about. Mostly I just drop in to browse, try stuff on, and browse
+again.

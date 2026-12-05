@@ -10,8 +10,8 @@ parent: rabbit_camp_cookfire
 place_id: rabbit_supply_dump
 entry_minutes: 1
 map:
-  x: 1.5735
-  y: 1.6257
+  x: 1.4979
+  y: 1.6211
 ---
 
 # RABBIT Supply Dump

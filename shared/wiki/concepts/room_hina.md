@@ -6,8 +6,8 @@ backdrop: student-room
 place_id: room_hina
 entry_minutes: 1
 map:
-  x: 1.5074
-  y: 2.592
+  x: 1.5045
+  y: 2.5853
 ---
 
 # Hina's Room

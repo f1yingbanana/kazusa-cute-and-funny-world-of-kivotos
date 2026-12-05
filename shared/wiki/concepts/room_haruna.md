@@ -6,8 +6,8 @@ backdrop: student-room
 place_id: room_haruna
 entry_minutes: 1
 map:
-  x: 1.5284
-  y: 2.6392
+  x: 1.5255
+  y: 2.6325
 ---
 
 # Haruna's Room

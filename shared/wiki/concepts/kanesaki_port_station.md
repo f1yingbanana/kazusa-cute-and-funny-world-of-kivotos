@@ -10,8 +10,8 @@ connections:
         minutes: 3
     note: Through the port gates.
 map:
-  x: 1.9
-  y: 1.93
+  x: 1.9170
+  y: 1.9665
 ---
 
 # Kanesaki Port Station

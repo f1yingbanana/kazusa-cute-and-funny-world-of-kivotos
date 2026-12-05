@@ -1,6 +1,4 @@
 ---
-pageType: entity
-entityType: place
 place_id: abydos_classroom
 name: "Abydos Combined Classroom"
 learned: always known

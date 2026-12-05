@@ -4,5 +4,5 @@ name: "Shanhaijing Square Park"
 learned: always known
 ---
 
-Dawn practice, every day, rain or snow. The old men doing tai chi nod to me now.
-The form does not care about the weather, so neither do I.
+Dawn practice on weekdays, unless it rains or snows. The old men doing tai chi nod to me now.
+The form does not care about the weather; I only skip it when the sky insists.

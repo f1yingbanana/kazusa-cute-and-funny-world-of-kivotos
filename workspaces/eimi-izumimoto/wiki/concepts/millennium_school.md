@@ -4,5 +4,4 @@ name: "Millennium Science School Campus"
 learned: always known
 ---
 
-Campus. Large and functional. The clubhouse corridors are cooler than outside,
-so I take them.
+Main campus. Big, clean, functional. The interior clubhouse corridors run cooler than the courtyard, so I route through them whenever possible.

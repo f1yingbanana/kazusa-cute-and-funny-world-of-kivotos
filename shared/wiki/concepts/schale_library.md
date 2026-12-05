@@ -9,8 +9,8 @@ parent: schale_office
 place_id: schale_library
 entry_minutes: 2
 map:
-  x: 1.3971
-  y: 1.6257
+  x: 1.3034
+  y: 1.6151
 ---
 
 # SCHALE Library

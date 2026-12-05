@@ -10,8 +10,8 @@ backdrop: millennium-center
 place_id: millennium_tower
 entry_minutes: 3
 map:
-  x: 2.7354
-  y: 1.6337
+  x: 2.7358
+  y: 1.6333
 ---
 
 # Millennium Tower
@@ -25,3 +25,19 @@ locked rooms, the [[millennium_self_reflection_room|Self-Reflection Room]]
 among them, where the guards at the stairwell take their job seriously. A
 scorch mark on one upper window frame is from a rocket that was not supposed to
 go that way.
+
+## The top floor
+
+The top floor belongs to [[seminar]] alone. A lift that reads fingerprints is
+the only way up; a bad print drops sectioning shutters across the corridors,
+and a second drops titanium ones that only a council fingerprint and a retina
+scan will lift. 442 cameras watch the building, all of them feeding the
+[[millennium_control_room|Main Control Room]]. On the west side is the
+[[seminar_contraband_storage|Contraband Storage]], where confiscated club
+property is kept. The Game Development Department, Veritas and the
+Engineering Department once got through all of it in one night (part of
+[[game_development_department_crisis]]).
+
+Below the building runs an old passage with no cameras and no signal, which
+leads out to an alley in an underpass well away from the Tower; its one light
+switch is wired to the control room.

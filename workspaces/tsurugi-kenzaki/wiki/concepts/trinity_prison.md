@@ -4,5 +4,4 @@ name: "Trinity Academy Prison"
 learned: always known
 ---
 
-The cells under HQ. Quiet down there. People who end up in them have usually met
-me first, so they're very well behaved.
+The cells underneath HQ. Nice and quiet down there. Anybody who ends up in them usually met me first, so they behave themselves real well.

@@ -8,8 +8,8 @@ backdrop: millennium-corridor
 place_id: millennium_lecture_building
 entry_minutes: 2
 map:
-  x: 2.7033
-  y: 1.6239
+  x: 2.7027
+  y: 1.6237
 ---
 
 # Millennium Lecture Building

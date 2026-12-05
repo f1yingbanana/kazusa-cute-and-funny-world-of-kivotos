@@ -5,8 +5,8 @@ parent: hyakkiyako_tsukimi_dorm
 place_id: tsukimi_upstairs
 entry_minutes: 1
 map:
-  x: 0.7761
-  y: 0.6964
+  x: 0.7748
+  y: 0.6917
 known:
   hyakkiyako_school: knows
 ---

@@ -17,8 +17,8 @@ connections:
         minutes: 4
     note: Under the lantern arch into the shops.
 map:
-  x: 0.8226
-  y: 0.9025
+  x: 0.8273
+  y: 0.9043
 ---
 
 # Hyakkiyako Central Plaza

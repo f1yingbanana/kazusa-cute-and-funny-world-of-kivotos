@@ -8,8 +8,8 @@ backdrop: library
 place_id: millennium_library
 entry_minutes: 2
 map:
-  x: 2.6823
-  y: 1.707
+  x: 2.6821
+  y: 1.7067
 ---
 
 # 42nd Millennium Library

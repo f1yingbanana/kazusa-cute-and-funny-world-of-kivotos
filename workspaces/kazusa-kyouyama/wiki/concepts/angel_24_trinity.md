@@ -1,6 +1,4 @@
 ---
-pageType: entity
-entityType: place
 place_id: angel_24_trinity
 name: "Angel 24, Trinity Street Branch"
 learned: always known

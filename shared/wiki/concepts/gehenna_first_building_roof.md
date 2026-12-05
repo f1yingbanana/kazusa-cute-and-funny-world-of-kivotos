@@ -7,8 +7,8 @@ parent: gehenna_first_building
 place_id: gehenna_first_building_roof
 entry_minutes: 2
 map:
-  x: 1.4673
-  y: 2.8228
+  x: 1.4480
+  y: 2.8357
 ---
 
 # Gehenna First School Building Roof

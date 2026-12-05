@@ -16,8 +16,8 @@ connections:
         minutes: 7
     note: Along the tree-lined lane to the main gate.
 map:
-  x: 1.5187
-  y: 2.6384
+  x: 1.5158
+  y: 2.6317
 ---
 
 # Gehenna Dormitory No. 2

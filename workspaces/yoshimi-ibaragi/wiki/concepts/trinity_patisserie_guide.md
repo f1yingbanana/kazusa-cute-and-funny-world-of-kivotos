@@ -1,8 +1,7 @@
 ---
-wiki_id: trinity_patisserie_guide
-title: Trinity Patisserie Guide
-category: reviews
-tags: [patisserie, reviews, tier_list, strawberries, cakes]
+name: Trinity Patisserie Guide
+summary: "My official tier list of Trinity sweets shops."
+learned: always known
 ---
 
 # Trinity Patisserie Guide

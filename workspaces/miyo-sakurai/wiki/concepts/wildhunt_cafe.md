@@ -1,6 +1,4 @@
 ---
-pageType: entity
-entityType: place
 place_id: wildhunt_cafe
 name: "Caffè Bastione"
 learned: always known

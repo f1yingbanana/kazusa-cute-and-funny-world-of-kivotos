@@ -12,8 +12,8 @@ parent: shanhaijing_school
 place_id: shanhaijing_rikkagaku
 entry_minutes: 4
 map:
-  x: 0.2222
-  y: 1.2134
+  x: 0.2188
+  y: 1.2167
 ---
 
 # Genryumon Old Palace

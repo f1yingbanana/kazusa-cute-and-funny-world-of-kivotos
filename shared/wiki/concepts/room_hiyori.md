@@ -5,8 +5,8 @@ parent: arius_shelter
 place_id: room_hiyori
 entry_minutes: 1
 map:
-  x: 0.4525
-  y: 2.7478
+  x: 0.4508
+  y: 2.7550
 ---
 
 # Hiyori's Room

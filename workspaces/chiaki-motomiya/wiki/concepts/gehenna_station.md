@@ -4,5 +4,4 @@ name: "Gehenna Central Station"
 learned: always known
 ---
 
-Gateway to scoops beyond Gehenna! I leave a stack of issues by the ticket gates
-and they vanish. Readers, definitely readers!
+Gateway to scoops all over Kivotos! I drop a fresh stack of issues right by the ticket gates and poof - gone by evening! Readers, 100% definitely avid readers!

@@ -10,8 +10,8 @@ backdrop: karaoke
 place_id: kousagi_karaoke
 entry_minutes: 1
 map:
-  x: 1.5277
-  y: 1.6534
+  x: 1.4523
+  y: 1.6511
 ---
 
 # Karaoke Tsukimi

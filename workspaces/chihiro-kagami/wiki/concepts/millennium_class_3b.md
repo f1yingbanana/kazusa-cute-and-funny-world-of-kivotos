@@ -4,5 +4,4 @@ name: "Millennium Class 3-B"
 learned: always known
 ---
 
-My homeroom. I attend. I also answer client emails under the desk, which I'm not
-proud of.
+My homeroom. I show up for attendance - and answer client emails under my desk, which isn't exactly model behavior.

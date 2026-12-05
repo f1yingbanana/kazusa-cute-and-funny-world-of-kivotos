@@ -4,5 +4,5 @@ name: "Millennium Station"
 learned: always known
 ---
 
-[[eimi-izumimoto|Eimi]] pushed me here once. The ramps to the monorail are acceptable. The wind on
-the platform is not.
+[[eimi-izumimoto|Eimi]] pushed me through here once. The monorail ramps pass
+inspection; the platform drafts are an insult to fragile flowers everywhere.

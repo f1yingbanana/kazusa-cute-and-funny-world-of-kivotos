@@ -7,8 +7,8 @@ parent: abydos_suburban_town
 place_id: abydos_antiques
 entry_minutes: 1
 map:
-  x: 2.6412
-  y: 2.6612
+  x: 2.6381
+  y: 2.6582
 ---
 
 # Hourglass Antiques

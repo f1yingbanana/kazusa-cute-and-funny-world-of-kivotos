@@ -8,8 +8,8 @@ backdrop: baseball-park
 place_id: millennium_baseball_grounds
 entry_minutes: 2
 map:
-  x: 2.6453
-  y: 1.6565
+  x: 2.6451
+  y: 1.6564
 ---
 
 # Millennium Baseball Grounds

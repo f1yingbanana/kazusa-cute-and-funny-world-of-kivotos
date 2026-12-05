@@ -1,6 +1,4 @@
 ---
-pageType: entity
-entityType: place
 place_id: trinity_momo_store
 name: "Momo Friends Automated Store"
 learned: always known

@@ -4,5 +4,4 @@ name: "Gehenna Central Station"
 learned: always known
 ---
 
-The gate to the rest of [[kivotos_overview]] and its unexplored kitchens. I take the train
-when a taiyaki stand in D.U. or a fish auction at dawn calls for me.
+The gateway to the rest of [[kivotos_overview]] and all its uncharted kitchens. I hop the train whenever a taiyaki stand in D.U. or a dawn fish auction calls my name.

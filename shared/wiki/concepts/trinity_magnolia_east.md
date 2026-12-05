@@ -5,8 +5,8 @@ parent: trinity_magnolia_hall
 place_id: trinity_magnolia_east
 entry_minutes: 1
 map:
-  x: 0.7333
-  y: 2.253
+  x: 0.7356
+  y: 2.2227
 known:
   trinity_school: knows
 ---

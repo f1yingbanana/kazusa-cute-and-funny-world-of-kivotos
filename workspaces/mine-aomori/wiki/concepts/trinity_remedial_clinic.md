@@ -1,6 +1,4 @@
 ---
-pageType: entity
-entityType: place
 place_id: trinity_remedial_clinic
 name: "Remedial Knights Central Ward"
 learned: always known

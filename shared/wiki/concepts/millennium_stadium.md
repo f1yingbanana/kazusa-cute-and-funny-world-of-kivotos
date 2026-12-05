@@ -8,8 +8,8 @@ parent: millennium_school
 place_id: millennium_stadium
 entry_minutes: 4
 map:
-  x: 2.6426
-  y: 1.6472
+  x: 2.6424
+  y: 1.6471
 ---
 
 # 12th Millennium Stadium
@@ -20,3 +20,11 @@ inter-school games. On game days part-time sellers climb the stands with drink
 tanks on their backs. The [[millennium_baseball_grounds|baseball grounds]], the
 [[millennium_fitness_center|Fitness Center]] and the
 [[millennium_infirmary|infirmary]] cluster behind it.
+
+## The Halo Festival
+
+When Millennium hosted the biennial [[halo_festival|Kivotos Halo Festival]],
+the stadium was its main venue: the opening ceremony, the track events, a
+bonfire built on the centre field, and contestant lobbies for every school
+under the stands. Gehenna won on a last relay; a cheer bot that turned out to
+be a tank attacked the track during the obstacle race.

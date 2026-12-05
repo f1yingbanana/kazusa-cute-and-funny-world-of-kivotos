@@ -7,8 +7,8 @@ parent: gehenna_shopping_district
 place_id: gehenna_chirp_supermarket
 entry_minutes: 2
 map:
-  x: 1.5607
-  y: 2.7045
+  x: 1.5550
+  y: 2.6988
 ---
 
 # Chirp Supermarket
@@ -17,3 +17,6 @@ A bright local supermarket in the
 [[gehenna_shopping_district|shopping district]] that supplies half the
 district's kitchens, including the academy [[gehenna_cafeteria|dining hall]],
 whose order is loaded at the back door every morning. Cat food is on aisle six.
+
+The manager knows the [[school_lunch_club|School Lunch Club]] well and stocks
+[[gehenna_sparrow|Diner Sparrow]], which switched its supplies here.

@@ -9,8 +9,8 @@ backdrop: shanhaijing-square-park
 place_id: shanhaijing_square_park
 entry_minutes: 2
 map:
-  x: 0.4001
-  y: 1.1736
+  x: 0.4069
+  y: 1.1723
 ---
 
 # Shanhaijing Square Park

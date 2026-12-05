@@ -1,6 +1,4 @@
 ---
-pageType: entity
-entityType: place
 place_id: abydos_supermarket
 name: "Mirage Mart Supermarket"
 learned: always known

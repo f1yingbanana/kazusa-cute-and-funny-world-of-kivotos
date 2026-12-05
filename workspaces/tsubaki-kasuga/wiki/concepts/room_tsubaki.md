@@ -5,6 +5,4 @@ summary: "Home: my own room, where I live and sleep."
 learned: always known
 ---
 
-My room... the curtains stay shut, and every pillow has been tested, ranked and
-given its proper spot. Heehee... the buckwheat one is for serious training. My
-shotgun waits by the door for later... don't ask [[mimori-mizuha|Mimori]] about later.
+My room... the curtains stay drawn, and every pillow has been tested, ranked, and placed right where it belongs. Heehee... the buckwheat one is strictly for serious training. My submachine gun and shield wait quietly by the door for later... don't ask [[mimori-mizuha|Mimori]] about later.

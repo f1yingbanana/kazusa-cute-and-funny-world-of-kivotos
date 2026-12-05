@@ -1,6 +1,4 @@
 ---
-pageType: entity
-entityType: place
 place_id: wildhunt_literature_room
 name: "Wild Hunt Literature Seminar Room"
 learned: always known

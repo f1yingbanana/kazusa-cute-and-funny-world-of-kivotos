@@ -1,10 +1,7 @@
 ---
-pageType: entity
-entityType: place
 place_id: trinity_station
 name: "Trinity Station"
 learned: always known
 ---
 
-The station at the bottom of the shopping street. I catch the train here when I
-go to drag [[sensei]] out for morning stretches.
+The station right at the bottom of the shopping street! I hop on the train here whenever I'm off to haul [[sensei]] out of bed for morning stretches!

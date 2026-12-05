@@ -1,10 +1,7 @@
 ---
-pageType: entity
-entityType: place
 place_id: schale_office
 name: "SCHALE Office"
 learned: always known
 ---
 
-[[sensei]]'s headquarters. Whenever I have called from a corner with no street sign,
-Sensei has answered. Every time. I would like that recorded.
+[[sensei]]'s headquarters! No matter what unmarked corner of Red Winter I call from, Sensei picks up every single time, and I want that noted on the official record!

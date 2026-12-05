@@ -4,5 +4,4 @@ name: "Millennium Station"
 learned: always known
 ---
 
-Trains every ten minutes, and the platform is air-conditioned. That is its main
-merit.
+Trains roll through every ten minutes, and the platform actually has strong air conditioning. Easily its best feature.

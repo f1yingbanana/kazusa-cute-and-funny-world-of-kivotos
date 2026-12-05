@@ -4,5 +4,4 @@ name: "Hyakkiyako Class 1-A"
 learned: always known
 ---
 
-Izuna's homeroom! I sit by the window to keep watch on the cherry tree for enemy
-movements. [[tsukuyo-oono|Tsukuyo]] sits nearby. Studying is training too... probably!
+Izuna's homeroom! Izuna sits right by the window to keep watch on the cherry tree for suspicious movements, with [[tsukuyo-oono|Tsukuyo]] seated nearby. Studying counts as shinobi training too... probably!

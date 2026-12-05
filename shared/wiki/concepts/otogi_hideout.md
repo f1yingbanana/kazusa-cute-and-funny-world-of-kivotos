@@ -7,8 +7,8 @@ parent: kousagi_viaduct
 place_id: otogi_hideout
 entry_minutes: 3
 map:
-  x: 1.5227
-  y: 1.5934
+  x: 1.4471
+  y: 1.5877
 ---
 
 # Pier 7 Inspection Walkway

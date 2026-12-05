@@ -1,6 +1,4 @@
 ---
-pageType: entity
-entityType: place
 place_id: wildhunt_live_house
 name: "Live House Gargoyle"
 learned: always known

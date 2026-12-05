@@ -4,6 +4,4 @@ name: "Gehenna Old Dining Hall"
 learned: always known
 ---
 
-My laboratory. The hall was closed, but its stoves still work, and a closed
-kitchen asks no questions. The finest experiments happen where no one is
-watching.
+My private laboratory. The hall may be shuttered, yet its stoves still fire up nicely, and an empty kitchen never asks nosy questions. The finest experiments happen after hours.

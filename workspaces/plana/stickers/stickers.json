@@ -1,0 +1,43 @@
+{
+  "stickers": {
+    "annoyed": {
+      "look": "annoyed, the eye half-lidded, a flat mouth"
+    },
+    "confused": {
+      "look": "confused, a small frown and a sweat drop"
+    },
+    "dizzy": {
+      "look": "dizzy, a spiral in the eye, a wobbly mouth"
+    },
+    "flustered": {
+      "look": "flustered, blushing, the eye wide and shimmering"
+    },
+    "happy": {
+      "look": "happy, eye closed, a small smile"
+    },
+    "neutral": {
+      "look": "neutral, one visible eye, a flat calm mouth"
+    },
+    "sleepy": {
+      "look": "sleepy, a heavy-lidded eye, lips parted"
+    },
+    "smitten": {
+      "look": "smitten, eye closed, blushing, a heart floating above"
+    },
+    "startled": {
+      "look": "startled, mouth open wide"
+    },
+    "surprised": {
+      "look": "surprised, a small round open mouth"
+    },
+    "wincing": {
+      "look": "wincing, the eye squeezed into a chevron, blushing"
+    },
+    "wink": {
+      "look": "winking, the eye shut, a small smile"
+    },
+    "worried": {
+      "look": "worried, brows drawn, a sweat drop"
+    }
+  }
+}

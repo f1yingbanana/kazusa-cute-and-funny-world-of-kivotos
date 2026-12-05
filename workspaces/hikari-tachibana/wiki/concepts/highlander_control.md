@@ -4,5 +4,5 @@ name: "Central Control Center Operations Floor"
 learned: always known
 ---
 
-Where Hikari works. Lots of little lights, every one a train. Hikari is good at
-the lights, bad at the paperwork. Snack drawer runs out first. Boo.
+Where Hikari works. Tons of little lights, each one a train. Hikari's great at
+watching lights and terrible at forms. Snack drawer always runs dry first. Boo.

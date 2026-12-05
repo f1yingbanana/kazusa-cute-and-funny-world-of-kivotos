@@ -1,12 +1,8 @@
 ---
-pageType: entity
-entityType: place
 place_id: room_hanako
 name: "Hanako's Room"
 summary: "Home: my own room, where I live and sleep."
 learned: always known
 ---
 
-My room: very tidy, very proper, apart from the swimsuit on the wardrobe and the
-exam papers I use as coasters. I leave the door unlocked. Ufufu, you never know
-who might wander in.
+My room: immaculate and proper at first glance - aside from the school swimsuit draped over the wardrobe and old exam papers moonlighting as coasters. I leave the door unlocked, ufufu... you never know who might wander in.

@@ -9,8 +9,8 @@ parent: trinity_tea_party
 place_id: trinity_tea_library
 entry_minutes: 1
 map:
-  x: 0.8381
-  y: 2.5668
+  x: 0.8582
+  y: 2.5923
 ---
 
 # Tea Party Library

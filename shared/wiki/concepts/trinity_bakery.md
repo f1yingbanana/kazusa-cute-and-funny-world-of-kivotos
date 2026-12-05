@@ -7,8 +7,8 @@ parent: church_street
 place_id: trinity_bakery
 entry_minutes: 1
 map:
-  x: 0.9234
-  y: 2.3607
+  x: 0.9277
+  y: 2.3255
 ---
 
 # Boulangerie Lumière

@@ -5,4 +5,4 @@ learned: always known
 ---
 
 Where I grew up among the lanterns and the festivals. I crashed one of their
-water festivals once, entirely for a good reason. They did not see it that way.
+water festivals once, for an entirely good reason, though they certainly didn't see it that way.

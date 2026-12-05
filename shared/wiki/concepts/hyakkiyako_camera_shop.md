@@ -7,8 +7,8 @@ parent: hyakkiyako_shopping_23
 place_id: hyakkiyako_camera_shop
 entry_minutes: 1
 map:
-  x: 0.8976
-  y: 0.9407
+  x: 0.9032
+  y: 0.9457
 ---
 
 # Tamaya Camera and Tape Repair

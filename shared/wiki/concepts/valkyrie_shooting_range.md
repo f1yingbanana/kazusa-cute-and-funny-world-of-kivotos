@@ -9,8 +9,8 @@ parent: valkyrie_school
 place_id: valkyrie_shooting_range
 entry_minutes: 3
 map:
-  x: 1.8721
-  y: 1.4528
+  x: 1.8810
+  y: 1.4139
 ---
 
 # Valkyrie Police School Shooting Range

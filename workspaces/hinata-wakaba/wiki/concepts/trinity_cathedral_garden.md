@@ -1,6 +1,4 @@
 ---
-pageType: entity
-entityType: place
 place_id: trinity_cathedral_garden
 name: "Trinity Cathedral Garden"
 learned: always known

@@ -6,8 +6,8 @@ backdrop: student-room
 place_id: room_mine
 entry_minutes: 1
 map:
-  x: 0.8233
-  y: 2.2692
+  x: 0.8256
+  y: 2.2389
 ---
 
 # Mine's Room

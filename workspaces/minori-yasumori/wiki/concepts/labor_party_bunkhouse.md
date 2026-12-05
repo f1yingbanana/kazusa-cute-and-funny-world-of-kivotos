@@ -1,6 +1,4 @@
 ---
-pageType: entity
-entityType: place
 place_id: labor_party_bunkhouse
 name: "Labor Party Bunkhouse"
 learned: always known

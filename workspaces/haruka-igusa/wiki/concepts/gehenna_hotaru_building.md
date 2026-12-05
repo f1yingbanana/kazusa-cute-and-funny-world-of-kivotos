@@ -4,6 +4,4 @@ name: "Hotaru Building"
 learned: always known
 ---
 
-The building with our office in it. We all rent rooms upstairs. The stairs
-creak, so I always know when President [[aru-rikuhachima|Aru]] is coming home... I counted the
-exits. And maybe left a few things by them. For safety.
+The building our office is in - we all rent rooms upstairs. The floorboards creak, so I can always tell when President [[aru-rikuhachima|Aru]] gets back... I counted the exits too, and maybe tucked a few things near them. Just for safety.

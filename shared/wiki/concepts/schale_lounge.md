@@ -12,8 +12,8 @@ backdrop: resting-lounge
 place_id: schale_lounge
 entry_minutes: 2
 map:
-  x: 1.4496
-  y: 1.6855
+  x: 1.3639
+  y: 1.6883
 ---
 
 # SCHALE Resting Room

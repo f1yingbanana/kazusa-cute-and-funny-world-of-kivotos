@@ -4,6 +4,7 @@ name: "Millennium Ruins Factory"
 learned: always known
 ---
 
-The dungeon where Aris woke up. [[momoi-saiba|Momoi]] and [[midori-saiba|Midori]] found Aris sleeping deep
-inside. It is dark and the guard machines are hostile, so Aris never goes back
-without the party.
+The starting dungeon where Aris first opened her eyes! [[momoi-saiba|Momoi]]
+and [[midori-saiba|Midori]] discovered Aris sleeping deep underground. Because
+the corridors stay dark and hostile guard drones roam inside, Aris never
+enters without the full party.

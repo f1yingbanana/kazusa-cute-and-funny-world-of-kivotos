@@ -11,8 +11,8 @@ backdrop: wildhunt-campus
 place_id: wildhunt_school
 entry_minutes: 6
 map:
-  x: 0.6493
-  y: 1.6905
+  x: 0.6449
+  y: 1.6946
 ---
 
 # Wild Hunt Academy Fortress
@@ -30,6 +30,14 @@ busy from first class until curfew and very quiet after.
 In the east bastion stands the [[wildhunt_old_schoolhouse|old schoolhouse]],
 boarded up and off limits, which everyone notices and nobody is supposed to
 enter. This is the whole campus of [[wild_hunt_academy]].
+
+The domed [[wildhunt_art_gallery|Art Gallery]] holds the academy's exhibitions,
+with the [[wildhunt_art_storage|Art Storage]] behind it; the chained
+[[wildhunt_nameless_bell_tower|Nameless Bell Tower]] rises over the roofs, and
+the [[wildhunt_presidents_museum|Assembly President's Museum]] stays shut to
+everyone. Lines of LED light laid across the whole campus, joining the oldest
+buildings, are kept as an art installation by order of the Assembly President,
+with an observation deck (see [[wild_hunt_magic_circle]]).
 
 ## Unofficial corners
 

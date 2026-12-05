@@ -8,8 +8,8 @@ parent: shiratori_ward
 place_id: plato_avenue
 entry_minutes: 7
 map:
-  x: 1.9237
-  y: 1.5169
+  x: 1.9462
+  y: 1.4786
 ---
 
 # Plato Avenue

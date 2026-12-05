@@ -8,8 +8,8 @@ backdrop: gehenna-clubroom
 place_id: gehenna_clubroom_building
 entry_minutes: 3
 map:
-  x: 1.4941
-  y: 2.7966
+  x: 1.4845
+  y: 2.8084
 ---
 
 # Gehenna Clubroom Main Building

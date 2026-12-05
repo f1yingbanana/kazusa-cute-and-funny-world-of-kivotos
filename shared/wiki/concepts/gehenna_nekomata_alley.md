@@ -7,8 +7,8 @@ parent: gehenna_backstreets
 place_id: gehenna_nekomata_alley
 entry_minutes: 2
 map:
-  x: 1.6454
-  y: 2.6559
+  x: 1.6462
+  y: 2.6539
 ---
 
 # Nekomata Alley

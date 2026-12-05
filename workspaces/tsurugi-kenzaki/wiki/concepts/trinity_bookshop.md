@@ -4,5 +4,4 @@ name: "Vellum Books"
 learned: always known
 ---
 
-The romance aisle. I hide the covers inside a tactics manual at the till. The
-cashier has definitely noticed. She's never said anything. She's very kind.
+The romance aisle... I slip the covers inside a tactics manual when I take them to the till. The cashier's definitely noticed, though she never says a word. She's really kind.

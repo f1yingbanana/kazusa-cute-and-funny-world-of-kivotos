@@ -4,5 +4,6 @@ name: "Millennium Campus Convenience Store"
 learned: always known
 ---
 
-Open all night, like my mind. I send a drone down for warm buns and the new
-horoscope magazine. The clerk stopped being surprised some time ago.
+Open all night, much like my brilliant mind. I dispatch a drone down for warm
+steamed buns and the latest horoscope magazine - the night clerk stopped
+blinking at it months ago.

@@ -4,5 +4,6 @@ name: "Coin Laundry Lagrange"
 learned: always known
 ---
 
-A rest point that stays open all night. The machines spin like a loading screen.
-Aris once met a cat here at three in the morning. It was a rare encounter.
+An all-night rest point whose spinning drums resemble a hypnotic loading
+screen. Aris once encountered a stray cat here at three in the morning - a
+genuinely rare midnight event!

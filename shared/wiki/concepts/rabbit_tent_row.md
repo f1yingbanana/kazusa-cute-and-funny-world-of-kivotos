@@ -8,8 +8,8 @@ parent: rabbit_camp
 place_id: rabbit_tent_row
 entry_minutes: 1
 map:
-  x: 1.5635
-  y: 1.5905
+  x: 1.4879
+  y: 1.5859
 ---
 
 # RABBIT Tent Row

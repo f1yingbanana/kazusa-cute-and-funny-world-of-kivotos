@@ -12,8 +12,8 @@ backdrop: train-control-room-front
 place_id: highlander_control
 entry_minutes: 2
 map:
-  x: 1.6728
-  y: 1.4351
+  x: 1.6407
+  y: 1.3733
 ---
 
 # Central Control Center Operations Floor

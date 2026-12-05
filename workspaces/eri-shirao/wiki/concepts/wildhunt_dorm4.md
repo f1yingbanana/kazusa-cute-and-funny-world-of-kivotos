@@ -4,6 +4,4 @@ name: "Dormitory No. 4"
 learned: always known
 ---
 
-Our tower. The fourth floor has a reputation, and I would like the record to
-show we are only responsible for most of it. Curfew is ten. The spirits don't
-keep curfew, so why should a witch?
+Our tower! Look, the fourth floor has a reputation, and for the record we're only responsible for *most* of those incidents. Curfew hits at ten, though spirits don't keep curfew, so why should a witch?

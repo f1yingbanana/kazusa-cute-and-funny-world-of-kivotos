@@ -8,8 +8,8 @@ parent: shanhaijing_school
 place_id: shanhaijing_white_tiger_park
 entry_minutes: 4
 map:
-  x: 0.2142
-  y: 1.2586
+  x: 0.2108
+  y: 1.2619
 ---
 
 # White Tiger Park
@@ -17,3 +17,9 @@ map:
 A broad park of lawns inside the walls, with a stone stage at one end. Students
 do their morning exercises here in rows; on festival evenings the stage hosts
 opera, and visiting schools are brought to watch.
+
+It is one of the most famous parks in Shanhaijing and the place for large
+events. When Red Winter's student council came on an exchange visit, the
+[[peking_opera_club|Peking Opera Club]] performed for them here, and a new
+opera on this stage turned into a protest against the council's president
+(see [[moonlight_dream_exchange]]).

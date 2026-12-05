@@ -1,6 +1,4 @@
 ---
-pageType: entity
-entityType: place
 place_id: abydos_cycle_shop
 name: "Sandwind Cycles"
 learned: always known

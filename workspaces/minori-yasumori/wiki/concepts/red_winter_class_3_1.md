@@ -1,6 +1,4 @@
 ---
-pageType: entity
-entityType: place
 place_id: red_winter_class_3_1
 name: "Red Winter Class 3-1"
 learned: always known

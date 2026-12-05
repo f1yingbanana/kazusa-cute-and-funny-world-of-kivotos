@@ -5,5 +5,4 @@ aliases: ["Sensei's guild hall"]
 learned: always known
 ---
 
-[[sensei]]'s guild hall. Every Wednesday after class, Aris reports for duty and
-accepts quests. Sensei is the party's mascot and must be protected.
+[[sensei]]'s grand guild hall! When Aris reports for duty, Aris accepts fresh quests and guards the party mascot.

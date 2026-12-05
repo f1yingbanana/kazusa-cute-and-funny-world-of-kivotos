@@ -4,5 +4,4 @@ name: "Menyu Suzu"
 learned: always known
 ---
 
-A cart by the port fence, late at night. Chicken skewers, oolong tea, and nobody
-who recognises my face. I would prefer it stayed that way.
+A quiet cart down by the port fence late at night. Chicken skewers, oolong tea, and nobody who recognizes my face - and I'd prefer to keep it that way.
