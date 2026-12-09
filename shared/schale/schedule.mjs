@@ -276,9 +276,12 @@ function memoryHeading(date) {
 }
 
 // Match a whole bullet, including wrapped continuation lines, within one date.
-export function upsertShift(text, date, shift) {
+// The times are the world's, which a student's own habits are not always in;
+// the chat, when the world has one, is where visitors write to the desk.
+export function upsertShift(text, date, shift, chat = null) {
   const heading = memoryHeading(date);
-  const entry = `- [HARD_BLOCK] ${shift.start}-${shift.end} SCHALE Office ${shift.label} shift (Arona's roster).\n  My turn at the SCHALE desk; [[schale_student_duty|Student SCHALE Duty]] has how it goes.`;
+  const desk = chat ? `the SCHALE desk and in its chat, ${chat}` : "the SCHALE desk";
+  const entry = `- [HARD_BLOCK] ${shift.start}-${shift.end} world time: SCHALE Office ${shift.label} shift (Arona's roster).\n  My turn at ${desk}; [[schale_student_duty|Student SCHALE Duty]] has how it goes.`;
   const sections = text.split(/(?=^## )/m);
   let at = sections.findIndex(
     (section) => section.split("\n", 1)[0].trim() === heading,
@@ -384,7 +387,7 @@ export function announce({
       const before = readFileSync(memory.path, "utf8");
       let after = clearAssignments(before, targets);
       for (const { date, shift } of assignments.get(memory.id) ?? [])
-        after = upsertShift(after, date, shift);
+        after = upsertShift(after, date, shift, options.chat);
       if (after === before) break;
       if (readFileSync(memory.path, "utf8") !== before) {
         if (attempt === 2)

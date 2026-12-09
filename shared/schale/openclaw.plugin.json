@@ -53,6 +53,11 @@
           }
         },
         "description": "Ordered, non-overlapping shifts in simulation UTC, using HH:mm times. Keys identify assignments."
+      },
+      "chat": {
+        "type": "string",
+        "pattern": "^chat:group:[a-z0-9][a-z0-9_-]*$",
+        "description": "The group chat that goes with the desk, such as chat:group:abc123: each duty note names it, so the student on duty keeps it."
       }
     }
   },

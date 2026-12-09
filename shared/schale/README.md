@@ -15,7 +15,8 @@ For an existing world, edit `plugins.entries.schale-duty.config` in
     {"key":"morning", "label":"morning", "start":"06:00", "end":"11:00"},
     {"key":"afternoon", "label":"afternoon", "start":"12:00", "end":"17:00"},
     {"key":"evening", "label":"evening", "start":"18:00", "end":"23:00"}
-  ]
+  ],
+  "chat": "chat:group:abc123"
 }
 ```
 
@@ -23,7 +24,9 @@ For an existing world, edit `plugins.entries.schale-duty.config` in
 assignments do not rewrite memory. Each successful check logs its date range,
 number of shifts and number of changed memory files. `daysAhead` is simulation
 days after today: 0 writes today only, 3 writes today plus three days.
-Shift times use simulation UTC. Shifts must be ordered, non-overlapping and
+Shift times use simulation UTC, and each duty note says "world time".
+`chat` is optional: a group chat that goes with the desk (one made open to
+join, for visitors writing in from outside); each duty note names it. Shifts must be ordered, non-overlapping and
 end later on the same day; 24:00 is allowed as an end time. Keep a shift's key
 stable to retain its student assignments when changing its label or times.
 Restart/reload the Gateway after plugin configuration changes.
