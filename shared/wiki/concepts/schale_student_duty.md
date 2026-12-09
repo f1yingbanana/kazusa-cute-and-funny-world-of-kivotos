@@ -22,7 +22,9 @@ from your academy so you reach the office by the start.
 Spend the shift at the office, in person: sort the paperwork, take the requests
 that come in, run errands Sensei needs, and keep the place in order. Greet
 whoever is there, students dropping by or Sensei, and talk in your own voice as
-you normally would. A conversation does not restart or extend your shift.
+you normally would. If your duty note names the desk's chat, that chat is part
+of the desk: visitors who can't come in person write there, and answering them
+is part of the shift. A conversation does not restart or extend your shift.
 
 When your shift ends, or if you leave early, say goodbye if it fits and move on
 to whatever you choose next.
