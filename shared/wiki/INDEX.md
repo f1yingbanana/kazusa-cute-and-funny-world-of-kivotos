@@ -16,11 +16,11 @@ are the full listing.
 
 ## What's here
 
-- `characters/`: 226 pages. 180 are simulated: 178 characters (students,
+- `characters/`: 225 pages. 180 are simulated: 178 characters (students,
   General Student Council officers, Gematria and others),
-  ARONA, and Sensei (the player). The other 46 are pages only: people
+  ARONA, and Sensei (the player). The other 45 are pages only: people
   with no agent and no workspace, who come up in others' stories.
-- `concepts/`: 1,192 pages. 950 are places (`place_id`): 17 at top level
+- `concepts/`: 1,190 pages. 950 are places (`place_id`): 17 at top level
   (the districts and a few remote spots such as Eridu and the Lost Paradise
   Resort), the stations among the places inside them; 105 are groups
   (`group: true`): schools, clubs, councils, squads, gangs and companies. The
