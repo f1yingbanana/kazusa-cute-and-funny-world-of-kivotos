@@ -10,8 +10,8 @@ parent: hyakkiyako_old_schoolhouse_lane
 place_id: hyakkiyako_old_schoolhouse_18
 entry_minutes: 2
 map:
-  x: 0.6782
-  y: 0.9549
+  x: 3.5041
+  y: 3.3501
 ---
 
 # Old Schoolhouse No. 18

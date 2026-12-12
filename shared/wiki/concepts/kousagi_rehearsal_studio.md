@@ -7,9 +7,7 @@ known:
 parent: kousagi_station_street
 place_id: kousagi_rehearsal_studio
 entry_minutes: 2
-map:
-  x: 1.4686
-  y: 1.6927
+map: { x: 2.5242, y: 2.5781 }
 ---
 
 # Kousagi Rehearsal Studio

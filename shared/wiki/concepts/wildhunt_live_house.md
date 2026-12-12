@@ -7,8 +7,8 @@ parent: wildhunt_canal_town
 place_id: wildhunt_live_house
 entry_minutes: 1
 map:
-  x: 0.7811
-  y: 1.6172
+  x: 2.8094
+  y: 3.3093
 ---
 
 # Live House Gargoyle

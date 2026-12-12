@@ -6,9 +6,18 @@ known:
 parent: arius_lantern_street
 place_id: arius_canteen
 entry_minutes: 1
+connections:
+  - to: arius_provisions
+    ways:
+      - by: walk
+        minutes: 2
+  - to: arius_repair_depot
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 0.5100
-  y: 2.7423
+  x: 0.9556
+  y: 2.4414
 ---
 
 # Arius Reconstruction Canteen

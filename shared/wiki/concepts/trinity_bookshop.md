@@ -7,8 +7,8 @@ parent: trinity_galleria
 place_id: trinity_bookshop
 entry_minutes: 1
 map:
-  x: 0.9077
-  y: 2.3420
+  x: 1.6852
+  y: 2.4454
 ---
 
 # Vellum Books

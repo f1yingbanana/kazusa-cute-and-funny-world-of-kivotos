@@ -16,9 +16,7 @@ parent: kousagi_ward
 backdrop: srt-base
 place_id: srt_training_facility
 entry_minutes: 20
-map:
-  x: 1.4380
-  y: 1.6400
+map: { x: 2.49, y: 2.5273 }
 ---
 
 # SRT Special Academy

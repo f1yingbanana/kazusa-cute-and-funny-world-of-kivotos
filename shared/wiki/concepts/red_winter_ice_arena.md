@@ -12,9 +12,25 @@ connections:
       - by: walk
         minutes: 4
     note: Past the station square to the arcade.
+  - to: red_winter_snow_mountains
+    ways:
+      - by: walk
+        minutes: 4
+  - to: red_winter_spec227
+    ways:
+      - by: walk
+        minutes: 3
+  - to: red_winter_station
+    ways:
+      - by: walk
+        minutes: 2
+  - to: red_winter_used_books_district
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 1.4005
-  y: 0.3703
+  x: 2.7598
+  y: 1.4025
 ---
 
 # Red Winter Ice Arena

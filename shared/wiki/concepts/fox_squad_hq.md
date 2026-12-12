@@ -5,9 +5,7 @@ parent: schale_basement
 backdrop: fox-hq-room
 place_id: fox_squad_hq
 entry_minutes: 1
-map:
-  x: 1.2857
-  y: 1.6028
+map: { x: 2.3433, y: 2.4714 }
 ---
 
 # FOX Squad HQ

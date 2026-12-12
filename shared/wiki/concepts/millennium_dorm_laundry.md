@@ -7,8 +7,8 @@ parent: millennium_dormitory
 place_id: millennium_dorm_laundry
 entry_minutes: 1
 map:
-  x: 2.8228
-  y: 1.7675
+  x: 3.3299
+  y: 2.52
 ---
 
 # Millennium Dormitory Laundry Room

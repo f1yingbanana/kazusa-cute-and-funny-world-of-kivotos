@@ -10,9 +10,7 @@ known:
 parent: odyssey_school
 place_id: golden_fleece_ship
 entry_minutes: 4
-map:
-  x: 2.0269
-  y: 1.6307
+map: { x: 3.0168, y: 2.7726 }
 ---
 
 # The Golden Fleece

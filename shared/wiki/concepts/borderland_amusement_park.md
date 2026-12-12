@@ -11,14 +11,26 @@ backdrop: amusement-park
 place_id: borderland_amusement_park
 entry_minutes: 18
 connections:
-  - to: gehenna_district
+  - to: gehenna_riverside
     ways:
       - by: walk
-        minutes: 18
-    note: Out the rear gate on the Gehenna side; half the rides are in Gehenna.
+        minutes: 10
+    note: Out the park's back gate and over the border footbridge.
+  - to: trinity_riverside
+    ways:
+      - by: walk
+        minutes: 2
+  - to: trinity_sisterhood
+    ways:
+      - by: walk
+        minutes: 3
+  - to: trinity_station
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 0.8847
-  y: 2.4286
+  x: 1.6927
+  y: 2.4773
 ---
 
 # Borderland Amusement Park

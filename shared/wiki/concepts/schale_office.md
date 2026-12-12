@@ -13,9 +13,7 @@ parent: kousagi_ward
 backdrop: main-office
 place_id: schale_office
 entry_minutes: 4
-map:
-  x: 1.3066
-  y: 1.6312
+map: { x: 2.3812, y: 2.5145 }
 ---
 
 # SCHALE Office

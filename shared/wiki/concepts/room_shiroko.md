@@ -6,8 +6,8 @@ backdrop: student-room
 place_id: room_shiroko
 entry_minutes: 1
 map:
-  x: 2.6525
-  y: 2.7080
+  x: 1.6553
+  y: 3.9639
 ---
 
 # Shiroko's Room

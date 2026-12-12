@@ -10,9 +10,7 @@ connections:
       - by: bus
         minutes: 50
     note: Bus 10 toward Shinkirou from the stop in front of the SCHALE building to the last stop, then about 1 km east on foot along a dried-up valley.
-map:
-  x: 1.9838
-  y: 0.9973
+map: { x: 1.9314, y: 2.2823 }
 ---
 
 # Abandoned SRT Field Base

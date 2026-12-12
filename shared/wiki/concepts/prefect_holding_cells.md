@@ -8,8 +8,8 @@ parent: prefect_headquarters
 place_id: prefect_holding_cells
 entry_minutes: 1
 map:
-  x: 1.4587
-  y: 2.8172
+  x: 1.6372
+  y: 2.8389
 ---
 
 # Prefect Team Holding Cells

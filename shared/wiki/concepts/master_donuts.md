@@ -9,9 +9,7 @@ known:
 parent: shiratori_ward
 place_id: master_donuts
 entry_minutes: 6
-map:
-  x: 1.9426
-  y: 1.4873
+map: { x: 2.9477, y: 2.6298 }
 ---
 
 # Master Donuts

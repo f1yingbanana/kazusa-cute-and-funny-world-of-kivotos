@@ -9,9 +9,7 @@ parent: valkyrie_school
 backdrop: valkyrie-office
 place_id: valkyrie_hq_building
 entry_minutes: 2
-map:
-  x: 1.8944
-  y: 1.4447
+map: { x: 2.8722, y: 2.5911 }
 ---
 
 # Valkyrie Headquarters Building

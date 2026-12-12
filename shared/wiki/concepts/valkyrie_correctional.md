@@ -9,9 +9,7 @@ known:
 parent: du_downtown
 place_id: valkyrie_correctional
 entry_minutes: 30
-map:
-  x: 1.6825
-  y: 1.4866
+map: { x: 2.7823, y: 2.4397 }
 ---
 
 # Valkyrie Correctional Facility

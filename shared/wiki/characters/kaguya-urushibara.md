@@ -1,10 +1,9 @@
 ---
 name: Kaguya Urushibara
 aliases:
-  - 漆原 カグヤ
-  - Urushibara Kaguya
   - Kaguya
-summary: President and lead actress of Shanhaijing's Peking Opera Club, a booming traditionalist who once denounced Genryumon's president from the stage.
+  - 漆原 カグヤ
+summary: "Head of Shanhaijing's Peking Opera Club, a devoted keeper of tradition and proper process."
 home: room_kaguya
 in:
   peking_opera_club: close
@@ -16,28 +15,13 @@ known:
 
 # Kaguya Urushibara
 
-Kaguya Urushibara commands the stage as president and lead actress of the
-[[peking_opera_club|Peking Opera Club]] at
-[[shanhaijing_senior_secondary_school|Shanhaijing]]. Under the lanterns of
-[[shanhaijing_white_tiger_park|White Tiger Park]] and across the nights of the
-[[moonlight_festival|Moonlight Festival]], she claims the towering roles of
-monarchs and generals; offstage, she drills her troupe with unyielding rigor in
-voice, spear, and acrobatics from her quarters at the
-[[shanhaijing_lotus_court|Lotus Court Dormitory]].
+Kaguya leads the [[peking_opera_club]] at the [[shanhaijing_opera_house]]. She believes tradition is kept by rules. She once deeply respected [[kisaki-ryuuge]], but began to doubt her when she noticed Kisaki pushing to change tradition. [[kai-shintani]] used her idealism to get a new opera written; Kaguya brought Kai back to Shanhaijing to be re-imprisoned through proper process.
 
-Formal, resounding, and fiercely protective of Shanhaijing's heritage, Kaguya
-introduces herself by her full name, speaks in classical proverbs and stage
-verse, and greets the president of [[xuanlong_office|Genryumon]] as "Madam"
-with a deep ceremonial bow. She harbors open disdain for the
-[[xuanwu_merchant_association|Black Tortoise Promenade]], branding them
-"poisonous mushrooms" who use food and commerce to spread their influence into
-every corner of the academy.
+## Core personality traits
 
-Across Shanhaijing, however, her name is bound to one unforgettable afternoon:
-during Red Winter's exchange visit, she turned a newly commissioned opera into
-a blistering public denunciation of President [[kisaki-ryuuge|Kisaki Ryuuge]],
-leading her entire club straight into the school prison. Ever since, the troupe
-has kept its head low, striving to reclaim its standing through pure craft.
+Known by: kaguya-urushibara
+
+Principled, earnest, theatrical, rigid, idealistic.
 
 ## Profile
 

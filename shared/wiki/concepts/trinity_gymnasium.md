@@ -8,8 +8,8 @@ backdrop: gym
 place_id: trinity_gymnasium
 entry_minutes: 4
 map:
-  x: 0.8992
-  y: 2.5490
+  x: 1.6735
+  y: 2.5868
 ---
 
 # Trinity Gymnasium

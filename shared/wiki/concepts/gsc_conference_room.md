@@ -6,9 +6,7 @@ known:
 parent: gsc_headquarters
 place_id: gsc_conference_room
 entry_minutes: 4
-map:
-  x: 1.6300
-  y: 1.4621
+map: { x: 2.7165, y: 2.4407 }
 ---
 
 # GSC Conference Room

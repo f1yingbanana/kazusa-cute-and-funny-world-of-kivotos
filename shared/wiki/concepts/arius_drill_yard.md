@@ -6,9 +6,18 @@ known:
 parent: arius_school
 place_id: arius_drill_yard
 entry_minutes: 2
+connections:
+  - to: arius_former_institute
+    ways:
+      - by: walk
+        minutes: 2
+  - to: arius_schoolhouse
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 0.5015
-  y: 2.7824
+  x: 0.95
+  y: 2.4818
 ---
 
 # Arius Drill Yard

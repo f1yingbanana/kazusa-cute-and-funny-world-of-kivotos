@@ -8,8 +8,8 @@ parent: ebisu_dormitory
 place_id: ebisu_banquet_hall
 entry_minutes: 1
 map:
-  x: 0.8553
-  y: 0.418
+  x: 3.5743
+  y: 3.2051
 ---
 
 # Ebisu Dormitory Banquet Hall

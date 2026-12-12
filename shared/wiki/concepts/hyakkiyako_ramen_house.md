@@ -7,9 +7,14 @@ known:
 parent: hyakkiyako_shopping_district
 place_id: hyakkiyako_ramen_house
 entry_minutes: 2
+connections:
+  - to: momoyodou
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 0.8879
-  y: 0.9191
+  x: 3.6348
+  y: 3.2597
 ---
 
 # Hyakkiyako Ramen House

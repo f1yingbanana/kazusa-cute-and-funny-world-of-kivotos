@@ -3,15 +3,16 @@ name: Ebisu Way Station
 summary: A wooden way station where the tunnel railway comes out into the snow; hourly trains back to Hyakkiyako, 06:00–22:00.
 backdrop: train-station
 place_id: ebisu_station
+entry_minutes: 5
+parent: ebisu_district
 connections:
-  - to: ebisu_district
+  - to: natures_beauty_schoolhouse
     ways:
       - by: walk
-        minutes: 5
-    note: Into the snow.
+        minutes: 2
 map:
-  x: 0.92
-  y: 0.55
+  x: 3.6119
+  y: 3.2028
 ---
 
 # Ebisu Way Station

@@ -7,8 +7,8 @@ parent: red_winter_spec227
 place_id: red_winter_227_roof
 entry_minutes: 2
 map:
-  x: 1.3638
-  y: 0.4826
+  x: 2.6633
+  y: 1.571
 ---
 
 # Former Institute Roof

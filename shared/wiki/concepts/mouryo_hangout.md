@@ -5,8 +5,8 @@ parent: hyakkiyako_district
 summary: "A cramped back room off Hyakkiyako's festival streets where a Mouryo gang plots its next scheme; folding chairs, a whiteboard of operation names, snacks everywhere."
 entry_minutes: 5
 map:
-  x: 0.8143
-  y: 0.8874
+  x: 3.5562
+  y: 3.2585
 ---
 
 # Mouryo Hangout

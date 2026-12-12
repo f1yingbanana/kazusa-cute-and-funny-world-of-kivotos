@@ -4,11 +4,11 @@ summary: "The third-floor corridor: five rooms and the dorm's best kitchen; the 
 parent: gehenna_dorm13
 place_id: gehenna_dorm13_3f
 entry_minutes: 1
-map:
-  x: 1.4788
-  y: 2.5521
 known:
   gehenna_school: knows
+map:
+  x: 1.424
+  y: 3.0423
 ---
 
 # Dormitory No. 13 Third Floor

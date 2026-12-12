@@ -6,9 +6,14 @@ known:
 parent: red_winter_snow_mountains
 place_id: red_winter_forestry_storage
 entry_minutes: 15
+connections:
+  - to: red_winter_mountain_exhibition_hall
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 1.3432
-  y: 0.3954
+  x: 2.7707
+  y: 1.2163
 ---
 
 # Red Winter Forestry Storage

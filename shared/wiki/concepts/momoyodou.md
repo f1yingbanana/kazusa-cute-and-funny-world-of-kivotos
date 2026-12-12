@@ -11,8 +11,8 @@ parent: hyakkiyako_shopping_district
 place_id: momoyodou
 entry_minutes: 1
 map:
-  x: 0.8741
-  y: 0.9028
+  x: 3.6172
+  y: 3.2482
 ---
 
 # Momoyodou

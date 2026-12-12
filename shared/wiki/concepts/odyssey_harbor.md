@@ -9,9 +9,7 @@ known:
 parent: odyssey_school
 place_id: odyssey_harbor
 entry_minutes: 2
-map:
-  x: 1.9970
-  y: 1.6162
+map: { x: 2.9897, y: 2.7619 }
 ---
 
 # Terminal 3 Dive Pier

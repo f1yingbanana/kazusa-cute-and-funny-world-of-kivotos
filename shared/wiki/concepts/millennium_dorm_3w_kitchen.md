@@ -7,8 +7,8 @@ parent: millennium_dorm_3w
 place_id: millennium_dorm_3w_kitchen
 entry_minutes: 1
 map:
-  x: 2.8148
-  y: 1.7951
+  x: 3.3263
+  y: 2.5463
 ---
 
 # Millennium Dormitory 3F West Kitchenette

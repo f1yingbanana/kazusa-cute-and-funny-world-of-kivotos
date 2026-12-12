@@ -15,9 +15,13 @@ connections:
       - by: walk
         minutes: 7
     note: Along the tree-lined lane to the main gate.
+  - to: gehenna_kamadoyu
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 1.5158
-  y: 2.6317
+  x: 1.4658
+  y: 3.1403
 ---
 
 # Gehenna Dormitory No. 2

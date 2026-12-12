@@ -9,9 +9,7 @@ parent: odyssey_school
 backdrop: odyssey-patrol-vessel
 place_id: odyssey_calypso
 entry_minutes: 3
-map:
-  x: 2.0264
-  y: 1.6520
+map: { x: 3.0147, y: 2.7935 }
 ---
 
 # Berthing Ship Calypso

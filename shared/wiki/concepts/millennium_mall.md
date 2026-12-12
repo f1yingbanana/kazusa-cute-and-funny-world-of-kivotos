@@ -7,9 +7,14 @@ parent: millennium_shopping_district
 backdrop: shopping-mall
 place_id: millennium_mall
 entry_minutes: 2
+connections:
+  - to: millennium_supermarket
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 2.8538
-  y: 1.6782
+  x: 3.396
+  y: 2.4413
 ---
 
 # Prism Mall

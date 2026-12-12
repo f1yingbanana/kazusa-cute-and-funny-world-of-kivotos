@@ -14,8 +14,8 @@ connections:
         minutes: 40
     note: The marked route; everything off it shifts.
 map:
-  x: 0.6994
-  y: 2.4668
+  x: 1.4324
+  y: 2.4997
 ---
 
 # Trinity Catacombs

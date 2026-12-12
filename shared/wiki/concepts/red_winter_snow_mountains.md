@@ -9,9 +9,14 @@ parent: red_winter_district
 backdrop: winter-field
 place_id: red_winter_snow_mountains
 entry_minutes: 40
+connections:
+  - to: red_winter_used_books_district
+    ways:
+      - by: walk
+        minutes: 3
 map:
-  x: 1.3338
-  y: 0.3927
+  x: 2.7609
+  y: 1.2136
 ---
 
 # Red Winter Snow Mountains

@@ -8,8 +8,8 @@ backdrop: hyakkiyako-lookout
 place_id: hyakkiyako_tenshukaku_lookout
 entry_minutes: 3
 map:
-  x: 0.7024
-  y: 1.0008
+  x: 3.5198
+  y: 3.3903
 ---
 
 # Tenshukaku Lookout

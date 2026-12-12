@@ -4,9 +4,7 @@ name: Black Suit's Office
 parent: business_district_3
 entry_minutes: 3
 summary: "A dark upper-floor office in an unmarked tower; visitors are met at the front gate and shown up, by appointment only."
-map:
-  x: 1.9787
-  y: 1.4139
+map: { x: 2.9678, y: 2.5628 }
 ---
 
 # Black Suit's Office

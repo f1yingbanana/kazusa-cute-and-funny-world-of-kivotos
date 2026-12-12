@@ -9,9 +9,7 @@ known:
 parent: du_downtown
 place_id: shiratori_ward
 entry_minutes: 20
-map:
-  x: 1.9349
-  y: 1.4810
+map: { x: 2.9374, y: 2.627 }
 ---
 
 # Shiratori Ward

@@ -6,9 +6,18 @@ known:
 parent: abydos_town
 place_id: abydos_closed_middle_school
 entry_minutes: 10
+connections:
+  - to: abydos_empty_house
+    ways:
+      - by: walk
+        minutes: 2
+  - to: abydos_lotus_villa
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 2.6403
-  y: 2.6823
+  x: 1.6437
+  y: 3.9358
 ---
 
 # Former Abydos Middle School

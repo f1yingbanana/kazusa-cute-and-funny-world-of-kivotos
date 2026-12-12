@@ -7,9 +7,18 @@ known:
 parent: gehenna_school
 place_id: gehenna_lunch_building
 entry_minutes: 2
+connections:
+  - to: gehenna_main_gate
+    ways:
+      - by: walk
+        minutes: 2
+  - to: gehenna_second_building
+    ways:
+      - by: walk
+        minutes: 3
 map:
-  x: 1.4954
-  y: 2.8597
+  x: 1.6649
+  y: 2.8861
 ---
 
 # School Lunch Club Building

@@ -6,9 +6,14 @@ known:
 parent: hyakkiyako_movie_village
 place_id: hyakkiyako_museum
 entry_minutes: 2
+connections:
+  - to: hyakkiyako_trick_house
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 0.8555
-  y: 0.8711
+  x: 3.5896
+  y: 3.2365
 ---
 
 # Hyakkiyako Museum of Traditions

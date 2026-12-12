@@ -4,11 +4,21 @@ summary: "Warm café with nesting-doll shelves and a big front window over 3rd S
 known:
   red_winter_school: knows
 parent: red_winter_3rd_street
+backdrop: cafe-matryoshka
 place_id: red_winter_cafe
 entry_minutes: 1
+connections:
+  - to: red_winter_pharmacy
+    ways:
+      - by: walk
+        minutes: 2
+  - to: red_winter_used_books
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 1.4328
-  y: 0.4211
+  x: 2.9072
+  y: 1.5211
 ---
 
 # Café Matryoshka

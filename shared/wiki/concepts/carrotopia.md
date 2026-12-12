@@ -7,9 +7,16 @@ known:
 parent: du_downtown
 place_id: carrotopia
 entry_minutes: 6
-map:
-  x: 1.6705
-  y: 1.4502
+connections:
+  - to: du_opera_house
+    ways:
+      - by: walk
+        minutes: 2
+  - to: kousagi_station
+    ways:
+      - by: walk
+        minutes: 2
+map: { x: 2.7497, y: 2.4491 }
 ---
 
 # Carrotopia

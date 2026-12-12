@@ -6,9 +6,18 @@ known:
 parent: gehenna_backstreets
 place_id: gehenna_hotaru_building
 entry_minutes: 2
+connections:
+  - to: gehenna_ramen_stall
+    ways:
+      - by: walk
+        minutes: 2
+  - to: gehenna_record_shop
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 1.6151
-  y: 2.6574
+  x: 1.5967
+  y: 3.2536
 ---
 
 # Hotaru Building

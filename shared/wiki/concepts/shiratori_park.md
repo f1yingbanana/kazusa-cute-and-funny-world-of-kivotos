@@ -10,9 +10,16 @@ parent: shiratori_ward
 backdrop: park
 place_id: shiratori_park
 entry_minutes: 10
-map:
-  x: 1.9232
-  y: 1.4652
+connections:
+  - to: shiratori_reconstruction
+    ways:
+      - by: walk
+        minutes: 2
+  - to: tri_square
+    ways:
+      - by: walk
+        minutes: 2
+map: { x: 2.9268, y: 2.6027 }
 ---
 
 # Shiratori Neighborhood Park

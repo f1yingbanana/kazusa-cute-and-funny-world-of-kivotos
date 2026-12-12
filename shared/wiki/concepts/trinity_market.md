@@ -8,9 +8,14 @@ parent: church_street
 backdrop: trinity-market
 place_id: trinity_market
 entry_minutes: 2
+connections:
+  - to: trinity_patisserie
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 0.9246
-  y: 2.3064
+  x: 1.7047
+  y: 2.4108
 ---
 
 # Trinity Market

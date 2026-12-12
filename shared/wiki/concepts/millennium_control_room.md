@@ -7,8 +7,8 @@ parent: millennium_tower
 place_id: millennium_control_room
 entry_minutes: 2
 map:
-  x: 2.7445
-  y: 1.6398
+  x: 3.3155
+  y: 2.3121
 ---
 
 # Millennium Main Control Room

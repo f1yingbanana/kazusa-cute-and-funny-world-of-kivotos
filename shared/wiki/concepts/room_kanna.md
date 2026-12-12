@@ -5,9 +5,7 @@ parent: valkyrie_dorm_4
 backdrop: valkyrie-student-room
 place_id: room_kanna
 entry_minutes: 1
-map:
-  x: 1.8976
-  y: 1.4124
+map: { x: 2.8784, y: 2.5531 }
 ---
 
 # Kanna Ogata's Room

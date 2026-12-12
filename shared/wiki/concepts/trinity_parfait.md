@@ -9,9 +9,14 @@ parent: church_street
 backdrop: dessert-cafe
 place_id: trinity_parfait
 entry_minutes: 1
+connections:
+  - to: trinity_white_mason_cafe
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 0.9372
-  y: 2.3236
+  x: 1.7162
+  y: 2.4266
 ---
 
 # Étoile Parfait Parlour

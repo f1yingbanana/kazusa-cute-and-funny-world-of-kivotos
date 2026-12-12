@@ -8,8 +8,8 @@ parent: araba_beach
 place_id: araba_beach_hotel
 entry_minutes: 3
 map:
-  x: 1.5700
-  y: 2.7294
+  x: 1.682
+  y: 3.2269
 ---
 
 # Araba Beach Hotel

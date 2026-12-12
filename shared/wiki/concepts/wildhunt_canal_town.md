@@ -15,9 +15,13 @@ connections:
       - by: walk
         minutes: 3
     note: Along the quay to the station.
+  - to: wildhunt_quarry
+    ways:
+      - by: walk
+        minutes: 5
 map:
-  x: 0.7752
-  y: 1.6257
+  x: 2.8041
+  y: 3.3174
 ---
 
 # Wild Hunt Canal Town

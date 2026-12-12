@@ -9,9 +9,7 @@ parent: schale_training_wing
 backdrop: gym
 place_id: schale_gym
 entry_minutes: 1
-map:
-  x: 1.3242
-  y: 1.6114
+map: { x: 2.3974, y: 2.5003 }
 ---
 
 # SCHALE Gym

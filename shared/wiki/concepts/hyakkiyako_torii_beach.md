@@ -9,9 +9,14 @@ known:
 parent: hyakkiyako_district
 place_id: hyakkiyako_torii_beach
 entry_minutes: 15
+connections:
+  - to: kadenokouji_estate
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 0.8135
-  y: 0.8636
+  x: 3.5477
+  y: 3.2316
 ---
 
 # Torii Beach

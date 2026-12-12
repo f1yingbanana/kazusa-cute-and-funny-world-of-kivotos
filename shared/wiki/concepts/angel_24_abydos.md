@@ -11,8 +11,8 @@ backdrop: convenience
 place_id: angel_24_abydos
 entry_minutes: 1
 map:
-  x: 2.6279
-  y: 2.6540
+  x: 1.6985
+  y: 3.9328
 ---
 
 # Angel 24, Abydos Suburban Branch

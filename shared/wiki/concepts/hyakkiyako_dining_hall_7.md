@@ -8,9 +8,18 @@ known:
 parent: hyakkiyako_school
 place_id: hyakkiyako_dining_hall_7
 entry_minutes: 3
+connections:
+  - to: hyakkiyako_great_garden
+    ways:
+      - by: walk
+        minutes: 2
+  - to: yin_yang_building
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 0.7339
-  y: 0.9829
+  x: 3.5503
+  y: 3.3755
 ---
 
 # Student Dining Hall No. 7

@@ -6,8 +6,8 @@ backdrop: student-room
 place_id: room_yakumo
 entry_minutes: 1
 map:
-  x: 1.3835
-  y: 0.3271
+  x: 2.5505
+  y: 1.3815
 ---
 
 # Yakumo's Room

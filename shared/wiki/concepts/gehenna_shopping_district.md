@@ -19,9 +19,13 @@ connections:
       - by: walk
         minutes: 10
     note: Up the hill road to the main gate.
+  - to: gehenna_underground_mall
+    ways:
+      - by: walk
+        minutes: 3
 map:
-  x: 1.5517
-  y: 2.7079
+  x: 1.6574
+  y: 3.2096
 ---
 
 # Gehenna Shopping District

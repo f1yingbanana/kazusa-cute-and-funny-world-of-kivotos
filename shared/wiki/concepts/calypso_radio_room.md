@@ -8,9 +8,7 @@ known:
 parent: odyssey_calypso
 place_id: calypso_radio_room
 entry_minutes: 1
-map:
-  x: 2.0294
-  y: 1.6612
+map: { x: 3.0194, y: 2.8017 }
 ---
 
 # Calypso Radio Room

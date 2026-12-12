@@ -8,9 +8,18 @@ parent: arius_district
 backdrop: arius-basilica
 place_id: arius_basilica
 entry_minutes: 15
+connections:
+  - to: arius_porta_pasis
+    ways:
+      - by: walk
+        minutes: 2
+  - to: arius_shelter
+    ways:
+      - by: walk
+        minutes: 3
 map:
-  x: 0.4576
-  y: 2.7294
+  x: 0.8982
+  y: 2.4245
 ---
 
 # Arius Basilica Ruins

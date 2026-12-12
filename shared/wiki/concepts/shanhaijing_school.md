@@ -11,8 +11,8 @@ backdrop: shanhaijing-campus
 place_id: shanhaijing_school
 entry_minutes: 8
 map:
-  x: 0.2191
-  y: 1.2669
+  x: 3.2638
+  y: 1.9427
 ---
 
 # Shanhaijing Central Special Zone

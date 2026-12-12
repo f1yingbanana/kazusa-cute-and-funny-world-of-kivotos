@@ -9,8 +9,8 @@ backdrop: gehenna-party-room
 place_id: gehenna_banquet_hall
 entry_minutes: 1
 map:
-  x: 1.6111
-  y: 2.7250
+  x: 1.6732
+  y: 3.1784
 ---
 
 # Gehenna Banquet Hall

@@ -8,9 +8,7 @@ known:
 parent: kanesaki_port
 place_id: akita_seafood
 entry_minutes: 4
-map:
-  x: 2.0187
-  y: 1.5449
+map: { x: 3.0134, y: 2.6947 }
 ---
 
 # Akita Seafood

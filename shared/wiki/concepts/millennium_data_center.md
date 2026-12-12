@@ -8,8 +8,8 @@ backdrop: millennium-data-center
 place_id: millennium_data_center
 entry_minutes: 3
 map:
-  x: 2.6632
-  y: 1.7297
+  x: 3.235
+  y: 2.4018
 ---
 
 # Millennium Data Center

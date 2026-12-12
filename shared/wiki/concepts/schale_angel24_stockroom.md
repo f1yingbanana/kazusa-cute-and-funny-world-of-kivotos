@@ -4,9 +4,7 @@ name: Angel 24 Stockroom at SCHALE
 parent: schale_angel24
 entry_minutes: 1
 summary: "The staff-only storage room behind the counter of SCHALE's Angel 24; through the door marked Staff Only."
-map:
-  x: 1.3787
-  y: 1.6610
+map: { x: 2.4409, y: 2.5463 }
 ---
 
 # Angel 24 Stockroom at SCHALE

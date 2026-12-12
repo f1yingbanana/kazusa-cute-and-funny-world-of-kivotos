@@ -8,9 +8,14 @@ known:
 parent: abydos_school
 place_id: abydos_playground
 entry_minutes: 2
+connections:
+  - to: abydos_pool
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 2.7119
-  y: 2.6402
+  x: 1.6706
+  y: 3.8388
 ---
 
 # Abydos Playground

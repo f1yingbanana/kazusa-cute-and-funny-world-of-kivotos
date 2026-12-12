@@ -7,8 +7,8 @@ parent: hyakkiyako_shopping_23
 place_id: hyakkiyako_ninja_goods
 entry_minutes: 1
 map:
-  x: 0.8887
-  y: 0.9471
+  x: 3.6337
+  y: 3.2892
 ---
 
 # Kagerou Ninja Goods

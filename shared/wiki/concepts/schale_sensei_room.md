@@ -4,11 +4,9 @@ summary: "Sensei's private room in the residence wing: a queen bed, piles of doc
 parent: schale_residence
 place_id: schale_sensei_room
 entry_minutes: 1
-map:
-  x: 1.3422
-  y: 1.6729
 known:
   schale: close
+map: { x: 2.4046, y: 2.5565 }
 ---
 
 # Sensei's Room

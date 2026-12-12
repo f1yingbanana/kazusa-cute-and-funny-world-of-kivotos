@@ -5,9 +5,7 @@ parent: valkyrie_dorm_4
 backdrop: valkyrie-student-room
 place_id: room_kirino
 entry_minutes: 1
-map:
-  x: 1.8918
-  y: 1.3967
+map: { x: 2.8729, y: 2.5375 }
 ---
 
 # Kirino's Room

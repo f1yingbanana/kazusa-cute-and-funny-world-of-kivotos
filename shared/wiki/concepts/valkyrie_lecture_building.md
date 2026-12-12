@@ -8,9 +8,7 @@ known:
 parent: valkyrie_school
 place_id: valkyrie_lecture_building
 entry_minutes: 3
-map:
-  x: 1.8587
-  y: 1.4027
+map: { x: 2.8416, y: 2.5513 }
 ---
 
 # Valkyrie Lecture Building

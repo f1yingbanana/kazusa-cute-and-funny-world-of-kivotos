@@ -5,8 +5,8 @@ parent: hyakkiyako_shirakawa_quarter
 place_id: renge_house
 entry_minutes: 3
 map:
-  x: 0.7946
-  y: 0.7591
+  x: 3.4242
+  y: 3.1858
 ---
 
 # Renge's House

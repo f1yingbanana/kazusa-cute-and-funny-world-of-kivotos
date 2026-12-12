@@ -6,8 +6,8 @@ backdrop: student-room
 place_id: room_ichika
 entry_minutes: 1
 map:
-  x: 0.7602
-  y: 2.2234
+  x: 1.5631
+  y: 2.2531
 ---
 
 # Ichika's Room

@@ -26,9 +26,21 @@ connections:
       - by: walk
         minutes: 4
     note: Through the east gate to the festival plaza.
+  - to: hyakkiyako_dining_hall_7
+    ways:
+      - by: walk
+        minutes: 2
+  - to: hyakkiyako_main_building
+    ways:
+      - by: walk
+        minutes: 2
+  - to: yin_yang_building
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 0.7251
-  y: 0.9868
+  x: 3.5455
+  y: 3.3836
 ---
 
 # Castle Square

@@ -6,9 +6,7 @@ known:
 parent: valkyrie_lecture_building
 place_id: valkyrie_class_3
 entry_minutes: 1
-map:
-  x: 1.8509
-  y: 1.3969
+map: { x: 2.8322, y: 2.5508 }
 ---
 
 # Valkyrie Class 3-A

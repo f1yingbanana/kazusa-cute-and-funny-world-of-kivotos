@@ -7,9 +7,12 @@ known:
 parent: du_downtown
 place_id: tsukiten_outer_market
 entry_minutes: 12
-map:
-  x: 1.6510
-  y: 1.4271
+connections:
+  - to: valkyrie_third_satellite_school
+    ways:
+      - by: walk
+        minutes: 2
+map: { x: 2.7595, y: 2.4361 }
 ---
 
 # Tsukiten Outer Market

@@ -8,8 +8,8 @@ parent: arius_barracks
 place_id: arius_bunk_hall
 entry_minutes: 1
 map:
-  x: 0.5244
-  y: 2.7649
+  x: 0.9702
+  y: 2.4637
 ---
 
 # Nicomedia Barracks Bunk Hall

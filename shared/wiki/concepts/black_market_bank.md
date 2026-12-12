@@ -7,9 +7,14 @@ parent: black_market_district
 backdrop: bank
 place_id: black_market_bank
 entry_minutes: 4
+connections:
+  - to: black_market_entertainment
+    ways:
+      - by: walk
+        minutes: 4
 map:
-  x: 2.1207
-  y: 2.9297
+  x: 1.6809
+  y: 3.5999
 ---
 
 # Black Market Bank

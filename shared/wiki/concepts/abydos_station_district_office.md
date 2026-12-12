@@ -9,8 +9,8 @@ parent: abydos_station
 place_id: abydos_station_district_office
 entry_minutes: 3
 map:
-  x: 2.4169
-  y: 2.5089
+  x: 1.6748
+  y: 3.9257
 ---
 
 # Abydos Central Station District Office

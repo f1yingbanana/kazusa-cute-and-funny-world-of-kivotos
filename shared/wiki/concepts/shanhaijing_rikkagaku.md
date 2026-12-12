@@ -11,9 +11,14 @@ known:
 parent: shanhaijing_school
 place_id: shanhaijing_rikkagaku
 entry_minutes: 4
+connections:
+  - to: shanhaijing_white_tiger_park
+    ways:
+      - by: walk
+        minutes: 3
 map:
-  x: 0.2188
-  y: 1.2167
+  x: 3.2641
+  y: 1.8945
 ---
 
 # Genryumon Old Palace

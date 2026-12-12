@@ -6,8 +6,8 @@ backdrop: tatami-room
 place_id: room_mimori
 entry_minutes: 1
 map:
-  x: 0.7847
-  y: 0.6898
+  x: 3.4031
+  y: 3.107
 ---
 
 # Mimori's Room

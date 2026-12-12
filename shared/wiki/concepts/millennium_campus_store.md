@@ -7,8 +7,8 @@ parent: millennium_square
 place_id: millennium_campus_store
 entry_minutes: 1
 map:
-  x: 2.7044
-  y: 1.6622
+  x: 3.2775
+  y: 2.3348
 ---
 
 # Millennium Campus Convenience Store

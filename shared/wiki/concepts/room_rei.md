@@ -6,8 +6,8 @@ backdrop: student-room
 place_id: room_rei
 entry_minutes: 1
 map:
-  x: 2.8151
-  y: 1.7349
+  x: 3.3263
+  y: 2.4919
 ---
 
 # Rei's Room

@@ -6,8 +6,8 @@ backdrop: student-room
 place_id: room_kirara
 entry_minutes: 1
 map:
-  x: 1.4732
-  y: 2.5832
+  x: 1.4188
+  y: 3.0831
 ---
 
 # Kirara's Room

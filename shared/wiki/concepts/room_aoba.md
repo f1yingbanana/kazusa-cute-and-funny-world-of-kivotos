@@ -5,9 +5,7 @@ parent: highlander_crew_quarters
 backdrop: student-room
 place_id: room_aoba
 entry_minutes: 1
-map:
-  x: 1.6721
-  y: 1.3623
+map: { x: 2.7598, y: 2.2807 }
 ---
 
 # Aoba's Room

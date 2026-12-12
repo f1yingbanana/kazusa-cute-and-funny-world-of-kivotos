@@ -21,8 +21,8 @@ connections:
         minutes: 8
     note: Down the long avenue past the shuttered shops.
 map:
-  x: 2.7063
-  y: 2.6482
+  x: 1.6638
+  y: 3.8453
 ---
 
 # Abydos High School

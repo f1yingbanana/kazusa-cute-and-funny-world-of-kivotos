@@ -7,8 +7,8 @@ parent: wildhunt_art_center
 place_id: wildhunt_costume_workshop
 entry_minutes: 1
 map:
-  x: 0.6060
-  y: 1.6762
+  x: 2.603
+  y: 3.395
 ---
 
 # Wild Hunt Costume Workshop

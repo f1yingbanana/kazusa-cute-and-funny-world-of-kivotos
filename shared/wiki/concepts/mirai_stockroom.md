@@ -5,8 +5,8 @@ parent: black_market_district
 entry_minutes: 8
 summary: "A rented storeroom behind a row of Black Market stalls, stacked to the ceiling with boxes of health bracelets and bottled water; a padlocked roller shutter."
 map:
-  x: 2.1311
-  y: 2.9108
+  x: 1.6899
+  y: 3.5137
 ---
 
 # Mirai's Stockroom

@@ -6,8 +6,8 @@ backdrop: tatami-room
 place_id: room_kaede
 entry_minutes: 1
 map:
-  x: 0.7841
-  y: 0.6995
+  x: 3.3991
+  y: 3.1156
 ---
 
 # Kaede's Room

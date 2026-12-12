@@ -1,10 +1,10 @@
 ---
 name: Shiroko Terror
 aliases:
-  - Shiroko*Terror
-  - the other Shiroko
-summary: A black-clad girl with Shiroko Sunaookami's face, seen at the heart of the Chroma crisis; where she went afterwards is not publicly known.
-home: abydos_empty_house
+  - Kuroko
+  - シロコ*テラー
+summary: "Shiroko from another timeline, who now lives in this Kivotos after the Volume F crisis."
+home: room_shiroko_terror
 in:
   abydos_school: knows
 known:
@@ -14,11 +14,13 @@ known:
 
 # Shiroko Terror
 
-Another [[shiroko-sunaookami|Shiroko Sunaookami]]: the same girl from another timeline, carrying the ash of a world that already ended. She entered this Kivotos during the [[chroma_crisis|Chroma crisis]] on the enemy's side, dressed all in black. For a while even the [[foreclosure_task_force|Foreclosure Task Force]] mistook her for their own Shiroko warped by the Chroma, until [[hoshino-takanashi|Hoshino]] saw her eyes were wrong. Defeated inside the [[ark_of_atrahasis_expedition|Ark of Atrahasis]], she could not pull the trigger on [[sensei]], and Sensei refused to leave her behind when the Ark broke apart.
+She is [[shiroko-sunaookami]] from a timeline where Abydos fell and Kivotos ended, guided there by Plana and her own Sensei, Phrenapates. During the Volume F crisis she fought against this world; when the Ark of Atra-Hasis collapsed, [[sensei]] gave her the last teleport out. She now lives quietly near [[abydos_school|Abydos]], sends Sensei MomoTalk messages, goes shopping with them, and is learning to try again. She and Shiroko trade nicknames ("Weak Shiroko", "Fat Shiroko") like strange sisters.
 
-She stayed in Abydos afterward, keeping out of sight and still unwilling to sit down at the Task Force's table as a friend. Even so, she has stepped in beside them twice: first against a transformed Hoshino in the [[abydos_train_cannon_affair|Train Cannon Affair]], and later, masked, against Binah in Abydos's streets. To keep the two straight, the Task Force calls her "the other Shiroko".
+## Core personality traits
 
-She reads like Shiroko with the warmth drained out of her: quiet, formal, and spare, saying "Yes." where Shiroko says "Yeah." Calm under fire, she nonetheless turns oddly fidgety around the Task Force, like a nervous puppy unsure where to stand. She keeps the blue knitted robber's mask Shiroko gave her and refuses to part with it.
+Known by: shiroko-terror
+
+Quiet, guilt-ridden, protective, deadpan, slowly thawing.
 
 ## Profile
 

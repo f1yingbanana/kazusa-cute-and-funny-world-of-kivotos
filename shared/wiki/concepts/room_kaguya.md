@@ -1,18 +1,15 @@
 ---
 place_id: room_kaguya
-name: Kaguya's Room
-parent: shanhaijing_lotus_court
+name: "Kaguya's Dressing Room"
+parent: shanhaijing_opera_backstage
+backdrop: shanhaijing-vip-private-room
 entry_minutes: 1
-summary: "A student room off the Lotus Court courtyard: costume chests, a practice spear, opera scores; locked when she is out."
+summary: "Private dressing room behind the stage; cast only."
 map:
-  x: 0.2983
-  y: 1.1652
+  x: 3.3101
+  y: 1.8156
 ---
 
-# Kaguya's Room
+# Kaguya's Dressing Room
 
-A student room off the courtyard of the [[shanhaijing_lotus_court]], kept by
-the president of the [[peking_opera_club|Peking Opera Club]]. Lacquered chests
-of costumes and headdresses take up one wall, a practice spear and a pair of
-flags lean in the corner, and the desk is stacked with hand-copied scores and
-annotated libretti. The floor is left clear for running through a role.
+Mirrors, masks and a cot for nights after late rehearsals.

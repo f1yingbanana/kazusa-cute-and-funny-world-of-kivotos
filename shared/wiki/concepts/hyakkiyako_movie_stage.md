@@ -7,9 +7,14 @@ parent: hyakkiyako_movie_village
 backdrop: hyakkiyako-square-stage
 place_id: hyakkiyako_movie_stage
 entry_minutes: 1
+connections:
+  - to: hyakkiyako_trick_house
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 0.8465
-  y: 0.8815
+  x: 3.5786
+  y: 3.2486
 ---
 
 # Movie Village Open-Air Stage

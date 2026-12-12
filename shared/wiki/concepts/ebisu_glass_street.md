@@ -9,9 +9,26 @@ known:
 parent: ebisu_district
 place_id: ebisu_glass_street
 entry_minutes: 5
+connections:
+  - to: ebisu_school
+    ways:
+      - by: walk
+        minutes: 2
+  - to: ebisu_wharf
+    ways:
+      - by: walk
+        minutes: 2
+  - to: great_snowfield
+    ways:
+      - by: walk
+        minutes: 2
+  - to: natures_beauty_schoolhouse
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 0.8915
-  y: 0.4076
+  x: 3.6106
+  y: 3.1935
 ---
 
 # Ebisu Glassblowers' Street

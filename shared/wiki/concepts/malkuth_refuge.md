@@ -4,9 +4,18 @@ name: Malkuth's Refuge
 parent: red_winter_snow_mountains
 entry_minutes: 50
 summary: "An abandoned hut far up the taiga, off every road; no sign, no power line, snowed in for much of the winter."
+connections:
+  - to: red_winter_bear_ridge
+    ways:
+      - by: walk
+        minutes: 2
+  - to: red_winter_forestry_storage
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 1.3381
-  y: 0.4033
+  x: 2.7643
+  y: 1.2232
 ---
 
 # Malkuth's Refuge

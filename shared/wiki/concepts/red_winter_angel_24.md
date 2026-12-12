@@ -10,9 +10,22 @@ parent: red_winter_3rd_street
 backdrop: convenience
 place_id: red_winter_angel_24
 entry_minutes: 1
+connections:
+  - to: red_winter_printing_house
+    ways:
+      - by: walk
+        minutes: 2
+  - to: red_winter_sweets_shop
+    ways:
+      - by: walk
+        minutes: 2
+  - to: red_winter_used_books
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 1.4379
-  y: 0.4370
+  x: 2.9109
+  y: 1.5368
 ---
 
 # Angel 24, Red Winter 3rd Street Branch

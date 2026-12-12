@@ -4,11 +4,11 @@ summary: "Third-floor west corridor of Magnolia Hall: five rooms and a kitchenet
 parent: trinity_magnolia_hall
 place_id: trinity_magnolia_west
 entry_minutes: 1
-map:
-  x: 0.7689
-  y: 2.2193
 known:
   trinity_school: knows
+map:
+  x: 1.5728
+  y: 2.251
 ---
 
 # Magnolia Hall West Wing

@@ -11,8 +11,8 @@ parent: trinity_outskirts
 place_id: trinity_makeup_room
 entry_minutes: 6
 map:
-  x: 0.7610
-  y: 2.4282
+  x: 1.4947
+  y: 2.4639
 ---
 
 # Make-Up Work Club Annex

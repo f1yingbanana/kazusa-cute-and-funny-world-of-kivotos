@@ -6,9 +6,12 @@ known:
 parent: du_downtown
 place_id: triad_drink_bar
 entry_minutes: 20
-map:
-  x: 1.6637
-  y: 1.4142
+connections:
+  - to: valkyrie_third_satellite_school
+    ways:
+      - by: walk
+        minutes: 2
+map: { x: 2.759, y: 2.4267 }
 ---
 
 # Triad Drink Bar

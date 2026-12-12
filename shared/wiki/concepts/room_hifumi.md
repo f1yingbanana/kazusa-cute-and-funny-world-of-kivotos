@@ -6,8 +6,8 @@ backdrop: student-room
 place_id: room_hifumi
 entry_minutes: 1
 map:
-  x: 0.7271
-  y: 2.2181
+  x: 1.5257
+  y: 2.2543
 ---
 
 # Hifumi's Room

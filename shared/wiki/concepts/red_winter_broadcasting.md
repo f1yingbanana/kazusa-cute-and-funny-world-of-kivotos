@@ -7,11 +7,12 @@ known:
   everyone: heard of
   red_winter_school: knows
 parent: red_winter_revolution_plaza
+backdrop: red-bear-broadcasting-station
 place_id: red_winter_broadcasting
 entry_minutes: 2
 map:
-  x: 1.4978
-  y: 0.3038
+  x: 2.9262
+  y: 1.287
 ---
 
 # Red Bear Broadcasting Station

@@ -1,31 +1,20 @@
 ---
-name: Valkyrie Underground Interrogation Room
+name: "Valkyrie Interrogation Room"
 aliases:
   - Valkyrie basement interrogation room
-summary: "A bare interrogation room in the Valkyrie headquarters basement: table, two chairs, a recorder; officers and detainees only, door locked from outside."
+summary: "Interview room in Valkyrie HQ; used by the Public Security Bureau, never left unattended."
 known:
-  valkyrie_police: close
+  valkyrie_police_academy: knows
 parent: valkyrie_hq_building
+backdrop: interrogation-room
 place_id: valkyrie_interrogation_room
-entry_minutes: 2
-map:
-  x: 1.8878
-  y: 1.4514
+entry_minutes: 3
+map: { x: 2.8653, y: 2.5976 }
 ---
 
-# Valkyrie Underground Interrogation Room
+# Valkyrie Interrogation Room
 
-A windowless room below the [[valkyrie_hq_building|headquarters building]],
-down a stairwell that smells of floor wax and old coffee. Inside are a metal
-table bolted to the floor, two chairs facing each other, a desk lamp, a
-recorder and a heavy door that locks from the corridor side. Each session is
-logged under a case number, and an officer from another bureau may sit in to
-audit.
-
-The [[valkyrie_public_peace|Public Peace Bureau]] uses it most, and the
-interrogations there run long enough that the bureau keeps a katsudon supplier
-on contract for the people on both sides of the table. Outside working hours
-the corridor light stays on and the room stands empty.
+A bare room with one table, two chairs and a mirror everyone knows is a window.
 
 ## Requests and paperwork
 

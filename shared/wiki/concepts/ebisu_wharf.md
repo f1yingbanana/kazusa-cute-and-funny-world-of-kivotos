@@ -10,8 +10,8 @@ parent: ebisu_district
 place_id: ebisu_wharf
 entry_minutes: 12
 map:
-  x: 0.8761
-  y: 0.3835
+  x: 3.6001
+  y: 3.173
 ---
 
 # Ebisu Wharf

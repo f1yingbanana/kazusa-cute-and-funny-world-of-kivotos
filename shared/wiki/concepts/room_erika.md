@@ -6,8 +6,8 @@ backdrop: student-room
 place_id: room_erika
 entry_minutes: 1
 map:
-  x: 1.4553
-  y: 2.5869
+  x: 1.4021
+  y: 3.0845
 ---
 
 # Erika Hatami's Room

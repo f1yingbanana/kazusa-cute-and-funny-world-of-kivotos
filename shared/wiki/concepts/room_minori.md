@@ -5,9 +5,7 @@ parent: labor_party_bunkhouse
 backdrop: student-room
 place_id: room_minori
 entry_minutes: 1
-map:
-  x: 1.9096
-  y: 1.4749
+map: { x: 2.9134, y: 2.6117 }
 ---
 
 # Minori's Room

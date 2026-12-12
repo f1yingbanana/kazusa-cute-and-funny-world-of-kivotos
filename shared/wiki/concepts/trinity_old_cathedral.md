@@ -10,8 +10,8 @@ backdrop: cathedral-ruins
 place_id: trinity_old_cathedral
 entry_minutes: 10
 map:
-  x: 0.7142
-  y: 2.4519
+  x: 1.4472
+  y: 2.4848
 ---
 
 # Old Cathedral of Communion

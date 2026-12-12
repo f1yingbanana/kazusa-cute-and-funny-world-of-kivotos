@@ -6,9 +6,18 @@ known:
 parent: hyakkiyako_shopping_district
 place_id: hyakkiyako_bookstore
 entry_minutes: 1
+connections:
+  - to: hyakkiyako_bus_terminal
+    ways:
+      - by: walk
+        minutes: 2
+  - to: hyakkiyako_yatai_row
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 0.8967
-  y: 0.9222
+  x: 3.6438
+  y: 3.2622
 ---
 
 # Shiorido Used Books

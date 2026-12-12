@@ -21,8 +21,8 @@ connections:
         minutes: 4
     note: Round the corner to the lamps.
 map:
-  x: 0.4572
-  y: 2.7624
+  x: 0.9107
+  y: 2.4548
 ---
 
 # Arius Squad Shelter

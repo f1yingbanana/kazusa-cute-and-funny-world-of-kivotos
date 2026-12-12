@@ -15,9 +15,7 @@ connections:
       - by: walk
         minutes: 2
     note: A staff corridor straight onto the concourse.
-map:
-  x: 1.6410
-  y: 1.3635
+map: { x: 2.734, y: 2.283 }
 ---
 
 # Highlander Station Campus

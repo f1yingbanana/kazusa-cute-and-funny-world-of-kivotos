@@ -5,11 +5,11 @@ parent: trinity_old_quarters
 backdrop: fireplace-dormitory
 place_id: trinity_old_quarters_fireplace
 entry_minutes: 1
-map:
-  x: 0.8067
-  y: 2.2436
 known:
   trinity_school: knows
+map:
+  x: 1.6128
+  y: 2.2821
 ---
 
 # Old Living Quarters Fireplace Room

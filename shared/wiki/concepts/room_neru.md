@@ -6,8 +6,8 @@ backdrop: student-room
 place_id: room_neru
 entry_minutes: 1
 map:
-  x: 2.8703
-  y: 1.6261
+  x: 3.4336
+  y: 2.3933
 ---
 
 # Neru's Room

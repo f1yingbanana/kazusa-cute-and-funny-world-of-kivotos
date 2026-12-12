@@ -6,8 +6,8 @@ backdrop: student-room
 place_id: room_hibiki
 entry_minutes: 1
 map:
-  x: 2.8048
-  y: 1.7482
+  x: 3.3163
+  y: 2.5048
 ---
 
 # Hibiki's Room

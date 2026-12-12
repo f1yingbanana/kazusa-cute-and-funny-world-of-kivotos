@@ -14,9 +14,21 @@ connections:
       - by: walk
         minutes: 2
     note: Straight out of the station's north exit.
+  - to: gehenna_nyao_foods
+    ways:
+      - by: walk
+        minutes: 2
+  - to: gehenna_riverside
+    ways:
+      - by: walk
+        minutes: 2
+  - to: gehenna_underground_mall
+    ways:
+      - by: walk
+        minutes: 3
 map:
-  x: 1.6174
-  y: 2.7176
+  x: 1.6811
+  y: 3.1731
 ---
 
 # Gehenna Central Square

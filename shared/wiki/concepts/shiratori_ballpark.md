@@ -7,9 +7,12 @@ known:
 parent: shiratori_ward
 place_id: shiratori_ballpark
 entry_minutes: 15
-map:
-  x: 1.9169
-  y: 1.5070
+connections:
+  - to: tri_square
+    ways:
+      - by: walk
+        minutes: 2
+map: { x: 2.9347, y: 2.6434 }
 ---
 
 # Shiratori Ballpark

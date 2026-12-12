@@ -7,9 +7,7 @@ known:
 parent: schale_office
 place_id: schale_rooftop_heliport
 entry_minutes: 2
-map:
-  x: 1.2933
-  y: 1.6301
+map: { x: 2.3711, y: 2.5154 }
 ---
 
 # SCHALE Rooftop Heliport

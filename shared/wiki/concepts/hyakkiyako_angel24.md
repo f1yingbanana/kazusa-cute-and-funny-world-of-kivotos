@@ -9,9 +9,22 @@ parent: hyakkiyako_shopping_district
 backdrop: convenience
 place_id: hyakkiyako_angel24
 entry_minutes: 1
+connections:
+  - to: hyakkiyako_dagashi_shop
+    ways:
+      - by: walk
+        minutes: 2
+  - to: hyakkiyako_yatai_row
+    ways:
+      - by: walk
+        minutes: 2
+  - to: meowru_back_alley_den
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 0.8810
-  y: 0.9368
+  x: 3.6296
+  y: 3.2755
 ---
 
 # Angel 24, Hyakkiyako Branch

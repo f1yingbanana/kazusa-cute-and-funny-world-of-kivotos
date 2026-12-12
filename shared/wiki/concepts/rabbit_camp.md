@@ -27,9 +27,7 @@ connections:
       - by: walk
         minutes: 7
     note: A footpath from the camp's east side into the trees and up onto the hill trail.
-map:
-  x: 1.5070
-  y: 1.5959
+map: { x: 2.5616, y: 2.4756 }
 ---
 
 # RABBIT Camp

@@ -8,9 +8,14 @@ parent: abydos_town
 backdrop: abydos-ruins
 place_id: abydos_desert
 entry_minutes: 15
+connections:
+  - to: abydos_empty_house
+    ways:
+      - by: walk
+        minutes: 3
 map:
-  x: 2.6186
-  y: 2.7093
+  x: 1.6183
+  y: 3.9481
 ---
 
 # Abydos Desert

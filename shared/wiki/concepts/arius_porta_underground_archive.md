@@ -10,8 +10,8 @@ parent: arius_porta_pasis
 place_id: arius_porta_underground_archive
 entry_minutes: 6
 map:
-  x: 0.4957
-  y: 2.7172
+  x: 0.9392
+  y: 2.4203
 ---
 
 # Porta Pasis Underground Archive

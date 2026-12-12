@@ -22,8 +22,8 @@ connections:
         minutes: 4
     note: Up the avenue to the campus gate.
 map:
-  x: 1.4303
-  y: 0.4309
+  x: 2.9041
+  y: 1.5303
 ---
 
 # Red Winter 3rd Street Shopping District

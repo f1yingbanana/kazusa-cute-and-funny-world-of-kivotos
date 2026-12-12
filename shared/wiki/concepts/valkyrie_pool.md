@@ -9,9 +9,7 @@ known:
 parent: valkyrie_school
 place_id: valkyrie_pool
 entry_minutes: 3
-map:
-  x: 1.8728
-  y: 1.4187
+map: { x: 2.8542, y: 2.568 }
 ---
 
 # Valkyrie Outdoor Training Pool

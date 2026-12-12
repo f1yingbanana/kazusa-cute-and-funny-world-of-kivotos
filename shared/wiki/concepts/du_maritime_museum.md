@@ -7,9 +7,7 @@ known:
 parent: kanesaki_port
 place_id: du_maritime_museum
 entry_minutes: 5
-map:
-  x: 2.0371
-  y: 1.5480
+map: { x: 3.0226, y: 2.6926 }
 ---
 
 # D.U. Maritime Museum

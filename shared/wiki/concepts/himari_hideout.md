@@ -5,8 +5,8 @@ parent: millennium_clubhouse_annex
 place_id: himari_hideout
 entry_minutes: 1
 map:
-  x: 2.6704
-  y: 1.5810
+  x: 3.2439
+  y: 2.2557
 ---
 
 # Clubhouse Annex Room 13

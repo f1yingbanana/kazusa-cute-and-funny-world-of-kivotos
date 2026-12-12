@@ -7,8 +7,8 @@ parent: millennium_clubhouse
 place_id: millennium_student_lounge
 entry_minutes: 1
 map:
-  x: 2.6662
-  y: 1.6019
+  x: 3.2394
+  y: 2.276
 ---
 
 # Millennium Student Lounge

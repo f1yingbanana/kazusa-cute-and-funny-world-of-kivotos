@@ -7,8 +7,8 @@ parent: abydos_oasis_view
 place_id: oasis_view_laundry
 entry_minutes: 1
 map:
-  x: 2.6692
-  y: 2.7098
+  x: 1.6719
+  y: 3.9642
 ---
 
 # Oasis View Coin Laundry

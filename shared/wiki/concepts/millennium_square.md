@@ -6,9 +6,18 @@ known:
 parent: millennium_school
 place_id: millennium_square
 entry_minutes: 2
+connections:
+  - to: millennium_study_area
+    ways:
+      - by: walk
+        minutes: 5
+  - to: millennium_tower
+    ways:
+      - by: walk
+        minutes: 3
 map:
-  x: 2.7137
-  y: 1.6595
+  x: 3.2865
+  y: 2.3322
 ---
 
 # Millennium Square

@@ -6,9 +6,7 @@ summary: "A narrow maintenance walkway slung under the viaduct deck: a hammock, 
 parent: kousagi_viaduct
 place_id: otogi_hideout
 entry_minutes: 3
-map:
-  x: 1.4471
-  y: 1.5877
+map: { x: 2.5073, y: 2.479 }
 ---
 
 # Pier 7 Inspection Walkway

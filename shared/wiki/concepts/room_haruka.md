@@ -5,8 +5,8 @@ parent: gehenna_hotaru_building
 place_id: room_haruka
 entry_minutes: 1
 map:
-  x: 1.6087
-  y: 2.6647
+  x: 1.5904
+  y: 3.2606
 ---
 
 # Haruka's Room

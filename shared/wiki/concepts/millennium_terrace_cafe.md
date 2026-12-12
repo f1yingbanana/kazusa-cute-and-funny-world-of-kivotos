@@ -9,8 +9,8 @@ parent: millennium_study_center
 place_id: millennium_terrace_cafe
 entry_minutes: 1
 map:
-  x: 2.6565
-  y: 1.6900
+  x: 3.2278
+  y: 2.3651
 ---
 
 # Café Theorem

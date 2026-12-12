@@ -7,8 +7,8 @@ known:
   everyone: knows
 place_id: millennium_district
 map:
-  x: 2.82
-  y: 1.68
+  x: 3.353
+  y: 2.4398
 ---
 
 # Millennium District

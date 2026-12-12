@@ -7,8 +7,8 @@ parent: arius_lantern_street
 place_id: arius_provisions
 entry_minutes: 1
 map:
-  x: 0.5234
-  y: 2.7341
+  x: 0.9649
+  y: 2.4404
 ---
 
 # Lantern Street Provisions

@@ -7,9 +7,14 @@ parent: millennium_shopping_district
 backdrop: karaoke
 place_id: millennium_karaoke
 entry_minutes: 1
+connections:
+  - to: millennium_maid_cafe
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 2.8355
-  y: 1.6704
+  x: 3.3781
+  y: 2.4353
 ---
 
 # Karaoke Hertz

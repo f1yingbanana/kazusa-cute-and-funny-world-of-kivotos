@@ -6,11 +6,17 @@ summary: "The towering spire where classes are held: lecture floors, slow lifts,
 known:
   red_winter_school: knows
 parent: red_winter_school
+backdrop: red-winter-main-building
 place_id: red_winter_main_building
 entry_minutes: 3
+connections:
+  - to: red_winter_parade_ground
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 1.5254
-  y: 0.3551
+  x: 2.9539
+  y: 1.3421
 ---
 
 # Red Winter Main Building

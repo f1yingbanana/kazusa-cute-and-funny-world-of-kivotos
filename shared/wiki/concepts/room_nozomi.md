@@ -5,9 +5,7 @@ parent: highlander_crew_quarters
 backdrop: student-room
 place_id: room_nozomi
 entry_minutes: 1
-map:
-  x: 1.6762
-  y: 1.3716
+map: { x: 2.764, y: 2.2891 }
 ---
 
 # Nozomi's Room

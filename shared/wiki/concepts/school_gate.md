@@ -18,8 +18,8 @@ connections:
         minutes: 2
     note: Down the hill road to the shops.
 map:
-  x: 0.9236
-  y: 2.5284
+  x: 1.6976
+  y: 2.5683
 ---
 
 # Trinity Main Gate

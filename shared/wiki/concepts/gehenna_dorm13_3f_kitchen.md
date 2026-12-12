@@ -4,11 +4,11 @@ summary: The dorm's biggest shared kitchen and the floor's washroom; someone is 
 parent: gehenna_dorm13_3f
 place_id: gehenna_dorm13_3f_kitchen
 entry_minutes: 1
-map:
-  x: 1.4814
-  y: 2.5427
 known:
   gehenna_school: knows
+map:
+  x: 1.4288
+  y: 3.034
 ---
 
 # Dormitory No. 13 Third-Floor Kitchen

@@ -8,8 +8,8 @@ parent: pandemonium_headquarters
 place_id: pandemonium_executive_office
 entry_minutes: 1
 map:
-  x: 1.4473
-  y: 2.9042
+  x: 1.6206
+  y: 2.9359
 ---
 
 # Pandemonium Executive Office

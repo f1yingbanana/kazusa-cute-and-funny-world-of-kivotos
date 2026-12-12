@@ -6,9 +6,18 @@ known:
 parent: abydos_suburban_town
 place_id: abydos_suburban_market
 entry_minutes: 1
+connections:
+  - to: abydos_suburban_park
+    ways:
+      - by: walk
+        minutes: 2
+  - to: angel_24_abydos
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 2.6203
-  y: 2.6630
+  x: 1.6893
+  y: 3.9403
 ---
 
 # Abydos Suburban Market

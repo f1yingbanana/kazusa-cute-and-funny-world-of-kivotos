@@ -4,11 +4,11 @@ summary: "The boarding house's creaking upstairs corridor of rented tatami rooms
 parent: hyakkiyako_kawabata_house
 place_id: kawabata_upstairs
 entry_minutes: 1
-map:
-  x: 0.7769
-  y: 0.7893
 known:
   hyakkiyako_school: knows
+map:
+  x: 3.3987
+  y: 3.2181
 ---
 
 # Kawabata Upstairs Corridor

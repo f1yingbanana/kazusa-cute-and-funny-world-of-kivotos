@@ -10,8 +10,8 @@ parent: millennium_clubhouse
 place_id: veritas_clubroom
 entry_minutes: 1
 map:
-  x: 2.6492
-  y: 1.5926
+  x: 3.2231
+  y: 2.2667
 ---
 
 # Hackers' Lounge

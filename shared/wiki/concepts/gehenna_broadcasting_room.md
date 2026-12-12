@@ -8,8 +8,8 @@ parent: gehenna_school
 place_id: gehenna_broadcasting_room
 entry_minutes: 5
 map:
-  x: 1.4792
-  y: 2.8457
+  x: 1.66
+  y: 2.865
 ---
 
 # Gehenna Broadcasting Room

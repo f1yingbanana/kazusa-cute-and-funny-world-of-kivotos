@@ -7,8 +7,8 @@ parent: red_winter_secretariat
 place_id: red_winter_secretariat_staff_room
 entry_minutes: 1
 map:
-  x: 1.4764
-  y: 0.2742
+  x: 2.9085
+  y: 1.2625
 ---
 
 # Secretariat Staff Room

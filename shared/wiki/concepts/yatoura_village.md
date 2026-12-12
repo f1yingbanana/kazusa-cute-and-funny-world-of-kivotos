@@ -10,9 +10,7 @@ parent: kanesaki_port
 backdrop: fishing-village
 place_id: yatoura_village
 entry_minutes: 35
-map:
-  x: 2.0486
-  y: 1.5695
+map: { x: 3.0428, y: 2.709 }
 ---
 
 # Yatoura Fishing Village

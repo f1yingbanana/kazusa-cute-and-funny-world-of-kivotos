@@ -16,9 +16,13 @@ connections:
       - by: walk
         minutes: 6
     note: Down the snow-cleared road to the platform.
+  - to: natures_beauty_schoolhouse
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 0.8823
-  y: 0.4094
+  x: 3.6014
+  y: 3.1918
 ---
 
 # Ebisu Satellite School

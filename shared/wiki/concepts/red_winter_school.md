@@ -13,8 +13,8 @@ backdrop: red-winter-campus
 place_id: red_winter_school
 entry_minutes: 8
 map:
-  x: 1.5244
-  y: 0.3324
+  x: 2.9539
+  y: 1.3209
 ---
 
 # Red Winter Federal Academy

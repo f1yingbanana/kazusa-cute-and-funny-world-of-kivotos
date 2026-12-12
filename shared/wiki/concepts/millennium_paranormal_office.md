@@ -11,8 +11,8 @@ backdrop: occult-room
 place_id: millennium_paranormal_office
 entry_minutes: 1
 map:
-  x: 2.6578
-  y: 1.5970
+  x: 3.2313
+  y: 2.2711
 ---
 
 # Super Phenomenon Task Force Room

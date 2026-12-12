@@ -8,6 +8,7 @@ summary: The member of Nature's Beauty who passed herself off as Ebisu's Self-Go
 home: beyond_mansion
 in:
   natures_beauty: close
+  ebisu_school: close
 known:
   hyakkaryouran_resolution_council: knows
   yin_yang_club: knows

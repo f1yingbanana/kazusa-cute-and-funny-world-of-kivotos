@@ -2,6 +2,7 @@
 name: Ayame Nanakado
 aliases:
   - 七稜 アヤメ
+home: room_ayame
 summary: The former president of Hyakkiyako's Hyakkaryouran Resolution Council, a celebrated "generational talent" who vanished for months and is now officially back.
 in:
   hyakkaryouran_resolution_council: close

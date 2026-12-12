@@ -11,9 +11,7 @@ parent: schale_office
 backdrop: hangar
 place_id: schale_hangar
 entry_minutes: 3
-map:
-  x: 1.3021
-  y: 1.6403
+map: { x: 2.3768, y: 2.5229 }
 ---
 
 # SCHALE Hangar

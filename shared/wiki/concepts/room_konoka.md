@@ -5,9 +5,7 @@ parent: valkyrie_dorm_4
 backdrop: valkyrie-student-room
 place_id: room_konoka
 entry_minutes: 1
-map:
-  x: 1.9067
-  y: 1.4091
+map: { x: 2.8875, y: 2.5507 }
 ---
 
 # Konoka's Room

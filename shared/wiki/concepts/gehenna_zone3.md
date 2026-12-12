@@ -15,8 +15,8 @@ connections:
         minutes: 5
     note: Down the hill road to the top end of the arcades.
 map:
-  x: 1.5105
-  y: 2.6107
+  x: 1.4676
+  y: 3.1179
 ---
 
 # Gehenna Zone 3 Residential Area

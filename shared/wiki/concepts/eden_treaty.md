@@ -62,4 +62,3 @@ commandments. [[sensei|Sensei]], who held the President's authority as
 mediator, gathered the leaders of both schools in the ruins and declared them
 the true Organization. With two Organizations to obey, the copies faltered,
 and the two schools beat them together ([[eden_treaty_crisis]]).
-

@@ -8,9 +8,14 @@ known:
 parent: abydos_school
 place_id: abydos_annex
 entry_minutes: 3
+connections:
+  - to: abydos_pool
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 2.6840
-  y: 2.6505
+  x: 1.6422
+  y: 3.8523
 ---
 
 # Abydos School Annex

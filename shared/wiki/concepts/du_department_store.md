@@ -9,9 +9,20 @@ known:
 parent: du_downtown
 place_id: du_department_store
 entry_minutes: 4
-map:
-  x: 1.6788
-  y: 1.4306
+connections:
+  - to: kivotos_stadium
+    ways:
+      - by: walk
+        minutes: 2
+  - to: shiro_unagi_station
+    ways:
+      - by: walk
+        minutes: 2
+  - to: triad_drink_bar
+    ways:
+      - by: walk
+        minutes: 2
+map: { x: 2.768, y: 2.4076 }
 ---
 
 # Kivotos Central Department Store

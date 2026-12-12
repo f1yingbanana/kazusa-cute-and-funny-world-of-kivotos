@@ -8,8 +8,8 @@ parent: shanhaijing_plum_garden
 place_id: plum_garden_staff_house
 entry_minutes: 2
 map:
-  x: 0.1937
-  y: 1.2861
+  x: 3.2386
+  y: 1.964
 ---
 
 # Plum Blossom Garden Staff House

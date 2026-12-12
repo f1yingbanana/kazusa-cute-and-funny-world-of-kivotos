@@ -3,7 +3,7 @@ name: Aoi Oki
 aliases:
   - Aoi
   - 扇喜 アオイ
-summary: The General Student Council's Chief of Finance, who heads its Treasurer's Office and signs off on every budget in Kivotos.
+summary: "Head of the General Student Council's Finance Office, a stickler for budgets and proper forms."
 home: room_aoi
 in:
   general_student_council: close
@@ -13,25 +13,13 @@ known:
 
 # Aoi Oki
 
-Aoi Oki is Chief of Finance of the [[general_student_council|General Student
-Council]] and head of its Treasurer's Office - the desk that governs Kivotos's
-taxes, academy grants, and the council's own purse from
-[[gsc_headquarters|Sanctum Tower]]. Dressed in the council's crisp white
-uniform under a star-marked halo, she sits on the Board of Administration and
-keeps every credit in line.
+Aoi controls the purse of the [[general_student_council]] from the [[gsc_finance_office]]. Every proposal in Kivotos passes her desk, and anything in the wrong format comes back unread. Under the rigidity she is fair and diligent, and she respects people who do their paperwork properly.
 
-Inside Sanctum Tower and over at [[schale|SCHALE]], Aoi's reputation arrives
-before she does: one smudged seal, one Arabic numeral where policy requires
-Chinese numerals, one formatting slip, and the document comes flying back
-with a same-day deadline - no matter whose name sits at the bottom. She drops
-by SCHALE in person to collect Sensei's reports, wastes zero words softening
-criticism, and scatters idling staff down the hall on sight (with
-[[momoka-yuraki|Momoka]] of Transportation practically bolting out the door).
+## Core personality traits
 
-Beneath the severity, though, she is the officer who censured
-[[rin-nanagami|Rin Nanagami]] during the Chroma crisis - and later confiscated
-every uniform in Rin's closet to force her to take a weekend off. Rin still
-counts her a friend.
+Known by: aoi-oki
+
+Strict, precise, diligent, quietly fair.
 
 ## Profile
 

@@ -4,11 +4,11 @@ summary: "West Wing kitchenette: kettle, toaster, a tea shelf and a snack drawer
 parent: trinity_magnolia_west
 place_id: trinity_magnolia_kitchenette
 entry_minutes: 1
-map:
-  x: 0.7610
-  y: 2.2138
 known:
   trinity_school: knows
+map:
+  x: 1.5658
+  y: 2.2441
 ---
 
 # Magnolia Hall West Kitchenette

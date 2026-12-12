@@ -7,8 +7,8 @@ parent: ebisu_dormitory
 place_id: ebisu_dorm_hot_spring
 entry_minutes: 1
 map:
-  x: 0.8527
-  y: 0.4051
+  x: 3.5724
+  y: 3.1959
 ---
 
 # Ebisu Dormitory Hot Spring

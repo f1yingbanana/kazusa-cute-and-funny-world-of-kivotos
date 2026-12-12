@@ -6,9 +6,18 @@ known:
 parent: red_winter_3rd_street
 place_id: red_winter_beluga_market
 entry_minutes: 3
+connections:
+  - to: red_winter_pharmacy
+    ways:
+      - by: walk
+        minutes: 2
+  - to: red_winter_sweets_shop
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 1.4189
-  y: 0.4321
+  x: 2.8943
+  y: 1.5314
 ---
 
 # Beluga Market

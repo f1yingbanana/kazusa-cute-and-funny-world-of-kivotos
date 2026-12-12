@@ -7,8 +7,8 @@ known:
 backdrop: arius-street
 place_id: arius_district
 map:
-  x: 0.48
-  y: 2.75
+  x: 0.9271
+  y: 2.4398
 ---
 
 # Arius District

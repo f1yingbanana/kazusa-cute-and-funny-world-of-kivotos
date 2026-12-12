@@ -17,8 +17,8 @@ connections:
         minutes: 3
     note: Out under the lantern gate to the station.
 map:
-  x: 0.8862
-  y: 0.9283
+  x: 3.6371
+  y: 3.2694
 ---
 
 # Hyakkiyako Shopping District

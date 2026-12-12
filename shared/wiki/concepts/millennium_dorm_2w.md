@@ -7,8 +7,8 @@ parent: millennium_dormitory
 place_id: millennium_dorm_2w
 entry_minutes: 1
 map:
-  x: 2.8379
-  y: 1.7522
+  x: 3.3483
+  y: 2.5095
 ---
 
 # Millennium Dormitory 2F West

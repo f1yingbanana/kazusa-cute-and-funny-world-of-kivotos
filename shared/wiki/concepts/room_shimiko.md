@@ -6,8 +6,8 @@ backdrop: student-room
 place_id: room_shimiko
 entry_minutes: 1
 map:
-  x: 0.7697
-  y: 2.2096
+  x: 1.5748
+  y: 2.2414
 ---
 
 # Shimiko's Room

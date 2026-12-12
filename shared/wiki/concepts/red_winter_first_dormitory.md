@@ -20,9 +20,21 @@ connections:
       - by: walk
         minutes: 5
     note: Down the block to the shops.
+  - to: red_winter_ice_arena
+    ways:
+      - by: walk
+        minutes: 7
+  - to: red_winter_snow_mountains
+    ways:
+      - by: walk
+        minutes: 7
+  - to: red_winter_spec227
+    ways:
+      - by: walk
+        minutes: 7
 map:
-  x: 1.3914
-  y: 0.3148
+  x: 2.5588
+  y: 1.3678
 ---
 
 # First Shared Dormitory

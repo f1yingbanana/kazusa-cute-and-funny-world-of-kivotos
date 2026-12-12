@@ -11,8 +11,8 @@ backdrop: trinity-campus-plaza
 place_id: trinity_plaza
 entry_minutes: 2
 map:
-  x: 0.9258
-  y: 2.5378
+  x: 1.6978
+  y: 2.5783
 ---
 
 # Trinity Square

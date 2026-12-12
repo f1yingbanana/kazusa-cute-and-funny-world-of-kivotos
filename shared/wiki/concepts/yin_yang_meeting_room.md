@@ -9,8 +9,8 @@ backdrop: hyakkiyako-meeting-room
 place_id: yin_yang_meeting_room
 entry_minutes: 1
 map:
-  x: 0.7359
-  y: 0.9999
+  x: 3.5553
+  y: 3.3922
 ---
 
 # Yin-Yang Club Meeting Room

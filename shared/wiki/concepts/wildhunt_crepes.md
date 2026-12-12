@@ -6,9 +6,14 @@ known:
 parent: wildhunt_canal_town
 place_id: wildhunt_crepes
 entry_minutes: 1
+connections:
+  - to: wildhunt_live_house
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 0.7714
-  y: 1.6168
+  x: 2.8
+  y: 3.3089
 ---
 
 # Ponte Crepes

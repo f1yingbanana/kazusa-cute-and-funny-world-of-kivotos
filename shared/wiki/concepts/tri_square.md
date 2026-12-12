@@ -7,9 +7,7 @@ known:
 parent: shiratori_ward
 place_id: tri_square
 entry_minutes: 1
-map:
-  x: 1.9340
-  y: 1.4910
+map: { x: 2.9316, y: 2.6345 }
 ---
 
 # Tri-Square

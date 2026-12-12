@@ -5,8 +5,8 @@ parent: shanhaijing_alchemy_lab
 place_id: shanhaijing_alchemy_understage
 entry_minutes: 2
 map:
-  x: 0.2374
-  y: 1.3018
+  x: 3.2787
+  y: 1.9775
 ---
 
 # Alchemy Society Understage

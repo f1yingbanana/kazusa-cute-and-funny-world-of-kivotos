@@ -1,15 +1,12 @@
 ---
 name: Kai Shintani
 aliases:
+  - Kai
   - 申谷 カイ
-  - Shintani Kai
-  - Monkey of the Senses
-  - Monkey of the Five Senses
-summary: Expelled former president of Shanhaijing's Eastern Alchemy Society and one of the Seven Prisoners, the "Monkey of the Senses", a brilliant, silky-tongued alchemist chasing sagehood at any price.
-home: corrections_cell_kai
+summary: "A former Shanhaijing alchemist expelled for dangerous experiments, now held in the School Prison."
+home: kai_cell
 in:
-  seven_prisoners: close
-  chinese_alchemy_study_club: heard of
+  chinese_alchemy_study_club: knows
 known:
   everyone: heard of
   shanhaijing_senior_secondary_school: knows
@@ -17,11 +14,13 @@ known:
 
 # Kai Shintani
 
-Before her name was scrubbed from [[shanhaijing_senior_secondary_school|Shanhaijing]]'s ledgers, Kai Shintani was a third-year prodigy and president of the [[chinese_alchemy_study_club|Eastern Alchemy Society]], the most gifted brewer the club had ever produced. Obsessed with attaining sagehood, she turned the Society into a notorious testing ground for custom elixirs that granted students dazzling bursts of power, grades, or sensation before leaving lasting harm behind. The moment [[kisaki-ryuuge|Kisaki Ryuuge]] took office as president of [[xuanlong_office|Genryumon]], she expelled Kai on the spot and erased her records so completely that most of Shanhaijing forgot she existed. Only the third-years still lower their voices when her name comes up.
+Kai was a brilliant member of Shanhaijing's [[chinese_alchemy_study_club]] whose experiments cared nothing for what happened along the way. [[kisaki-ryuuge]] expelled her, and Kai blames Kisaki for everything that followed, including poisoning her so badly that [[saya-yakushi]] had to step in. She manipulated [[kaguya-urushibara]] to stage her return, was defeated, and is back in the [[shanhaijing_school_prison]].
 
-Imprisoned by the [[corrections_bureau|Corrections Bureau]] as one of the [[seven_prisoners|Seven Prisoners]], she escaped alongside the rest and wandered the outskirts of Kivotos under a new epithet, the "Monkey of the Senses". She resurfaced at Shanhaijing during the [[tyke_syndrome_outbreak|Tyke Syndrome]] outbreak ahead of the [[moonlight_festival|Moonlight Festival]], seized the Eastern Alchemy Society for several chaotic days, and was finally defeated by Kisaki on Alchemy Street outside the [[shanhaijing_alchemy_lab|Society's laboratory]]. Rumor pins the entire outbreak directly on her. Today she sits back inside the Corrections Bureau, locked deeper away in a high-security Special Camp cell.
+## Core personality traits
 
-Anyone who has crossed paths with her remembers the silhouette immediately: long hair split cleanly half white and half black, a black qipao beneath a sweeping white coat, black gloves, and round red-tinted glasses she casually slips on and off. She speaks like a classical poet nursing an immortal grudge, punctuates other people's disasters with a dry "Keh heh", and stays unfailingly courteous right up until the knife twists.
+Known by: kai-shintani
+
+Brilliant, ruthless, resentful, manipulative.
 
 ## Profile
 

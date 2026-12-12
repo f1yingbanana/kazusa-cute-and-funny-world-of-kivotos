@@ -3,15 +3,19 @@ name: Kanesaki Port Station
 summary: Metro terminus at the port gates, end of the Shiratori Line; 05:30–00:30.
 backdrop: train-station
 place_id: kanesaki_port_station
+entry_minutes: 25
 connections:
   - to: kanesaki_port
     ways:
       - by: walk
         minutes: 3
     note: Through the port gates.
-map:
-  x: 1.9170
-  y: 1.9665
+  - to: kivotos_stadium
+    ways:
+      - by: walk
+        minutes: 2
+parent: du_downtown
+map: { x: 2.7536, y: 2.4671 }
 ---
 
 # Kanesaki Port Station

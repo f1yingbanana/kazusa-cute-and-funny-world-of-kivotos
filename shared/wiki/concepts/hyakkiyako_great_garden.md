@@ -9,8 +9,8 @@ parent: hyakkiyako_school
 place_id: hyakkiyako_great_garden
 entry_minutes: 4
 map:
-  x: 0.7449
-  y: 0.9642
+  x: 3.5639
+  y: 3.3591
 ---
 
 # Hyakkiyako Great Garden

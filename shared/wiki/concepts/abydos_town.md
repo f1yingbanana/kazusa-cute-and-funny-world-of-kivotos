@@ -10,8 +10,8 @@ known:
 backdrop: abydos-street
 place_id: abydos_town
 map:
-  x: 2.65
-  y: 2.68
+  x: 1.6605
+  y: 3.9286
 ---
 
 # Abydos Residential Area

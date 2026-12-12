@@ -7,9 +7,18 @@ known:
 parent: arius_school
 place_id: arius_barracks
 entry_minutes: 3
+connections:
+  - to: arius_cloister_garden
+    ways:
+      - by: walk
+        minutes: 2
+  - to: arius_drill_yard
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 0.5219
-  y: 2.7742
+  x: 0.9693
+  y: 2.4731
 ---
 
 # Nicomedia Barracks

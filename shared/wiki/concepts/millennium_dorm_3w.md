@@ -7,8 +7,8 @@ parent: millennium_dormitory
 place_id: millennium_dorm_3w
 entry_minutes: 1
 map:
-  x: 2.8224
-  y: 1.7891
+  x: 3.334
+  y: 2.5407
 ---
 
 # Millennium Dormitory 3F West

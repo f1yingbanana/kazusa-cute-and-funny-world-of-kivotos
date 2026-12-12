@@ -7,9 +7,12 @@ known:
 parent: shiratori_ward
 place_id: plato_avenue
 entry_minutes: 7
-map:
-  x: 1.9462
-  y: 1.4786
+connections:
+  - to: shiratori_ramen_carts
+    ways:
+      - by: walk
+        minutes: 2
+map: { x: 2.9543, y: 2.6227 }
 ---
 
 # Plato Avenue

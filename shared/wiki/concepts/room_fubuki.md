@@ -5,9 +5,7 @@ parent: valkyrie_dorm_4
 backdrop: valkyrie-student-room
 place_id: room_fubuki
 entry_minutes: 1
-map:
-  x: 1.8902
-  y: 1.4062
+map: { x: 2.8715, y: 2.5468 }
 ---
 
 # Fubuki's Room

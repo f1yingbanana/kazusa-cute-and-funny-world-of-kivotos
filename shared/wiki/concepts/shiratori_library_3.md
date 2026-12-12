@@ -7,9 +7,16 @@ known:
 parent: shiratori_ward
 place_id: shiratori_library_3
 entry_minutes: 8
-map:
-  x: 1.9078
-  y: 1.5048
+connections:
+  - to: shiratori_park
+    ways:
+      - by: walk
+        minutes: 2
+  - to: tri_square
+    ways:
+      - by: walk
+        minutes: 2
+map: { x: 2.9247, y: 2.6408 }
 ---
 
 # Shiratori District Library 3

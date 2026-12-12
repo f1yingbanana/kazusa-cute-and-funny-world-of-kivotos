@@ -8,9 +8,7 @@ known:
 parent: du_downtown
 place_id: kousagi_ward
 entry_minutes: 75
-map:
-  x: 1.4338
-  y: 1.6314
+map: { x: 2.4944, y: 2.5187 }
 ---
 
 # Kousagi Ward

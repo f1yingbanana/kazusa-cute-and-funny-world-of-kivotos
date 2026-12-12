@@ -9,8 +9,8 @@ backdrop: ruined-classroom
 place_id: gehenna_old_classroom_7
 entry_minutes: 1
 map:
-  x: 1.5217
-  y: 2.8285
+  x: 1.6899
+  y: 2.8547
 ---
 
 # Gehenna Old Classroom 7

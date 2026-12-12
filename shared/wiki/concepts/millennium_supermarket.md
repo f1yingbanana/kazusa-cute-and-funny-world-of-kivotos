@@ -7,8 +7,8 @@ parent: millennium_shopping_district
 place_id: millennium_supermarket
 entry_minutes: 2
 map:
-  x: 2.8494
-  y: 1.6868
+  x: 3.391
+  y: 2.4492
 ---
 
 # Fresh Mart Ohm

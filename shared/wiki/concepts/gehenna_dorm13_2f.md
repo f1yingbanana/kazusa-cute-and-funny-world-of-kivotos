@@ -4,11 +4,11 @@ summary: "The second-floor corridor: five rooms and a kitchenette; Prefect offic
 parent: gehenna_dorm13
 place_id: gehenna_dorm13_2f
 entry_minutes: 1
-map:
-  x: 1.4963
-  y: 2.5905
 known:
   gehenna_school: knows
+map:
+  x: 1.4421
+  y: 3.087
 ---
 
 # Dormitory No. 13 Second Floor

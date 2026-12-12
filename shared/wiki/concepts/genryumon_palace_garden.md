@@ -8,8 +8,8 @@ parent: shanhaijing_rikkagaku
 place_id: genryumon_palace_garden
 entry_minutes: 2
 map:
-  x: 0.2281
-  y: 1.2138
+  x: 3.2735
+  y: 1.8931
 ---
 
 # Genryumon Palace Garden

@@ -4,9 +4,7 @@ summary: "A two-berth cabin she has to herself: diving gear hung in checklist or
 parent: odyssey_calypso
 place_id: room_kokoro
 entry_minutes: 1
-map:
-  x: 2.0359
-  y: 1.6504
+map: { x: 3.0242, y: 2.7936 }
 ---
 
 # Kokoro's Cabin

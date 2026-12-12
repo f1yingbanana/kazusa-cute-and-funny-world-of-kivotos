@@ -6,9 +6,14 @@ known:
 parent: gehenna_backstreets
 place_id: gehenna_record_shop
 entry_minutes: 2
+connections:
+  - to: gehenna_vacant_lot
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 1.6363
-  y: 2.6522
+  x: 1.6169
+  y: 3.2477
 ---
 
 # Hellhound Records

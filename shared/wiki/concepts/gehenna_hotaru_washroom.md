@@ -4,11 +4,11 @@ summary: A shared washroom and tiny kitchen on the third-floor landing; one show
 parent: gehenna_hotaru_building
 place_id: gehenna_hotaru_washroom
 entry_minutes: 1
-map:
-  x: 1.6121
-  y: 2.6482
 known:
   gehenna_school: knows
+map:
+  x: 1.5937
+  y: 3.2446
 ---
 
 # Hotaru Building Shared Washroom

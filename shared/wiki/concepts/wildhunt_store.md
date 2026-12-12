@@ -7,8 +7,8 @@ parent: wildhunt_piazza
 place_id: wildhunt_store
 entry_minutes: 1
 map:
-  x: 0.6160
-  y: 1.7236
+  x: 2.6259
+  y: 3.4387
 ---
 
 # Wild Hunt Academy Store

@@ -10,8 +10,8 @@ backdrop: millennium-center
 place_id: millennium_tower
 entry_minutes: 3
 map:
-  x: 2.7358
-  y: 1.6333
+  x: 3.3075
+  y: 2.3069
 ---
 
 # Millennium Tower

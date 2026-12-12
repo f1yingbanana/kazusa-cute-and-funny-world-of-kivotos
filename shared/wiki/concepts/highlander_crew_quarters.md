@@ -8,9 +8,12 @@ known:
 parent: highlander_school
 place_id: highlander_crew_quarters
 entry_minutes: 2
-map:
-  x: 1.6666
-  y: 1.3702
+connections:
+  - to: highlander_lecture_wing
+    ways:
+      - by: walk
+        minutes: 2
+map: { x: 2.7546, y: 2.2885 }
 ---
 
 # Highlander Crew Quarters

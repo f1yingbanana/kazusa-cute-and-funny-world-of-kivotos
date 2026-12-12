@@ -9,9 +9,7 @@ parent: schale_night_duty_corridor
 backdrop: schale-overnight-room
 place_id: schale_night_duty_room
 entry_minutes: 1
-map:
-  x: 1.3324
-  y: 1.7066
+map: { x: 2.3971, y: 2.5886 }
 ---
 
 # SCHALE Night-Duty Room

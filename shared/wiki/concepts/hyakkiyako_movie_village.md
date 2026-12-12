@@ -22,9 +22,13 @@ connections:
       - by: walk
         minutes: 5
     note: The tour route to the plaza.
+  - to: hyakkiyako_ruined_mansion
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 0.8458
-  y: 0.8719
+  x: 3.5804
+  y: 3.2392
 ---
 
 # Movie Village

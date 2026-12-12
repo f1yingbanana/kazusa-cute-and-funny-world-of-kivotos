@@ -7,11 +7,17 @@ known:
   everyone: heard of
   millennium_school: knows
 parent: millennium_district
+backdrop: ruins
 place_id: millennium_ruins
 entry_minutes: 45
+connections:
+  - to: millennium_shopping_district
+    ways:
+      - by: walk
+        minutes: 6
 map:
-  x: 2.8179
-  y: 1.7016
+  x: 3.4222
+  y: 2.445
 ---
 
 # Millennium Ruins

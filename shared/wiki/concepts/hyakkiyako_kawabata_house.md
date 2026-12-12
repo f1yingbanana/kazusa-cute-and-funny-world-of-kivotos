@@ -13,8 +13,8 @@ connections:
         minutes: 9
     note: Along the moat path to Castle Square and the academy gate.
 map:
-  x: 0.7902
-  y: 0.8095
+  x: 3.4124
+  y: 3.2432
 ---
 
 # Kawabata Boarding House

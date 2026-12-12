@@ -4,11 +4,11 @@ summary: "Laundry room at the end of the East Wing: four machines, a drying line
 parent: trinity_magnolia_east
 place_id: trinity_magnolia_laundry
 entry_minutes: 1
-map:
-  x: 0.7388
-  y: 2.2135
 known:
   trinity_school: knows
+map:
+  x: 1.5403
+  y: 2.2491
 ---
 
 # Magnolia Hall East Laundry

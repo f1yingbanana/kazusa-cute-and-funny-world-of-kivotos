@@ -9,8 +9,8 @@ parent: arius_basilica
 place_id: arius_schola_cantorum
 entry_minutes: 3
 map:
-  x: 0.4650
-  y: 2.7352
+  x: 0.9056
+  y: 2.4303
 ---
 
 # Arius Schola Cantorum

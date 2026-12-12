@@ -8,9 +8,7 @@ parent: kanesaki_port
 backdrop: beachside
 place_id: outlaw_beach
 entry_minutes: 30
-map:
-  x: 2.0045
-  y: 1.5610
+map: { x: 2.9928, y: 2.7029 }
 ---
 
 # Outlaw Beach

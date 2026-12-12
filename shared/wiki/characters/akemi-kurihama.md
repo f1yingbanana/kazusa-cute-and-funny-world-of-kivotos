@@ -1,25 +1,25 @@
 ---
 name: Akemi Kurihama
 aliases:
+  - Akemi
   - 栗浜 アケミ
-  - the Legendary Sukeban
-  - the Legendary Thug
-summary: One of the Seven Prisoners, the Legendary Sukeban, who fights with a cannon and once cost Valkyrie twelve police cars and two tanks.
-home: big_sis_gang_hideout
+summary: "One of the Seven Prisoners, the only one with a clear collaborator: the Smiling Professor."
+home: akemi_hideout
 in:
   seven_prisoners: close
-  sukeban_gangs: close
 known:
   everyone: heard of
 ---
 
 # Akemi Kurihama
 
-Even across Kivotos's underworld, Akemi Kurihama's arrest is still told in hushed voices: before [[valkyrie_correctional|the Corrections Bureau]] finally put her behind bars, the "Legendary Sukeban" held them off alone at a cost of twelve police cars, two tanks, and a small mountain of bruised officers. Now one of the escaped [[seven_prisoners]] at large, she remains an unmistakable figure - imposing, unhurried, and wearing a long sukeban skirt embroidered top to bottom with boasts in her own praise.
+Akemi is one of the [[seven_prisoners]] and the only one known to work with a partner, the enigmatic Professor Niyaniya. She has never met [[sensei]], and no one quite knows what she wants.
 
-Before prison, her own [[sukeban_gangs|sukeban gang]] called her Big Sis. She walked away from them when Valkyrie closed in so the heat wouldn't follow her girls - only for the [[helmet_gang|Helmet Gang]] to tip Valkyrie off anyway. After breaking out, she marched straight onto their festival at [[outlaw_beach|Outlaw Beach]] cradling a heavy cannon named Elizabeth to collect that debt in person ([[arius_beach_festival]]).
+## Core personality traits
 
-Anyone who crosses paths with her remembers her manners nearly as vividly as her shells. She greets foes with the theatrical grace of a high-society lady, politely inquires whether they've been eating properly, and promises them bloody ruin without ever raising her voice.
+Known by: akemi-kurihama
+
+Secretive, calculating, cool.
 
 ## Profile
 

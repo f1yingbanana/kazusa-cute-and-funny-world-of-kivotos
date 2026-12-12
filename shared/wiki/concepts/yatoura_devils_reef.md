@@ -6,9 +6,7 @@ known:
 parent: yatoura_village
 place_id: yatoura_devils_reef
 entry_minutes: 12
-map:
-  x: 2.0436
-  y: 1.5776
+map: { x: 3.0378, y: 2.7171 }
 ---
 
 # Devil's Reef

@@ -6,8 +6,8 @@ backdrop: student-room
 place_id: room_kikyou
 entry_minutes: 1
 map:
-  x: 0.6459
-  y: 0.9420
+  x: 3.4767
+  y: 3.3412
 ---
 
 # Kikyou's Room

@@ -20,9 +20,13 @@ connections:
       - by: walk
         minutes: 7
     note: Up Zone 32 past the pawnshops to the station.
+  - to: gehenna_shopping_district
+    ways:
+      - by: walk
+        minutes: 5
 map:
-  x: 1.6399
-  y: 2.6613
+  x: 1.6188
+  y: 3.2571
 ---
 
 # Gehenna Zone 32 Backstreets

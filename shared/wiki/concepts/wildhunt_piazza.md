@@ -10,8 +10,8 @@ backdrop: wildhunt-campus-plaza
 place_id: wildhunt_piazza
 entry_minutes: 2
 map:
-  x: 0.6248
-  y: 1.7195
+  x: 2.6313
+  y: 3.431
 ---
 
 # Wild Hunt Statue Piazza

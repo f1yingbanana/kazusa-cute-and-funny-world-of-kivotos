@@ -8,9 +8,7 @@ known:
 parent: odyssey_calypso
 place_id: calypso_galley
 entry_minutes: 1
-map:
-  x: 2.0249
-  y: 1.6424
+map: { x: 3.0178, y: 2.7846 }
 ---
 
 # Calypso Galley

@@ -9,9 +9,7 @@ known:
 parent: kousagi_ward
 place_id: kousagi_viaduct
 entry_minutes: 8
-map:
-  x: 1.4374
-  y: 1.5873
+map: { x: 2.4979, y: 2.4786 }
 ---
 
 # Kousagi Viaduct

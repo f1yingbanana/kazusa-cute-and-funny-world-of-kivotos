@@ -9,9 +9,7 @@ parent: schale_training_wing
 backdrop: shooting-range
 place_id: schale_shooting_range
 entry_minutes: 1
-map:
-  x: 1.3120
-  y: 1.5979
+map: { x: 2.3911, y: 2.4933 }
 ---
 
 # SCHALE Shooting Range

@@ -1,8 +1,9 @@
 ---
 name: Rin Nanagami
 aliases:
+  - Rin
   - 七神 リン
-summary: Chief Officer of the General Student Council and its public face, who held Kivotos together as acting president while the President was gone.
+summary: "Chief administrator and acting president of the General Student Council, cool-headed and chronically overworked."
 home: room_rin
 in:
   general_student_council: close
@@ -12,11 +13,13 @@ known:
 
 # Rin Nanagami
 
-Rin Nanagami is Chief Officer of the [[general_student_council|General Student Council]], head of its Supervisory Office, and the council face virtually everyone in Kivotos recognizes on sight. When the President vanished without warning, Rin stepped up as next in line to serve as acting president, holding Sanctum Tower together through riots, occupations, and the sky itself cracking open. She was the officer who received [[sensei|Sensei]] on day one and dropped [[schale|SCHALE]]'s first stack of requests onto their desk; since [[president_return|the President's return]], she has stepped back into her post as Chief Officer.
+Rin runs the [[general_student_council]] from [[gsc_headquarters|Sanctum Tower]] in the President's absence. She is the one who first brought [[sensei]] to [[schale]], and she treats Sensei with dry, businesslike trust. Composed and blunt, she rarely shows strain, though she carries more of Kivotos than anyone sees. She oversaw Operation: Occupy Atra-Hasis and the launch of the Ship of Utnapishtim during the Volume F crisis.
 
-Around [[gsc_headquarters|Sanctum Tower]], she is unmistakable: dark hair with a cool bluish tint, pointed ears, crisp glasses, and a council uniform worn strictly to regulation. Formal, severe, and dry-witted, she speaks in complete, measured sentences and treats procedure as the only load-bearing wall keeping a city of thousands of academies upright. Citizens know her face from Kronos press conferences and every council public-service film on gun safety, traffic rules, and paying taxes.
+## Core personality traits
 
-Her stretch as acting president was brutally public. During the Chroma crisis, the Board of Administration censured her, froze her orders, and suspended her pending a no-confidence vote; shortly after, Chief of Defense Kaya ousted her in that vote to claim the chair herself before impeachment restored Rin to office. Rumors that Rin had falsified council records circulated through the sports federations in those days and quietly collapsed once the dust settled.
+Known by: rin-nanagami
+
+Composed, blunt, dutiful, quietly exhausted. Weighs presence above perfection.
 
 ## Profile
 

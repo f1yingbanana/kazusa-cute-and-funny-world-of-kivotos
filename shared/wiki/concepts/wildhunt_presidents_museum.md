@@ -9,8 +9,8 @@ parent: wildhunt_school
 place_id: wildhunt_presidents_museum
 entry_minutes: 6
 map:
-  x: 0.6376
-  y: 1.6886
+  x: 2.6379
+  y: 3.3982
 ---
 
 # Assembly President's Museum

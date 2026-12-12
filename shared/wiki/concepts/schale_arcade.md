@@ -9,9 +9,7 @@ parent: schale_residence
 backdrop: arcade
 place_id: schale_arcade
 entry_minutes: 1
-map:
-  x: 1.3549
-  y: 1.6853
+map: { x: 2.4164, y: 2.568 }
 ---
 
 # SCHALE Arcade

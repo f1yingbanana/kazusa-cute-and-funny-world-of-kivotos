@@ -7,9 +7,18 @@ parent: gehenna_backstreets
 backdrop: food-cart-ramen
 place_id: gehenna_ramen_stall
 entry_minutes: 1
+connections:
+  - to: gehenna_record_shop
+    ways:
+      - by: walk
+        minutes: 2
+  - to: pandemonium_printing_office
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 1.6334
-  y: 2.6690
+  x: 1.6139
+  y: 3.2656
 ---
 
 # Kagaribi Ramen Stall

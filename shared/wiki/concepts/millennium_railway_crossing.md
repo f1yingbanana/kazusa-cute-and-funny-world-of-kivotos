@@ -13,9 +13,13 @@ connections:
       - by: walk
         minutes: 7
     note: Over the crossing and up to the south gate.
+  - to: millennium_villa_lagrange
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 2.847
-  y: 1.6198
+  x: 3.407
+  y: 2.3873
 ---
 
 # Euler Heights Railway Crossing

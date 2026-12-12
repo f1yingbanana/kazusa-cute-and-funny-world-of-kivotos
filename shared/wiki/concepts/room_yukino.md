@@ -1,20 +1,13 @@
 ---
 place_id: room_yukino
-name: Yukino's Room
-parent: schale_night_duty_corridor
+name: "Yukino's Quarters"
+parent: fox_squad_hq
+backdrop: fox-hq-room
 entry_minutes: 1
-summary: "A small bare bedroom: a bunk made to regulation, a desk with a logbook, a rifle rack and running shoes by the door; locked when empty."
-map:
-  x: 1.3503
-  y: 1.7177
+summary: "Squad leader's quarters in FOX HQ; kit laid out for inspection."
+map: { x: 2.3479, y: 2.4796 }
 ---
 
-# Yukino's Room
+# Yukino's Quarters
 
-[[yukino-shichido]]'s room off the corridor, next to the other three of
-[[fox_platoon|FOX Squad]]. It looks like a barracks inspection is due any
-minute: the bunk made square, boots and running shoes lined up by the door, a
-rifle rack, a desk with a logbook and a stack of case files squared to its
-edge. There is nothing on the walls. A few cans of SRT field rations, some of
-them well past their date, sit on the shelf as if that were where they
-belonged.
+Bunk, footlocker, and gear laid out exactly as regulation demands.

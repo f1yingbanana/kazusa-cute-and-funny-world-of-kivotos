@@ -6,9 +6,18 @@ known:
 parent: gehenna_shopping_district
 place_id: gehenna_chirp_supermarket
 entry_minutes: 2
+connections:
+  - to: gehenna_pandora_books
+    ways:
+      - by: walk
+        minutes: 2
+  - to: gehenna_ramen_rengoku
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 1.5550
-  y: 2.6988
+  x: 1.6584
+  y: 3.2002
 ---
 
 # Chirp Supermarket

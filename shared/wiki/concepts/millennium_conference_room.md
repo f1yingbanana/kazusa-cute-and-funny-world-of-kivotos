@@ -8,8 +8,8 @@ parent: millennium_tower
 place_id: millennium_conference_room
 entry_minutes: 2
 map:
-  x: 2.7267
-  y: 1.6299
+  x: 3.3
+  y: 2.3011
 ---
 
 # Seminar Conference Room

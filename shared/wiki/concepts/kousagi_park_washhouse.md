@@ -8,9 +8,7 @@ known:
 parent: usagi_park
 place_id: kousagi_park_washhouse
 entry_minutes: 2
-map:
-  x: 1.5420
-  y: 1.5670
+map: { x: 2.5964, y: 2.4474 }
 ---
 
 # Kousagi Park Washhouse

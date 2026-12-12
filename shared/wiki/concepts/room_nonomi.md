@@ -6,8 +6,8 @@ backdrop: student-room
 place_id: room_nonomi
 entry_minutes: 1
 map:
-  x: 2.6446
-  y: 2.6284
+  x: 1.6539
+  y: 3.9127
 ---
 
 # Nonomi's Room

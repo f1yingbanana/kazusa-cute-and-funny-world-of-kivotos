@@ -76,4 +76,3 @@ for rescue ([[trinity_maple_cave]]).
   [[old_cathedral_scripture_ceremony|scripture ceremony]] at the old cathedral.
 - On the day the sky turned red they helped out at Trinity Market alongside
   the Vigilante Crew ([[chroma_crisis]]).
-

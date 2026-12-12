@@ -2,12 +2,12 @@
 name: Kisaki's Room
 summary: "Lacquered chamber in the VIP quarters: a smoking censer, a tea table, stacks of petitions; guards outside, door barred at night."
 parent: genryumon_vip_quarters
-backdrop: student-room
+backdrop: kisaki-s-room
 place_id: room_kisaki
 entry_minutes: 1
 map:
-  x: 0.2237
-  y: 1.1871
+  x: 3.2741
+  y: 1.8672
 ---
 
 # Kisaki's Room

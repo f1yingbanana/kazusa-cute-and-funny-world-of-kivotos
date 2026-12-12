@@ -5,8 +5,8 @@ parent: millennium_lumen_court
 place_id: rio_apartment
 entry_minutes: 1
 map:
-  x: 2.9149
-  y: 1.688
+  x: 3.4202
+  y: 2.4999
 ---
 
 # Apartment 3108, Lumen Court

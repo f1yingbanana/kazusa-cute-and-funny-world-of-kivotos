@@ -6,9 +6,22 @@ known:
 parent: hyakkiyako_shopping_district
 place_id: hyakkiyako_dagashi_shop
 entry_minutes: 1
+connections:
+  - to: hyakkiyako_ramen_house
+    ways:
+      - by: walk
+        minutes: 2
+  - to: meowru_back_alley_den
+    ways:
+      - by: walk
+        minutes: 2
+  - to: momoyodou
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 0.8760
-  y: 0.9285
+  x: 3.628
+  y: 3.2662
 ---
 
 # Komachi Dagashi Shop

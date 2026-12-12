@@ -8,9 +8,7 @@ known:
 parent: du_abandoned_park
 place_id: slumpia_haunted_mansion
 entry_minutes: 4
-map:
-  x: 1.8520
-  y: 1.5279
+map: { x: 2.8647, y: 2.6813 }
 ---
 
 # Slumpia Haunted Mansion

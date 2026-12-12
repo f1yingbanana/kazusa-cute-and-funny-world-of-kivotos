@@ -5,9 +5,7 @@ parent: rabbit_tent_row
 backdrop: tent-inside
 place_id: room_miyu
 entry_minutes: 1
-map:
-  x: 1.4820
-  y: 1.5936
+map: { x: 2.5363, y: 2.4772 }
 ---
 
 # Miyu's Tent

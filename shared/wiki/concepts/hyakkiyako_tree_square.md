@@ -10,8 +10,8 @@ backdrop: hyakkiyako-tree-square
 place_id: hyakkiyako_tree_square
 entry_minutes: 2
 map:
-  x: 0.8190
-  y: 0.8992
+  x: 3.5633
+  y: 3.2713
 ---
 
 # Tree Square

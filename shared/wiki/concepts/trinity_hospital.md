@@ -17,9 +17,13 @@ connections:
       - by: walk
         minutes: 8
     note: Down Hospital Lane to the top of Trinity Street.
+  - to: trinity_linden_park
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 0.7994
-  y: 2.2549
+  x: 1.6045
+  y: 2.2915
 ---
 
 # Saint Teresa General Hospital

@@ -9,8 +9,8 @@ backdrop: hyakkiyako-lantern-road
 place_id: hyakkiyako_lantern_road
 entry_minutes: 2
 map:
-  x: 0.8337
-  y: 0.9116
+  x: 3.5764
+  y: 3.2808
 ---
 
 # Lantern Road

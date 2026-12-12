@@ -7,8 +7,8 @@ parent: wildhunt_dorm4
 place_id: wildhunt_dorm4_roof
 entry_minutes: 1
 map:
-  x: 0.7004
-  y: 1.7317
+  x: 2.7168
+  y: 3.4522
 ---
 
 # Dormitory No. 4 Rooftop

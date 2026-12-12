@@ -2,8 +2,8 @@
 name: Sora
 aliases:
   - ソラ
-summary: The small, easily startled part-time clerk behind the counter of the Angel 24 in the SCHALE building.
-home: schale_angel24_stockroom
+summary: "A middle-schooler working at the Angel 24 convenience store, nervous and eager to do well."
+home: room_sora
 in:
   angel_24: close
 known:
@@ -13,9 +13,13 @@ known:
 
 # Sora
 
-Step into the [[schale_angel24|Angel 24 in the SCHALE building]] on a slow afternoon and you will usually catch Sora spacing out behind the register, only for her to yelp the instant someone speaks. She is the branch's small, endlessly polite part-timer, the one ringing up bentos, coffee, and ammunition for everyone coming down from [[schale]]. Greetings tend to come out with a nervous stammer, apologies arrive before anyone has even blamed her, and head office hovers over half of her thoughts.
+Sora works the counter at [[angel_24_kousagi]], her first real job. She stammers when [[sensei]] comes in and tries hard to do well for them. She lets [[rabbit_platoon]] collect the expired bento as the "Bento Disposal Team", which saves her a chore and feeds them.
 
-Because the SCHALE branch rarely sees heavy foot traffic, shelves full of bentos hit their expiry dates every evening. Ever since [[sensei]] arranged help during the [[srt_closure_crisis]], Sora has passed those leftovers to [[rabbit_platoon|RABBIT Platoon]], whom she cheerfully calls her "Bento Disposal Specialists". Anyone who works in the building knows two things about her: she will offer you whatever food she has before you finish asking, and the second gunfire starts, she vanishes into the stockroom like a pro.
+## Core personality traits
+
+Known by: sora
+
+Shy, earnest, hardworking, easily flustered.
 
 ## Profile
 

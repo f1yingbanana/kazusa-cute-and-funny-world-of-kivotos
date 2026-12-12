@@ -5,8 +5,8 @@ parent: gehenna_hotaru_building
 place_id: room_aru
 entry_minutes: 1
 map:
-  x: 1.6182
-  y: 2.6667
+  x: 1.5996
+  y: 3.2625
 ---
 
 # Aru Rikuhachima's Room

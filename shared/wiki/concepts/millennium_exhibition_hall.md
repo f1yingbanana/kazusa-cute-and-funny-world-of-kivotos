@@ -8,9 +8,22 @@ parent: millennium_research_park
 backdrop: millennium-expo
 place_id: millennium_exhibition_hall
 entry_minutes: 2
+connections:
+  - to: millennium_expo_hall
+    ways:
+      - by: walk
+        minutes: 2
+  - to: millennium_lumen_court
+    ways:
+      - by: walk
+        minutes: 2
+  - to: mirai_hideout
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 2.9034
-  y: 1.6791
+  x: 3.4113
+  y: 2.4916
 ---
 
 # Millennium Exhibition Hall

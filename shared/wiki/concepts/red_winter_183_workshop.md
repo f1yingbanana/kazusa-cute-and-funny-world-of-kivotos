@@ -8,8 +8,8 @@ backdrop: red-winter-183-hangar
 place_id: red_winter_183_workshop
 entry_minutes: 1
 map:
-  x: 1.3058
-  y: 0.3948
+  x: 2.7398
+  y: 1.2169
 ---
 
 # No. 183 Tank Workshop

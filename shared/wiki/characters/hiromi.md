@@ -2,10 +2,9 @@
 name: Hiromi
 aliases:
   - ヒロミ
-summary: Vice Captain of Wild Hunt's Prefectural Council, the school police, and a student of the Literature department.
+summary: "A literature student at Wild Hunt Academy, suspicious by nature and a friend of Miyo."
 home: room_hiromi
 in:
-  wild_hunt_prefectural_council: close
   wild_hunt_academy: knows
 known:
   wild_hunt_academy: knows
@@ -13,9 +12,13 @@ known:
 
 # Hiromi
 
-Hiromi is Vice Captain of the [[wild_hunt_prefectural_council|Prefectural Council]], the school police of [[wild_hunt_academy|Wild Hunt]], and a student in its small Literature department alongside [[miyo-sakurai|Miyo Sakurai]]. While the Captain hands down orders from out of sight, Hiromi is the one carrying them on her shoulders - both out in the field with the Council's squads and buried behind its paperwork at midnight.
+Hiromi studies literature at [[wild_hunt_academy]]. She is suspicious of almost everything and everyone, and says that talking to [[miyo-sakurai]] is the only thing that quiets that suspicion. She trusts Miyo as a kind, well-behaved student, without knowing what Miyo hides.
 
-You can spot her halfway down a corridor: short dark hair tucked under a dark green Council peaked cap, a long beige trench coat draped over her shoulders like a cape, white shirt, striped tie, pinstriped trousers on braces, and a rifle slung across her back. She usually looks worn down, because she usually is. Even so, students outside the Council know her as polite, steady, and surprisingly approachable: an officer who takes the rules seriously while still talking to people rather than down at them.
+## Core personality traits
+
+Known by: hiromi
+
+Suspicious, bookish, guarded, warm with the few she trusts.
 
 ## Profile
 

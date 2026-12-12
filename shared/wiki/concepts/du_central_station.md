@@ -5,14 +5,11 @@ aliases:
 summary: "Kivotos's great rail hub: high-speed lines everywhere and the D.U. Metro below; open 05:00–01:00, bento and soft-serve on the concourse."
 known:
   everyone: knows
+parent: du_downtown
 backdrop: train-station
 place_id: du_central_station
+entry_minutes: 3
 connections:
-  - to: du_downtown
-    ways:
-      - by: walk
-        minutes: 3
-    note: The north exit onto the avenues.
   - to: du_department_store
     ways:
       - by: walk
@@ -25,36 +22,21 @@ connections:
       - by: train
         minutes: 12
     note: Metro Kousagi Line, or the Southern Line. Times include the average wait.
-  - to: trinity_station
-    ways:
-      - by: train
-        minutes: 26
-    note: Southern Line. Times include the average wait.
-  - to: gehenna_station
-    ways:
-      - by: train
-        minutes: 38
-    note: Southern Line through train. Times include the average wait.
   - to: haruhabara_station
     ways:
       - by: train
         minutes: 12
     note: Eastern Line. Times include the average wait.
-  - to: millennium_station
-    ways:
-      - by: train
-        minutes: 20
-    note: Eastern Line through train. Times include the average wait.
   - to: hyakkiyako_station
     ways:
       - by: train
         minutes: 32
-    note: Northwestern Line. Times include the average wait.
+    note: Southeastern Line. Times include the average wait.
   - to: wildhunt_station
     ways:
       - by: train
         minutes: 36
-    note: Western Line. Times include the average wait.
+    note: Wild Hunt Line. Times include the average wait.
   - to: red_winter_station
     ways:
       - by: train
@@ -65,9 +47,28 @@ connections:
       - by: subway
         minutes: 8
     note: Metro Shiratori Line. Times include the average wait.
-map:
-  x: 1.38
-  y: 1.98
+  - to: shanhaijing_station
+    ways:
+      - by: train
+        minutes: 45
+    note: Northeastern Line. Times include the average wait.
+  - to: du_city_library
+    ways:
+      - by: walk
+        minutes: 2
+  - to: du_opera_house
+    ways:
+      - by: walk
+        minutes: 2
+  - to: gsc_gymnasium
+    ways:
+      - by: walk
+        minutes: 2
+  - to: tsukiten_outer_market
+    ways:
+      - by: walk
+        minutes: 2
+map: { x: 2.7416, y: 2.4539 }
 ---
 
 # D.U. Central Station

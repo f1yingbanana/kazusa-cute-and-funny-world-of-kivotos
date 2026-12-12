@@ -6,9 +6,14 @@ known:
 parent: wildhunt_canal_town
 place_id: wildhunt_gallery
 entry_minutes: 1
+connections:
+  - to: wildhunt_typewriters
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 0.7805
-  y: 1.6343
+  x: 2.8088
+  y: 3.3258
 ---
 
 # Gallery Kinescope

@@ -17,9 +17,13 @@ connections:
       - by: walk
         minutes: 8
     note: Downhill to the shops.
+  - to: abydos_station
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 2.6352
-  y: 2.6307
+  x: 1.6446
+  y: 3.9147
 ---
 
 # Lotus Court Villa

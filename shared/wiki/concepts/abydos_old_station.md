@@ -11,9 +11,14 @@ parent: abydos_desert
 backdrop: desert-railway
 place_id: abydos_old_station
 entry_minutes: 30
+connections:
+  - to: abydos_pylon_camp
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 2.6141
-  y: 2.7008
+  x: 1.613
+  y: 3.9402
 ---
 
 # Old Desert Line Station

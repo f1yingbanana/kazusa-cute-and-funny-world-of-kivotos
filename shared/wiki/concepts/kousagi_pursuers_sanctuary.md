@@ -7,9 +7,16 @@ known:
 parent: kousagi_ward
 place_id: kousagi_pursuers_sanctuary
 entry_minutes: 10
-map:
-  x: 1.4472
-  y: 1.6382
+connections:
+  - to: kousagi_town_market
+    ways:
+      - by: walk
+        minutes: 2
+  - to: srt_training_facility
+    ways:
+      - by: walk
+        minutes: 2
+map: { x: 2.4994, y: 2.5268 }
 ---
 
 # Pursuers' Sanctuary

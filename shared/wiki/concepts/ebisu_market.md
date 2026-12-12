@@ -7,9 +7,18 @@ known:
 parent: ebisu_district
 place_id: ebisu_market
 entry_minutes: 5
+connections:
+  - to: ebisu_school
+    ways:
+      - by: walk
+        minutes: 2
+  - to: ebisu_wharf
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 0.8737
-  y: 0.3926
+  x: 3.5916
+  y: 3.1792
 ---
 
 # Ebisu Farmers' Market

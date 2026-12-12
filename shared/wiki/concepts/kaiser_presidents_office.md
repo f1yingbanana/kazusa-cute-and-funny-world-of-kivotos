@@ -4,9 +4,7 @@ name: Kaiser President's Office
 parent: kaiser_tower
 entry_minutes: 4
 summary: "The executive suite on the top floor of Kaiser Tower: by appointment only, past a private lift and armed guards."
-map:
-  x: 1.9440
-  y: 1.4392
+map: { x: 2.9371, y: 2.583 }
 ---
 
 # Kaiser President's Office

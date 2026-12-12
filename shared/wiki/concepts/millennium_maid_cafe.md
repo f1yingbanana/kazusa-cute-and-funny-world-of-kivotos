@@ -7,8 +7,8 @@ parent: millennium_shopping_district
 place_id: millennium_maid_cafe
 entry_minutes: 2
 map:
-  x: 2.8427
-  y: 1.664
+  x: 3.3839
+  y: 2.428
 ---
 
 # Cafe Maidramatic!

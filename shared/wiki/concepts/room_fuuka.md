@@ -6,8 +6,8 @@ backdrop: student-room
 place_id: room_fuuka
 entry_minutes: 1
 map:
-  x: 1.4882
-  y: 2.5497
+  x: 1.4336
+  y: 3.0421
 ---
 
 # Fuuka's Room

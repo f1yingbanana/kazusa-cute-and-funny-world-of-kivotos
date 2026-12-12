@@ -6,8 +6,8 @@ backdrop: student-room
 place_id: room_juri
 entry_minutes: 1
 map:
-  x: 1.4720
-  y: 2.5451
+  x: 1.4184
+  y: 3.0348
 ---
 
 # Juri's Room

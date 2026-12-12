@@ -1,9 +1,10 @@
 ---
 name: Kaya Shiranui
 aliases:
+  - Kaya
   - 不知火 カヤ
-summary: Former GSC Chief of Defense who seized power as Acting President in a disastrous coup, was impeached within days, and awaits trial.
-home: corrections_cell_1192
+summary: "Former chief of the General Student Council's Defense Office, who briefly seized the council in a coup."
+home: room_kaya
 in:
   general_student_council: knows
 known:
@@ -15,11 +16,13 @@ known:
 
 # Kaya Shiranui
 
-Kaya Shiranui served as Chief of Defense on the [[general_student_council|General Student Council]]'s Board of Administration, commanding [[valkyrie_police|Valkyrie]] and answering for policing across Kivotos, until she seized the center chair for herself. Immediately after the [[chroma_crisis|Chroma crisis]], the Board ousted [[rin-nanagami|Rin Nanagami]] in a no-confidence vote and Kaya went live on air to proclaim herself Acting President. What followed - now notorious as [[kaya_coup|Kaya's coup]] - lasted less than a week: Kaiser Security patrolling every D.U. corner, absurd transit and banking rules, climbing crime, and angry protests outside Sanctum Tower. Within days she was arrested and impeached for bribery and plotting to bomb [[kousagi_station|Kousagi Station]] as a show of force, landing her in the [[corrections_bureau|Corrections Bureau]] awaiting trial.
+Kaya headed the Defense Office of the [[general_student_council]] and, during the Volume F crisis, staged a coup with the backing of the [[kaiser_corporation]] to take over Kivotos. It collapsed, and she now works under close watch, her ambition intact and her pride bruised. She is theatrical, scheming and impatient with people who do not understand her vision.
 
-Everyone who dealt with her in office remembers the polish first: pink hair, green eyes, a bright lilting voice, a sweet giggle, tea poured before business, and flattery laid on thick. Visitors got theatrical charm while subordinates got razor-sharp pressure, and the council learned the hard way that the two were halves of the same blade. She took pride in never once losing a game of chess and treated her coffee with dead seriousness.
+## Core personality traits
 
-Even in handcuffs, she refused to back down. Driven off to prison with Kronos cameras rolling, she shouted that the masses would finally understand her once a real superhuman appeared - a soundbite broadcast all over Kivotos.
+Known by: kaya-shiranui
+
+Ambitious, theatrical, proud, impatient, secretly insecure.
 
 ## Profile
 

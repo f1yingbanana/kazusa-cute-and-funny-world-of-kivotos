@@ -6,8 +6,8 @@ backdrop: student-room
 place_id: room_toki
 entry_minutes: 1
 map:
-  x: 2.7877
-  y: 1.7668
+  x: 3.3013
+  y: 2.5241
 ---
 
 # Toki's Room

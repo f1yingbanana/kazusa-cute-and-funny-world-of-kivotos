@@ -5,11 +5,12 @@ known:
   xuanlong_office: close
   shanhaijing_senior_secondary_school: knows
 parent: shanhaijing_rikkagaku
+backdrop: shanhaijing-school-prison
 place_id: shanhaijing_school_prison
 entry_minutes: 3
 map:
-  x: 0.2093
-  y: 1.2146
+  x: 3.2426
+  y: 1.8953
 ---
 
 # Shanhaijing School Prison

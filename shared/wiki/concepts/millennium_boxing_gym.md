@@ -6,9 +6,22 @@ known:
 parent: millennium_euler_heights
 place_id: millennium_boxing_gym
 entry_minutes: 4
+connections:
+  - to: millennium_kepler_house
+    ways:
+      - by: walk
+        minutes: 2
+  - to: millennium_railway_crossing
+    ways:
+      - by: walk
+        minutes: 2
+  - to: millennium_villa_lagrange
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 2.865
-  y: 1.6131
+  x: 3.4247
+  y: 2.3827
 ---
 
 # Faraday Boxing Gym

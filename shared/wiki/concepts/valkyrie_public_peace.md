@@ -10,9 +10,7 @@ parent: valkyrie_hq_building
 backdrop: valkyrie-office-desks
 place_id: valkyrie_public_peace
 entry_minutes: 1
-map:
-  x: 1.9031
-  y: 1.4489
+map: { x: 2.8815, y: 2.5928 }
 ---
 
 # Valkyrie Public Peace Bureau

@@ -8,9 +8,7 @@ known:
 parent: valkyrie_school
 place_id: valkyrie_dorm_4
 entry_minutes: 3
-map:
-  x: 1.8993
-  y: 1.4029
+map: { x: 2.8807, y: 2.5435 }
 ---
 
 # Valkyrie Assigned Dormitory 4

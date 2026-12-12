@@ -4,9 +4,7 @@ summary: "The ride's old control booth: a cot, a rack of buffed helmets, a jar o
 parent: slumpia_haunted_mansion
 place_id: room_rabu
 entry_minutes: 1
-map:
-  x: 1.8549
-  y: 1.5187
+map: { x: 2.8675, y: 2.6723 }
 ---
 
 # Rabu's Room

@@ -6,8 +6,8 @@ backdrop: student-room
 place_id: room_iori
 entry_minutes: 1
 map:
-  x: 1.4881
-  y: 2.5957
+  x: 1.4341
+  y: 3.092
 ---
 
 # Iori's Room

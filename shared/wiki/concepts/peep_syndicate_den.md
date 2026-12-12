@@ -4,9 +4,18 @@ name: Peep Syndicate Den
 parent: shanhaijing_district
 summary: "A children's hideout tucked away out of sight; low ceilings, a padlocked crate, and no grown-ups welcome."
 entry_minutes: 15
+connections:
+  - to: shanhaijing_inner_street
+    ways:
+      - by: walk
+        minutes: 2
+  - to: shanhaijing_pottery_workshop
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 0.3092
-  y: 1.1983
+  x: 3.3425
+  y: 1.8571
 ---
 
 # Peep Syndicate Den

@@ -10,10 +10,10 @@ connections:
     ways:
       - by: bus
         minutes: 30
-    note: Cross-border bus; it waits at the checkpoint.
+    note: "Cross-border bus over the great bridge; it waits at both checkpoints."
 map:
-  x: 0.88
-  y: 2.42
+  x: 1.6605
+  y: 2.4398
 ---
 
 # Trinity District

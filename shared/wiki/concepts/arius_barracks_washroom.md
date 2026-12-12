@@ -8,8 +8,8 @@ parent: arius_barracks
 place_id: arius_barracks_washroom
 entry_minutes: 1
 map:
-  x: 0.5282
-  y: 2.7815
+  x: 0.9714
+  y: 2.4823
 ---
 
 # Nicomedia Barracks Washroom

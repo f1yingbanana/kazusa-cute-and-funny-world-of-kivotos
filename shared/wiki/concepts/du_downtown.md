@@ -8,9 +8,7 @@ known:
   everyone: knows
 backdrop: city-downtown
 place_id: du_downtown
-map:
-  x: 1.6752
-  y: 1.4583
+map: { x: 2.7508, y: 2.4398 }
 ---
 
 # D.U. City

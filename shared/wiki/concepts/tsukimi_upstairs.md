@@ -4,11 +4,11 @@ summary: "Tsukimi-sou's polished upstairs corridor of residents' rooms and the d
 parent: hyakkiyako_tsukimi_dorm
 place_id: tsukimi_upstairs
 entry_minutes: 1
-map:
-  x: 0.7748
-  y: 0.6917
 known:
   hyakkiyako_school: knows
+map:
+  x: 3.3938
+  y: 3.1078
 ---
 
 # Tsukimi-sou Upstairs Corridor

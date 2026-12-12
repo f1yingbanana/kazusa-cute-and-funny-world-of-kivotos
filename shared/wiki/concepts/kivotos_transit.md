@@ -19,37 +19,37 @@ means a night at the station or a very long walk.
 
 A trip from a school to [[schale|SCHALE]] is an outing, not a hop: from Trinity
 about forty minutes door to door, from Gehenna or Millennium about fifty, from
-Hyakkiyako or Abydos a little over an hour, from Wild Hunt or Shanhaijing longer
-still, and from Red Winter most of a morning.
+Hyakkiyako, Wild Hunt or Shanhaijing a little over an hour, from Abydos an hour
+and a half on a good day, and from Red Winter most of a morning.
 
 ## Highlander's lines
 
 - **Southern Line**: D.U. Central – [[kousagi_station|Kousagi]] –
-  [[trinity_station|Trinity]] – [[gehenna_station|Gehenna]]. Through trains run
-  all the way, every ten minutes by day.
-- **Trans-Desert Railway**: Gehenna – [[abydos_station|Abydos]], and its D.U.
-  branch Abydos – Kousagi. Built by Abydos's old student council and now mostly
-  abandoned; a train runs every ninety minutes on the surviving track, and
-  people plan their day around the timetable pinned at Abydos Central Station.
-  Since [[abydos_train_cannon_affair|the Train Cannon affair]] Highlander and
-  the [[nephthys_group|Nephthys]] company have been rebuilding it: three
-  sections have reopened, and the line into Abydos Central is promised by
-  winter. See [[trans_desert_railway]].
+  [[trinity_station|Trinity]] – [[gehenna_station|Gehenna]], along the border
+  river. Through trains run all the way, every ten minutes by day.
+- **Trans-Desert Railway**: Gehenna – [[abydos_station|Abydos]], past the Black
+  Market, with through trains on over the Southern Line to Kousagi. Built by
+  Abydos's old student council and now mostly abandoned; a train runs every
+  ninety minutes on the surviving track, and people plan their day around the
+  timetable pinned at Abydos Central Station.
 - **Eastern Line**: D.U. Central – [[haruhabara_station|Haruhabara]] –
   [[millennium_station|Millennium]]. Millennium also runs its own railway and a
-  campus monorail.
-- **Northwestern Line**: D.U. Central – [[hyakkiyako_station|Hyakkiyako]] –
-  [[shanhaijing_station|Shanhaijing]], plus the Hyakkiyako North Line through
-  the long tunnel to the snowy farmland at [[ebisu_station|Ebisu]], hourly.
-- **Western Line**: D.U. Central – [[wildhunt_station|Wild Hunt]].
+  campus monorail, and Rio's unfinished branch line out to the broken
+  [[eridu_station|Eridu Station]], where a train goes only when Seminar sends
+  one.
+- **Northeastern Line**: D.U. Central – [[shanhaijing_station|Shanhaijing]].
+- **Southeastern Line**: D.U. Central – [[hyakkiyako_station|Hyakkiyako]],
+  plus the Hyakkiyako North Line through the long tunnel to the snowy farmland
+  at [[ebisu_station|Ebisu]], hourly.
+- **Wild Hunt Line**: D.U. Central – [[wildhunt_station|Wild Hunt]].
 - **Northern Trunk**: D.U. Central – [[red_winter_station|Red Winter]]. Every
   forty minutes in theory; in practice, whenever the train arrives. Red
-  Winter's own campus shuttle trains are later still.
+  Winter's own campus shuttle trains are later still, and a freight extension
+  climbs over the mountains to the [[tundra_railhead|Tundra Railhead]] twice a
+  day when the passes are clear.
 
 Highlander trains have assigned seats and conductors who check tickets. Delays
 are common, and Highlander's own students are the first to complain about them.
-Even so, Highlander prides itself on punctuality, and "We're Highlander" is
-something its crews say to each other as a matter of principle.
 The concourse at D.U. Central sells station bentos and a famous soft-serve, and
 the queues are part of the journey.
 
@@ -97,10 +97,6 @@ buses a day connect the Black Market with Abydos. Hyakkiyako has rickshaws and
 a tourist [[hyakkiyako_cable_car|cable car]]. Plenty of students cycle (some
 ride across half of Kivotos for fun), some clubs drive anything from staff cars
 to tanks, and helicopters belong to the General Student Council, SCHALE and
-anyone rich.
-
-Out past the last stations, travel gets thin. Country buses run to the
-mountains twice a day with no taxis at the other end. On the back roads a
-biker courier crew, the [[vroom_vroom_race_association|Vroom Vroom Race
-Association]], will carry a package fast and recklessly. Some of the older
-subway cars wobble, and thugs ride them without paying.
+anyone rich. The one place no train reaches is the
+[[steel_continent|Steel Continent]]: the only way there is a private flight
+from the [[millennium_aerial_port|Millennium Aerial Port]], on Rio's clearance.

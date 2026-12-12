@@ -8,8 +8,8 @@ backdrop: trinity-classroom
 place_id: trinity_class_1c
 entry_minutes: 1
 map:
-  x: 0.9574
-  y: 2.5568
+  x: 1.7299
+  y: 2.5999
 ---
 
 # Trinity Class 1-C

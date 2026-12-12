@@ -4,9 +4,14 @@ summary: A rebuilt landmark arcade and game hall south-west of the station; open
 parent: haruhabara
 place_id: haruhabara_video_hall
 entry_minutes: 4
+connections:
+  - to: mandrake_complex
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 2.3541
-  y: 2.0923
+  x: 3.3161
+  y: 2.44
 ---
 
 # Haruhabara Video Hall

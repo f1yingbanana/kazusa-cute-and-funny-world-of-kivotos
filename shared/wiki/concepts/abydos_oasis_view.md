@@ -18,8 +18,8 @@ connections:
         minutes: 6
     note: Down to the shops and the station.
 map:
-  x: 2.6613
-  y: 2.7041
+  x: 1.6638
+  y: 3.9587
 ---
 
 # Oasis View Apartments

@@ -6,9 +6,7 @@ known:
 parent: gsc_headquarters
 place_id: gsc_reception_room
 entry_minutes: 4
-map:
-  x: 1.6282
-  y: 1.4529
+map: { x: 2.7131, y: 2.4318 }
 ---
 
 # GSC Reception Room

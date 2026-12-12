@@ -7,8 +7,8 @@ parent: trinity_galleria
 place_id: trinity_bijouterie
 entry_minutes: 1
 map:
-  x: 0.9101
-  y: 2.3231
+  x: 1.6899
+  y: 2.4271
 ---
 
 # Bijouterie Rosier

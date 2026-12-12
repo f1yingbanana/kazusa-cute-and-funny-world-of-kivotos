@@ -10,8 +10,8 @@ parent: red_winter_snow_mountains
 place_id: red_winter_mountain_exhibition_hall
 entry_minutes: 45
 map:
-  x: 1.3429
-  y: 0.3860
+  x: 2.7688
+  y: 1.2071
 ---
 
 # Red Winter Mountain Exhibition Hall

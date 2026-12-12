@@ -6,8 +6,8 @@ backdrop: student-room
 place_id: room_saiba_twins
 entry_minutes: 1
 map:
-  x: 2.8463
-  y: 1.7473
+  x: 3.357
+  y: 2.5059
 ---
 
 # Momoi and Midori's Room

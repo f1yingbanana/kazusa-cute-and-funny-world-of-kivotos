@@ -6,9 +6,22 @@ known:
 parent: arius_district
 place_id: arius_aqueduct_steps
 entry_minutes: 10
+connections:
+  - to: arius_archive
+    ways:
+      - by: walk
+        minutes: 2
+  - to: arius_lantern_street
+    ways:
+      - by: walk
+        minutes: 2
+  - to: arius_porta_pasis
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 0.4885
-  y: 2.7461
+  x: 0.9366
+  y: 2.4399
 ---
 
 # Arius Aqueduct Steps

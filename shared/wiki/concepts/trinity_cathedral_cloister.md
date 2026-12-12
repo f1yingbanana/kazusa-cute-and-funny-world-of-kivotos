@@ -7,9 +7,18 @@ known:
 parent: trinity_sisterhood
 place_id: trinity_cathedral_cloister
 entry_minutes: 2
+connections:
+  - to: trinity_cathedral_garden
+    ways:
+      - by: walk
+        minutes: 2
+  - to: trinity_vestry
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 0.9994
-  y: 2.4316
+  x: 1.9029
+  y: 2.4598
 ---
 
 # Trinity Cathedral Cloister

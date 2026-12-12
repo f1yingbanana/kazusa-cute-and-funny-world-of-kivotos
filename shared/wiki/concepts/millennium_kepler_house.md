@@ -7,8 +7,8 @@ parent: millennium_euler_heights
 place_id: millennium_kepler_house
 entry_minutes: 3
 map:
-  x: 2.8684
-  y: 1.6356
+  x: 3.4317
+  y: 2.4025
 ---
 
 # Kepler House

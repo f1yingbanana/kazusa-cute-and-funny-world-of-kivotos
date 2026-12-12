@@ -5,8 +5,8 @@ parent: haruhabara
 place_id: mandrake_complex
 entry_minutes: 5
 map:
-  x: 2.3512
-  y: 2.1041
+  x: 3.3142
+  y: 2.4492
 ---
 
 # Mandrake Complex

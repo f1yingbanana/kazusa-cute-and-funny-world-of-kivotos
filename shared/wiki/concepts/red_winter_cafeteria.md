@@ -6,11 +6,29 @@ summary: "The academy's big canteen: soup, black bread, kasha, pudding on Friday
 known:
   red_winter_school: knows
 parent: red_winter_school
+backdrop: third-communal-cafeteria
 place_id: red_winter_cafeteria
 entry_minutes: 2
+connections:
+  - to: red_winter_labor_office
+    ways:
+      - by: walk
+        minutes: 2
+  - to: red_winter_main_building
+    ways:
+      - by: walk
+        minutes: 2
+  - to: red_winter_parade_ground
+    ways:
+      - by: walk
+        minutes: 2
+  - to: red_winter_revolution_plaza
+    ways:
+      - by: walk
+        minutes: 3
 map:
-  x: 1.5153
-  y: 0.3360
+  x: 2.9448
+  y: 1.3232
 ---
 
 # Third Communal Cafeteria

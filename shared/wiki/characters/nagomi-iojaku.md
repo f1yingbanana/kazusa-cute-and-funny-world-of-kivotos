@@ -1,6 +1,7 @@
 ---
 name: Nagomi Iojaku
 aliases: [五百雀 ナゴミ, Nagomi]
+home: peep_syndicate_den
 summary: Kindergartener in the Peep Syndicate, a little gang that bullied a valley resort town outside Shanhaijing; carries a rocket launcher and a grudge against everyone.
 in:
   peep_syndicate: close

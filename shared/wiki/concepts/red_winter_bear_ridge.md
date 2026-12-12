@@ -6,9 +6,18 @@ known:
 parent: red_winter_snow_mountains
 place_id: red_winter_bear_ridge
 entry_minutes: 25
+connections:
+  - to: red_winter_district8_post
+    ways:
+      - by: walk
+        minutes: 2
+  - to: red_winter_facility_183
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 1.3289
-  y: 0.4013
+  x: 2.755
+  y: 1.2215
 ---
 
 # Bear Ridge Lookout

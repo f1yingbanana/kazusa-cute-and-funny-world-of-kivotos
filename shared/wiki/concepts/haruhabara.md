@@ -6,10 +6,25 @@ aliases:
 summary: "Kivotos's electronics and otaku town between D.U. and Millennium: parts shops, game stores, maid cafés; most shops 10:00–21:00."
 known:
   everyone: knows
+parent: millennium_district
 place_id: haruhabara
+entry_minutes: 40
+connections:
+  - to: higashi_alps
+    ways:
+      - by: walk
+        minutes: 2
+  - to: millennium_dormitory
+    ways:
+      - by: walk
+        minutes: 6
+  - to: millennium_station
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 2.36
-  y: 2.1
+  x: 3.3239
+  y: 2.4485
 ---
 
 # Haruhabara Electric Town

@@ -8,8 +8,8 @@ backdrop: school-cafeteria
 place_id: millennium_cafeteria
 entry_minutes: 1
 map:
-  x: 2.7111
-  y: 1.6286
+  x: 3.2819
+  y: 2.3047
 ---
 
 # Millennium Central Cafeteria

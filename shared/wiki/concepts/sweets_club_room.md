@@ -11,8 +11,8 @@ backdrop: trinity-clubroom
 place_id: sweets_club_room
 entry_minutes: 1
 map:
-  x: 0.9100
-  y: 2.6460
+  x: 1.6724
+  y: 2.6792
 ---
 
 # Sweets Club Room

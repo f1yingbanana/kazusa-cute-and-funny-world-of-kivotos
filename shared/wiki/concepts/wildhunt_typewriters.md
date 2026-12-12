@@ -7,8 +7,8 @@ parent: wildhunt_canal_town
 place_id: wildhunt_typewriters
 entry_minutes: 1
 map:
-  x: 0.7853
-  y: 1.6259
+  x: 2.8136
+  y: 3.3177
 ---
 
 # Typebar Antiques

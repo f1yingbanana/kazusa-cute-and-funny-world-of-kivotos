@@ -9,9 +9,7 @@ parent: schale_office
 backdrop: classroom
 place_id: schale_classroom
 entry_minutes: 2
-map:
-  x: 1.2927
-  y: 1.6395
+map: { x: 2.3675, y: 2.524 }
 ---
 
 # SCHALE Classroom

@@ -7,8 +7,8 @@ parent: millennium_dorm_2w
 place_id: millennium_dorm_2w_kitchen
 entry_minutes: 1
 map:
-  x: 2.8339
-  y: 1.761
+  x: 3.3441
+  y: 2.5181
 ---
 
 # Millennium Dormitory 2F West Kitchenette

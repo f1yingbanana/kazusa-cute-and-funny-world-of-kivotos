@@ -7,8 +7,8 @@ parent: millennium_villa_lagrange
 place_id: millennium_coin_laundry
 entry_minutes: 1
 map:
-  x: 2.8413
-  y: 1.6046
+  x: 3.4075
+  y: 2.3747
 ---
 
 # Coin Laundry Lagrange

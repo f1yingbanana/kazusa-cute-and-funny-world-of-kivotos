@@ -5,8 +5,8 @@ parent: arius_shelter
 place_id: room_saori
 entry_minutes: 1
 map:
-  x: 0.4479
-  y: 2.7653
+  x: 0.9014
+  y: 2.4564
 ---
 
 # Saori's Room

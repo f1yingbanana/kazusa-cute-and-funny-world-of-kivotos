@@ -8,9 +8,7 @@ known:
 parent: odyssey_olympus
 place_id: olympus_mess_deck
 entry_minutes: 1
-map:
-  x: 2.0489
-  y: 1.6088
+map: { x: 3.0333, y: 2.7481 }
 ---
 
 # Olympus Mess Deck

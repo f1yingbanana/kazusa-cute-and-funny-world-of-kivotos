@@ -10,8 +10,8 @@ parent: red_winter_revolution_plaza
 place_id: red_winter_secretariat
 entry_minutes: 1
 map:
-  x: 1.4791
-  y: 0.2835
+  x: 2.9119
+  y: 1.2714
 ---
 
 # Red Winter Office Building

@@ -7,8 +7,8 @@ parent: abydos_annex
 place_id: abydos_music_room
 entry_minutes: 1
 map:
-  x: 2.6918
-  y: 2.6564
+  x: 1.6496
+  y: 3.8579
 ---
 
 # Abydos Music Room

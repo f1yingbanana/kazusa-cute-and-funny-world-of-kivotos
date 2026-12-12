@@ -3,11 +3,10 @@ name: Suou Asagiri
 aliases:
   - Suou
   - 朝霧 スオウ
-summary: Highlander Railroad Academy's eyepatched Overseer - a cold, shotgun-carrying auditor for the Nephthys board and the only person who can rein in the Tachibana twins.
+summary: "A senior of Highlander's Supervisory Office who oversees railway operations and scolds the Tachibana sisters."
 home: room_suou
 in:
-  highlander_supervisors: close
-  highlander_railroad_academy: knows
+  highlander_railroad_academy: close
 known:
   foreclosure_task_force: knows
   nephthys_group: knows
@@ -15,33 +14,13 @@ known:
 
 # Suou Asagiri
 
-Highlander's glass-walled [[highlander_supervisory_office|Supervisory Office]]
-sits directly above the dispatch floor so that everyone below can feel Suou
-Asagiri watching them. As the Overseer of [[highlander_railroad_academy]], head
-of the [[highlander_supervisors|Highlander Supervisors]], and a senior officer
-of the Audit Office, she answers to no student body - only to the board of
-directors of the [[nephthys_group|Saint Nephthys Group]]. In practice, her main
-occupation is keeping the [[highlander_control_center|Central Control Center]]
-on a leash, which means dealing with [[nozomi-tachibana|Nozomi]] and
-[[hikari-tachibana|Hikari Tachibana]]. Nobody else at Highlander can manage
-them; the moment the twins cause an incident on a work site, a clerk sprints to
-fetch Suou.
+Suou works in the [[highlander_supervisory_office]] of [[highlander_railroad_academy]], overseeing railway operations and arriving to stop conflicts on the lines. She treats [[hikari-tachibana]] and [[nozomi-tachibana]] with weary older-sister patience, scolding them because she worries.
 
-She is hard to mistake at a glance: an eyepatch over one eye, a shotgun carried
-with quiet ease, and the posture of someone accustomed to immediate obedience.
-Cold and impeccably formal, she greets outsiders with exact courtesy and treats
-the twins with dry, sighing disdain, apologizing for their messes without a
-shred of warmth. She describes herself as an errand girl for the higher-ups, and
-says it without the slightest trace of humility.
+## Core personality traits
 
-Through Highlander's corporate ties to Saint Nephthys, Suou served as the
-company's named representative during the dealings over
-[[abydos_debt|Abydos's debt]] bonds. The [[foreclosure_task_force]] first met
-her when she arrived in the desert to drag the twins home, and saw far more of
-her once the [[abydos_train_cannon_affair|Train Cannon Affair]] broke open.
-After everything settled, she returned to her desk as Overseer - and her office
-has become, to everyone's surprise, the part of Highlander most committed to
-restoring the Abydos railway.
+Known by: suou-asagiri
+
+Strict, responsible, weary, protective.
 
 ## Profile
 

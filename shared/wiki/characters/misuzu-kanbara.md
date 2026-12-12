@@ -1,12 +1,14 @@
 ---
 name: Misuzu Kanbara
 aliases:
-  - 監原 ミスズ
-summary: The Director of Valkyrie's Corrections Bureau, which runs Kivotos's prison.
+  - Misuzu
+  - Suzu-chan
+  - 神原 ミスズ
+summary: "Head of Valkyrie's Corrections Bureau and warden of the Valkyrie Correctional Facility, gentle to every inmate."
+home: room_misuzu
 in:
-  valkyrie_police: close
-  valkyrie_police_academy: knows
-  corrections_bureau: close
+  valkyrie_police_academy: close
+  valkyrie_police: knows
 known:
   general_student_council: knows
   fox_platoon: knows
@@ -14,13 +16,13 @@ known:
 
 # Misuzu Kanbara
 
-Misuzu Kanbara is the Director of the [[corrections_bureau|Corrections Bureau]]
-of [[valkyrie_police_academy]], the bureau that keeps Kivotos's prisoners at the
-[[valkyrie_correctional]]. She is found there, walking the wings and the yard
-with announcements, or in Valkyrie's own meeting rooms with the other heads of
-the [[valkyrie_police]]'s bureaus. Inmates and colleagues alike know her as
-polite to a fault, easily flustered, quick to apologise and prone to rambling,
-with a small "heehee" of a laugh.
+Misuzu runs the Corrections Bureau of [[valkyrie_police_academy]] and is warden of the [[valkyrie_correctional]]. She treats incarcerated students as fellow students who need help, and many reform under her care and call her "Suzu-chan". Some underclassmen doubt she is suited to be a warden; many more are moved by her dedication. [[kanna-ogata]] calls her facility "important clients".
+
+## Core personality traits
+
+Known by: misuzu-kanbara
+
+Gentle, patient, idealistic, stubbornly kind.
 
 ## Profile
 

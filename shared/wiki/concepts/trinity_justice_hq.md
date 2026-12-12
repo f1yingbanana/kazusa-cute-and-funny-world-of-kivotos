@@ -10,9 +10,18 @@ known:
 parent: trinity_school
 place_id: trinity_justice_hq
 entry_minutes: 3
+connections:
+  - to: trinity_opera_house
+    ways:
+      - by: walk
+        minutes: 2
+  - to: trinity_tea_party
+    ways:
+      - by: walk
+        minutes: 3
 map:
-  x: 0.8764
-  y: 2.6277
+  x: 1.6428
+  y: 2.6399
 ---
 
 # Justice Task Force Headquarters

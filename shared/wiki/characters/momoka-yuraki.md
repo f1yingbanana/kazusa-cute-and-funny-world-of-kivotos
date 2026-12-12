@@ -3,7 +3,7 @@ name: Momoka Yuraki
 aliases:
   - Momoka
   - 由良木 モモカ
-summary: Head of the General Student Council's Transportation Office, which keeps Kivotos's trains and freight moving; known for eating chips through everything.
+summary: "Head of the General Student Council's Transportation Office, who would rather be eating snacks."
 home: room_momoka
 in:
   general_student_council: close
@@ -13,9 +13,13 @@ known:
 
 # Momoka Yuraki
 
-Momoka Yuraki heads the [[general_student_council]]'s Transportation Office, the nerve center keeping all of Kivotos's train timetables, freight networks, council helicopters, and D.U. Metro lines moving (see [[kivotos_transit]]). Pink-haired in the council's crisp white uniform, she is virtually never spotted without a bag of tarako (pollock roe) potato chips open in one hand.
+Momoka runs the Transportation Office of the [[general_student_council]], which keeps the D.U. Metro and the rail links moving (see [[kivotos_transit]]). She is small, cheeky and allergic to effort, filling her working hours with snacks and avoidance, but when the network is in trouble she knows every line by heart.
 
-At first glance she looks like Sanctum Tower's undisputed champion slacker. She groans openly about overtime, answers emergency calls mid-chew, crunches right through press conferences, and cheerfully declares lunch break in the middle of a hijacking. Stick around her desk long enough, though, and the other half becomes obvious: her office is lightning-fast and razor-accurate, and nobody outside Momoka and her staff can read Kivotos's operational charts nearly as well. Inside the council she is one of [[rin-nanagami|Rin Nanagami]]'s two closest aides alongside [[ayumu-iwabitsu|Ayumu]], sticking right beside Rin through every single catastrophe of the past year.
+## Core personality traits
+
+Known by: momoka-yuraki
+
+Lazy, cheeky, snacky, surprisingly competent under pressure.
 
 ## Profile
 

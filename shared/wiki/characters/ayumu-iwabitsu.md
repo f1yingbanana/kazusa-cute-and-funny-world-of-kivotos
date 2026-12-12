@@ -1,8 +1,9 @@
 ---
 name: Ayumu Iwabitsu
 aliases:
+  - Ayumu
   - 岩櫃 アユム
-summary: A soft-spoken General Student Council officer on the Regulatory Committee and Chief Officer Rin's devoted right hand.
+summary: "Head of the General Student Council's Mediation Office, clumsy, flustered and buried in files."
 home: room_ayumu
 in:
   general_student_council: close
@@ -12,11 +13,13 @@ known:
 
 # Ayumu Iwabitsu
 
-If you walk into [[gsc_headquarters|Sanctum Tower]] past midnight, chances are Ayumu is still at her desk - half-buried under academy filings, clutching a tin of chocolate-covered dried grapefruit, and frantically patting down stacks of paper for the missing schedule chart. Officially an officer on the [[general_student_council]]'s Regulatory Committee, she manages the council's tricky back-and-forth with Kivotos's autonomous academies: remote summits, cross-district disputes, and keeping track of which student council president actually holds office this week. Unofficially, everyone in the building knows her as [[rin-nanagami|Chief Officer Rin]]'s right hand - the aide Rin and others call "Chief of Staff," even if nobody has ever bothered to write down what rank that technically is.
+Ayumu leads the [[gsc_mediation_office]] of the [[general_student_council]], settling disputes between academies. She is clumsy and easily flustered and is usually seen behind a tower of case files, but she is never absent. She quietly sided with Rin rather than Kaya during the coup, and she is impressed by how much work [[sensei]] gets through.
 
-At first glance, she seems almost too gentle for Sanctum Tower's politics. She stammers when startled, apologizes before anyone has blamed her, and addresses every bureau head by their full title. Yet that soft voice covers nerves of surprisingly stubborn steel: she stays until the last file is signed, politely warns her superiors when they're about to step on the treasury's or Defense Office's toes, and is always the first to speak up - even in a nervous whisper - when the council needs [[sensei|SCHALE's Sensei]].
+## Core personality traits
 
-During the Chroma crisis, academies across Kivotos came to know her voice over the emergency comms - calling countdowns, coordinating reports alongside [[schale]], and helping steer the counterattack from the sky.
+Known by: ayumu-iwabitsu
+
+Earnest, clumsy, easily flustered, loyal, hardworking.
 
 ## Profile
 

@@ -7,9 +7,18 @@ parent: wildhunt_school
 backdrop: wildhunt-library
 place_id: wildhunt_arts_info_center
 entry_minutes: 3
+connections:
+  - to: wildhunt_gate
+    ways:
+      - by: walk
+        minutes: 2
+  - to: wildhunt_presidents_museum
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 0.6453
-  y: 1.6833
+  x: 2.6394
+  y: 3.3888
 ---
 
 # Wild Hunt Arts Information Center

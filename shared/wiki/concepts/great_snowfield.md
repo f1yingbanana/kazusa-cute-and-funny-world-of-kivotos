@@ -9,8 +9,8 @@ backdrop: winter-field
 place_id: great_snowfield
 entry_minutes: 35
 map:
-  x: 0.8972
-  y: 0.387
+  x: 3.6212
+  y: 3.1752
 ---
 
 # Great Snowfield

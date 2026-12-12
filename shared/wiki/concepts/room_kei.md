@@ -6,8 +6,8 @@ backdrop: student-room
 place_id: room_kei
 entry_minutes: 1
 map:
-  x: 2.8282
-  y: 1.7522
+  x: 3.3388
+  y: 2.5103
 ---
 
 # Kei's Room

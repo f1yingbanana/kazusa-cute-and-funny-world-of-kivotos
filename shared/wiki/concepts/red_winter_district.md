@@ -9,8 +9,8 @@ known:
 backdrop: red-winter-street
 place_id: red_winter_district
 map:
-  x: 1.4
-  y: 0.38
+  x: 2.7508
+  y: 1.4053
 ---
 
 # Red Winter District

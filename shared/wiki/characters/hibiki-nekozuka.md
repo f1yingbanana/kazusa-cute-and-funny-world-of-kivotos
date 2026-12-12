@@ -225,4 +225,3 @@ Known by: hibiki-nekozuka
 > I can make them all self-destruct if you want. ...I'm just joking.
 
 > Bringing people joy through innovation...is the only way I know to live.
-

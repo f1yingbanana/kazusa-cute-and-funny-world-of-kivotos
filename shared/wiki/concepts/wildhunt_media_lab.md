@@ -7,8 +7,8 @@ parent: wildhunt_art_center
 place_id: wildhunt_media_lab
 entry_minutes: 1
 map:
-  x: 0.6123
-  y: 1.6689
+  x: 2.6101
+  y: 3.3887
 ---
 
 # Wild Hunt Media Arts Lab

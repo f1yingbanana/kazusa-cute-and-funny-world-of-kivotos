@@ -7,8 +7,8 @@ parent: gehenna_zone3
 place_id: gehenna_kamadoyu
 entry_minutes: 2
 map:
-  x: 1.5017
-  y: 2.6148
+  x: 1.4586
+  y: 3.1206
 ---
 
 # Kamado-yu Bathhouse

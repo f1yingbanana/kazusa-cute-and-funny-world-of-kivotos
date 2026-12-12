@@ -8,8 +8,8 @@ parent: hyakkaryouran_clubhouse
 place_id: hyakkaryouran_dojo
 entry_minutes: 1
 map:
-  x: 0.6463
-  y: 0.9327
+  x: 3.479
+  y: 3.3321
 ---
 
 # Hyakkaryouran Kendo Dojo

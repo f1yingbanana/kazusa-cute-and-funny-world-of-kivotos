@@ -7,9 +7,7 @@ known:
 parent: schale_office
 place_id: schale_infirmary
 entry_minutes: 1
-map:
-  x: 1.3005
-  y: 1.6241
+map: { x: 2.3754, y: 2.507 }
 ---
 
 # SCHALE Infirmary

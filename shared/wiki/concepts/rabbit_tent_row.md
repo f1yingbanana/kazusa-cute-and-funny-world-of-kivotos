@@ -7,9 +7,7 @@ known:
 parent: rabbit_camp
 place_id: rabbit_tent_row
 entry_minutes: 1
-map:
-  x: 1.4879
-  y: 1.5859
+map: { x: 2.541, y: 2.469 }
 ---
 
 # RABBIT Tent Row

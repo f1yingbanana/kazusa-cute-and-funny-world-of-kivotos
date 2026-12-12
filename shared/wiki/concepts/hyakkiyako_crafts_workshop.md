@@ -6,9 +6,14 @@ known:
 parent: hyakkiyako_movie_village
 place_id: hyakkiyako_crafts_workshop
 entry_minutes: 1
+connections:
+  - to: hyakkiyako_movie_stage
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 0.8361
-  y: 0.8720
+  x: 3.5715
+  y: 3.2425
 ---
 
 # Hyakkiyako Traditional Crafts Workshop

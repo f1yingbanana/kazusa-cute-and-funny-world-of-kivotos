@@ -10,9 +10,14 @@ parent: trinity_school
 backdrop: trinity-old-library
 place_id: trinity_old_library
 entry_minutes: 5
+connections:
+  - to: west_annex
+    ways:
+      - by: walk
+        minutes: 3
 map:
-  x: 0.9178
-  y: 2.6035
+  x: 1.6949
+  y: 2.6224
 ---
 
 # Old Library

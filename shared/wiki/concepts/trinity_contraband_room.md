@@ -9,8 +9,8 @@ parent: trinity_justice_hq
 place_id: trinity_contraband_room
 entry_minutes: 1
 map:
-  x: 0.8670
-  y: 2.6273
+  x: 1.6334
+  y: 2.6415
 ---
 
 # Justice Task Force Contraband Room

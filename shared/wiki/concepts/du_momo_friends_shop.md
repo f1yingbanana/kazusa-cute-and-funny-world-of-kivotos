@@ -7,9 +7,7 @@ known:
 parent: du_department_store
 place_id: du_momo_friends_shop
 entry_minutes: 2
-map:
-  x: 1.6817
-  y: 1.4213
+map: { x: 2.7719, y: 2.399 }
 ---
 
 # Momo Friends Flagship Shop

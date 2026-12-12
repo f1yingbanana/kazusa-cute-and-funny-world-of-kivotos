@@ -15,9 +15,13 @@ connections:
       - by: walk
         minutes: 6
     note: Through the campus back gate.
+  - to: gehenna_underground_mall
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 1.5979
-  y: 2.7444
+  x: 1.7126
+  y: 3.1815
 ---
 
 # Gehenna Riverside Cherry Path

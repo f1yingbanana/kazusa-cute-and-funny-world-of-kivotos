@@ -8,9 +8,7 @@ known:
 parent: highlander_crew_quarters
 place_id: highlander_crew_washroom
 entry_minutes: 1
-map:
-  x: 1.6616
-  y: 1.3619
+map: { x: 2.7504, y: 2.2801 }
 ---
 
 # Highlander Crew Shower Room

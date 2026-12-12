@@ -9,8 +9,8 @@ backdrop: shanhaijing-president
 place_id: genryumon_main_hall
 entry_minutes: 1
 map:
-  x: 0.2193
-  y: 1.2264
+  x: 3.262
+  y: 1.9037
 ---
 
 # Genryumon Main Hall

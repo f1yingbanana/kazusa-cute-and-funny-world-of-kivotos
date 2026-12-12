@@ -9,8 +9,8 @@ backdrop: hyakkaryouran-garden
 place_id: hyakkaryouran_courtyard
 entry_minutes: 1
 map:
-  x: 0.6557
-  y: 0.9332
+  x: 3.4881
+  y: 3.3295
 ---
 
 # Hyakkaryouran Courtyard Garden

@@ -9,9 +9,7 @@ parent: kousagi_station_street
 backdrop: shopping-mall
 place_id: kousagi_mall
 entry_minutes: 2
-map:
-  x: 1.4567
-  y: 1.6598
+map: { x: 2.5133, y: 2.5463 }
 ---
 
 # Kousagi Station Mall

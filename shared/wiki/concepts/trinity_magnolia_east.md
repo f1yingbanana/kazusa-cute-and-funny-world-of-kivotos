@@ -4,11 +4,11 @@ summary: "Second-floor east corridor of Magnolia Hall: five rooms and a laundry 
 parent: trinity_magnolia_hall
 place_id: trinity_magnolia_east
 entry_minutes: 1
-map:
-  x: 0.7356
-  y: 2.2227
 known:
   trinity_school: knows
+map:
+  x: 1.5348
+  y: 2.2567
 ---
 
 # Magnolia Hall East Wing

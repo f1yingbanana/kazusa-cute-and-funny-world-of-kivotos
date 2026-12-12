@@ -12,9 +12,25 @@ connections:
       - by: walk
         minutes: 5
     note: Along the river path.
+  - to: hyakkiyako_movie_village
+    ways:
+      - by: walk
+        minutes: 2
+  - to: hyakkiyako_ruined_mansion
+    ways:
+      - by: walk
+        minutes: 2
+  - to: hyakkiyako_temple_square
+    ways:
+      - by: walk
+        minutes: 2
+  - to: hyakkiyako_torii_beach
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 0.8198
-  y: 0.8706
+  x: 3.5594
+  y: 3.2425
 ---
 
 # Quacking Duck Park

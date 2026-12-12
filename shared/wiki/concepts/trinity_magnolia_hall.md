@@ -23,8 +23,8 @@ connections:
         minutes: 4
     note: Down through the quarter to the top of Trinity Street.
 map:
-  x: 0.7537
-  y: 2.2350
+  x: 1.5522
+  y: 2.2696
 ---
 
 # Magnolia Hall

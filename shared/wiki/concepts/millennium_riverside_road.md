@@ -8,8 +8,8 @@ backdrop: riverside-road
 place_id: millennium_riverside_road
 entry_minutes: 3
 map:
-  x: 2.8558
-  y: 1.7046
+  x: 3.3667
+  y: 2.4589
 ---
 
 # Millennium Riverside Road

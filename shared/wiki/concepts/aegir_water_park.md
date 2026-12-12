@@ -8,9 +8,7 @@ parent: kanesaki_port
 backdrop: water-park-outside
 place_id: aegir_water_park
 entry_minutes: 12
-map:
-  x: 2.0310
-  y: 1.5568
+map: { x: 3.0229, y: 2.702 }
 ---
 
 # Aegir Water Park

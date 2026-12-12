@@ -7,9 +7,18 @@ known:
 parent: abydos_school
 place_id: abydos_bicycle_parking
 entry_minutes: 2
+connections:
+  - to: abydos_playground
+    ways:
+      - by: walk
+        minutes: 2
+  - to: abydos_pool
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 2.7079
-  y: 2.6315
+  x: 1.6645
+  y: 3.8316
 ---
 
 # Abydos Bicycle Parking

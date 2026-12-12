@@ -18,9 +18,16 @@ connections:
       - by: walk
         minutes: 4
     note: Up the lane from the river into the Residential Quarter.
+  - to: gehenna_riverside
+    ways:
+      - by: walk
+        minutes: 20
+      - by: bus
+        minutes: 23
+    note: Over the border bridge, checkpoints at both ends; the cross-border bus crosses every half hour.
 map:
-  x: 0.8641
-  y: 2.4040
+  x: 1.6722
+  y: 2.4728
 ---
 
 # Trinity Riverside Path

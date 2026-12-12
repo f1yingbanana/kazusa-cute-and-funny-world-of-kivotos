@@ -10,9 +10,7 @@ known:
 parent: schale_office
 place_id: schale_operations_room
 entry_minutes: 1
-map:
-  x: 1.3097
-  y: 1.6221
+map: { x: 2.3846, y: 2.5052 }
 ---
 
 # SCHALE Operations Room

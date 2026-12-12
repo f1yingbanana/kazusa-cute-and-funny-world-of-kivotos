@@ -6,8 +6,8 @@ backdrop: student-room
 place_id: room_junko
 entry_minutes: 1
 map:
-  x: 1.4856
-  y: 2.5590
+  x: 1.4288
+  y: 3.0505
 ---
 
 # Junko's Room

@@ -5,9 +5,7 @@ parent: highlander_crew_quarters
 backdrop: student-room
 place_id: room_hikari
 entry_minutes: 1
-map:
-  x: 1.6573
-  y: 1.3731
+map: { x: 2.7452, y: 2.288 }
 ---
 
 # Hikari's Room

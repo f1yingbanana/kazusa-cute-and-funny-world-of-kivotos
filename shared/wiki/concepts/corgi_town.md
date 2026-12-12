@@ -7,9 +7,24 @@ known:
 parent: shiratori_ward
 place_id: corgi_town
 entry_minutes: 6
-map:
-  x: 1.9394
-  y: 1.4721
+connections:
+  - to: master_donuts
+    ways:
+      - by: walk
+        minutes: 2
+  - to: plato_avenue
+    ways:
+      - by: walk
+        minutes: 2
+  - to: shiratori_ramen_carts
+    ways:
+      - by: walk
+        minutes: 2
+  - to: shiratori_reconstruction
+    ways:
+      - by: walk
+        minutes: 2
+map: { x: 2.9451, y: 2.6207 }
 ---
 
 # Corgi Town

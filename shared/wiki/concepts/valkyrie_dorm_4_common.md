@@ -8,9 +8,7 @@ known:
 parent: valkyrie_dorm_4
 place_id: valkyrie_dorm_4_common
 entry_minutes: 1
-map:
-  x: 1.9009
-  y: 1.3933
+map: { x: 2.8816, y: 2.534 }
 ---
 
 # Valkyrie Dorm 4 Common Room

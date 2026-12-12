@@ -11,8 +11,8 @@ parent: church_street
 place_id: trinity_white_mason_cafe
 entry_minutes: 3
 map:
-  x: 0.9464
-  y: 2.3219
+  x: 1.7254
+  y: 2.4243
 ---
 
 # White & Mason Cafe

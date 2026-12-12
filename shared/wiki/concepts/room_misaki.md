@@ -5,8 +5,8 @@ parent: arius_shelter
 place_id: room_misaki
 entry_minutes: 1
 map:
-  x: 0.4579
-  y: 2.7721
+  x: 0.909
+  y: 2.4641
 ---
 
 # Misaki's Room
