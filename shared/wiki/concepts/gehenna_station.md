@@ -5,22 +5,24 @@ aliases:
 summary: "Southern Line and Trans-Desert station in Zone 32-1: Trinity and D.U. every 10 minutes 05:00–00:30, Abydos every 90 minutes until 21:00."
 known:
   gehenna_school: knows
+parent: gehenna_district
 backdrop: train-station
 place_id: gehenna_station
+entry_minutes: 5
 connections:
-  - to: gehenna_district
-    ways:
-      - by: walk
-        minutes: 5
-    note: Out into Zone 32.
   - to: abydos_station
     ways:
       - by: train
         minutes: 50
     note: Trans-Desert Railway. Few trains, so riders plan around the posted timetable; the time assumes they do.
+  - to: gehenna_main_gate
+    ways:
+      - by: subway
+        minutes: 6
+    note: "Gehenna's short subway from Central Station to the academy forecourt, every six minutes."
 map:
-  x: 1.62
-  y: 2.38
+  x: 1.6661
+  y: 3.188
 ---
 
 # Gehenna Central Station

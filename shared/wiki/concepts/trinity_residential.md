@@ -16,8 +16,8 @@ connections:
         minutes: 8
     note: Out past the last gardens and along the field lane to the outskirts annex.
 map:
-  x: 0.7957
-  y: 2.2638
+  x: 1.6019
+  y: 2.3005
 ---
 
 # Trinity Residential Quarter

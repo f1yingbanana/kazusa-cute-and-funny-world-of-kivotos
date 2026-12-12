@@ -10,8 +10,8 @@ parent: trinity_beach
 place_id: trinity_beach_bathhouse
 entry_minutes: 2
 map:
-  x: 0.8950
-  y: 2.4172
+  x: 1.5936
+  y: 2.4714
 ---
 
 # Tea Party Villa Ruins

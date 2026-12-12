@@ -6,9 +6,14 @@ known:
 parent: arius_district
 place_id: arius_lantern_street
 entry_minutes: 4
+connections:
+  - to: arius_porta_pasis
+    ways:
+      - by: walk
+        minutes: 3
 map:
-  x: 0.5138
-  y: 2.7334
+  x: 0.9596
+  y: 2.4325
 ---
 
 # Arius Lantern Street

@@ -6,8 +6,8 @@ backdrop: student-room
 place_id: room_kotama
 entry_minutes: 1
 map:
-  x: 2.8253
-  y: 1.7984
+  x: 3.3349
+  y: 2.5501
 ---
 
 # Kotama's Room

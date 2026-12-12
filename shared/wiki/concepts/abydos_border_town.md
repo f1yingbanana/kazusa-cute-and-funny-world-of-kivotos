@@ -16,9 +16,17 @@ connections:
       - by: walk
         minutes: 40
     note: Local bus from the market stop, every 30 minutes until 20:00; the time includes the wait.
+  - to: abydos_closed_middle_school
+    ways:
+      - by: walk
+        minutes: 2
+  - to: abydos_desert
+    ways:
+      - by: walk
+        minutes: 3
 map:
-  x: 2.5977
-  y: 2.6722
+  x: 1.6128
+  y: 3.9072
 ---
 
 # Abydos Border Town

@@ -8,8 +8,8 @@ backdrop: karaoke
 place_id: hyakkiyako_karaoke
 entry_minutes: 1
 map:
-  x: 0.8910
-  y: 0.9607
+  x: 3.6392
+  y: 3.3007
 ---
 
 # Utage Karaoke Box

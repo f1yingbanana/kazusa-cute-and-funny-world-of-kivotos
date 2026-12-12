@@ -14,9 +14,11 @@ connections:
       - by: walk
         minutes: 5
     note: Up the hill road to SCHALE.
-map:
-  x: 1.4641
-  y: 1.6806
+  - to: srt_training_facility
+    ways:
+      - by: walk
+        minutes: 3
+map: { x: 2.5207, y: 2.5674 }
 ---
 
 # Kousagi Station Street

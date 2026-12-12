@@ -4,17 +4,14 @@ summary: "Abydos's last working platform: Trans-Desert trains to Gehenna and to 
 known:
   everyone: heard of
   abydos_school: knows
+parent: abydos_town
 backdrop: abydos-station-platform
 place_id: abydos_station
-connections:
-  - to: abydos_town
-    ways:
-      - by: walk
-        minutes: 8
-    note: Through the half-buried concourse into town.
+entry_minutes: 8
+connections: []
 map:
-  x: 2.42
-  y: 2.5
+  x: 1.6779
+  y: 3.9168
 ---
 
 # Abydos Central Station

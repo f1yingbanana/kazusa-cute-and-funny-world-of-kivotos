@@ -12,9 +12,14 @@ parent: trinity_school
 backdrop: hospital-ward
 place_id: trinity_remedial_clinic
 entry_minutes: 3
+connections:
+  - to: trinity_tea_party
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 0.8850
-  y: 2.5882
+  x: 1.6549
+  y: 2.6091
 ---
 
 # Remedial Knights Central Ward

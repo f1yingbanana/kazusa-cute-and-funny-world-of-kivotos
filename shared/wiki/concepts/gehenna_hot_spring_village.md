@@ -17,8 +17,8 @@ connections:
         minutes: 30
     note: The hot-spring bus from the Central Square terminal, hourly 07:00–22:00; riders plan around it.
 map:
-  x: 1.6369
-  y: 2.7561
+  x: 1.6106
+  y: 3.1514
 ---
 
 # Hinnom Hot Spring Village

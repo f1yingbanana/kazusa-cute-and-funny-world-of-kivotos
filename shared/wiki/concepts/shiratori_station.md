@@ -3,6 +3,7 @@ name: Shiratori Station
 summary: "Metro station under Tri-Square: the Shiratori Line to D.U. Central and Kanesaki Port, the outer arc to Kousagi; 05:30–00:30."
 backdrop: train-station
 place_id: shiratori_station
+entry_minutes: 20
 connections:
   - to: tri_square
     ways:
@@ -19,9 +20,8 @@ connections:
       - by: subway
         minutes: 14
     note: Metro outer arc. Times include the average wait.
-map:
-  x: 1.5754
-  y: 2.0040
+parent: du_downtown
+map: { x: 2.7624, y: 2.4635 }
 ---
 
 # Shiratori Station

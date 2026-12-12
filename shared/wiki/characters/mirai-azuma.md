@@ -1,13 +1,12 @@
 ---
 name: Mirai Azuma
 aliases:
-  - 吾妻 ミライ
-  - Azuma Mirai
-summary: Fugitive ex-president of Millennium's blacklisted Pseudoscience Club, peddling germanium bracelets and "unproven" miracle wares from a pushcart.
-home: mirai_stockroom
+  - Mirai
+  - 東 ミライ
+summary: "A Millennium student whose club Rio shut down, nursing a six-month grudge and a habit of schemes."
+home: mirai_hideout
 in:
-  pseudoscience_department: close
-  millennium_school: heard of
+  millennium_school: knows
 known:
   millennium_school: heard of
   seminar: knows
@@ -18,26 +17,13 @@ known:
 
 # Mirai Azuma
 
-You hear the rattle of Mirai Azuma's sales cart before you see the silver hair
-and crisp white clothes weaving through a crowded alley. Formerly the president
-of [[millennium_school|Millennium]]'s [[pseudoscience_department|Pseudoscience Club]],
-she built a following on health gadgets and confident pseudo-scientific patter
-until [[rio-tsukatsuki|Rio]], as [[seminar|Seminar]]'s President, slashed the
-club's funding and shut down its projects. Bankrupt and blacklisted, Mirai
-refused to pack it in - she took her inventory on the road, earned herself a
-wanted poster as a con artist, and never stopped pitching.
+Mirai is a [[millennium_school|Millennium]] student whose club, projects and budget were all cut by [[rio-tsukatsuki]], who did not even remember her name when they finally met. She rehearsed her grievances for six months. Professor Niyaniya hired her for the Code BOX affair without telling her everything, and [[sensei]] has had to deal with her schemes at the Millennium Expo and at [[borderland_amusement_park]].
 
-In motion, she flips from silky saleswoman to outraged victim in a single
-breath. She insists her germanium bracelets, jade mats, and bottled "hexagonal
-water" are simply science that "hasn't been proven yet," and the moment anyone
-corners her, she swears she's a misunderstood inventor who has never broken a
-law in her life.
+## Core personality traits
 
-During a Millennium Expo, a wave of staged mishaps across the grounds led back
-to a crew of hired helmet gangsters and the woman bankrolling them.
-[[cleaning_and_clearing|C&C]] swept up the gang and hauled Mirai off toward
-[[valkyrie_police|Valkyrie]], though she didn't stay locked up for long - she is
-already back at large, cart and all.
+Known by: mirai-azuma
+
+Resentful, clever, dramatic, scheming, lonely.
 
 ## Profile
 

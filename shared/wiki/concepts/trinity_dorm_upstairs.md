@@ -4,11 +4,11 @@ summary: "Willow Hall's carpeted upstairs corridors: residents' rooms on the two
 parent: trinity_dorm
 place_id: trinity_dorm_upstairs
 entry_minutes: 1
-map:
-  x: 0.8131
-  y: 2.2835
 known:
   trinity_school: knows
+map:
+  x: 1.6179
+  y: 2.3232
 ---
 
 # Willow Hall Upper Corridor

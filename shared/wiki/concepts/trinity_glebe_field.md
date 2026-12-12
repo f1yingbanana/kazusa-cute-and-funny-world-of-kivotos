@@ -6,9 +6,18 @@ known:
 parent: trinity_outskirts
 place_id: trinity_glebe_field
 entry_minutes: 6
+connections:
+  - to: trinity_old_school_building
+    ways:
+      - by: walk
+        minutes: 2
+  - to: trinity_tea_residence
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 0.7587
-  y: 2.4542
+  x: 1.4924
+  y: 2.4899
 ---
 
 # Glebe Field

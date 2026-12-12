@@ -11,9 +11,24 @@ parent: highlander_school
 backdrop: train-control-room-front
 place_id: highlander_control
 entry_minutes: 2
-map:
-  x: 1.6407
-  y: 1.3733
+connections:
+  - to: highlander_crew_quarters
+    ways:
+      - by: walk
+        minutes: 2
+  - to: highlander_lecture_wing
+    ways:
+      - by: walk
+        minutes: 2
+  - to: highlander_rail_yard
+    ways:
+      - by: walk
+        minutes: 2
+  - to: highlander_supervisory_office
+    ways:
+      - by: walk
+        minutes: 2
+map: { x: 2.734, y: 2.2925 }
 ---
 
 # Central Control Center Operations Floor

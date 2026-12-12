@@ -4,9 +4,18 @@ summary: A covered alley of gun and parts dealers; open noon until late, hagglin
 parent: black_market_district
 place_id: black_market_arms_row
 entry_minutes: 3
+connections:
+  - to: black_market_back_alleys
+    ways:
+      - by: walk
+        minutes: 2
+  - to: kaiser_director_bolthole
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 2.1104
-  y: 2.919
+  x: 1.6108
+  y: 3.549
 ---
 
 # Black Market Arms Row

@@ -10,8 +10,8 @@ parent: abydos_desert
 place_id: abydos_sector_35_9_station
 entry_minutes: 240
 map:
-  x: 2.6356
-  y: 2.7009
+  x: 1.6318
+  y: 3.9384
 ---
 
 # Sector 35-9 Junction Station

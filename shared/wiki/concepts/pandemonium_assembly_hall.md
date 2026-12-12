@@ -8,8 +8,8 @@ parent: gehenna_central_square
 place_id: pandemonium_assembly_hall
 entry_minutes: 2
 map:
-  x: 1.6103
-  y: 2.7115
+  x: 1.6724
+  y: 3.169
 ---
 
 # Pandemonium Assembly Hall

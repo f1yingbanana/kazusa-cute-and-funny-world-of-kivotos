@@ -7,8 +7,8 @@ parent: abydos_lotus_villa
 place_id: lotus_villa_parlour
 entry_minutes: 1
 map:
-  x: 2.6416
-  y: 2.6380
+  x: 1.6511
+  y: 3.9217
 ---
 
 # Lotus Court Villa Parlour

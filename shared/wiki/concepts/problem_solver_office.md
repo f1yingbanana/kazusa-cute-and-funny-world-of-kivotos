@@ -10,8 +10,8 @@ parent: gehenna_hotaru_building
 place_id: problem_solver_office
 entry_minutes: 1
 map:
-  x: 1.6216
-  y: 2.6502
+  x: 1.6029
+  y: 3.2465
 ---
 
 # Problem Solver 68 Office

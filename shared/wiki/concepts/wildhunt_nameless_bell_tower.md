@@ -7,8 +7,8 @@ parent: wildhunt_school
 place_id: wildhunt_nameless_bell_tower
 entry_minutes: 5
 map:
-  x: 0.6520
-  y: 1.7007
+  x: 2.6522
+  y: 3.4104
 ---
 
 # Nameless Bell Tower

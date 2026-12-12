@@ -8,9 +8,20 @@ parent: du_downtown
 backdrop: library
 place_id: du_city_library
 entry_minutes: 8
-map:
-  x: 1.6830
-  y: 1.4531
+connections:
+  - to: kivotos_stadium
+    ways:
+      - by: walk
+        minutes: 2
+  - to: triad_drink_bar
+    ways:
+      - by: walk
+        minutes: 2
+  - to: valkyrie_third_satellite_school
+    ways:
+      - by: walk
+        minutes: 2
+map: { x: 2.7584, y: 2.4455 }
 ---
 
 # D.U. City Library

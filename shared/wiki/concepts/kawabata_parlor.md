@@ -4,11 +4,11 @@ summary: "The boarding house's shared TV room: a big old television, a DVD shelf
 parent: hyakkiyako_kawabata_house
 place_id: kawabata_parlor
 entry_minutes: 1
-map:
-  x: 0.7999
-  y: 0.8097
 known:
   hyakkiyako_school: knows
+map:
+  x: 3.4194
+  y: 3.2369
 ---
 
 # Kawabata Parlor

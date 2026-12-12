@@ -8,9 +8,14 @@ known:
 parent: hyakkiyako_shopping_district
 place_id: hyakkiyako_shopping_23
 entry_minutes: 2
+connections:
+  - to: hyakkiyako_yatai_row
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 0.8966
-  y: 0.9528
+  x: 3.6427
+  y: 3.292
 ---
 
 # Shopping District No. 23

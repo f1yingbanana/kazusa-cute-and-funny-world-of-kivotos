@@ -8,9 +8,7 @@ known:
 parent: valkyrie_school
 place_id: valkyrie_campus_store
 entry_minutes: 2
-map:
-  x: 1.8904
-  y: 1.4229
+map: { x: 2.8727, y: 2.5694 }
 ---
 
 # Valkyrie Campus Store

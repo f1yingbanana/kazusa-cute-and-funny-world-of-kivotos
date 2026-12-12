@@ -9,9 +9,18 @@ parent: abydos_desert
 backdrop: desert-oasis
 place_id: abydos_oasis
 entry_minutes: 60
+connections:
+  - to: abydos_presidents_valley
+    ways:
+      - by: walk
+        minutes: 2
+  - to: abydos_satellite_ruins
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 2.6157
-  y: 2.7186
+  x: 1.6132
+  y: 3.9564
 ---
 
 # Abydos Great Oasis

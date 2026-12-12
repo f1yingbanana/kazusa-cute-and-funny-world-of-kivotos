@@ -9,8 +9,8 @@ known:
 backdrop: gehenna-street
 place_id: gehenna_district
 map:
-  x: 1.58
-  y: 2.72
+  x: 1.6605
+  y: 3.1798
 ---
 
 # Gehenna District

@@ -7,9 +7,7 @@ parent: schale_basement
 backdrop: shittim-chest-classroom
 place_id: shittim_classroom
 entry_minutes: 0
-map:
-  x: 1.2753
-  y: 1.6052
+map: { x: 2.3266, y: 2.4842 }
 ---
 
 # Shittim Chest Classroom

@@ -8,8 +8,8 @@ parent: shanhaijing_plum_garden
 place_id: plum_garden_playground
 entry_minutes: 2
 map:
-  x: 0.1721
-  y: 1.2953
+  x: 3.2188
+  y: 1.9719
 ---
 
 # Plum Blossom Playground

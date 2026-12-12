@@ -7,9 +7,14 @@ known:
 parent: millennium_school
 place_id: millennium_stadium
 entry_minutes: 4
+connections:
+  - to: millennium_study_area
+    ways:
+      - by: walk
+        minutes: 5
 map:
-  x: 2.6424
-  y: 1.6471
+  x: 3.2162
+  y: 2.3201
 ---
 
 # 12th Millennium Stadium

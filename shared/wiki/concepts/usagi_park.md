@@ -11,9 +11,7 @@ parent: kousagi_ward
 backdrop: park
 place_id: usagi_park
 entry_minutes: 6
-map:
-  x: 1.5482
-  y: 1.5745
+map: { x: 2.6024, y: 2.4547 }
 ---
 
 # Kousagi Park

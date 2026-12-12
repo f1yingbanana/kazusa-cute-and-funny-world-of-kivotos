@@ -9,8 +9,8 @@ backdrop: game-dev-room
 place_id: game_development_room
 entry_minutes: 1
 map:
-  x: 2.6409
-  y: 1.5726
+  x: 3.2152
+  y: 2.2472
 ---
 
 # Game Development Department Club Room

@@ -6,8 +6,8 @@ backdrop: student-room
 place_id: room_hoshino
 entry_minutes: 1
 map:
-  x: 2.6624
-  y: 2.6944
+  x: 1.6654
+  y: 3.9493
 ---
 
 # Hoshino's Room

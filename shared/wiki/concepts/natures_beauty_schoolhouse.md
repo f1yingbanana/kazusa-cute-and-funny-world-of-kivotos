@@ -5,8 +5,8 @@ parent: ebisu_district
 entry_minutes: 30
 summary: "A derelict school building, long abandoned: broken windows, a dark corridor, desks left where they fell; no light, no heat, and nobody comes by day."
 map:
-  x: 0.8884
-  y: 0.4166
+  x: 3.6027
+  y: 3.2011
 ---
 
 # Ruined Schoolhouse of Nature's Beauty

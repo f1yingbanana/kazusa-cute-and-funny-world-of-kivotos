@@ -22,8 +22,8 @@ connections:
         minutes: 15
     note: Gehenna Subway to the stop under the campus forecourt, every 6 minutes 05:30–00:30.
 map:
-  x: 1.5884
-  y: 2.6995
+  x: 1.6897
+  y: 3.2047
 ---
 
 # Gehenna Underground Mall

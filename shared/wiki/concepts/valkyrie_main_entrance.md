@@ -14,9 +14,7 @@ connections:
       - by: walk
         minutes: 7
     note: Down the tree-lined avenue to the Metro under Tri-Square.
-map:
-  x: 1.8765
-  y: 1.4332
+map: { x: 2.8562, y: 2.5772 }
 ---
 
 # Valkyrie Main Entrance

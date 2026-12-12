@@ -7,8 +7,8 @@ parent: red_winter_first_dormitory
 place_id: red_winter_first_dorm_upstairs
 entry_minutes: 1
 map:
-  x: 1.3720
-  y: 0.3286
+  x: 2.5396
+  y: 1.3833
 ---
 
 # First Shared Dormitory Upper Floor

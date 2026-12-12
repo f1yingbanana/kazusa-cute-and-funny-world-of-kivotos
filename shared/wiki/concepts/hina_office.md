@@ -8,8 +8,8 @@ parent: prefect_headquarters
 place_id: hina_office
 entry_minutes: 1
 map:
-  x: 1.4419
-  y: 2.8077
+  x: 1.6229
+  y: 2.8311
 ---
 
 # Hina's Office

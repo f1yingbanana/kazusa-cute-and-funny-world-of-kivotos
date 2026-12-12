@@ -5,8 +5,8 @@ parent: trinity_catacombs
 entry_minutes: 30
 summary: "A hidden workroom far off every marked route in the Trinity Catacombs; no lamps lead to it and no visitors are expected."
 map:
-  x: 0.6922
-  y: 2.4728
+  x: 1.4252
+  y: 2.5057
 ---
 
 # Maestro's Atelier

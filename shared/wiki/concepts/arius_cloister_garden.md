@@ -6,9 +6,18 @@ known:
 parent: arius_school
 place_id: arius_cloister_garden
 entry_minutes: 2
+connections:
+  - to: arius_drill_yard
+    ways:
+      - by: walk
+        minutes: 2
+  - to: arius_former_institute
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 0.5133
-  y: 2.7978
+  x: 0.964
+  y: 2.4937
 ---
 
 # Arius Cloister Garden

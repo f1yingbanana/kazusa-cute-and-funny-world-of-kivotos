@@ -5,11 +5,13 @@ aliases:
 summary: Hyakkiyako's snowy northern farmland around the Ebisu Satellite School; cold, quiet, hourly tunnel trains from town; the Great Snowfield beyond.
 known:
   hyakkiyako_school: knows
+parent: hyakkiyako_district
 backdrop: hyakkiyako-north-town-street
 place_id: ebisu_district
+entry_minutes: 120
 map:
-  x: 0.88
-  y: 0.4
+  x: 3.6004
+  y: 3.1824
 ---
 
 # Hyakkiyako North District

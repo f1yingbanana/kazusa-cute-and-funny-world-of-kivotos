@@ -7,9 +7,18 @@ parent: shanhaijing_district
 backdrop: bamboo-forest
 place_id: shanhaijing_bamboo_forest
 entry_minutes: 18
+connections:
+  - to: shanhaijing_inner_street
+    ways:
+      - by: walk
+        minutes: 2
+  - to: shanhaijing_valley_resort
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 0.2945
-  y: 1.1912
+  x: 3.324
+  y: 1.8541
 ---
 
 # Shanhaijing Bamboo Forest

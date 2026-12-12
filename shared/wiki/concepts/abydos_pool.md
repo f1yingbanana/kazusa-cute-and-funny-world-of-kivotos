@@ -10,8 +10,8 @@ backdrop: empty-swimming-pool
 place_id: abydos_pool
 entry_minutes: 3
 map:
-  x: 2.7024
-  y: 2.6392
+  x: 1.6577
+  y: 3.8381
 ---
 
 # Abydos School Pool

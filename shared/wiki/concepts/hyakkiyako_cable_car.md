@@ -12,9 +12,17 @@ connections:
       - by: cable car
         minutes: 6
     note: Up the hill to the observatory deck. Times include the wait.
+  - to: hyakkiyako_lantern_road
+    ways:
+      - by: walk
+        minutes: 2
+  - to: hyakkiyako_tree_square
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 0.8230
-  y: 0.9130
+  x: 3.567
+  y: 3.28
 ---
 
 # Hyakkiyako Tourist Cable Car

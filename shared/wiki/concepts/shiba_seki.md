@@ -9,8 +9,8 @@ backdrop: ramen-ya
 place_id: shiba_seki
 entry_minutes: 2
 map:
-  x: 2.6381
-  y: 2.6689
+  x: 1.7069
+  y: 3.9467
 ---
 
 # Shiba Seki Ramen

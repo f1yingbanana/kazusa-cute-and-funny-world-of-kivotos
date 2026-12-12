@@ -5,9 +5,7 @@ parent: schale_night_duty_corridor
 backdrop: student-room
 place_id: room_niko
 entry_minutes: 1
-map:
-  x: 1.3426
-  y: 1.6972
+map: { x: 2.4048, y: 2.5771 }
 ---
 
 # Niko's Room

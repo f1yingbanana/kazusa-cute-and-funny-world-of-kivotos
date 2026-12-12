@@ -11,8 +11,8 @@ parent: shanhaijing_district
 place_id: shanhaijing_valley_resort
 entry_minutes: 35
 map:
-  x: 0.2904
-  y: 1.1997
+  x: 3.3171
+  y: 1.8477
 ---
 
 # Shanhaijing Valley Resort

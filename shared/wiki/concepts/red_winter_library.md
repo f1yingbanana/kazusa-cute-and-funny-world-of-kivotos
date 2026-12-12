@@ -7,11 +7,17 @@ known:
   knowledge_liberation_front: close
   red_winter_school: knows
 parent: red_winter_school
+backdrop: red-winter-federal-library
 place_id: red_winter_library
 entry_minutes: 4
+connections:
+  - to: red_winter_parade_ground
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 1.5553
-  y: 0.3360
+  x: 2.9815
+  y: 1.3127
 ---
 
 # Red Winter Federal Library

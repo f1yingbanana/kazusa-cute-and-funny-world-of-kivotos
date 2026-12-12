@@ -4,9 +4,18 @@ name: Empty House in the Abydos Residential Area
 parent: abydos_town
 entry_minutes: 8
 summary: "A house abandoned by its owners in one of downtown Abydos's emptied blocks. Water and power still run; the door is never locked, because nobody comes."
+connections:
+  - to: abydos_oasis_view
+    ways:
+      - by: walk
+        minutes: 2
+  - to: abydos_suburban_town
+    ways:
+      - by: walk
+        minutes: 3
 map:
-  x: 2.6448
-  y: 2.6905
+  x: 1.653
+  y: 3.9343
 ---
 
 # Empty House in the Abydos Residential Area

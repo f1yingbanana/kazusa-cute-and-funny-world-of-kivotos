@@ -4,11 +4,11 @@ summary: Basement laundry room with two ancient machines; open 06:00–21:30; th
 parent: trinity_old_quarters
 place_id: trinity_old_quarters_laundry
 entry_minutes: 1
-map:
-  x: 0.8094
-  y: 2.2342
 known:
   trinity_school: knows
+map:
+  x: 1.6154
+  y: 2.2731
 ---
 
 # Old Living Quarters Laundry Room

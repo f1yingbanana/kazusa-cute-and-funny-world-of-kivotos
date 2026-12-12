@@ -4,9 +4,14 @@ summary: Neon-lit arcades, gambling dens and bars that never check student IDs; 
 parent: black_market_district
 place_id: black_market_entertainment
 entry_minutes: 6
+connections:
+  - to: mirai_stockroom
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 2.1297
-  y: 2.9201
+  x: 1.709
+  y: 3.5421
 ---
 
 # Black Market Entertainment Quarter

@@ -6,11 +6,11 @@ summary: "Small shared kitchen off Willow Hall's upstairs corridor: kettle, two-
 parent: trinity_dorm_upstairs
 place_id: dorm_kitchenette
 entry_minutes: 1
-map:
-  x: 0.8048
-  y: 2.2751
 known:
   trinity_school: knows
+map:
+  x: 1.6111
+  y: 2.3157
 ---
 
 # Willow Hall Kitchenette

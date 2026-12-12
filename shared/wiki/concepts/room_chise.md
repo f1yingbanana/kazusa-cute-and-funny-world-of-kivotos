@@ -6,8 +6,8 @@ backdrop: tatami-room
 place_id: room_chise
 entry_minutes: 1
 map:
-  x: 0.7654
-  y: 0.6991
+  x: 3.3892
+  y: 3.1161
 ---
 
 # Chise's Room

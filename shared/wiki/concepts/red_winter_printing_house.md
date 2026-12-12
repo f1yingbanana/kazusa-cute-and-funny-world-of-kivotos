@@ -7,11 +7,17 @@ known:
   publishing_department: close
   red_winter_school: knows
 parent: red_winter_3rd_street
+backdrop: red-bear-printing-house
 place_id: red_winter_printing_house
 entry_minutes: 2
+connections:
+  - to: red_winter_sweets_shop
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 1.4352
-  y: 0.4585
+  x: 2.9088
+  y: 1.5579
 ---
 
 # Red Bear Printing House

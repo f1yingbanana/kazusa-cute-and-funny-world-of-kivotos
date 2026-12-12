@@ -9,9 +9,7 @@ known:
 parent: du_abandoned_park
 place_id: slumpia_ferris_wheel
 entry_minutes: 5
-map:
-  x: 1.8734
-  y: 1.5253
+map: { x: 2.8855, y: 2.6791 }
 ---
 
 # Slumpia Ferris Wheel

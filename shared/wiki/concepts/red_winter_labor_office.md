@@ -10,9 +10,22 @@ known:
 parent: red_winter_school
 place_id: red_winter_labor_office
 entry_minutes: 3
+connections:
+  - to: red_winter_library
+    ways:
+      - by: walk
+        minutes: 2
+  - to: red_winter_parade_ground
+    ways:
+      - by: walk
+        minutes: 2
+  - to: red_winter_revolution_plaza
+    ways:
+      - by: walk
+        minutes: 3
 map:
-  x: 1.5314
-  y: 0.3254
+  x: 2.9605
+  y: 1.3142
 ---
 
 # Labor Party Workforce Office

@@ -11,9 +11,7 @@ known:
 parent: kousagi_station
 place_id: kousagi_station_silo
 entry_minutes: 6
-map:
-  x: 1.7817
-  y: 2.0892
+map: { x: 2.7352, y: 2.4826 }
 ---
 
 # Kousagi Station Underground Silo

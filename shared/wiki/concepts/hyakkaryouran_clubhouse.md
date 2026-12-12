@@ -11,8 +11,8 @@ backdrop: hyakkaryouran-tatami-room
 place_id: hyakkaryouran_clubhouse
 entry_minutes: 2
 map:
-  x: 0.6555
-  y: 0.9429
+  x: 3.4858
+  y: 3.3388
 ---
 
 # Hyakkaryouran Clubhouse

@@ -6,9 +6,18 @@ known:
 parent: gehenna_shopping_district
 place_id: gehenna_cafe_nightshade
 entry_minutes: 1
+connections:
+  - to: gehenna_ramen_rengoku
+    ways:
+      - by: walk
+        minutes: 2
+  - to: gehenna_sparrow
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 1.5534
-  y: 2.7175
+  x: 1.6575
+  y: 3.219
 ---
 
 # Café Nightshade

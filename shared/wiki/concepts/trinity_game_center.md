@@ -15,9 +15,17 @@ connections:
       - by: walk
         minutes: 1
     note: Right beside the station exit.
+  - to: trinity_patisserie
+    ways:
+      - by: walk
+        minutes: 2
+  - to: trinity_white_mason_cafe
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 0.9402
-  y: 2.3144
+  x: 1.7201
+  y: 2.4165
 ---
 
 # Trinity Stationside Game Center

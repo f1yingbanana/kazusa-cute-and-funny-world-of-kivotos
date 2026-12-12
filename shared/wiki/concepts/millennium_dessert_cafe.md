@@ -7,9 +7,18 @@ parent: millennium_shopping_district
 backdrop: dessert-cafe
 place_id: millennium_dessert_cafe
 entry_minutes: 1
+connections:
+  - to: millennium_family_restaurant
+    ways:
+      - by: walk
+        minutes: 2
+  - to: millennium_karaoke
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 2.8321
-  y: 1.6795
+  x: 3.374
+  y: 2.4438
 ---
 
 # Café Parabola

@@ -10,8 +10,8 @@ backdrop: family-restaurant
 place_id: gehenna_sparrow
 entry_minutes: 1
 map:
-  x: 1.5434
-  y: 2.7130
+  x: 1.6492
+  y: 3.2145
 ---
 
 # Diner Sparrow

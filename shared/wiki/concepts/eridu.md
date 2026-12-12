@@ -1,16 +1,15 @@
 ---
-name: Eridu, the Fortress City
+name: Eridu
 aliases:
-  - Fortress City of Eridu
-summary: "A fortress city built in secret beyond Millennium, shut down and half demolished: empty streets, a dark central tower, no power; nobody lives there."
+  - Fortress City Eridu
+  - the Stronghold Metropolis
+summary: "Rio's secret fortress city beyond Millennium's outskirts, built with embezzled funds to outlast the end of the world; its machines still run, and the only way in is a broken railway station."
 known:
-  millennium_school: heard of
   seminar: knows
-  cleaning_and_clearing: knows
   game_development_department: knows
-  veritas: knows
-  engineering_department: knows
-  paranormal_affairs_department: knows
+  cleaning_and_clearing: knows
+  millennium_school: heard of
+backdrop: eridu-city-town
 place_id: eridu
 connections:
   - to: millennium_district
@@ -19,20 +18,21 @@ connections:
         minutes: 50
     note: "No passenger service. The only rail is an unmanned freight line from the district's outskirts, which runs underground for the last stretch and surfaces in the middle of the city; otherwise it is a long drive out past the edge of the district."
 map:
-  x: 1.6240
-  y: 2.0495
+  x: 4.1657
+  y: 2.4398
 ---
 
-# Eridu, the Fortress City
+# Eridu
 
-A whole city past the edge of the [[millennium_district|Millennium
-District]], with nobody in it. Wide streets run between blank, windowless
-blocks; there are no shop signs, no parked bikes, no washing on balconies. All
-the streets lead to a tall central tower, and every cable in the city runs
-there too. The power is off. Whole blocks have been knocked down, a freeway
-ends in a blown-off stump, and rubble lies where buildings stood. It was built
-by [[rio-tsukatsuki|Rio]] while she was [[seminar]]'s president, and it has
-since been shut down and partly taken apart.
+A whole city that Rio, president of [[seminar|Seminar]], built in secret past
+[[millennium_school|Millennium]]'s outskirts with funds embezzled from the
+school's budget: a stronghold meant to survive the end of Kivotos, run by
+autonomous systems that still keep the lights on. Its streets can rearrange
+themselves, its tower watches everything, and almost nobody lives here.
+
+There is no road in. The only access is Rio's half-finished branch line from
+[[millennium_station|Millennium Station]], ending at the broken
+[[eridu_station|Eridu Station]].
 
 ## How it was built
 

@@ -9,9 +9,14 @@ known:
 parent: shanhaijing_entrance
 place_id: shanhaijing_peach_blossom_spring
 entry_minutes: 2
+connections:
+  - to: shanhaijing_square_park
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 0.4017
-  y: 1.1906
+  x: 3.4353
+  y: 1.8837
 ---
 
 # Peach Blossom Spring

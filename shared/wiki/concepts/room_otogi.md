@@ -5,9 +5,7 @@ parent: schale_night_duty_corridor
 backdrop: student-room
 place_id: room_otogi
 entry_minutes: 1
-map:
-  x: 1.3410
-  y: 1.7166
+map: { x: 2.4039, y: 2.5955 }
 ---
 
 # Otogi's Room

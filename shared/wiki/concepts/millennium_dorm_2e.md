@@ -7,8 +7,8 @@ parent: millennium_dormitory
 place_id: millennium_dorm_2e
 entry_minutes: 1
 map:
-  x: 2.7904
-  y: 1.7761
+  x: 3.3014
+  y: 2.5335
 ---
 
 # Millennium Dormitory 2F East

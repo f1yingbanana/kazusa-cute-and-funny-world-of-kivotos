@@ -4,9 +4,7 @@ name: Cell 1192, Special Camp A-Wing
 parent: valkyrie_correctional
 entry_minutes: 5
 summary: "A single locked cell in the Corrections Bureau's Special Camp A-Wing, apart from the other wings; guarded day and night; visitors are met in the visiting room, by appointment."
-map:
-  x: 1.6758
-  y: 1.4800
+map: { x: 2.7741, y: 2.435 }
 ---
 
 # Cell 1192, Special Camp A-Wing

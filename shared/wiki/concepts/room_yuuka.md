@@ -6,8 +6,8 @@ backdrop: student-room
 place_id: room_yuuka
 entry_minutes: 1
 map:
-  x: 2.7883
-  y: 1.7856
+  x: 3.3005
+  y: 2.5429
 ---
 
 # Yuuka's Room

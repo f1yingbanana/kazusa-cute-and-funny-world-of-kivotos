@@ -7,9 +7,18 @@ known:
 parent: abydos_desert
 place_id: abydos_kaiser_base
 entry_minutes: 45
+connections:
+  - to: abydos_oasis
+    ways:
+      - by: walk
+        minutes: 2
+  - to: abydos_pylon_camp
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 2.6090
-  y: 2.7107
+  x: 1.6083
+  y: 3.9484
 ---
 
 # Kaiser PMC Desert Base

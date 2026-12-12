@@ -10,9 +10,18 @@ known:
 parent: abydos_desert
 place_id: abydos_original_campus
 entry_minutes: 180
+connections:
+  - to: abydos_satellite_ruins
+    ways:
+      - by: walk
+        minutes: 2
+  - to: abydos_sector_35_9_station
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 2.6334
-  y: 2.7101
+  x: 1.6281
+  y: 3.947
 ---
 
 # Old Abydos Main Campus Ruins

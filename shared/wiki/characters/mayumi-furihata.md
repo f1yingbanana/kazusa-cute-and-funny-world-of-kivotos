@@ -2,6 +2,7 @@
 name: Mayumi Furihata
 aliases:
   - 降旗 マユミ
+home: room_mayumi
 summary: An underclassman of Gehenna Academy who chairs the re-formed Gehenna Heritage League and set out to unite the school as a "Great Gehenna".
 in:
   gehenna_heritage_league: close

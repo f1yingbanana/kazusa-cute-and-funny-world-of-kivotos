@@ -11,8 +11,8 @@ parent: great_snowfield
 place_id: twilight_temple_grounds
 entry_minutes: 40
 map:
-  x: 0.9038
-  y: 0.3941
+  x: 3.6209
+  y: 3.1847
 ---
 
 # Twilight Temple

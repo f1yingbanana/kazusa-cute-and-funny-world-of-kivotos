@@ -7,8 +7,8 @@ parent: abydos_main_building
 place_id: abydos_basement
 entry_minutes: 1
 map:
-  x: 2.7398
-  y: 2.6501
+  x: 1.6961
+  y: 3.8495
 ---
 
 # Abydos Main Building Basement

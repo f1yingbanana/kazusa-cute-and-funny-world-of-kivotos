@@ -11,8 +11,8 @@ backdrop: trinity-clubroom
 place_id: trinity_vigilante_room
 entry_minutes: 1
 map:
-  x: 0.9020
-  y: 2.6313
+  x: 1.6704
+  y: 2.6666
 ---
 
 # Vigilante Crew Room

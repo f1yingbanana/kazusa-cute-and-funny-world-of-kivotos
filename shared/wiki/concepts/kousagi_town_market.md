@@ -8,9 +8,7 @@ known:
 parent: kousagi_ward
 place_id: kousagi_town_market
 entry_minutes: 8
-map:
-  x: 1.4566
-  y: 1.5966
+map: { x: 2.5158, y: 2.4895 }
 ---
 
 # Kousagi Town Market

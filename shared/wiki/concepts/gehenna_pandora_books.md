@@ -6,9 +6,14 @@ known:
 parent: gehenna_shopping_district
 place_id: gehenna_pandora_books
 entry_minutes: 1
+connections:
+  - to: gehenna_sparrow
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 1.5440
-  y: 2.7021
+  x: 1.6491
+  y: 3.2051
 ---
 
 # Pandora Books

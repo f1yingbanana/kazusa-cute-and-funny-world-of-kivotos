@@ -7,9 +7,7 @@ known:
 parent: shiratori_ward
 place_id: business_district_3
 entry_minutes: 5
-map:
-  x: 1.9721
-  y: 1.4248
+map: { x: 2.9637, y: 2.5714 }
 ---
 
 # Business District 3

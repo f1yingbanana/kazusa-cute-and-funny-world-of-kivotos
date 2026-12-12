@@ -7,9 +7,22 @@ known:
 parent: gehenna_school
 place_id: gehenna_lawn_square
 entry_minutes: 1
+connections:
+  - to: gehenna_lunch_building
+    ways:
+      - by: walk
+        minutes: 2
+  - to: gehenna_main_gate
+    ways:
+      - by: walk
+        minutes: 2
+  - to: gehenna_survival_lot
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 1.4912
-  y: 2.8340
+  x: 1.6593
+  y: 2.8556
 ---
 
 # Gehenna Lawn Square

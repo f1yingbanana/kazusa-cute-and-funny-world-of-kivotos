@@ -5,8 +5,8 @@ parent: shanhaijing_main_restaurant
 place_id: room_rumi
 entry_minutes: 1
 map:
-  x: 0.4436
-  y: 1.1661
+  x: 3.4749
+  y: 1.8605
 ---
 
 # Rumi's Room

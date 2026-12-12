@@ -6,8 +6,8 @@ backdrop: student-room
 place_id: room_hare
 entry_minutes: 1
 map:
-  x: 2.832
-  y: 1.788
+  x: 3.3433
+  y: 2.5395
 ---
 
 # Hare's Room

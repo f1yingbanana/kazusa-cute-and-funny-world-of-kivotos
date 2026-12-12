@@ -12,8 +12,8 @@ backdrop: trinity-prison
 place_id: trinity_prison
 entry_minutes: 2
 map:
-  x: 0.8750
-  y: 2.6373
+  x: 1.6394
+  y: 2.6488
 ---
 
 # Trinity Academy Prison

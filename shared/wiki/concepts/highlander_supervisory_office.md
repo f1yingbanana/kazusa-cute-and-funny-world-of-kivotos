@@ -8,9 +8,7 @@ known:
 parent: highlander_school
 place_id: highlander_supervisory_office
 entry_minutes: 2
-map:
-  x: 1.6362
-  y: 1.3549
+map: { x: 2.7293, y: 2.2748 }
 ---
 
 # Highlander Supervisory Office

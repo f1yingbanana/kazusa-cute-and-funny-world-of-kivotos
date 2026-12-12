@@ -8,8 +8,8 @@ backdrop: shooting-range
 place_id: trinity_shooting_range
 entry_minutes: 2
 map:
-  x: 0.9074
-  y: 2.5543
+  x: 1.6814
+  y: 2.5919
 ---
 
 # Trinity Shooting Range

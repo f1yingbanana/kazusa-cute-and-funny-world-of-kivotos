@@ -7,9 +7,26 @@ known:
 parent: wildhunt_school
 place_id: wildhunt_art_gallery
 entry_minutes: 4
+connections:
+  - to: wildhunt_grounds
+    ways:
+      - by: walk
+        minutes: 2
+  - to: wildhunt_nameless_bell_tower
+    ways:
+      - by: walk
+        minutes: 2
+  - to: wildhunt_old_schoolhouse
+    ways:
+      - by: walk
+        minutes: 2
+  - to: wildhunt_piazza
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 0.6440
-  y: 1.7103
+  x: 2.643
+  y: 3.4136
 ---
 
 # Wild Hunt Art Gallery

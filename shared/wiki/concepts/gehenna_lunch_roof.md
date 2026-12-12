@@ -8,8 +8,8 @@ parent: gehenna_lunch_building
 place_id: gehenna_lunch_roof
 entry_minutes: 1
 map:
-  x: 1.4857
-  y: 2.8607
+  x: 1.6564
+  y: 2.8822
 ---
 
 # School Lunch Club Rooftop

@@ -8,9 +8,7 @@ known:
 parent: schale_basement
 place_id: schale_crafting_chamber
 entry_minutes: 1
-map:
-  x: 1.2881
-  y: 1.6193
+map: { x: 2.3426, y: 2.4927 }
 ---
 
 # SCHALE Crafting Chamber

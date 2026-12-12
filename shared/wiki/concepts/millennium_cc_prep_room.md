@@ -10,8 +10,8 @@ parent: millennium_clubhouse
 place_id: millennium_cc_prep_room
 entry_minutes: 1
 map:
-  x: 2.6662
-  y: 1.5921
+  x: 3.2395
+  y: 2.2665
 ---
 
 # Cleaning & Clearing Prep Room

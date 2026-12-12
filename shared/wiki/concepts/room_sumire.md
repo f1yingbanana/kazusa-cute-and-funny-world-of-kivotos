@@ -6,8 +6,8 @@ backdrop: student-room
 place_id: room_sumire
 entry_minutes: 1
 map:
-  x: 2.8138
-  y: 1.7445
+  x: 3.325
+  y: 2.5012
 ---
 
 # Sumire's Room

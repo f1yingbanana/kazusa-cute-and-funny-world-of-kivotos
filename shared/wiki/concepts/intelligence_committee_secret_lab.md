@@ -5,8 +5,8 @@ parent: pandemonium_headquarters
 place_id: intelligence_committee_secret_lab
 entry_minutes: 3
 map:
-  x: 1.4486
-  y: 2.8949
+  x: 1.6268
+  y: 2.9208
 ---
 
 # Intelligence Committee Secret Lab

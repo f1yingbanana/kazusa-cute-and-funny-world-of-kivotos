@@ -4,11 +4,11 @@ summary: The ground-floor parlour with a tea kitchen, piano and sofas; open to r
 parent: gehenna_dorm2
 place_id: gehenna_dorm2_parlor
 entry_minutes: 1
-map:
-  x: 1.5214
-  y: 2.6237
 known:
   gehenna_school: knows
+map:
+  x: 1.4712
+  y: 3.1326
 ---
 
 # Dormitory No. 2 Parlor

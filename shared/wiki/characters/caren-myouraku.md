@@ -3,6 +3,7 @@ name: Caren Myouraku
 aliases:
   - Karen Myouraku
   - 明楽 カレン
+home: room_caren
 summary: An underclassman of Gehenna Academy, assistant to the chair of the re-formed Gehenna Heritage League.
 in:
   gehenna_heritage_league: close

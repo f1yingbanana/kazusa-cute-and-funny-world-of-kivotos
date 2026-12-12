@@ -24,8 +24,8 @@ connections:
         minutes: 30
     note: Up the mountain road into the forest.
 map:
-  x: 1.3540
-  y: 0.4834
+  x: 2.6538
+  y: 1.5716
 ---
 
 # Former Institute

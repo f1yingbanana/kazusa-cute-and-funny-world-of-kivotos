@@ -1,26 +1,15 @@
 ---
-name: Peking Opera Club
+name: "Peking Opera Club"
 group: true
-summary: Shanhaijing's opera club, keeper of the old stage traditions, whose actors also train hard in martial arts.
+summary: "The Shanhaijing club that keeps the academy's traditional opera alive."
 known:
+  everyone: heard of
   shanhaijing_senior_secondary_school: knows
-  xuanlong_office: knows
-  red_winter_office: heard of
 ---
 
 # Peking Opera Club
 
-The Peking Opera Club of [[shanhaijing_senior_secondary_school]] keeps the old
-stage alive: painted faces, embroidered armour, gongs and clappers, and plays
-that everyone in the academy has known since childhood. [[kaguya-urushibara|Kaguya Urushibara]] is its fierce traditionalist and stern
-trainer.
-The club rehearses in its own club room and the academy's opera hall, and for
-great occasions it plays on an open stage in
-[[shanhaijing_white_tiger_park]]. Peking opera is one of the nights of the
-[[moonlight_festival]].
-
-Everyone at Shanhaijing knows it as the club that once turned a performance for
-guests into a protest against President [[kisaki-ryuuge]], and paid for it.
+The [[shanhaijing_senior_secondary_school]] club that performs and preserves traditional Peking opera at the [[shanhaijing_opera_house]]. It holds that tradition is kept by rules, and that any change must pass through proper process.
 
 ## Training
 

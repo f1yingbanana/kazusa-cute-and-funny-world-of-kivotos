@@ -4,9 +4,7 @@ name: The President's Private Room
 parent: gsc_headquarters
 entry_minutes: 3
 summary: "A private suite behind the President's office near the top of Sanctum Tower; past the security gates, and nobody enters uninvited."
-map:
-  x: 1.6518
-  y: 1.4511
+map: { x: 2.7317, y: 2.4346 }
 ---
 
 # The President's Private Room

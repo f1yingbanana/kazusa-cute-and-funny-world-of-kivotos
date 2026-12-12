@@ -10,9 +10,7 @@ parent: odyssey_school
 backdrop: odyssey-main-deck
 place_id: odyssey_olympus
 entry_minutes: 3
-map:
-  x: 2.0418
-  y: 1.6154
+map: { x: 3.0316, y: 2.7575 }
 ---
 
 # Flagship Olympus

@@ -10,9 +10,14 @@ parent: wildhunt_district
 backdrop: wildhunt-campus
 place_id: wildhunt_school
 entry_minutes: 6
+connections:
+  - to: wildhunt_station
+    ways:
+      - by: walk
+        minutes: 8
 map:
-  x: 0.6449
-  y: 1.6946
+  x: 2.645
+  y: 3.4044
 ---
 
 # Wild Hunt Academy Fortress

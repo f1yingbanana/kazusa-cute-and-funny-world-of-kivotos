@@ -11,8 +11,8 @@ parent: gehenna_district
 place_id: gehenna_nyao_foods
 entry_minutes: 20
 map:
-  x: 1.5679
-  y: 2.6937
+  x: 1.6619
+  y: 3.1611
 ---
 
 # Nyao Foods Headquarters

@@ -1,23 +1,22 @@
 ---
 name: Sumomo
-aliases: []
-summary: A General Student Council staffer on the Board of Administration, known around Sanctum Tower for being permanently sleepy.
+aliases:
+  - スモモ
+summary: "A General Student Council member without a clear department, who always looks sleepy."
+home: room_sumomo
 in:
-  general_student_council: close
+  general_student_council: knows
 ---
 
 # Sumomo
 
-Sumomo is a staffer of the [[general_student_council]] who sits on its Board
-of Administration and works out of [[gsc_headquarters|Sanctum Tower]]. Which
-office she belongs to has never been spelled out; the council's business that
-crosses her desk includes D.U. building work, such as the demolition of Seiun
-Tower in Aoba Central. She is found in the council's offices and in the
-[[gsc_conference_room|conference room]] when the Board sits.
+Sumomo belongs to the [[general_student_council]] but has no clear department and no traceable output. She looks a little like Momoka and is usually found asleep in meeting rooms and hallways of [[gsc_headquarters|Sanctum Tower]].
 
-She comes across as drowsy and low-key: she yawns through meetings, answers
-slowly, and is often too tired even to eat. Nobody has seen her hurry. She is
-still at her post under the returned [[gsc-president|President]].
+## Core personality traits
+
+Known by: sumomo
+
+Sleepy, vague, gentle, unbothered.
 
 ## Profile
 

@@ -5,8 +5,8 @@ parent: game_development_room
 place_id: gdd_locker
 entry_minutes: 1
 map:
-  x: 2.6362
-  y: 1.5811
+  x: 3.2106
+  y: 2.2554
 ---
 
 # Yuzu's Locker

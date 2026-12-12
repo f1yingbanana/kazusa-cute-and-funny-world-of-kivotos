@@ -11,9 +11,7 @@ parent: schale_residence
 backdrop: resting-lounge
 place_id: schale_lounge
 entry_minutes: 2
-map:
-  x: 1.3639
-  y: 1.6883
+map: { x: 2.4235, y: 2.5741 }
 ---
 
 # SCHALE Resting Room

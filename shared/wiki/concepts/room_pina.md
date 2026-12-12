@@ -6,8 +6,8 @@ backdrop: tatami-room
 place_id: room_pina
 entry_minutes: 1
 map:
-  x: 0.7856
-  y: 0.7976
+  x: 3.4051
+  y: 3.2251
 ---
 
 # Pina's Room

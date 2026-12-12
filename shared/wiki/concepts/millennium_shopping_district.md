@@ -24,8 +24,8 @@ connections:
         minutes: 5
     note: Up the avenue to the campus gate; the school bus is packed at rush hour.
 map:
-  x: 2.8438
-  y: 1.6761
+  x: 3.386
+  y: 2.4406
 ---
 
 # Millennium Shopping District

@@ -4,11 +4,11 @@ summary: "The dorm's river-side veranda with wind chimes and cushions; open unti
 parent: hyakkiyako_tsukimi_dorm
 place_id: tsukimi_veranda
 entry_minutes: 1
-map:
-  x: 0.7977
-  y: 0.7010
 known:
   hyakkiyako_school: knows
+map:
+  x: 3.4187
+  y: 3.1202
 ---
 
 # Tsukimi-sou Moon-Viewing Veranda

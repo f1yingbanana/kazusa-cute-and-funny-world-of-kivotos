@@ -1,12 +1,14 @@
 ---
 name: Yukino Shichido
 aliases:
+  - Yukino
   - 七度 ユキノ
-summary: Leader of SRT's FOX Squad, the terse third-year who introduced SRT Special Academy to Kivotos on live broadcast.
+summary: "Leader of FOX Platoon, the SRT's former elite unit, now working under SCHALE."
 home: room_yukino
 in:
   fox_platoon: close
   srt_training_facility: knows
+  schale: knows
 known:
   everyone: heard of
   general_student_council: knows
@@ -15,11 +17,13 @@ known:
 
 # Yukino Shichido
 
-Yukino Shichido is FOX 1, commander of [[fox_platoon|FOX Squad]], the senior squad of [[srt_training_facility|SRT Special Academy]]. Back when SRT was brand-new, she was its face across Kivotos: Kronos news cameras caught FOX marching out of the smoke of a Kaiser ammunition factory with a seized prototype warhead, and Yukino stepped straight up to the microphone to announce the President's new special response force and vow that SRT's justice would never waver. The [[rabbit_platoon|RABBIT]] juniors watched that broadcast on television and looked up to her from that moment on - calling her "Little Miss Perfect" behind her back.
+Yukino commands [[fox_platoon]], the most elite unit of the defunct SRT Special Academy. After the Kaya coup, FOX now works under [[schale]] from [[fox_squad_hq]]. She is disciplined, terse and proud of her unit, and sees RABBIT Platoon as juniors who still have a lot to learn.
 
-In person she looks and sounds exactly like that broadcast: upright, terse, and spotless in SRT's sailor uniform. She speaks like she is dictating an after-action log, quotes times in twenty-four-hour Kivotos Standard Time, addresses her squad by callsign on duty, and never laughs at jokes - usually because she didn't notice anyone told one. Her squad trusts her without hesitation, and she directs them down to the second.
+## Core personality traits
 
-Once SRT was shut down, FOX vanished, only to resurface as the hidden strike unit backing Chief of Defense [[kaya-shiranui|Kaya]]'s coup. In the end Yukino surrendered at Kousagi Station to [[miyako-tsukiyuki|Miyako]], and FOX went straight into the [[corrections_bureau|Corrections Bureau]] (see [[kaya_coup]]).
+Known by: yukino-shichido
+
+Disciplined, terse, proud, loyal to her squad.
 
 ## Profile
 

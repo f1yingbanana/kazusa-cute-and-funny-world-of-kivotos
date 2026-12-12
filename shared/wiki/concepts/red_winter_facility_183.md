@@ -11,8 +11,8 @@ backdrop: red-winter-183-hangar
 place_id: red_winter_facility_183
 entry_minutes: 45
 map:
-  x: 1.3073
-  y: 0.3852
+  x: 2.7393
+  y: 1.2075
 ---
 
 # Facility No. 183

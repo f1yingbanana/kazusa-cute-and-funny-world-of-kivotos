@@ -7,9 +7,18 @@ known:
 parent: trinity_seafront
 place_id: trinity_aquarium
 entry_minutes: 4
+connections:
+  - to: trinity_beach
+    ways:
+      - by: walk
+        minutes: 2
+  - to: trinity_lighthouse_island
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 0.9249
-  y: 2.4122
+  x: 1.6234
+  y: 2.4653
 ---
 
 # Trinity Aquarium

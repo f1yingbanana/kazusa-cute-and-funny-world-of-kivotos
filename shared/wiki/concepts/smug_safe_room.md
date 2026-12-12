@@ -5,8 +5,8 @@ parent: black_market_district
 entry_minutes: 15
 summary: "An underground hideout below the Black Market, reached through a vehicle door big enough for a tank; a bare plaza and a dim drawing room."
 map:
-  x: 2.1301
-  y: 2.9295
+  x: 1.7055
+  y: 3.5761
 ---
 
 # Professor Smug's Safe Room

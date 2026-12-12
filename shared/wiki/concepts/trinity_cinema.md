@@ -7,8 +7,8 @@ parent: trinity_galleria
 place_id: trinity_cinema
 entry_minutes: 1
 map:
-  x: 0.9000
-  y: 2.3257
+  x: 1.6809
+  y: 2.4297
 ---
 
 # Galleria Cinema

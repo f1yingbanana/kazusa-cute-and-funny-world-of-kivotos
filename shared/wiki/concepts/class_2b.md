@@ -8,8 +8,8 @@ backdrop: trinity-classroom
 place_id: class_2b
 entry_minutes: 1
 map:
-  x: 0.9356
-  y: 2.5499
+  x: 1.7127
+  y: 2.592
 ---
 
 # Trinity Class 2-B

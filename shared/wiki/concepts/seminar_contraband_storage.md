@@ -8,8 +8,8 @@ parent: millennium_tower
 place_id: seminar_contraband_storage
 entry_minutes: 2
 map:
-  x: 2.7381
-  y: 1.6241
+  x: 3.3086
+  y: 2.2973
 ---
 
 # Seminar Contraband Storage

@@ -13,9 +13,17 @@ connections:
       - by: walk
         minutes: 4
     note: Across the snow to the schoolhouse.
+  - to: ebisu_market
+    ways:
+      - by: walk
+        minutes: 2
+  - to: ebisu_station
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 0.8607
-  y: 0.41
+  x: 3.5814
+  y: 3.1987
 ---
 
 # Ebisu Dormitory

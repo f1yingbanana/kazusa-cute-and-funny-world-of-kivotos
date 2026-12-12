@@ -1,25 +1,24 @@
 ---
-name: Ruined Submerged District
-summary: "The flooded part of the Ruins: drowned streets and, at its far edge, a research quarter under water again since the dam broke; a boat or diving gear, and Seminar's permit."
+name: Submerged District
+summary: "Flooded lower levels of the Ruins, where Himari traced the Decagrammaton's signal and Kether once stood guard; deep water, dead lights."
 known:
   paranormal_affairs_department: knows
-  seminar: heard of
+  veritas: knows
+  millennium_school: heard of
 parent: millennium_ruins
+backdrop: flooded-ruined-street
 place_id: millennium_submerged_district
-entry_minutes: 40
+entry_minutes: 30
 map:
-  x: 2.8182
-  y: 1.6922
+  x: 3.4246
+  y: 2.4358
 ---
 
-# Ruined Submerged District
+# Submerged District
 
-The low-lying part of the [[millennium_ruins|Millennium Ruins]], where the
-water came in long ago and stayed. Streets run straight into still, greenish
-water; buildings stand in it up to their second or third floors, windows
-empty, weed trailing from the sills. There is no power and no sound but water
-lapping against concrete. Getting around takes a boat, or wading and swimming
-where the water is shallow.
+The lowest part of the [[millennium_ruins|Ruins]], where whole blocks have
+sunk into black water. Himari traced the Decagrammaton's disguised signal here,
+and the Prophet Kether was found guarding it.
 
 ## The Research District
 

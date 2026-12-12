@@ -6,8 +6,8 @@ backdrop: student-room
 place_id: room_takane
 entry_minutes: 1
 map:
-  x: 1.3681
-  y: 0.3176
+  x: 2.5353
+  y: 1.3715
 ---
 
 # Takane's Room

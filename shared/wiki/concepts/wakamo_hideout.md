@@ -4,9 +4,7 @@ summary: Loft of a forgotten shrine storehouse up an overgrown path, its window 
 parent: kousagi_hill
 place_id: wakamo_hideout
 entry_minutes: 6
-map:
-  x: 1.4577
-  y: 1.6098
+map: { x: 2.5226, y: 2.5069 }
 ---
 
 # Storehouse Loft on Kousagi Hill

@@ -6,9 +6,18 @@ known:
 parent: abydos_suburban_town
 place_id: abydos_antiques
 entry_minutes: 1
+connections:
+  - to: angel_24_abydos
+    ways:
+      - by: walk
+        minutes: 2
+  - to: shiba_seki
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 2.6381
-  y: 2.6582
+  x: 1.7067
+  y: 3.9373
 ---
 
 # Hourglass Antiques

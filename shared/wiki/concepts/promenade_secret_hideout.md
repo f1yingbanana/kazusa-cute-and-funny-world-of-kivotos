@@ -5,8 +5,8 @@ parent: shanhaijing_promenade
 place_id: promenade_secret_hideout
 entry_minutes: 4
 map:
-  x: 0.4557
-  y: 1.2009
+  x: 3.4856
+  y: 1.8938
 ---
 
 # Promenade Secret Hideout

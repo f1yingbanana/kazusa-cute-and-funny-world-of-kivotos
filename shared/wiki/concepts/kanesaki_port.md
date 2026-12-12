@@ -9,9 +9,7 @@ parent: shiratori_ward
 backdrop: wharf
 place_id: kanesaki_port
 entry_minutes: 18
-map:
-  x: 2.0269
-  y: 1.5656
+map: { x: 3.0206, y: 2.7112 }
 ---
 
 # Kanesaki Port

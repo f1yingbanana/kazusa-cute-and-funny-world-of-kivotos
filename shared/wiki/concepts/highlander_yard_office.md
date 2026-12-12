@@ -9,9 +9,7 @@ known:
 parent: highlander_rail_yard
 place_id: highlander_yard_office
 entry_minutes: 1
-map:
-  x: 1.6292
-  y: 1.3668
+map: { x: 2.7227, y: 2.2884 }
 ---
 
 # Highlander Freight Yard Office

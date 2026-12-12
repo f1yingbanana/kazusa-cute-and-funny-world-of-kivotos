@@ -13,8 +13,8 @@ backdrop: gehenna-campus
 place_id: gehenna_school
 entry_minutes: 8
 map:
-  x: 1.4819
-  y: 2.8367
+  x: 1.6514
+  y: 2.861
 ---
 
 # Gehenna Academy

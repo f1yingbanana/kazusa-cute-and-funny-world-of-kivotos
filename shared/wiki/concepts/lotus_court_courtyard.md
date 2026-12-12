@@ -7,8 +7,8 @@ parent: shanhaijing_lotus_court
 place_id: lotus_court_courtyard
 entry_minutes: 1
 map:
-  x: 0.2905
-  y: 1.1599
+  x: 3.3437
+  y: 1.8304
 ---
 
 # Lotus Court Courtyard

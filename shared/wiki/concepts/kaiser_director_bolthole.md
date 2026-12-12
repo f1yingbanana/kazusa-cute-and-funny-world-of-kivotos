@@ -5,8 +5,8 @@ parent: black_market_district
 entry_minutes: 7
 summary: "Two rented rooms above a shuttered pawnshop in a Black Market back street; no sign, a steel door at the top of an outside stair, kept locked."
 map:
-  x: 2.1114
-  y: 2.9283
+  x: 1.6191
+  y: 3.5822
 ---
 
 # Former Director's Bolt-Hole

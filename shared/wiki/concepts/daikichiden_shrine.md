@@ -11,9 +11,30 @@ known:
 parent: gehenna_district
 place_id: daikichiden_shrine
 entry_minutes: 15
+connections:
+  - to: gehenna_central_square
+    ways:
+      - by: walk
+        minutes: 2
+  - to: gehenna_cup_circuit
+    ways:
+      - by: walk
+        minutes: 2
+  - to: gehenna_nyao_foods
+    ways:
+      - by: walk
+        minutes: 2
+  - to: gehenna_station
+    ways:
+      - by: walk
+        minutes: 2
+  - to: hinnom_volcano
+    ways:
+      - by: walk
+        minutes: 3
 map:
-  x: 1.5934
-  y: 2.7202
+  x: 1.66
+  y: 3.1703
 ---
 
 # Daikichiden Shrine

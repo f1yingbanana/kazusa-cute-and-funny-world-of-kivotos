@@ -7,8 +7,8 @@ parent: trinity_outskirts
 place_id: trinity_maple_cave
 entry_minutes: 60
 map:
-  x: 0.7783
-  y: 2.4318
+  x: 1.5041
+  y: 2.4652
 ---
 
 # Maple Icicle Cave

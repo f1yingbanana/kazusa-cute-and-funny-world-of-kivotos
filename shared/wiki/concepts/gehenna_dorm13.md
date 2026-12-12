@@ -16,8 +16,8 @@ connections:
         minutes: 6
     note: Across the road and in through the main gate.
 map:
-  x: 1.4834
-  y: 2.5732
+  x: 1.4293
+  y: 3.0701
 ---
 
 # Gehenna Dormitory No. 13

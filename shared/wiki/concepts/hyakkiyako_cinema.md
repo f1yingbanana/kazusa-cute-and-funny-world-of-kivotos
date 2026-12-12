@@ -6,9 +6,18 @@ known:
 parent: hyakkiyako_movie_village
 place_id: hyakkiyako_cinema
 entry_minutes: 1
+connections:
+  - to: hyakkiyako_crafts_workshop
+    ways:
+      - by: walk
+        minutes: 2
+  - to: hyakkiyako_museum
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 0.8457
-  y: 0.8622
+  x: 3.5828
+  y: 3.23
 ---
 
 # Kinema Hyakkiyako

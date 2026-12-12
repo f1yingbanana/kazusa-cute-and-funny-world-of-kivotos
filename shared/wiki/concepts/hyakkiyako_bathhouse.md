@@ -6,9 +6,18 @@ known:
 parent: hyakkiyako_shirakawa_quarter
 place_id: hyakkiyako_bathhouse
 entry_minutes: 2
+connections:
+  - to: hyakkiyako_riverbank
+    ways:
+      - by: walk
+        minutes: 2
+  - to: renge_house
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 0.8129
-  y: 0.7546
+  x: 3.4412
+  y: 3.1803
 ---
 
 # Sakurayu Bathhouse

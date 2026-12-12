@@ -7,9 +7,22 @@ parent: millennium_school
 backdrop: millennium-club
 place_id: millennium_clubhouse
 entry_minutes: 3
+connections:
+  - to: millennium_engineering
+    ways:
+      - by: walk
+        minutes: 4
+  - to: millennium_lecture_building
+    ways:
+      - by: walk
+        minutes: 4
+  - to: millennium_stadium
+    ways:
+      - by: walk
+        minutes: 5
 map:
-  x: 2.6578
-  y: 1.5872
+  x: 3.2314
+  y: 2.2616
 ---
 
 # Millennium Clubhouse

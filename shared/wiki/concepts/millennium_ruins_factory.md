@@ -6,9 +6,18 @@ known:
 parent: millennium_ruins
 place_id: millennium_ruins_factory
 entry_minutes: 15
+connections:
+  - to: millennium_submerged_district
+    ways:
+      - by: walk
+        minutes: 2
+  - to: millennium_underground
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 2.8269
-  y: 1.6980
+  x: 3.4317
+  y: 2.442
 ---
 
 # Millennium Ruins Factory

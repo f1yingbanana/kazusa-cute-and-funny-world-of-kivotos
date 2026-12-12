@@ -14,9 +14,17 @@ connections:
       - by: walk
         minutes: 2
     note: Through the gate into the Central Special Zone.
+  - to: shanhaijing_peach_blossom_spring
+    ways:
+      - by: walk
+        minutes: 2
+  - to: shanhaijing_square_park
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 0.3929
-  y: 1.1825
+  x: 3.427
+  y: 1.8795
 ---
 
 # Shanhaijing Inner Gate

@@ -5,9 +5,7 @@ parent: schale_night_duty_corridor
 backdrop: student-room
 place_id: room_kurumi
 entry_minutes: 1
-map:
-  x: 1.3517
-  y: 1.7084
+map: { x: 2.4145, y: 2.5908 }
 ---
 
 # Kurumi Takakura's Room

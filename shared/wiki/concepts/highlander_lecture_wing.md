@@ -8,9 +8,12 @@ known:
 parent: highlander_school
 place_id: highlander_lecture_wing
 entry_minutes: 2
-map:
-  x: 1.6457
-  y: 1.3548
+connections:
+  - to: highlander_supervisory_office
+    ways:
+      - by: walk
+        minutes: 2
+map: { x: 2.7387, y: 2.2748 }
 ---
 
 # Highlander Lecture Wing

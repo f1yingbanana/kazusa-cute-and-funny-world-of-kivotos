@@ -8,9 +8,7 @@ parent: shiratori_ward
 backdrop: construction-site
 place_id: shiratori_reconstruction
 entry_minutes: 12
-map:
-  x: 1.9301
-  y: 1.4717
+map: { x: 2.9362, y: 2.6177 }
 ---
 
 # Shiratori Reconstruction Area 5

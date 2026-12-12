@@ -8,8 +8,8 @@ backdrop: shanhaijing-tea-house
 place_id: shanhaijing_tea_garden
 entry_minutes: 12
 map:
-  x: 0.3041
-  y: 1.2088
+  x: 3.3422
+  y: 1.8665
 ---
 
 # Shanhaijing Tea Garden

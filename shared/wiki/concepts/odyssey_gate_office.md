@@ -8,9 +8,7 @@ known:
 parent: odyssey_school
 place_id: odyssey_gate_office
 entry_minutes: 1
-map:
-  x: 2.0120
-  y: 1.6318
+map: { x: 3.0071, y: 2.7736 }
 ---
 
 # Terminal 3 Gate Office

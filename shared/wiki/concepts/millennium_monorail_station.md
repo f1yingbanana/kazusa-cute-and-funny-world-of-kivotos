@@ -16,8 +16,8 @@ connections:
         minutes: 16
     note: Campus monorail to the station's upper level; the time includes the wait.
 map:
-  x: 2.6623
-  y: 1.7082
+  x: 3.2357
+  y: 2.3808
 ---
 
 # Millennium Study Area Monorail Station

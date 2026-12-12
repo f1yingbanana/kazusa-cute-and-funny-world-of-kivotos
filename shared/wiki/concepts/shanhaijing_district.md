@@ -9,8 +9,8 @@ known:
 backdrop: shanhaijing-street
 place_id: shanhaijing_district
 map:
-  x: 0.3
-  y: 1.2
+  x: 3.3329
+  y: 1.8577
 ---
 
 # Shanhaijing District

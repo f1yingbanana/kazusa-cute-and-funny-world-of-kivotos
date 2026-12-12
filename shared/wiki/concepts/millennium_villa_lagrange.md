@@ -7,8 +7,8 @@ parent: millennium_euler_heights
 place_id: millennium_villa_lagrange
 entry_minutes: 2
 map:
-  x: 2.8481
-  y: 1.5977
+  x: 3.4113
+  y: 2.3659
 ---
 
 # Villa Lagrange

@@ -16,8 +16,8 @@ connections:
         minutes: 60
     note: The desert bus from the station forecourt, four a day; riders plan around it.
 map:
-  x: 2.12
-  y: 2.92
+  x: 1.6605
+  y: 3.5542
 ---
 
 # Black Market

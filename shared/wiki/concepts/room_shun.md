@@ -6,8 +6,8 @@ backdrop: student-room
 place_id: room_shun
 entry_minutes: 1
 map:
-  x: 0.1902
-  y: 1.2771
+  x: 3.2299
+  y: 1.9602
 ---
 
 # Shun's Room

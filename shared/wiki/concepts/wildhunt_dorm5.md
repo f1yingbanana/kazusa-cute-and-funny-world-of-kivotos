@@ -9,8 +9,8 @@ parent: wildhunt_dorm_quarter
 place_id: wildhunt_dorm5
 entry_minutes: 2
 map:
-  x: 0.6755
-  y: 1.7460
+  x: 2.6827
+  y: 3.4745
 ---
 
 # Dormitory No. 5

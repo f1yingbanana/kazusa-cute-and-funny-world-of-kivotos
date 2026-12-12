@@ -4,9 +4,7 @@ summary: A cabin crowded with a ham radio, logbooks of call signs and large-prin
 parent: odyssey_calypso
 place_id: room_kotone
 entry_minutes: 1
-map:
-  x: 2.0171
-  y: 1.6550
+map: { x: 3.008, y: 2.8001 }
 ---
 
 # Kotone's Cabin

@@ -7,9 +7,14 @@ known:
 parent: wildhunt_canal_town
 place_id: wildhunt_boathouse
 entry_minutes: 3
+connections:
+  - to: wildhunt_crepes
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 0.7506
-  y: 1.6109
+  x: 2.7802
+  y: 3.3017
 ---
 
 # North Moat Boathouse

@@ -4,6 +4,7 @@ summary: "A D.U. Metro station on a bare stretch of river: no greenery near it, 
 known:
   everyone: heard of
   general_student_council: knows
+parent: du_downtown
 place_id: shiro_unagi_station
 connections:
   - to: du_central_station
@@ -11,9 +12,11 @@ connections:
       - by: subway
         minutes: 15
     note: D.U. Metro. Times include the average wait.
-map:
-  x: 1.4018
-  y: 1.9678
+  - to: triad_drink_bar
+    ways:
+      - by: walk
+        minutes: 2
+map: { x: 2.746, y: 2.4135 }
 ---
 
 # Shiro Unagi Station

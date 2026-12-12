@@ -6,8 +6,8 @@ backdrop: student-room
 place_id: room_utaha
 entry_minutes: 1
 map:
-  x: 2.7972
-  y: 1.7422
+  x: 3.3089
+  y: 2.499
 ---
 
 # Utaha's Room

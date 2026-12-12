@@ -4,9 +4,7 @@ name: Shinon's Room
 parent: kronos_broadcasting
 entry_minutes: 3
 summary: "A reporter's room in the staff quarters above the Kronos studios: a monitor wall, a go-bag by the door, more press passes than furniture."
-map:
-  x: 1.9691
-  y: 1.4464
+map: { x: 2.9622, y: 2.5905 }
 ---
 
 # Shinon's Room

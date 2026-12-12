@@ -9,8 +9,8 @@ backdrop: kitchen
 place_id: gehenna_kitchen
 entry_minutes: 1
 map:
-  x: 1.4978
-  y: 2.8691
+  x: 1.6699
+  y: 2.894
 ---
 
 # Gehenna Dining Hall Kitchen

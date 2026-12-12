@@ -7,9 +7,7 @@ known:
 parent: du_department_store
 place_id: du_food_hall
 entry_minutes: 2
-map:
-  x: 1.6885
-  y: 1.4307
+map: { x: 2.7774, y: 2.4066 }
 ---
 
 # Central Department Store Food Hall

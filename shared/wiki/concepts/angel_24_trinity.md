@@ -9,9 +9,18 @@ parent: church_street
 backdrop: convenience
 place_id: angel_24_trinity
 entry_minutes: 1
+connections:
+  - to: trinity_bakery
+    ways:
+      - by: walk
+        minutes: 2
+  - to: trinity_market
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 0.9206
-  y: 2.3152
+  x: 1.7014
+  y: 2.4195
 ---
 
 # Angel 24, Trinity Street Branch

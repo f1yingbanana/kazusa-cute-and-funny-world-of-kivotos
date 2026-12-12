@@ -6,8 +6,8 @@ backdrop: student-room
 place_id: room_nagisa
 entry_minutes: 1
 map:
-  x: 0.7857
-  y: 2.4608
+  x: 1.5193
+  y: 2.4956
 ---
 
 # Nagisa's Room

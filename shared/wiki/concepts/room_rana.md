@@ -5,8 +5,8 @@ parent: red_winter_facility_183
 summary: "A small room at the end of the corridor: a cot, a knitting basket, climbing rope on a hook, an old terminal patched into the class records; door usually open."
 entry_minutes: 1
 map:
-  x: 1.2937
-  y: 0.3781
+  x: 2.731
+  y: 1.2032
 ---
 
 # Rana's Room

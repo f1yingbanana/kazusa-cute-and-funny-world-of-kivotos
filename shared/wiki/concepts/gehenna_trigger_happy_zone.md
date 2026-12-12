@@ -7,8 +7,8 @@ parent: gehenna_school
 place_id: gehenna_trigger_happy_zone
 entry_minutes: 5
 map:
-  x: 1.4721
-  y: 2.8397
+  x: 1.6429
+  y: 2.8654
 ---
 
 # Trigger-Happy Zone

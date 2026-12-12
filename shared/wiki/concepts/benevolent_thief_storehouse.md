@@ -4,9 +4,22 @@ name: The Benevolent Thief's Storehouse
 parent: wildhunt_canal_town
 entry_minutes: 4
 summary: "A shuttered warehouse on a back canal behind a bolted side door; dark, dry and cool inside, with a small flat above."
+connections:
+  - to: wildhunt_crepes
+    ways:
+      - by: walk
+        minutes: 2
+  - to: wildhunt_live_house
+    ways:
+      - by: walk
+        minutes: 2
+  - to: wildhunt_typewriters
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 0.7907
-  y: 1.6183
+  x: 2.8188
+  y: 3.3098
 ---
 
 # The Benevolent Thief's Storehouse

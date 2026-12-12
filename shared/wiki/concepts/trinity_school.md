@@ -13,8 +13,8 @@ backdrop: trinity-campus
 place_id: trinity_school
 entry_minutes: 8
 map:
-  x: 0.8966
-  y: 2.6085
+  x: 1.6717
+  y: 2.6219
 ---
 
 # Trinity General School

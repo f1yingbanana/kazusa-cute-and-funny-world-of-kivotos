@@ -9,9 +9,7 @@ known:
 parent: shiratori_ward
 place_id: du_abandoned_park
 entry_minutes: 25
-map:
-  x: 1.8733
-  y: 1.5351
+map: { x: 2.8853, y: 2.6886 }
 ---
 
 # Slumpia Amusement Park

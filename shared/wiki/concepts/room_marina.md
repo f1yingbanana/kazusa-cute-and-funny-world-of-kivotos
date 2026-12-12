@@ -6,8 +6,8 @@ backdrop: student-room
 place_id: room_marina
 entry_minutes: 1
 map:
-  x: 1.3776
-  y: 0.3194
+  x: 2.5441
+  y: 1.3747
 ---
 
 # Marina's Room

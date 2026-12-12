@@ -4,11 +4,11 @@ summary: Shared sinks, showers and two washing machines; queue 07:30–08:15, a 
 parent: gehenna_dorm13_4f
 place_id: gehenna_dorm13_4f_washroom
 entry_minutes: 1
-map:
-  x: 1.4559
-  y: 2.5760
 known:
   gehenna_school: knows
+map:
+  x: 1.4018
+  y: 3.0751
 ---
 
 # Dormitory No. 13 Fourth-Floor Washroom

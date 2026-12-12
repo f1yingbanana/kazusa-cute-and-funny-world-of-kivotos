@@ -6,8 +6,8 @@ backdrop: student-room
 place_id: room_karin
 entry_minutes: 1
 map:
-  x: 2.8529
-  y: 1.6061
+  x: 3.4169
+  y: 2.3741
 ---
 
 # Karin's Room

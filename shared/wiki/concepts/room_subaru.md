@@ -5,8 +5,8 @@ parent: arius_barracks
 place_id: room_subaru
 entry_minutes: 1
 map:
-  x: 0.5124
-  y: 2.7765
+  x: 0.9606
+  y: 2.4768
 ---
 
 # Subaru's Room

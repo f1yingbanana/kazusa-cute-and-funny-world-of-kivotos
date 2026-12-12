@@ -5,8 +5,8 @@ parent: hyakkiyako_shopping_district
 entry_minutes: 6
 summary: "A half-ruined old school building down a back alley off the shopping streets; collapsing ceilings, dark corridors, a roof you can climb onto."
 map:
-  x: 0.8713
-  y: 0.9367
+  x: 3.6206
+  y: 3.272
 ---
 
 # Meowru's Back-Alley Den

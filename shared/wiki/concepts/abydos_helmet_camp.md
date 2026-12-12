@@ -8,9 +8,14 @@ parent: abydos_desert
 backdrop: desert-camp
 place_id: abydos_helmet_camp
 entry_minutes: 25
+connections:
+  - to: abydos_sector_35_9_station
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 2.6263
-  y: 2.7034
+  x: 1.6224
+  y: 3.9395
 ---
 
 # Kata-Kata Helmet Gang Camp

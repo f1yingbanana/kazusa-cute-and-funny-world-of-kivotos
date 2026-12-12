@@ -10,9 +10,7 @@ parent: highlander_rail_yard
 backdrop: train-restaurant
 place_id: signal_lamp_diner
 entry_minutes: 2
-map:
-  x: 1.6143
-  y: 1.3610
+map: { x: 2.7087, y: 2.2801 }
 ---
 
 # Signal Lamp Diner

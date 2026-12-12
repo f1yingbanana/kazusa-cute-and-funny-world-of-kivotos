@@ -12,9 +12,17 @@ connections:
       - by: walk
         minutes: 9
     note: Along the railway fence to the station end of the shops.
+  - to: millennium_ruins
+    ways:
+      - by: walk
+        minutes: 4
+  - to: millennium_station
+    ways:
+      - by: walk
+        minutes: 4
 map:
-  x: 2.8564
-  y: 1.6176
+  x: 3.4164
+  y: 2.3875
 ---
 
 # Euler Heights

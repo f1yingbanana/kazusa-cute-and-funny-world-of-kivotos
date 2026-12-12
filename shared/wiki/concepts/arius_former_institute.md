@@ -8,9 +8,14 @@ known:
 parent: arius_school
 place_id: arius_former_institute
 entry_minutes: 4
+connections:
+  - to: arius_schoolhouse
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 0.5084
-  y: 2.8059
+  x: 0.9563
+  y: 2.499
 ---
 
 # Arius Former Institute

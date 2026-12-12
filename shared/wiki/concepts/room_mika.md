@@ -6,8 +6,8 @@ backdrop: student-room
 place_id: room_mika
 entry_minutes: 1
 map:
-  x: 0.8229
-  y: 2.2482
+  x: 1.6285
+  y: 2.2866
 ---
 
 # Mika Misono's Room

@@ -7,9 +7,24 @@ known:
 parent: kousagi_ward
 place_id: kousagi_hill
 entry_minutes: 10
-map:
-  x: 1.4516
-  y: 1.6173
+connections:
+  - to: kousagi_pursuers_sanctuary
+    ways:
+      - by: walk
+        minutes: 2
+  - to: kousagi_town_market
+    ways:
+      - by: walk
+        minutes: 2
+  - to: kousagi_viaduct
+    ways:
+      - by: walk
+        minutes: 2
+  - to: srt_training_facility
+    ways:
+      - by: walk
+        minutes: 2
+map: { x: 2.5138, y: 2.5105 }
 ---
 
 # Kousagi Hill

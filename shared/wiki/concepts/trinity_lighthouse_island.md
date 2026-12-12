@@ -10,8 +10,8 @@ parent: trinity_seafront
 place_id: trinity_lighthouse_island
 entry_minutes: 45
 map:
-  x: 0.9313
-  y: 2.3970
+  x: 1.628
+  y: 2.4571
 ---
 
 # Forgotten Lighthouse Island

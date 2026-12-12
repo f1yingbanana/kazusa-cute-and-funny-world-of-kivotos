@@ -8,9 +8,14 @@ known:
 parent: abydos_school
 place_id: abydos_old_schoolhouse
 entry_minutes: 4
+connections:
+  - to: abydos_pool
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 2.7044
-  y: 2.6577
+  x: 1.6634
+  y: 3.8547
 ---
 
 # Abydos Old Schoolhouse 3

@@ -7,9 +7,18 @@ parent: gehenna_school
 backdrop: gehenna-clubroom
 place_id: gehenna_clubroom_building
 entry_minutes: 3
+connections:
+  - to: gehenna_survival_lot
+    ways:
+      - by: walk
+        minutes: 2
+  - to: prefect_headquarters
+    ways:
+      - by: walk
+        minutes: 3
 map:
-  x: 1.4845
-  y: 2.8084
+  x: 1.6597
+  y: 2.8311
 ---
 
 # Gehenna Clubroom Main Building

@@ -16,9 +16,17 @@ connections:
       - by: walk
         minutes: 4
     note: Over the drawbridge and along the moat to town.
+  - to: wildhunt_hidden_storeroom
+    ways:
+      - by: walk
+        minutes: 2
+  - to: wildhunt_presidents_museum
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 0.6526
-  y: 1.6892
+  x: 2.6467
+  y: 3.3947
 ---
 
 # Wild Hunt Fortress Gate

@@ -13,8 +13,8 @@ backdrop: hyakkiyako-campus
 place_id: hyakkiyako_school
 entry_minutes: 6
 map:
-  x: 0.7261
-  y: 0.9772
+  x: 3.5401
+  y: 3.3759
 ---
 
 # Hyakkiyako Alliance Academy

@@ -6,8 +6,8 @@ backdrop: student-room
 place_id: room_maki
 entry_minutes: 1
 map:
-  x: 2.8446
-  y: 1.7592
+  x: 3.3535
+  y: 2.5174
 ---
 
 # Maki's Room

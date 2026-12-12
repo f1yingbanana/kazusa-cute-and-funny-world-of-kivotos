@@ -17,9 +17,7 @@ connections:
       - by: walk
         minutes: 28
     note: The ward bus stops at the old parking lot every 20 minutes until 23:00.
-map:
-  x: 1.8678
-  y: 1.5431
+map: { x: 2.8797, y: 2.6963 }
 ---
 
 # Slumpia Back Gate

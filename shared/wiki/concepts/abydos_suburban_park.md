@@ -6,9 +6,14 @@ known:
 parent: abydos_suburban_town
 place_id: abydos_suburban_park
 entry_minutes: 2
+connections:
+  - to: shiba_seki
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 2.6274
-  y: 2.6729
+  x: 1.6989
+  y: 3.9517
 ---
 
 # Abydos Suburban Park

@@ -10,8 +10,8 @@ backdrop: school-rooftop
 place_id: millennium_rooftop
 entry_minutes: 1
 map:
-  x: 2.7005
-  y: 1.6331
+  x: 3.2727
+  y: 2.3067
 ---
 
 # Millennium Lecture Building Rooftop

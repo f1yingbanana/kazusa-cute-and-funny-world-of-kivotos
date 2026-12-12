@@ -7,9 +7,7 @@ known:
 parent: kanesaki_port
 place_id: carpaccio_warehouse
 entry_minutes: 6
-map:
-  x: 2.0277
-  y: 1.5476
+map: { x: 3.0137, y: 2.7041 }
 ---
 
 # Carpaccio Family Warehouse

@@ -8,8 +8,8 @@ backdrop: red-winter-183-lab
 place_id: red_winter_183_lab
 entry_minutes: 1
 map:
-  x: 1.2978
-  y: 0.3868
+  x: 2.7314
+  y: 1.2126
 ---
 
 # No. 183 Laboratory

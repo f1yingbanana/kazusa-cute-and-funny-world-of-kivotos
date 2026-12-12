@@ -8,8 +8,8 @@ backdrop: classroom
 place_id: millennium_class_2a
 entry_minutes: 1
 map:
-  x: 2.7083
-  y: 1.6158
+  x: 3.278
+  y: 2.2884
 ---
 
 # Millennium Class 2-A

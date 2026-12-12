@@ -5,9 +5,7 @@ parent: rabbit_tent_row
 backdrop: tent-inside
 place_id: room_saki
 entry_minutes: 1
-map:
-  x: 1.4947
-  y: 1.5790
+map: { x: 2.5498, y: 2.4657 }
 ---
 
 # Saki's Tent

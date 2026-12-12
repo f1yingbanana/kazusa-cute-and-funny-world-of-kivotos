@@ -1,6 +1,7 @@
 ---
 name: Chieru
 aliases: []
+home: room_chieru
 summary: Vice president of Trinity's Library Committee, a manuscript hunter known for vanishing on expeditions after old books.
 in:
   trinity_library_committee: close

@@ -10,8 +10,8 @@ parent: wildhunt_dorm4
 place_id: wildhunt_dorm4_attic
 entry_minutes: 2
 map:
-  x: 0.7181
-  y: 1.7407
+  x: 2.7297
+  y: 3.463
 ---
 
 # Dormitory No. 4 Meditation Room

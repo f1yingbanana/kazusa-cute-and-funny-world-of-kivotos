@@ -8,8 +8,8 @@ parent: trinity_sisterhood
 place_id: trinity_vestry
 entry_minutes: 1
 map:
-  x: 0.9973
-  y: 2.4531
+  x: 1.9005
+  y: 2.4807
 ---
 
 # Trinity Cathedral Vestry

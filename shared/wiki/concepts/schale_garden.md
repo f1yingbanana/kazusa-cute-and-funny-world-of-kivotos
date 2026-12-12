@@ -8,9 +8,7 @@ known:
 parent: schale_residence
 place_id: schale_garden
 entry_minutes: 4
-map:
-  x: 1.3620
-  y: 1.6791
+map: { x: 2.4253, y: 2.5649 }
 ---
 
 # SCHALE Rooftop Garden

@@ -6,8 +6,8 @@ backdrop: student-room
 place_id: room_tsurugi
 entry_minutes: 1
 map:
-  x: 0.7769
-  y: 2.2248
+  x: 1.5804
+  y: 2.2566
 ---
 
 # Tsurugi's Room

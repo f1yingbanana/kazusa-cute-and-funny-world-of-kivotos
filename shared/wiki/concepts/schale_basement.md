@@ -8,9 +8,7 @@ known:
 parent: schale_office
 place_id: schale_basement
 entry_minutes: 3
-map:
-  x: 1.2823
-  y: 1.6119
+map: { x: 2.3333, y: 2.4908 }
 ---
 
 # SCHALE Basement

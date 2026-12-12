@@ -7,8 +7,8 @@ parent: red_winter_school
 place_id: red_winter_parade_ground
 entry_minutes: 3
 map:
-  x: 1.5338
-  y: 0.3349
+  x: 2.9631
+  y: 1.3233
 ---
 
 # Red Winter Parade Ground

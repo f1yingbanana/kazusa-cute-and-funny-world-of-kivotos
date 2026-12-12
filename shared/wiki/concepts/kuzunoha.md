@@ -1,25 +1,13 @@
 ---
 name: Kuzunoha
-summary: A legendary prophet of Hyakkiyako, founder of the Hyakkaryouran Resolution Council.
+summary: "A legendary fox spirit of Hyakkiyako who appears in dreams."
 known:
-  hyakkiyako_school: knows
-  hyakkaryouran_resolution_council: close
+  everyone: heard of
 ---
 
 # Kuzunoha
 
-Kuzunoha is a legendary figure of [[hyakkiyako_school|Hyakkiyako]], remembered
-as a great prophet and as the founder of the
-[[hyakkaryouran_resolution_council]]. Stories place her at the
-[[twilight_temple_grounds]], hidden somewhere in the [[great_snowfield]].
-
-An old book of tales says that when Hyakkiyako was not yet an alliance and its
-schools were always at war, Kuzunoha gathered the Hyakkaryouran to make peace
-between them and gave it its duty: to stop troublemakers and guide them to
-reform. She has never appeared on any student register. Legend says only the
-Hyakkaryouran's president may meet her and take her orders, and a handful of
-former presidents have claimed to; plenty of students, and some council
-members, think she never existed.
+Kuzunoha is a figure out of Hyakkiyako legend, seen only in dreams. She knew of [[seia-yurizono]]'s encounter with the Iridescence and offered help, at the price of Seia's foresight, which Seia paid without hesitating.
 
 ## Her legacy
 

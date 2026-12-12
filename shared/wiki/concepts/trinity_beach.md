@@ -11,8 +11,8 @@ backdrop: private-beach
 place_id: trinity_beach
 entry_minutes: 3
 map:
-  x: 0.9043
-  y: 2.4161
+  x: 1.603
+  y: 2.4703
 ---
 
 # Tea Party Beach

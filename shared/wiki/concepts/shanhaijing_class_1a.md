@@ -4,11 +4,12 @@ summary: First-year classroom with lattice windows on the courtyard; homeroom 08
 known:
   shanhaijing_senior_secondary_school: knows
 parent: shanhaijing_lecture_hall
+backdrop: shanhaijing-class-1-a
 place_id: shanhaijing_class_1a
 entry_minutes: 1
 map:
-  x: 0.2507
-  y: 1.2642
+  x: 3.3027
+  y: 1.9393
 ---
 
 # Shanhaijing Class 1-A

@@ -4,11 +4,11 @@ summary: "The top-floor corridor: four rooms, a washroom and laundry; chatter la
 parent: gehenna_dorm13
 place_id: gehenna_dorm13_4f
 entry_minutes: 1
-map:
-  x: 1.4636
-  y: 2.5819
 known:
   gehenna_school: knows
+map:
+  x: 1.4102
+  y: 3.0795
 ---
 
 # Dormitory No. 13 Fourth Floor

@@ -6,9 +6,14 @@ known:
 parent: abydos_desert
 place_id: abydos_satellite_ruins
 entry_minutes: 20
+connections:
+  - to: abydos_sector_35_9_station
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 2.6259
-  y: 2.7157
+  x: 1.6243
+  y: 3.9556
 ---
 
 # Abydos Satellite Wing Ruins

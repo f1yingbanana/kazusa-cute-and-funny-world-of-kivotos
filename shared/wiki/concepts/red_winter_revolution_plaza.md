@@ -9,8 +9,8 @@ parent: red_winter_school
 place_id: red_winter_revolution_plaza
 entry_minutes: 2
 map:
-  x: 1.4980
-  y: 0.2941
+  x: 2.932
+  y: 1.2795
 ---
 
 # Red Mustache Revolution Plaza

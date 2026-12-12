@@ -8,9 +8,7 @@ known:
 parent: schale_office
 place_id: schale_training_wing
 entry_minutes: 3
-map:
-  x: 1.3205
-  y: 1.6024
+map: { x: 2.4004, y: 2.4912 }
 ---
 
 # SCHALE Training Wing

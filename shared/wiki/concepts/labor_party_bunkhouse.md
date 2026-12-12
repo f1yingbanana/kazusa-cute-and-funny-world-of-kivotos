@@ -8,9 +8,20 @@ known:
 parent: shiratori_ward
 place_id: labor_party_bunkhouse
 entry_minutes: 14
-map:
-  x: 1.9127
-  y: 1.4841
+connections:
+  - to: shiratori_library_3
+    ways:
+      - by: walk
+        minutes: 2
+  - to: shiratori_park
+    ways:
+      - by: walk
+        minutes: 2
+  - to: shiratori_reconstruction
+    ways:
+      - by: walk
+        minutes: 2
+map: { x: 2.9154, y: 2.621 }
 ---
 
 # Labor Party Bunkhouse

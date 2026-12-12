@@ -33,7 +33,7 @@ test("migrates wrapped duplicate plans without touching other commitments", () =
   assert.ok(!next.includes("chat:"));
   assert.ok(
     next.includes(
-      "shift (Arona's roster).\n  My turn at the SCHALE desk; [[schale_student_duty|Student SCHALE Duty]] has how it goes.",
+      "06:00-11:00 world time: SCHALE Office morning shift (Arona's roster).\n  My turn at the SCHALE desk; [[schale_student_duty|Student SCHALE Duty]] has how it goes.",
     ),
   );
   assert.ok(next.includes("- Lunch with a friend."));

@@ -9,9 +9,7 @@ known:
 parent: schale_office
 place_id: schale_residence
 entry_minutes: 2
-map:
-  x: 1.3522
-  y: 1.6760
+map: { x: 2.4144, y: 2.5588 }
 ---
 
 # SCHALE Residence Hall

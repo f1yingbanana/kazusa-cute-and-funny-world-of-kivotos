@@ -9,8 +9,8 @@ parent: abydos_school
 place_id: abydos_main_building
 entry_minutes: 2
 map:
-  x: 2.7340
-  y: 2.6579
+  x: 1.6913
+  y: 3.8576
 ---
 
 # Abydos Main Building

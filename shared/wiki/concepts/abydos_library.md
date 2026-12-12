@@ -10,8 +10,8 @@ backdrop: library
 place_id: abydos_library
 entry_minutes: 1
 map:
-  x: 2.7302
-  y: 2.6490
+  x: 1.6868
+  y: 3.8488
 ---
 
 # Abydos School Library

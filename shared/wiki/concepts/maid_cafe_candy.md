@@ -4,9 +4,14 @@ summary: A pink, frilly maid café on the Electric Street; open 11:00–21:00, c
 parent: haruhabara
 place_id: maid_cafe_candy
 entry_minutes: 4
+connections:
+  - to: mandrake_complex
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 2.3612
-  y: 2.1096
+  x: 3.3195
+  y: 2.457
 ---
 
 # Maid Cafe Candy-candy

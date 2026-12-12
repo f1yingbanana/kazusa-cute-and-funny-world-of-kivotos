@@ -7,9 +7,18 @@ parent: millennium_shopping_district
 backdrop: arcade
 place_id: millennium_game_center
 entry_minutes: 2
+connections:
+  - to: millennium_maid_cafe
+    ways:
+      - by: walk
+        minutes: 2
+  - to: millennium_mall
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 2.8511
-  y: 1.6689
+  x: 3.392
+  y: 2.4328
 ---
 
 # Game Center Quantum

@@ -10,9 +10,7 @@ known:
 parent: du_downtown
 place_id: gsc_headquarters
 entry_minutes: 6
-map:
-  x: 1.6427
-  y: 1.4539
+map: { x: 2.7224, y: 2.4332 }
 ---
 
 # Sanctum Tower

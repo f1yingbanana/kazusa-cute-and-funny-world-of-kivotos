@@ -7,9 +7,18 @@ parent: gehenna_school
 backdrop: gehenna-corridor
 place_id: gehenna_first_building
 entry_minutes: 2
+connections:
+  - to: gehenna_trigger_happy_zone
+    ways:
+      - by: walk
+        minutes: 2
+  - to: prefect_headquarters
+    ways:
+      - by: walk
+        minutes: 3
 map:
-  x: 1.4514
-  y: 2.8448
+  x: 1.6229
+  y: 2.8729
 ---
 
 # Gehenna First School Building

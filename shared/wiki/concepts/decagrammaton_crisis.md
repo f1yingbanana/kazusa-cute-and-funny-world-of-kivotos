@@ -1,8 +1,5 @@
 ---
 name: Decagrammaton and the Steel Continent
-aliases:
-  - Decagrammaton
-  - Steel Continent
 summary: The crisis in which Millennium students defeated Decagrammaton, an AI whose machine prophets spread a continent of steel.
 known:
   paranormal_affairs_department: close

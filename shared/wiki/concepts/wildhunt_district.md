@@ -9,8 +9,8 @@ known:
 backdrop: wildhunt-street
 place_id: wildhunt_district
 map:
-  x: 0.72
-  y: 1.62
+  x: 2.7508
+  y: 3.3102
 ---
 
 # Wild Hunt Integrated Arts District
@@ -23,7 +23,7 @@ bags are searched, unapproved pigments and even mugs are confiscated, and nobody
 leaves without an outing pass.
 
 Outside the walls, the small [[wildhunt_canal_town|canal town]] of galleries,
-cafés and craft shops lives off the academy, and [[wildhunt_station]], the Western Line terminus at
+cafés and craft shops lives off the academy, and [[wildhunt_station]], the Wild Hunt Line terminus at
 the end of the quay, has trains to [[du_central_station|D.U. Central]] every 15
 minutes. Up in the
 hills is the academy's [[wildhunt_quarry|marble quarry]]. Things the

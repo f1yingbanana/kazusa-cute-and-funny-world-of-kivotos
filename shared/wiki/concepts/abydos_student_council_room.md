@@ -7,8 +7,8 @@ parent: abydos_main_building
 place_id: abydos_student_council_room
 entry_minutes: 1
 map:
-  x: 2.7323
-  y: 2.6744
+  x: 1.689
+  y: 3.8738
 ---
 
 # Old Abydos Student Council Room

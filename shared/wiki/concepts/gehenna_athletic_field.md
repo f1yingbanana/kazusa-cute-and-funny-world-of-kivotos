@@ -6,9 +6,26 @@ known:
 parent: gehenna_school
 place_id: gehenna_athletic_field
 entry_minutes: 3
+connections:
+  - to: gehenna_clubroom_building
+    ways:
+      - by: walk
+        minutes: 2
+  - to: gehenna_survival_lot
+    ways:
+      - by: walk
+        minutes: 2
+  - to: gehenna_trigger_happy_zone
+    ways:
+      - by: walk
+        minutes: 2
+  - to: prefect_headquarters
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 1.4766
-  y: 2.8285
+  x: 1.6428
+  y: 2.856
 ---
 
 # Gehenna Central Athletic Field

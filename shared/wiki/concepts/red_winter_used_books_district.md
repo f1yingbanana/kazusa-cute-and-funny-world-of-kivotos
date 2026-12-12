@@ -11,8 +11,8 @@ parent: red_winter_district
 place_id: red_winter_used_books_district
 entry_minutes: 8
 map:
-  x: 1.3996
-  y: 0.3894
+  x: 2.7575
+  y: 1.4119
 ---
 
 # Red Winter Used Books District

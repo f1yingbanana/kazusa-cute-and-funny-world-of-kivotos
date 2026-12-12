@@ -8,8 +8,8 @@ parent: gehenna_backstreets
 place_id: pandemonium_printing_office
 entry_minutes: 3
 map:
-  x: 1.6429
-  y: 2.6709
+  x: 1.6233
+  y: 3.2655
 ---
 
 # Pandemonium Printing Office

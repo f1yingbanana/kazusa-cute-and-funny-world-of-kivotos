@@ -17,9 +17,13 @@ connections:
       - by: rickshaw
         minutes: 8
     note: Down the hill road; the family keeps a rickshaw.
+  - to: mouryo_hangout
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 0.7959
-  y: 0.8764
+  x: 3.5381
+  y: 3.2693
 ---
 
 # Kadenokouji Estate

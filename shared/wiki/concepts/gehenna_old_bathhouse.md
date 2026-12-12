@@ -6,9 +6,14 @@ known:
 parent: gehenna_backstreets
 place_id: gehenna_old_bathhouse
 entry_minutes: 3
+connections:
+  - to: pandemonium_printing_office
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 1.6640
-  y: 2.6662
+  x: 1.644
+  y: 3.2618
 ---
 
 # Former Matsu-no-yu Bathhouse

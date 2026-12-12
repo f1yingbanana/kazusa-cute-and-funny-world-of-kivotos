@@ -7,8 +7,8 @@ parent: trinity_galleria
 place_id: trinity_momo_store
 entry_minutes: 1
 map:
-  x: 0.8981
-  y: 2.3356
+  x: 1.6785
+  y: 2.4388
 ---
 
 # Momo Friends Automated Store

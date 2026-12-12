@@ -8,8 +8,8 @@ parent: abydos_main_building
 place_id: abydos_infirmary
 entry_minutes: 1
 map:
-  x: 2.7494
-  y: 2.6516
+  x: 1.7054
+  y: 3.851
 ---
 
 # Abydos School Infirmary

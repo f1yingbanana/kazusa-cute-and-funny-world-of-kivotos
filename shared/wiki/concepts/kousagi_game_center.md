@@ -9,9 +9,7 @@ parent: kousagi_station_street
 backdrop: arcade
 place_id: kousagi_game_center
 entry_minutes: 1
-map:
-  x: 1.4721
-  y: 1.6749
+map: { x: 2.5279, y: 2.5613 }
 ---
 
 # Kousagi Game Center

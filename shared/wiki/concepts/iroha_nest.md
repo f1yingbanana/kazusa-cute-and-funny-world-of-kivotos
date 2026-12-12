@@ -7,8 +7,8 @@ parent: pandemonium_tank_hangar
 place_id: iroha_nest
 entry_minutes: 1
 map:
-  x: 1.4462
-  y: 2.9213
+  x: 1.6247
+  y: 2.9496
 ---
 
 # Iroha's Nest

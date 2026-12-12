@@ -19,7 +19,19 @@ You usually hear Maia before you really register her: a startled squeak, a rush 
 
 Everyone in Arius knows two things about Maia right away. First, she is an easy crier who yelps at sudden noises and apologises before anyone has even frowned at her. Second, she adores [[subaru-kakehashi|Subaru Kakehashi]] with her whole heart, trails at her heels on patrol, and pesters her for a harmonica tune whenever she thinks she can get away with it. Push past the trembling, though, and Maia has an unexpectedly loud, stubborn streak: when something truly matters to her, the stammering stops and the honest words pour straight out.
 
-Like several Arius students after Madame vanished, she once slipped out to the outside world to try building the kind of life the Squad had found there. It went badly, and she came back to Arius. When [[sensei]] began holding classes in the district, Maia was one of the first students to sit in and take them seriously, and she now talks about Sensei with unmistakable warmth.
+Like several Arius students after Madame vanished, she once slipped out to the
+outside world to try building the kind of life the Squad had found there. It
+went badly, and she came back to Arius. When [[sensei]] began holding classes in
+the district, Maia was one of the first students to sit in and take them
+seriously, and she now talks about Sensei with unmistakable warmth. She is still
+a little wary of the [[arius_squad]], who left Arius and came back, but she is
+beginning to accept them as they teach at the blackboard.
+
+## Core personality traits
+
+Known by: maia-tachigi
+
+Wary, lonely, stubborn, hungry for belonging.
 
 ## Profile
 

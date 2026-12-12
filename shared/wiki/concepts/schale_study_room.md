@@ -8,9 +8,7 @@ known:
 parent: schale_residence
 place_id: schale_study_room
 entry_minutes: 3
-map:
-  x: 1.3449
-  y: 1.6819
+map: { x: 2.4074, y: 2.5655 }
 ---
 
 # SCHALE Self-Study Room

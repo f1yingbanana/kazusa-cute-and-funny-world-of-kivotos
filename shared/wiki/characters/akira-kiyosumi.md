@@ -1,11 +1,10 @@
 ---
 name: Akira Kiyosumi
 aliases:
+  - Akira
   - 清澄 アキラ
-  - the Benevolent Thief
-  - Kiyosumi Akira
-summary: One of the Seven Prisoners, the Benevolent Thief, an art thief who announces every heist with a riddle on a calling card.
-home: benevolent_thief_storehouse
+summary: "The Phantom Thief of Benevolence, one of the Seven Prisoners."
+home: akira_attic
 in:
   seven_prisoners: close
 known:
@@ -14,11 +13,13 @@ known:
 
 # Akira Kiyosumi
 
-Before Valkyrie ever coined the [[seven_prisoners]] label, Akira Kiyosumi was already famous as the Benevolent Thief - a phantom art thief jailed for more heists than anyone bothered to count, who walked out of [[valkyrie_correctional|the Corrections Bureau]] around the time Sensei arrived in Kivotos and remains gleefully at large.
+Akira is one of the [[seven_prisoners]], known as the Phantom Thief of Benevolence. She steals with style and leaves calling cards, and her real relationship with the missing GSC President is a subject of endless rumour.
 
-She steals art - strictly art - from private vaults and smug dealers who lock masterpieces away from the public. Every job begins the same way: an off-white calling card carrying a riddle that names the target and the exact hour, followed by a sudden blackout, a burst of smoke, and a polite voice delivering a speech from the dark. Acrobatic, quick, and impossible to corner for long, she vanishes before the smoke clears - usually after complimenting whichever opponent gave her the best fight and laughing softly at her own flair.
+## Core personality traits
 
-In her telling, she isn't hoarding anything; beauty belongs to everyone, like water, so she merely "liberates" neglected treasures until the world learns how to see them. Most people still call her a thief. She takes the title gladly and puts her own spin on it.
+Known by: akira-kiyosumi
+
+Elegant, playful, enigmatic, principled in her own way.
 
 ## Profile
 

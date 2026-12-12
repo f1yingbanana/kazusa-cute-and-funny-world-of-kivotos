@@ -6,8 +6,8 @@ backdrop: student-room
 place_id: room_eimi
 entry_minutes: 1
 map:
-  x: 2.8345
-  y: 1.7431
+  x: 3.3428
+  y: 2.5018
 ---
 
 # Eimi's Room

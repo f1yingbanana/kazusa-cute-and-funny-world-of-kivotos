@@ -7,19 +7,23 @@ in:
   abydos_school: close
   abydos_student_council: close
 known:
+  everyone: heard of
   abydos_school: knows
 ---
 
 # Yume Kuchinashi
 
-Yume Kuchinashi was the President of the
-[[abydos_student_council|Abydos Student Council]] at
-[[abydos_school|Abydos High School]] in the years when the district was
-emptying out. In her third year she was the council's only member, until a
-bad-tempered first-year, [[hoshino-takanashi|Hoshino Takanashi]], joined as
-her vice president. They were the last two. Yume died in the desert two years
-before the [[abydos_train_cannon_affair|Train Cannon Affair]]; since then
-Hoshino has led what is left, and today she holds the post Yume held.
+Yume Kuchinashi was the President of the [[abydos_student_council|Abydos Student
+Council]] at [[abydos_school|Abydos High School]] in the years when the district
+was emptying out. In her third year she was the council's only member, until a
+bad-tempered first-year, [[hoshino-takanashi|Hoshino Takanashi]], joined as her
+vice president. They were the last two. She never stopped standing beside
+Hoshino, even when Hoshino was the cold "Mercenary of Abydos". Yume died in the
+[[abydos_desert|desert]] two years before the [[abydos_train_cannon_affair|Train
+Cannon Affair]], and Hoshino was the first to find her; since then Hoshino has
+led what is left, and today she holds the post Yume held. Everything Hoshino
+does for the [[foreclosure_task_force|Foreclosure Task Force]] grows from that
+loss.
 
 Everyone who remembers her remembers the same girl: kind to anyone, cheerful,
 clumsy and easily fooled, with the worst grades in the school, who called

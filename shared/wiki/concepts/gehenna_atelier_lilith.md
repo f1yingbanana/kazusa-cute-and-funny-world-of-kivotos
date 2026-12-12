@@ -7,8 +7,8 @@ parent: gehenna_underground_mall
 place_id: gehenna_atelier_lilith
 entry_minutes: 1
 map:
-  x: 1.5794
-  y: 2.7031
+  x: 1.681
+  y: 3.2082
 ---
 
 # Atelier Lilith

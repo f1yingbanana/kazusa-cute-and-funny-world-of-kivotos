@@ -6,8 +6,8 @@ backdrop: student-room
 place_id: room_chihiro
 entry_minutes: 1
 map:
-  x: 2.823
-  y: 1.7795
+  x: 3.3327
+  y: 2.5313
 ---
 
 # Chihiro's Room

@@ -10,9 +10,26 @@ known:
 parent: millennium_school
 place_id: millennium_engineering
 entry_minutes: 4
+connections:
+  - to: millennium_lecture_building
+    ways:
+      - by: walk
+        minutes: 3
+  - to: millennium_square
+    ways:
+      - by: walk
+        minutes: 3
+  - to: millennium_stadium
+    ways:
+      - by: walk
+        minutes: 2
+  - to: millennium_study_area
+    ways:
+      - by: walk
+        minutes: 5
 map:
-  x: 2.6757
-  y: 1.6432
+  x: 3.2486
+  y: 2.3162
 ---
 
 # Millennium Engineering Hangar

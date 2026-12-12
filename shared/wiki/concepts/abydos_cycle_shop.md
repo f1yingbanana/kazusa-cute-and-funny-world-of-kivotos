@@ -6,9 +6,18 @@ known:
 parent: abydos_border_town
 place_id: abydos_cycle_shop
 entry_minutes: 2
+connections:
+  - to: abydos_parfait
+    ways:
+      - by: walk
+        minutes: 2
+  - to: abydos_supermarket
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 2.5905
-  y: 2.6787
+  x: 1.6053
+  y: 3.913
 ---
 
 # Sandwind Cycles

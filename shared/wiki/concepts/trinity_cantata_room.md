@@ -10,8 +10,8 @@ backdrop: trinity-clubroom
 place_id: trinity_cantata_room
 entry_minutes: 1
 map:
-  x: 0.9178
-  y: 2.6301
+  x: 1.6801
+  y: 2.6626
 ---
 
 # Cantata Room

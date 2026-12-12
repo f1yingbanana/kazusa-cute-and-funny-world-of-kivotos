@@ -7,8 +7,8 @@ parent: trinity_academic_hall
 place_id: trinity_bell_tower
 entry_minutes: 2
 map:
-  x: 0.9416
-  y: 2.5676
+  x: 1.7143
+  y: 2.6109
 ---
 
 # Trinity Bell Tower

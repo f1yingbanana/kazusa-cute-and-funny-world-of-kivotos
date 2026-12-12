@@ -7,8 +7,8 @@ parent: millennium_dormitory
 place_id: millennium_dorm_lobby
 entry_minutes: 1
 map:
-  x: 2.8049
-  y: 1.7601
+  x: 3.3132
+  y: 2.516
 ---
 
 # Millennium Dormitory Lobby

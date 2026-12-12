@@ -6,8 +6,8 @@ backdrop: student-room
 place_id: room_akane
 entry_minutes: 1
 map:
-  x: 2.8137
-  y: 1.7849
+  x: 3.3252
+  y: 2.537
 ---
 
 # Akane Murokasa's Room

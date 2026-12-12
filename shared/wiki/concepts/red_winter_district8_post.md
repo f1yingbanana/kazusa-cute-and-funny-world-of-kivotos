@@ -6,9 +6,18 @@ known:
 parent: red_winter_snow_mountains
 place_id: red_winter_district8_post
 entry_minutes: 20
+connections:
+  - to: red_winter_facility_183
+    ways:
+      - by: walk
+        minutes: 2
+  - to: red_winter_mountain_exhibition_hall
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 1.3341
-  y: 0.3828
+  x: 2.76
+  y: 1.2038
 ---
 
 # District 8 Security Post

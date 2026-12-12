@@ -11,8 +11,8 @@ backdrop: arius-porta
 place_id: arius_porta_pasis
 entry_minutes: 12
 map:
-  x: 0.4867
-  y: 2.7147
+  x: 0.9301
+  y: 2.4178
 ---
 
 # Porta Pasis Archives

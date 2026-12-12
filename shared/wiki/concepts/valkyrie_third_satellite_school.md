@@ -9,9 +9,7 @@ known:
 parent: du_downtown
 place_id: valkyrie_third_satellite_school
 entry_minutes: 20
-map:
-  x: 1.6514
-  y: 1.4170
+map: { x: 2.7515, y: 2.4211 }
 ---
 
 # Valkyrie Third Satellite School

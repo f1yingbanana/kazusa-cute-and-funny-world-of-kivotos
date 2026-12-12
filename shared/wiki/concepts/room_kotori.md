@@ -6,8 +6,8 @@ backdrop: student-room
 place_id: room_kotori
 entry_minutes: 1
 map:
-  x: 2.7985
-  y: 1.7326
+  x: 3.3102
+  y: 2.4897
 ---
 
 # Kotori's Room

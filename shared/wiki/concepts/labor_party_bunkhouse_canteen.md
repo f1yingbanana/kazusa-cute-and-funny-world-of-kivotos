@@ -13,9 +13,7 @@ connections:
       - by: walk
         minutes: 3
     note: Out the back door and through the site fence.
-map:
-  x: 1.9205
-  y: 1.4784
+map: { x: 2.9224, y: 2.6146 }
 ---
 
 # Labor Party Bunkhouse Canteen

@@ -9,9 +9,22 @@ known:
 parent: shanhaijing_school
 place_id: shanhaijing_alchemy_lab
 entry_minutes: 4
+connections:
+  - to: shanhaijing_lecture_hall
+    ways:
+      - by: walk
+        minutes: 3
+  - to: shanhaijing_president_hall
+    ways:
+      - by: walk
+        minutes: 2
+  - to: shanhaijing_refectory
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 0.2282
-  y: 1.2997
+  x: 3.2743
+  y: 1.969
 ---
 
 # Eastern Alchemy Society Laboratory

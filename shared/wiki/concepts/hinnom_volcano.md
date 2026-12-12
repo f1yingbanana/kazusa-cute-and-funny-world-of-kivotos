@@ -8,8 +8,8 @@ parent: gehenna_district
 place_id: hinnom_volcano
 entry_minutes: 45
 map:
-  x: 1.6453
-  y: 2.7760
+  x: 1.6151
+  y: 3.1723
 ---
 
 # Hinnom Volcano

@@ -9,8 +9,8 @@ parent: gehenna_riverside
 place_id: gehenna_teahouse
 entry_minutes: 15
 map:
-  x: 1.6016
-  y: 2.7534
+  x: 1.7162
+  y: 3.1902
 ---
 
 # Yūgure Teahouse

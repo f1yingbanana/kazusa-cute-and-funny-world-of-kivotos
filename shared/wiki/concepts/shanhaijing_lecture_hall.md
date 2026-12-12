@@ -4,11 +4,17 @@ summary: "Shanhaijing's main teaching hall: classrooms around a stone courtyard;
 known:
   shanhaijing_senior_secondary_school: knows
 parent: shanhaijing_school
+backdrop: wenchang-lecture-hall
 place_id: shanhaijing_lecture_hall
 entry_minutes: 3
+connections:
+  - to: shanhaijing_president_hall
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 0.2425
-  y: 1.2694
+  x: 3.2941
+  y: 1.943
 ---
 
 # Wenchang Lecture Hall

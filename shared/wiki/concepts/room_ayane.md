@@ -6,8 +6,8 @@ backdrop: student-room
 place_id: room_ayane
 entry_minutes: 1
 map:
-  x: 2.6702
-  y: 2.7002
+  x: 1.6729
+  y: 3.9549
 ---
 
 # Ayane's Room

@@ -12,9 +12,12 @@ parent: highlander_school
 backdrop: train-freight-station
 place_id: highlander_rail_yard
 entry_minutes: 10
-map:
-  x: 1.6198
-  y: 1.3690
+connections:
+  - to: highlander_supervisory_office
+    ways:
+      - by: walk
+        minutes: 2
+map: { x: 2.7132, y: 2.2884 }
 ---
 
 # Highlander Freight Yard

@@ -5,8 +5,8 @@ parent: millennium_villa_lagrange
 entry_minutes: 1
 summary: "A cramped flat that doubles as a one-woman streaming studio: maps on the walls, a ring light, a thermal camera charging by the door."
 map:
-  x: 2.8565
-  y: 1.5935
+  x: 3.4208
+  y: 2.3656
 ---
 
 # Tsubasa's Room

@@ -7,8 +7,8 @@ parent: trinity_plaza
 place_id: school_courtyard
 entry_minutes: 2
 map:
-  x: 0.9211
-  y: 2.5463
+  x: 1.6947
+  y: 2.5872
 ---
 
 # Rose Courtyard

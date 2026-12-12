@@ -8,9 +8,7 @@ known:
 parent: highlander_crew_quarters
 place_id: highlander_crew_mess
 entry_minutes: 1
-map:
-  x: 1.6681
-  y: 1.3798
+map: { x: 2.7588, y: 2.2969 }
 ---
 
 # Highlander Crew Mess

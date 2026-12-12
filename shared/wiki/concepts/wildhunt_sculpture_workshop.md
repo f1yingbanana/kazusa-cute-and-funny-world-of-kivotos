@@ -7,8 +7,8 @@ parent: wildhunt_art_center
 place_id: wildhunt_sculpture_workshop
 entry_minutes: 1
 map:
-  x: 0.6213
-  y: 1.6725
+  x: 2.6191
+  y: 3.3912
 ---
 
 # Wild Hunt Sculpture Workshop

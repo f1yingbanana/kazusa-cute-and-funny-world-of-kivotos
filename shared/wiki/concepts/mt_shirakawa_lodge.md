@@ -12,8 +12,8 @@ connections:
         minutes: 150
     note: "The country bus to the Mt. Shirakawa stop runs twice a day; riders plan around it. From the stop it is a walk through fields and over a rope bridge across the river, the only way to the lodge. No taxis come out here."
 map:
-  x: 1.4278
-  y: 1.9833
+  x: 2.0605
+  y: 1.7495
 ---
 
 # Mt. Shirakawa Lodge

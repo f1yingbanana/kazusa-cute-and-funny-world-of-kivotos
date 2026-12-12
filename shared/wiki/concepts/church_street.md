@@ -11,8 +11,8 @@ backdrop: trinity-street
 place_id: church_street
 entry_minutes: 2
 map:
-  x: 0.9302
-  y: 2.3161
+  x: 1.7108
+  y: 2.4186
 ---
 
 # Trinity Street

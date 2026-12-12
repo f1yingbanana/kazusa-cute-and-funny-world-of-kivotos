@@ -1,19 +1,22 @@
 ---
 name: Haine
-aliases: [Athletic Director]
-summary: The General Student Council's Athletic Director, who backed Kaya's coup and then led the cry to impeach her.
+aliases:
+  - ハイネ
+summary: "A member of the General Student Council's Physical Education Department, simple, earnest and easily fooled."
 home: room_haine
 in:
-  general_student_council: close
+  general_student_council: knows
 ---
 
 # Haine
 
-If a marathon Board meeting in [[gsc_headquarters|Sanctum Tower]] drags past noon, you'll hear Haine whispering down the table before anyone else even checks the clock - not about the agenda, about lunch. As Athletic Director of the [[general_student_council]] and head of its Athletics Department on the Board of Administration, she oversees Kivotos's sports federations and carries one stubborn dream: turning all of Kivotos into a permanent, nonstop field day.
+Haine works in the council's Physical Education Department at the [[gsc_gymnasium]]. She is straightforward, persistent and easily deceived, asks questions no one else would (often about onigiri), and never notices when a conversation is meant to be over.
 
-Around the council, she's known for three things: she's always hungry, she insists on giving every report in complete chronological order - including where she stopped to eat - when someone only asked for a yes or no, and she says whatever's in her head the second it lands there, loudly. That bluntness put her on both sides of the same crisis.
+## Core personality traits
 
-During [[kaya_coup|Kaya's coup]], Haine stood up as [[kaya-shiranui|Kaya]]'s loudest backer, firing off letters to the sports federations accusing [[rin-nanagami|Rin]] of cheating. Yet the moment she heard a recording of Kaya mocking her injury and trashing athletics behind her back, Haine flipped on the spot and shouted for Kaya's impeachment. She remains Athletic Director under the returned [[gsc-president|President]].
+Known by: haine
+
+Simple, earnest, persistent, gullible, energetic.
 
 ## Profile
 

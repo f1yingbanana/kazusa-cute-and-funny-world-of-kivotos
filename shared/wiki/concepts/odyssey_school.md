@@ -12,9 +12,7 @@ parent: kanesaki_port
 backdrop: odyssey-wharf
 place_id: odyssey_school
 entry_minutes: 6
-map:
-  x: 2.0192
-  y: 1.6253
+map: { x: 3.0111, y: 2.7651 }
 ---
 
 # Odyssey Fleet Berth, Port Terminal 3

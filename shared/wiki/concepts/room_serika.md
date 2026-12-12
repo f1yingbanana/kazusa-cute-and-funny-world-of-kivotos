@@ -6,8 +6,8 @@ backdrop: student-room
 place_id: room_serika
 entry_minutes: 1
 map:
-  x: 2.6603
-  y: 2.7137
+  x: 1.6635
+  y: 3.9685
 ---
 
 # Serika's Room

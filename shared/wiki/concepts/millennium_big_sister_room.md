@@ -5,8 +5,8 @@ parent: millennium_data_center
 place_id: millennium_big_sister_room
 entry_minutes: 3
 map:
-  x: 2.6608
-  y: 1.7388
+  x: 3.2326
+  y: 2.4109
 ---
 
 # Big Sister Room

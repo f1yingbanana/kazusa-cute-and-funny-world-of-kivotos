@@ -6,9 +6,18 @@ known:
 parent: wildhunt_canal_town
 place_id: wildhunt_cafe
 entry_minutes: 1
+connections:
+  - to: wildhunt_crepes
+    ways:
+      - by: walk
+        minutes: 2
+  - to: wildhunt_fabric
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 0.7654
-  y: 1.6270
+  x: 2.7946
+  y: 3.3178
 ---
 
 # Caffè Bastione

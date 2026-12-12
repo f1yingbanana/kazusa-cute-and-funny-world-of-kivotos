@@ -14,9 +14,17 @@ connections:
       - by: walk
         minutes: 2
     note: Across the station forecourt.
+  - to: hyakkiyako_ramen_house
+    ways:
+      - by: walk
+        minutes: 2
+  - to: hyakkiyako_yatai_row
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 0.9059
-  y: 0.9244
+  x: 3.653
+  y: 3.2643
 ---
 
 # Hyakkiyako Tour Bus Terminal

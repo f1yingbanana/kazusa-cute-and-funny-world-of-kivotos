@@ -9,9 +9,18 @@ parent: abydos_school
 backdrop: gym
 place_id: abydos_gym
 entry_minutes: 3
+connections:
+  - to: abydos_old_schoolhouse
+    ways:
+      - by: walk
+        minutes: 2
+  - to: abydos_playground
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 2.7071
-  y: 2.6671
+  x: 1.6619
+  y: 3.8639
 ---
 
 # Abydos Gymnasium

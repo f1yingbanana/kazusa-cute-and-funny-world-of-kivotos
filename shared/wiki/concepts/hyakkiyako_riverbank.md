@@ -6,9 +6,14 @@ known:
 parent: hyakkiyako_shirakawa_quarter
 place_id: hyakkiyako_riverbank
 entry_minutes: 2
+connections:
+  - to: renge_house
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 0.8128
-  y: 0.7643
+  x: 3.4414
+  y: 3.1911
 ---
 
 # Shirakawa Riverbank

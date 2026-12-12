@@ -8,8 +8,8 @@ backdrop: cherino-office
 place_id: red_winter_presidential_office
 entry_minutes: 1
 map:
-  x: 1.4696
-  y: 0.2820
+  x: 2.9025
+  y: 1.2697
 ---
 
 # Red Winter Presidential Office

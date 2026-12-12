@@ -1,6 +1,7 @@
 ---
 name: Youko Utou
 aliases: [烏頭尾 ヨウコ, Youko]
+home: peep_syndicate_den
 summary: Kindergartener in the Peep Syndicate, a little gang that bullied a valley resort town outside Shanhaijing; giggles "ufufufu" and fires a grenade launcher.
 in:
   peep_syndicate: close

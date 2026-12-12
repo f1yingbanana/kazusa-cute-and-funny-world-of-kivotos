@@ -4,11 +4,11 @@ summary: "Dorm dining room and kitchen: breakfast 07:00–08:00, dinner 18:30–
 parent: tsukimi_upstairs
 place_id: tsukimi_dining_room
 entry_minutes: 1
-map:
-  x: 0.7804
-  y: 0.6811
 known:
   hyakkiyako_school: knows
+map:
+  x: 3.398
+  y: 3.0992
 ---
 
 # Tsukimi-sou Dining Room

@@ -9,8 +9,8 @@ known:
 backdrop: hyakkiyako-square-street
 place_id: hyakkiyako_district
 map:
-  x: 0.82
-  y: 0.88
+  x: 3.5624
+  y: 3.2514
 ---
 
 # Hyakkiyako District

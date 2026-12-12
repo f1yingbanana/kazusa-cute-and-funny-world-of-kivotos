@@ -23,9 +23,13 @@ connections:
       - by: walk
         minutes: 7
     note: The jogging route past the canal.
+  - to: millennium_research_park
+    ways:
+      - by: walk
+        minutes: 7
 map:
-  x: 2.8137
-  y: 1.764
+  x: 3.3207
+  y: 2.5216
 ---
 
 # Millennium Dormitory

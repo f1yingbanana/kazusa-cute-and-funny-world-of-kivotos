@@ -7,9 +7,16 @@ known:
 parent: du_downtown
 place_id: du_opera_house
 entry_minutes: 10
-map:
-  x: 1.6591
-  y: 1.4224
+connections:
+  - to: gsc_gymnasium
+    ways:
+      - by: walk
+        minutes: 2
+  - to: tsukiten_outer_market
+    ways:
+      - by: walk
+        minutes: 2
+map: { x: 2.7503, y: 2.4304 }
 ---
 
 # D.U. Opera House

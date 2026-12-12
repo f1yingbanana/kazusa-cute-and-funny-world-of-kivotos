@@ -5,8 +5,8 @@ parent: arius_shelter
 place_id: room_atsuko
 entry_minutes: 1
 map:
-  x: 0.4668
-  y: 2.7633
+  x: 0.9199
+  y: 2.4528
 ---
 
 # Atsuko's Room

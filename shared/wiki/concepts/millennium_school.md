@@ -13,8 +13,8 @@ backdrop: millennium-campus
 place_id: millennium_school
 entry_minutes: 6
 map:
-  x: 2.6972
-  y: 1.6455
+  x: 3.2694
+  y: 2.3189
 ---
 
 # Millennium Science School

@@ -7,9 +7,7 @@ known:
 parent: yatoura_village
 place_id: yatoura_coast_guard_station
 entry_minutes: 3
-map:
-  x: 2.0530
-  y: 1.5779
+map: { x: 3.0472, y: 2.7174 }
 ---
 
 # Yatoura Coast Guard Station

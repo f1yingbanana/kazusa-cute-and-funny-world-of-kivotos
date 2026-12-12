@@ -4,11 +4,11 @@ summary: A two-burner kitchenette with a fridge and a sink, plus the floor's was
 parent: gehenna_dorm13_2f
 place_id: gehenna_dorm13_2f_kitchenette
 entry_minutes: 1
-map:
-  x: 1.4967
-  y: 2.6002
 known:
   gehenna_school: knows
+map:
+  x: 1.4425
+  y: 3.0964
 ---
 
 # Dormitory No. 13 Second-Floor Kitchenette

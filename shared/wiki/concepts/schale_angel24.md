@@ -11,9 +11,7 @@ parent: schale_residence
 backdrop: convenience
 place_id: schale_angel24
 entry_minutes: 2
-map:
-  x: 1.3694
-  y: 1.6595
+map: { x: 2.4316, y: 2.5448 }
 ---
 
 # Angel 24 at SCHALE

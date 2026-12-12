@@ -8,8 +8,8 @@ backdrop: ramen-ya
 place_id: gehenna_ramen_rengoku
 entry_minutes: 1
 map:
-  x: 1.5614
-  y: 2.7090
+  x: 1.6663
+  y: 3.2126
 ---
 
 # Menya Rengoku

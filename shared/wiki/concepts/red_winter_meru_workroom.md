@@ -5,8 +5,8 @@ parent: red_winter_library
 place_id: red_winter_meru_workroom
 entry_minutes: 3
 map:
-  x: 1.5505
-  y: 0.3444
+  x: 2.9768
+  y: 1.3209
 ---
 
 # Meru's Workroom

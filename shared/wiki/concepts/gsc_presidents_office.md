@@ -8,9 +8,12 @@ known:
 parent: gsc_headquarters
 place_id: gsc_presidents_office
 entry_minutes: 5
-map:
-  x: 1.6380
-  y: 1.4383
+connections:
+  - to: gsc_transport_office
+    ways:
+      - by: walk
+        minutes: 2
+map: { x: 2.7189, y: 2.4244 }
 ---
 
 # GSC President's Office

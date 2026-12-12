@@ -9,9 +9,14 @@ known:
 parent: trinity_sisterhood
 place_id: trinity_cathedral_garden
 entry_minutes: 2
+connections:
+  - to: trinity_vestry
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 0.9812
-  y: 2.4438
+  x: 1.885
+  y: 2.4714
 ---
 
 # Trinity Cathedral Garden

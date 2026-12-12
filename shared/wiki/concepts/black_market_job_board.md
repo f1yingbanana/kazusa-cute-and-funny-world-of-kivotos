@@ -4,9 +4,14 @@ summary: "A wall of pinned job postings outside a broker's office: guard work, d
 parent: black_market_district
 place_id: black_market_job_board
 entry_minutes: 3
+connections:
+  - to: mirai_stockroom
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 2.1217
-  y: 2.9104
+  x: 1.6257
+  y: 3.5183
 ---
 
 # Black Market Job Board

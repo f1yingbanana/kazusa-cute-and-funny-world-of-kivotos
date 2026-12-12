@@ -9,9 +9,7 @@ parent: kousagi_mall
 backdrop: karaoke
 place_id: kousagi_karaoke
 entry_minutes: 1
-map:
-  x: 1.4523
-  y: 1.6511
+map: { x: 2.509, y: 2.5379 }
 ---
 
 # Karaoke Tsukimi

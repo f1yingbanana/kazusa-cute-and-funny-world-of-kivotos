@@ -6,9 +6,14 @@ known:
 parent: wildhunt_district
 place_id: wildhunt_quarry
 entry_minutes: 25
+connections:
+  - to: wildhunt_station
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 0.7117
-  y: 1.6157
+  x: 2.7414
+  y: 3.3098
 ---
 
 # Wild Hunt Marble Quarry

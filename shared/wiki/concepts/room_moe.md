@@ -5,9 +5,7 @@ parent: rabbit_tent_row
 backdrop: tent-inside
 place_id: room_moe
 entry_minutes: 1
-map:
-  x: 1.4946
-  y: 1.5929
+map: { x: 2.5457, y: 2.4772 }
 ---
 
 # Moe's Tent

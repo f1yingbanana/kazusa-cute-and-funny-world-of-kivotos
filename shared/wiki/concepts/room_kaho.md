@@ -6,8 +6,8 @@ backdrop: tatami-room
 place_id: room_kaho
 entry_minutes: 1
 map:
-  x: 0.7747
-  y: 0.7018
+  x: 3.3946
+  y: 3.1239
 ---
 
 # Kaho's Room

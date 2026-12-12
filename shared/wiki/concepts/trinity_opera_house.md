@@ -7,9 +7,18 @@ known:
 parent: trinity_school
 place_id: trinity_opera_house
 entry_minutes: 6
+connections:
+  - to: trinity_remedial_clinic
+    ways:
+      - by: walk
+        minutes: 2
+  - to: west_annex
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 0.8873
-  y: 2.6094
+  x: 1.6643
+  y: 2.6279
 ---
 
 # Trinity Opera House

@@ -8,8 +8,8 @@ backdrop: karaoke
 place_id: trinity_karaoke
 entry_minutes: 1
 map:
-  x: 0.9168
-  y: 2.3330
+  x: 1.6968
+  y: 2.4336
 ---
 
 # Galleria Karaoke Box

@@ -11,8 +11,8 @@ backdrop: shanhaijing-mountain
 place_id: shanhaijing_kunlun_foot
 entry_minutes: 30
 map:
-  x: 0.3039
-  y: 1.1903
+  x: 3.3472
+  y: 1.8053
 ---
 
 # Kunlun Mountain Trailhead

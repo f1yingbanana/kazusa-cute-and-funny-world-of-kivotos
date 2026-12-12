@@ -6,8 +6,8 @@ backdrop: student-room
 place_id: room_reijo
 entry_minutes: 1
 map:
-  x: 0.2949
-  y: 1.1740
+  x: 3.3457
+  y: 1.8396
 ---
 
 # Reijo's Room

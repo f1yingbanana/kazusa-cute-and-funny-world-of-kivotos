@@ -20,8 +20,8 @@ connections:
         minutes: 5
     note: Out of the gate and down to the lit street.
 map:
-  x: 0.5073
-  y: 2.7902
+  x: 0.9555
+  y: 2.4896
 ---
 
 # Arius Satellite School

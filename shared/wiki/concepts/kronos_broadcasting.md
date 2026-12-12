@@ -10,9 +10,7 @@ known:
 parent: business_district_3
 place_id: kronos_broadcasting
 entry_minutes: 4
-map:
-  x: 1.9785
-  y: 1.4474
+map: { x: 2.9716, y: 2.5915 }
 ---
 
 # Kronos Broadcasting Center

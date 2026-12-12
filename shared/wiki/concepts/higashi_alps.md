@@ -10,9 +10,18 @@ known:
 parent: millennium_district
 place_id: higashi_alps
 entry_minutes: 240
+connections:
+  - to: millennium_shopping_district
+    ways:
+      - by: walk
+        minutes: 2
+  - to: millennium_station
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 2.8207
-  y: 1.6706
+  x: 3.3615
+  y: 2.4359
 ---
 
 # Higashi Alps

@@ -7,8 +7,8 @@ parent: millennium_research_park
 place_id: millennium_lumen_court
 entry_minutes: 2
 map:
-  x: 2.9236
-  y: 1.6923
+  x: 3.4286
+  y: 2.504
 ---
 
 # Lumen Court

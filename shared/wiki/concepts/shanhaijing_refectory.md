@@ -6,9 +6,14 @@ known:
 parent: shanhaijing_school
 place_id: shanhaijing_refectory
 entry_minutes: 3
+connections:
+  - to: shanhaijing_white_tiger_park
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 0.2200
-  y: 1.2765
+  x: 3.2615
+  y: 1.9519
 ---
 
 # Shanhaijing Student Refectory

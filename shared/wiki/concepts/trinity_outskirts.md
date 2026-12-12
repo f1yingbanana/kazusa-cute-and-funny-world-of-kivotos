@@ -6,9 +6,14 @@ known:
 parent: trinity_district
 place_id: trinity_outskirts
 entry_minutes: 15
+connections:
+  - to: trinity_seafront
+    ways:
+      - by: walk
+        minutes: 10
 map:
-  x: 0.7592
-  y: 2.4445
+  x: 1.4931
+  y: 2.4804
 ---
 
 # Trinity Outskirts

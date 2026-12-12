@@ -7,8 +7,8 @@ parent: great_snowfield
 place_id: beyond_mansion
 entry_minutes: 25
 map:
-  x: 0.8878
-  y: 0.3844
+  x: 3.6129
+  y: 3.1798
 ---
 
 # Mansion of the Beyond

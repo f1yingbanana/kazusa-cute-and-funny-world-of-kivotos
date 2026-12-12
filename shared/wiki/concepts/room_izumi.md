@@ -6,8 +6,8 @@ backdrop: student-room
 place_id: room_izumi
 entry_minutes: 1
 map:
-  x: 1.4877
-  y: 2.5860
+  x: 1.4337
+  y: 3.0827
 ---
 
 # Izumi's Room

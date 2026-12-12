@@ -10,9 +10,7 @@ parent: shiratori_ward
 backdrop: valkyrie-yard
 place_id: valkyrie_school
 entry_minutes: 8
-map:
-  x: 1.8807
-  y: 1.4238
+map: { x: 2.8633, y: 2.5704 }
 ---
 
 # Valkyrie Police School, Shiratori Branch

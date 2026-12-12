@@ -9,9 +9,14 @@ parent: gehenna_zone3
 backdrop: convenience
 place_id: angel_24_gehenna
 entry_minutes: 2
+connections:
+  - to: gehenna_kamadoyu
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 1.5174
-  y: 2.6039
+  x: 1.4739
+  y: 3.1109
 ---
 
 # Angel 24, Gehenna Main Gate Branch

@@ -9,9 +9,7 @@ known:
 parent: valkyrie_hq_building
 place_id: valkyrie_archive_vault
 entry_minutes: 3
-map:
-  x: 1.8882
-  y: 1.4376
+map: { x: 2.8692, y: 2.5821 }
 ---
 
 # Valkyrie Records Vault

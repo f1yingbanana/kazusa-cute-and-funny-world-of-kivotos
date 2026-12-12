@@ -8,8 +8,8 @@ parent: gehenna_abandoned_building
 place_id: gehenna_old_dining_hall
 entry_minutes: 1
 map:
-  x: 1.5133
-  y: 2.8184
+  x: 1.6839
+  y: 2.8475
 ---
 
 # Gehenna Old Dining Hall

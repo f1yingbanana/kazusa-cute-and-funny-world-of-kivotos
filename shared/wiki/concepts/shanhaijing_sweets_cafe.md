@@ -9,8 +9,8 @@ parent: shanhaijing_promenade
 place_id: shanhaijing_sweets_cafe
 entry_minutes: 1
 map:
-  x: 0.4577
-  y: 1.1917
+  x: 3.4893
+  y: 1.8852
 ---
 
 # Promenade Sweets Café

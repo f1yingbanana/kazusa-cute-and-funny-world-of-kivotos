@@ -16,9 +16,13 @@ connections:
       - by: walk
         minutes: 4
     note: Under the lantern arch into the shops.
+  - to: mouryo_hangout
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 0.8273
-  y: 0.9043
+  x: 3.5728
+  y: 3.272
 ---
 
 # Hyakkiyako Central Plaza

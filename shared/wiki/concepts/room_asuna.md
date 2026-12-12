@@ -6,8 +6,8 @@ backdrop: student-room
 place_id: room_asuna
 entry_minutes: 1
 map:
-  x: 2.7983
-  y: 1.7817
+  x: 3.309
+  y: 2.5391
 ---
 
 # Asuna's Room

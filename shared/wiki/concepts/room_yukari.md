@@ -5,8 +5,8 @@ parent: kadenokouji_estate
 place_id: room_yukari
 entry_minutes: 1
 map:
-  x: 0.7862
-  y: 0.8776
+  x: 3.5286
+  y: 3.2701
 ---
 
 # Yukari's Room

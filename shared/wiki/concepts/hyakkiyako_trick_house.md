@@ -10,8 +10,8 @@ parent: hyakkiyako_movie_village
 place_id: hyakkiyako_trick_house
 entry_minutes: 2
 map:
-  x: 0.8558
-  y: 0.8805
+  x: 3.5876
+  y: 3.2457
 ---
 
 # Ninja Trick House

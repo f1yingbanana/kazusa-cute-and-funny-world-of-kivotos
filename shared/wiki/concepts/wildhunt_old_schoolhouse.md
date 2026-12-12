@@ -8,9 +8,14 @@ known:
 parent: wildhunt_school
 place_id: wildhunt_old_schoolhouse
 entry_minutes: 6
+connections:
+  - to: wildhunt_presidents_museum
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 0.6394
-  y: 1.7022
+  x: 2.6359
+  y: 3.4074
 ---
 
 # East Bastion Old Schoolhouse

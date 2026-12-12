@@ -7,11 +7,17 @@ known:
   special_class_227: close
   red_winter_school: knows
 parent: red_winter_spec227
+backdrop: no-227-bathhouse
 place_id: red_winter_227_bathhouse
 entry_minutes: 2
+connections:
+  - to: red_winter_227_roof
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 1.3615
-  y: 0.5042
+  x: 2.661
+  y: 1.5919
 ---
 
 # No. 227 Bathhouse

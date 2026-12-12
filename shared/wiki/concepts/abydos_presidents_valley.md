@@ -9,9 +9,14 @@ known:
 parent: abydos_desert
 place_id: abydos_presidents_valley
 entry_minutes: 300
+connections:
+  - to: abydos_satellite_ruins
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 2.6232
-  y: 2.7247
+  x: 1.6193
+  y: 3.9636
 ---
 
 # Valley of Student Council Presidents

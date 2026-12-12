@@ -13,9 +13,17 @@ connections:
       - by: walk
         minutes: 3
     note: Through the west exit concourse.
+  - to: millennium_ruins
+    ways:
+      - by: walk
+        minutes: 4
+  - to: millennium_shopping_district
+    ways:
+      - by: walk
+        minutes: 5
 map:
-  x: 2.9023
-  y: 1.6888
+  x: 3.4072
+  y: 2.5001
 ---
 
 # Millennium Research Park

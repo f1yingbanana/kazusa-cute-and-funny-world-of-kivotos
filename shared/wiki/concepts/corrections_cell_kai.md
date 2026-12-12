@@ -4,9 +4,7 @@ name: Special Camp High-Security Cell
 parent: valkyrie_correctional
 entry_minutes: 6
 summary: "A locked high-security cell deep in the Corrections Bureau's Special Camp, for an inmate who has escaped before; guarded day and night, no visits without the Bureau's leave."
-map:
-  x: 1.6880
-  y: 1.4790
+map: { x: 2.7889, y: 2.433 }
 ---
 
 # Special Camp High-Security Cell

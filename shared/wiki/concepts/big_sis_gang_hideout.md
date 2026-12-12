@@ -4,9 +4,7 @@ name: Big Sis Gang Hideout
 parent: outlaw_beach
 entry_minutes: 10
 summary: "A camp hidden off the forest trail behind Outlaw Beach; no sign, and lookouts who do not like visitors."
-map:
-  x: 2.0139
-  y: 1.5610
+map: { x: 3.0022, y: 2.7029 }
 ---
 
 # Big Sis Gang Hideout

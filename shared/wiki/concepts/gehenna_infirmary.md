@@ -8,8 +8,8 @@ backdrop: infirmary
 place_id: gehenna_infirmary
 entry_minutes: 1
 map:
-  x: 1.5375
-  y: 2.8552
+  x: 1.7068
+  y: 2.8811
 ---
 
 # Gehenna Academy Infirmary

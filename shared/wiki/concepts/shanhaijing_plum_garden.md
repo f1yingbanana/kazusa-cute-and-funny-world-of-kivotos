@@ -10,9 +10,18 @@ parent: shanhaijing_school
 backdrop: shanhaijing-plum-blossom-garden
 place_id: shanhaijing_plum_garden
 entry_minutes: 5
+connections:
+  - to: shanhaijing_refectory
+    ways:
+      - by: walk
+        minutes: 3
+  - to: shanhaijing_white_tiger_park
+    ways:
+      - by: walk
+        minutes: 3
 map:
-  x: 0.1721
-  y: 1.2856
+  x: 3.2168
+  y: 1.9626
 ---
 
 # Plum Blossom Garden Main Building

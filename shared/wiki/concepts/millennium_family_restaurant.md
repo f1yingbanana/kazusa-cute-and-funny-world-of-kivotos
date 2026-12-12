@@ -9,9 +9,14 @@ parent: millennium_shopping_district
 backdrop: family-restaurant
 place_id: millennium_family_restaurant
 entry_minutes: 1
+connections:
+  - to: millennium_supermarket
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 2.8398
-  y: 1.6854
+  x: 3.3816
+  y: 2.4493
 ---
 
 # Galileo Family Restaurant

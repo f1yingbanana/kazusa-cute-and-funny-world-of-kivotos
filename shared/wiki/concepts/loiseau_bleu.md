@@ -7,9 +7,7 @@ known:
 parent: kousagi_station_street
 place_id: loiseau_bleu
 entry_minutes: 2
-map:
-  x: 1.4731
-  y: 1.6845
+map: { x: 2.5298, y: 2.5705 }
 ---
 
 # L'Oiseau Bleu

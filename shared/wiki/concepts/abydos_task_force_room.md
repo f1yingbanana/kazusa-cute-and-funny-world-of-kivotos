@@ -12,8 +12,8 @@ backdrop: abydos-task-force-room
 place_id: abydos_task_force_room
 entry_minutes: 1
 map:
-  x: 2.7378
-  y: 2.6668
+  x: 1.6949
+  y: 3.8665
 ---
 
 # Abydos Foreclosure Task Force Room

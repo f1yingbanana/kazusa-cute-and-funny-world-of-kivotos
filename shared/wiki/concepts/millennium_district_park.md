@@ -7,9 +7,18 @@ parent: millennium_district
 backdrop: park
 place_id: millennium_district_park
 entry_minutes: 8
+connections:
+  - to: millennium_euler_heights
+    ways:
+      - by: walk
+        minutes: 4
+  - to: millennium_station
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 2.8495
-  y: 1.712
+  x: 3.3606
+  y: 2.466
 ---
 
 # Millennium District Park

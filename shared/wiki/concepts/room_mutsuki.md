@@ -5,8 +5,8 @@ parent: gehenna_hotaru_building
 place_id: room_mutsuki
 entry_minutes: 1
 map:
-  x: 1.6246
-  y: 2.6594
+  x: 1.6059
+  y: 3.2555
 ---
 
 # Mutsuki's Room

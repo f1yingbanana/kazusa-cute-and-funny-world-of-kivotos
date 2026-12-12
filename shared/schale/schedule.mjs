@@ -276,9 +276,10 @@ function memoryHeading(date) {
 }
 
 // Match a whole bullet, including wrapped continuation lines, within one date.
+// The times are the world's, which a student's own habits are not always in.
 export function upsertShift(text, date, shift) {
   const heading = memoryHeading(date);
-  const entry = `- [HARD_BLOCK] ${shift.start}-${shift.end} SCHALE Office ${shift.label} shift (Arona's roster).\n  My turn at the SCHALE desk; [[schale_student_duty|Student SCHALE Duty]] has how it goes.`;
+  const entry = `- [HARD_BLOCK] ${shift.start}-${shift.end} world time: SCHALE Office ${shift.label} shift (Arona's roster).\n  My turn at the SCHALE desk; [[schale_student_duty|Student SCHALE Duty]] has how it goes.`;
   const sections = text.split(/(?=^## )/m);
   let at = sections.findIndex(
     (section) => section.split("\n", 1)[0].trim() === heading,

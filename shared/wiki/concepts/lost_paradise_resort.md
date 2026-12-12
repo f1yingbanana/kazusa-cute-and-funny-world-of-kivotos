@@ -17,8 +17,8 @@ connections:
         minutes: 180
     note: Out to sea off the Kivotos coast. No scheduled service; people come by helicopter, hovercraft or their own boat.
 map:
-  x: 2.2333
-  y: 1.3474
+  x: 2.7508
+  y: 3.9851
 ---
 
 # Lost Paradise Resort

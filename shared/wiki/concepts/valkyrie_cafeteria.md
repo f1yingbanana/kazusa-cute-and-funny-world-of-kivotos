@@ -8,9 +8,7 @@ known:
 parent: valkyrie_school
 place_id: valkyrie_cafeteria
 entry_minutes: 2
-map:
-  x: 1.8691
-  y: 1.4273
+map: { x: 2.8471, y: 2.5742 }
 ---
 
 # Valkyrie Campus Cafeteria

@@ -13,9 +13,17 @@ connections:
       - by: bus
         minutes: 25
     note: The beach bus from the Central Square terminal, every 30 minutes in summer, hourly otherwise.
+  - to: gehenna_shopping_district
+    ways:
+      - by: walk
+        minutes: 2
+  - to: gehenna_underground_mall
+    ways:
+      - by: walk
+        minutes: 3
 map:
-  x: 1.5656
-  y: 2.7378
+  x: 1.6776
+  y: 3.2352
 ---
 
 # Araba Beach

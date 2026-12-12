@@ -9,9 +9,14 @@ known:
 parent: shanhaijing_district
 place_id: shanhaijing_pottery_workshop
 entry_minutes: 10
+connections:
+  - to: shanhaijing_tea_garden
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 0.3087
-  y: 1.2170
+  x: 3.3382
+  y: 1.875
 ---
 
 # Nekota's Pottery Workshop

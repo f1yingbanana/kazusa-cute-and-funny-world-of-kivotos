@@ -11,8 +11,8 @@ backdrop: hyakkiyako-observatory
 place_id: hyakkiyako_observatory
 entry_minutes: 6
 map:
-  x: 0.7543
-  y: 0.9666
+  x: 3.573
+  y: 3.3614
 ---
 
 # Hyakkiyako Tree Observatory

@@ -4,22 +4,23 @@ summary: Eastern Line station whose exit is guarded by the town's mascots; train
 known:
   everyone: heard of
   millennium_school: knows
+parent: haruhabara
 backdrop: train-station
 place_id: haruhabara_station
+entry_minutes: 2
 connections:
-  - to: haruhabara
-    ways:
-      - by: walk
-        minutes: 2
-    note: The Electric Street starts at the exit.
   - to: millennium_station
     ways:
       - by: train
         minutes: 10
     note: Eastern Line. Times include the average wait.
+  - to: haruhabara_video_hall
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 2.32
-  y: 1.98
+  x: 3.3199
+  y: 2.4314
 ---
 
 # Haruhabara Station

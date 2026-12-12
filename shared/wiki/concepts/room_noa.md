@@ -6,8 +6,8 @@ backdrop: student-room
 place_id: room_noa
 entry_minutes: 1
 map:
-  x: 2.7986
-  y: 1.7711
+  x: 3.31
+  y: 2.5297
 ---
 
 # Noa's Room

@@ -2,11 +2,13 @@
 name: Ayame Nanakado
 aliases:
   - 七稜 アヤメ
+home: room_ayame
 summary: The former president of Hyakkiyako's Hyakkaryouran Resolution Council, a celebrated "generational talent" who vanished for months and is now officially back.
 in:
   hyakkaryouran_resolution_council: close
   hyakkiyako_school: knows
 known:
+  everyone: heard of
   hyakkiyako_school: knows
 ---
 
@@ -33,7 +35,8 @@ childhood friend and right hand. Rumour said she had gone looking for
 attack on the festival an "Ayame" was seen among the monsters; the Yin-Yang
 Club and the Hyakkaryouran declared it a fake made by
 [[natures_beauty|Nature's Beauty]]. Ayame herself is officially back, and
-Nagusa now leads the council.
+Nagusa now leads the council, though she still can't bring herself to think of
+it as replacing her.
 
 ## Profile
 

@@ -4,11 +4,11 @@ summary: "Magnolia Hall's dining room: breakfast 06:30–08:00, dinner 18:00–2
 parent: trinity_magnolia_hall
 place_id: trinity_magnolia_dining
 entry_minutes: 1
-map:
-  x: 0.7546
-  y: 2.2447
 known:
   trinity_school: knows
+map:
+  x: 1.56
+  y: 2.2749
 ---
 
 # Magnolia Hall Dining Room

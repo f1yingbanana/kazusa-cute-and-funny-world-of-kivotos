@@ -10,9 +10,7 @@ parent: highlander_rail_yard
 backdrop: train-hangar
 place_id: highlander_repair_shop
 entry_minutes: 2
-map:
-  x: 1.6160
-  y: 1.3780
+map: { x: 2.7124, y: 2.2978 }
 ---
 
 # Highlander Repair Shop

@@ -23,7 +23,7 @@ For an existing world, edit `plugins.entries.schale-duty.config` in
 assignments do not rewrite memory. Each successful check logs its date range,
 number of shifts and number of changed memory files. `daysAhead` is simulation
 days after today: 0 writes today only, 3 writes today plus three days.
-Shift times use simulation UTC. Shifts must be ordered, non-overlapping and
+Shift times use simulation UTC, and each duty note says "world time". Shifts must be ordered, non-overlapping and
 end later on the same day; 24:00 is allowed as an end time. Keep a shift's key
 stable to retain its student assignments when changing its label or times.
 Restart/reload the Gateway after plugin configuration changes.

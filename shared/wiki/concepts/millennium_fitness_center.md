@@ -11,8 +11,8 @@ backdrop: health-club
 place_id: millennium_fitness_center
 entry_minutes: 1
 map:
-  x: 2.6331
-  y: 1.6443
+  x: 3.2077
+  y: 2.316
 ---
 
 # Millennium Fitness Center

@@ -6,9 +6,22 @@ known:
 parent: church_street
 place_id: trinity_bakery
 entry_minutes: 1
+connections:
+  - to: trinity_galleria
+    ways:
+      - by: walk
+        minutes: 2
+  - to: trinity_parfait
+    ways:
+      - by: walk
+        minutes: 2
+  - to: trinity_white_mason_cafe
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 0.9277
-  y: 2.3255
+  x: 1.7068
+  y: 2.4272
 ---
 
 # Boulangerie Lumière

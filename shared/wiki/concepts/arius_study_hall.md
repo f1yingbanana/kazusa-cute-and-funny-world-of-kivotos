@@ -7,8 +7,8 @@ parent: arius_schoolhouse
 place_id: arius_study_hall
 entry_minutes: 1
 map:
-  x: 0.4789
-  y: 2.8031
+  x: 0.9258
+  y: 2.4966
 ---
 
 # Arius Junior Study Hall

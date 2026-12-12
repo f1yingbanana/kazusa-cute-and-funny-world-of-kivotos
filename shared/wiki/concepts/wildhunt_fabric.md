@@ -6,9 +6,14 @@ known:
 parent: wildhunt_canal_town
 place_id: wildhunt_fabric
 entry_minutes: 1
+connections:
+  - to: wildhunt_gallery
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 0.7708
-  y: 1.6350
+  x: 2.7994
+  y: 3.3259
 ---
 
 # Bobbin & Bolt Fabrics

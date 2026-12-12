@@ -7,9 +7,18 @@ parent: millennium_school
 backdrop: millennium-corridor
 place_id: millennium_lecture_building
 entry_minutes: 2
+connections:
+  - to: millennium_square
+    ways:
+      - by: walk
+        minutes: 3
+  - to: millennium_tower
+    ways:
+      - by: walk
+        minutes: 3
 map:
-  x: 2.7027
-  y: 1.6237
+  x: 3.2757
+  y: 2.2976
 ---
 
 # Millennium Lecture Building

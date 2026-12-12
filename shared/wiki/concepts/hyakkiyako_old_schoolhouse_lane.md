@@ -9,8 +9,8 @@ parent: hyakkiyako_school
 place_id: hyakkiyako_old_schoolhouse_lane
 entry_minutes: 5
 map:
-  x: 0.6815
-  y: 0.9456
+  x: 3.5077
+  y: 3.3414
 ---
 
 # Old Schoolhouse Lane

@@ -8,8 +8,8 @@ backdrop: fireplace-dormitory
 place_id: red_winter_dorm_lounge
 entry_minutes: 1
 map:
-  x: 1.3986
-  y: 0.3214
+  x: 2.5628
+  y: 1.3764
 ---
 
 # First Shared Dormitory Fireplace Lounge

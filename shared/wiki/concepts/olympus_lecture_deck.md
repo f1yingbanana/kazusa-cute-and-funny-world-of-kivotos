@@ -8,9 +8,7 @@ known:
 parent: odyssey_olympus
 place_id: olympus_lecture_deck
 entry_minutes: 1
-map:
-  x: 2.0321
-  y: 1.6148
+map: { x: 3.0244, y: 2.7513 }
 ---
 
 # Olympus Lecture Deck

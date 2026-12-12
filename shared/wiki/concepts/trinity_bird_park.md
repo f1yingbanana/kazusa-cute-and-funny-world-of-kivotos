@@ -12,9 +12,21 @@ connections:
       - by: walk
         minutes: 2
     note: A gate in the residence's east wall opens straight onto the park; residents may use it after dusk.
+  - to: trinity_glebe_field
+    ways:
+      - by: walk
+        minutes: 2
+  - to: trinity_maple_cave
+    ways:
+      - by: walk
+        minutes: 2
+  - to: trinity_old_school_building
+    ways:
+      - by: walk
+        minutes: 2
 map:
-  x: 0.7654
-  y: 2.4370
+  x: 1.4989
+  y: 2.473
 ---
 
 # Songbird Park

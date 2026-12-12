@@ -11,8 +11,8 @@ parent: shanhaijing_entrance
 place_id: shanhaijing_promenade
 entry_minutes: 2
 map:
-  x: 0.4480
-  y: 1.1925
+  x: 3.4799
+  y: 1.8862
 ---
 
 # Black Tortoise Promenade

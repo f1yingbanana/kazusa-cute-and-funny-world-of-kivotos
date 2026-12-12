@@ -4,9 +4,7 @@ name: Mai's Room
 parent: kronos_broadcasting
 entry_minutes: 3
 summary: "An anchor's room in the staff quarters above the Kronos studios: a vanity with a ring light, a rack of on-air outfits, a wall of view counts; kept locked."
-map:
-  x: 1.9728
-  y: 1.4550
+map: { x: 2.9659, y: 2.5992 }
 ---
 
 # Mai's Room

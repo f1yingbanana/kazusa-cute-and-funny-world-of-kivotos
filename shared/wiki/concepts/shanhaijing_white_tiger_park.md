@@ -5,11 +5,12 @@ known:
   everyone: heard of
   shanhaijing_senior_secondary_school: knows
 parent: shanhaijing_school
+backdrop: park
 place_id: shanhaijing_white_tiger_park
 entry_minutes: 4
 map:
-  x: 0.2108
-  y: 1.2619
+  x: 3.2554
+  y: 1.9386
 ---
 
 # White Tiger Park

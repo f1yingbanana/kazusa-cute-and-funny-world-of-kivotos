@@ -7,8 +7,8 @@ parent: red_winter_library
 place_id: red_winter_library_stacks
 entry_minutes: 2
 map:
-  x: 1.5650
-  y: 0.3371
+  x: 2.9872
+  y: 1.3201
 ---
 
 # Federal Library Closed Stacks
