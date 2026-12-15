@@ -1,0 +1,14 @@
+{
+  "style": "quiet, heavily breathy, halting voice with timid polite stammers",
+  "recording": {
+    "source": "recording",
+    "file": "Ui_Lobby_4.ogg"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "UiDW9qKjB9LaJDdoINsZ",
+      "name": "Kurumin - Cute Japanese Anime",
+      "source": "preset"
+    }
+  }
+}

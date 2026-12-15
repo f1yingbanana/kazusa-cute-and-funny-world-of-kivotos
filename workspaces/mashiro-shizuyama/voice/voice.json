@@ -1,0 +1,14 @@
+{
+  "style": "slightly low",
+  "recording": {
+    "source": "recording",
+    "file": "Mashiro_Gachaget.ogg"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "UiDW9qKjB9LaJDdoINsZ",
+      "name": "Kurumin - Cute Japanese Anime",
+      "source": "preset"
+    }
+  }
+}

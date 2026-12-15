@@ -1,0 +1,14 @@
+{
+  "style": "slightly high voice with a expressive and bright texture, warm, lilting voice with playful sing-song upward inflections",
+  "recording": {
+    "source": "recording",
+    "file": "Akari_Gachaget.ogg"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "UiDW9qKjB9LaJDdoINsZ",
+      "name": "Kurumin - Cute Japanese Anime",
+      "source": "preset"
+    }
+  }
+}

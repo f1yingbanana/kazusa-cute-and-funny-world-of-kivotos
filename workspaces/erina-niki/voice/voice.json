@@ -1,0 +1,14 @@
+{
+  "style": "slightly high voice with a bright texture, loud, bouncy, nasal voice trailing off in confusion",
+  "recording": {
+    "source": "recording",
+    "file": "Erina_Gachaget.ogg"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "KgETZ36CCLD1Cob4xpkv",
+      "name": "Romaco - Cheerful, Clear and Full",
+      "source": "preset"
+    }
+  }
+}

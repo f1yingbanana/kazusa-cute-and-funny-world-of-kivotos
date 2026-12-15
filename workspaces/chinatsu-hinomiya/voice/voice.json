@@ -1,0 +1,14 @@
+{
+  "style": "slightly low",
+  "recording": {
+    "source": "recording",
+    "file": "Chinatsu_Gachaget.ogg"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "OPMFuXBnkGNrWUx7xtZY",
+      "name": "Unya - Sweet & Expressive Japanese",
+      "source": "preset"
+    }
+  }
+}

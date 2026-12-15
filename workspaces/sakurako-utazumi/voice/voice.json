@@ -1,0 +1,13 @@
+{
+  "recording": {
+    "source": "recording",
+    "file": "Sakurako_Gachaget.ogg"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "ee9JS5oQ8buXbjiHMnz8",
+      "name": "Kanami - Clear, Articulate",
+      "source": "preset"
+    }
+  }
+}

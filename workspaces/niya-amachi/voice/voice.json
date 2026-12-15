@@ -1,0 +1,14 @@
+{
+  "style": "very high-pitched voice, much higher than normal, bright, theatrical voice with dramatic flair and giggle",
+  "recording": {
+    "source": "recording",
+    "file": "Niya_Gachaget.ogg"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "1SC3s5PLmDl2QCUJCTMN",
+      "name": "Sumomo - Cute Japanese Anime Girl",
+      "source": "preset"
+    }
+  }
+}

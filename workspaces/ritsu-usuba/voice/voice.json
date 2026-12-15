@@ -1,0 +1,14 @@
+{
+  "style": "high, bright, eager teen voice with lively upward inflections",
+  "recording": {
+    "source": "recording",
+    "file": "Ritsu_Lobby_2.ogg"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "UiDW9qKjB9LaJDdoINsZ",
+      "name": "Kurumin - Cute Japanese Anime",
+      "source": "preset"
+    }
+  }
+}

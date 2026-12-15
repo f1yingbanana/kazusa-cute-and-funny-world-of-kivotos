@@ -1,0 +1,14 @@
+{
+  "style": "very high, expressive, slightly low, raspy, punchy voice with sharp exasperation",
+  "recording": {
+    "source": "recording",
+    "file": "Neru_Gachaget.ogg"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "4CrZuIW9am7gYAxgo2Af",
+      "name": "Shelley - Clear, Confident and British",
+      "source": "preset"
+    }
+  }
+}

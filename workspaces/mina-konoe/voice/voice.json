@@ -1,0 +1,14 @@
+{
+  "style": "low voice with a flat and husky texture, deep, resonant low voice with cool theatrical command",
+  "recording": {
+    "source": "recording",
+    "file": "Mina_Gachaget.ogg"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "obCt3PJwDboXIUqNye4e",
+      "name": "Sia - Warm & Real Companion",
+      "source": "preset"
+    }
+  }
+}

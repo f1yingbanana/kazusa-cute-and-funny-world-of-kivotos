@@ -1,0 +1,14 @@
+{
+  "style": "high-pitched voice, higher than normal, slow, airy, breathy voice with dreamy drawn-out vowels",
+  "recording": {
+    "source": "recording",
+    "file": "Chise_Gachaget.ogg"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "yPWBURQS57P0VcJh4deb",
+      "name": "Lida - Aggressive and Muffled",
+      "source": "preset"
+    }
+  }
+}

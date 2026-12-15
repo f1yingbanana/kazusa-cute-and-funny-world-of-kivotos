@@ -1,0 +1,14 @@
+{
+  "style": "very high-pitched voice, much higher than normal, voice shifting from bored sigh to startled squeak",
+  "recording": {
+    "source": "recording",
+    "file": "Sora_Shop_In_2.ogg"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "UiDW9qKjB9LaJDdoINsZ",
+      "name": "Kurumin - Cute Japanese Anime",
+      "source": "preset"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "style": "slightly higher-pitched than normal, quiet, breathy, slow voice with soft trailing pauses",
+  "recording": {
+    "source": "recording",
+    "file": "Hibiki_Gachaget.ogg"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "OPMFuXBnkGNrWUx7xtZY",
+      "name": "Unya - Sweet & Expressive Japanese",
+      "source": "preset"
+    }
+  }
+}

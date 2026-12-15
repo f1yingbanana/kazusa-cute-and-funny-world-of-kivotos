@@ -1,0 +1,14 @@
+{
+  "style": "very high-pitched voice, much higher than normal, soft, breathy, poised voice with gentle unhurried delivery",
+  "recording": {
+    "source": "recording",
+    "file": "Akane_Gachaget.ogg"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "UiDW9qKjB9LaJDdoINsZ",
+      "name": "Kurumin - Cute Japanese Anime",
+      "source": "preset"
+    }
+  }
+}

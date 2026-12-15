@@ -1,0 +1,14 @@
+{
+  "style": "very soft, airy, slow, whisper-close dreamy voice",
+  "recording": {
+    "source": "recording",
+    "file": "Seia_Gachaget.ogg"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "5I5dvUIAoHkJi5p41hL1",
+      "name": "Honoka - Clear & Composed",
+      "source": "preset"
+    }
+  }
+}

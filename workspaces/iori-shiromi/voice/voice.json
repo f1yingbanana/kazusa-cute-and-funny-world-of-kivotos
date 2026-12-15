@@ -1,0 +1,14 @@
+{
+  "style": "slightly low, crisp, firm voice with confident delivery",
+  "recording": {
+    "source": "recording",
+    "file": "Iori_Gachaget.ogg"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "UiDW9qKjB9LaJDdoINsZ",
+      "name": "Kurumin - Cute Japanese Anime",
+      "source": "preset"
+    }
+  }
+}

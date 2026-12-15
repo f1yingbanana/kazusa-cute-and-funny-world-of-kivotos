@@ -1,0 +1,14 @@
+{
+  "style": "very high, squeaky child voice with flustered formality",
+  "recording": {
+    "source": "recording",
+    "file": "Kokona_Gachaget.ogg"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "UiDW9qKjB9LaJDdoINsZ",
+      "name": "Kurumin - Cute Japanese Anime",
+      "source": "preset"
+    }
+  }
+}

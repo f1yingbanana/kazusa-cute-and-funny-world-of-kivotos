@@ -1,0 +1,14 @@
+{
+  "style": "high, expressive",
+  "recording": {
+    "source": "recording",
+    "file": "Rabu_Gachaget.ogg"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "orJJwOpc1v9dJbhXKsPq",
+      "name": "KawaIIchan - Cute & Friendly",
+      "source": "preset"
+    }
+  }
+}

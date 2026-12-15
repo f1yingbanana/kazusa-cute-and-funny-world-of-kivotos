@@ -1,0 +1,14 @@
+{
+  "style": "slightly higher-pitched than normal, clear, calm voice with sincere, composed delivery",
+  "recording": {
+    "source": "recording",
+    "file": "Suzumi_Gachaget.ogg"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "5I5dvUIAoHkJi5p41hL1",
+      "name": "Honoka - Clear & Composed",
+      "source": "preset"
+    }
+  }
+}

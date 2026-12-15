@@ -1,0 +1,14 @@
+{
+  "style": "poised, articulate, teasing voice with polite theatrical cadence",
+  "recording": {
+    "source": "recording",
+    "file": "Fuyu_Gachaget.ogg"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "LKxkO9LRDlHs9Bn5f0J2",
+      "name": "Naomi - Inviting, Clear & Relaxing",
+      "source": "preset"
+    }
+  }
+}

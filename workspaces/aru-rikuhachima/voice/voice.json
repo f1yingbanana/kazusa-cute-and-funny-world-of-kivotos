@@ -1,0 +1,14 @@
+{
+  "style": "rich, theatrical voice with smug chuckles and dramatic pauses",
+  "recording": {
+    "source": "recording",
+    "file": "Aru_Gachaget.ogg"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "8kgj5469z1URcH4MB2G4",
+      "name": "Sakuya - Cheerful and Clear",
+      "source": "preset"
+    }
+  }
+}

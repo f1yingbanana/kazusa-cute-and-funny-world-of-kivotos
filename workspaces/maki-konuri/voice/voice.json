@@ -1,0 +1,13 @@
+{
+  "recording": {
+    "source": "recording",
+    "file": "Maki_Lobby_5.ogg"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "KgETZ36CCLD1Cob4xpkv",
+      "name": "Romaco - Cheerful, Clear and Full",
+      "source": "preset"
+    }
+  }
+}

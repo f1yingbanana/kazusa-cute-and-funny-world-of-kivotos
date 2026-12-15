@@ -1,0 +1,14 @@
+{
+  "style": "high voice with a expressive and bright texture",
+  "recording": {
+    "source": "recording",
+    "file": "Wakamo_Gachaget.ogg"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "orJJwOpc1v9dJbhXKsPq",
+      "name": "KawaIIchan - Cute & Friendly",
+      "source": "preset"
+    }
+  }
+}

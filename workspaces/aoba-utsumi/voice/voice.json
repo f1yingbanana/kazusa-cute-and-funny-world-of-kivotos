@@ -1,0 +1,14 @@
+{
+  "style": "slightly lower-pitched than normal, thin, breathy voice with timid halting stammers",
+  "recording": {
+    "source": "recording",
+    "file": "Aoba_Gachaget.ogg"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "UiDW9qKjB9LaJDdoINsZ",
+      "name": "Kurumin - Cute Japanese Anime",
+      "source": "preset"
+    }
+  }
+}

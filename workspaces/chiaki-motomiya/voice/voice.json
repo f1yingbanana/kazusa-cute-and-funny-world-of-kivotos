@@ -1,0 +1,14 @@
+{
+  "style": "high-pitched voice, higher than normal, exuberant, loud voice with rapid dramatic shouts",
+  "recording": {
+    "source": "recording",
+    "file": "Chiaki_Gachaget.ogg"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "KgETZ36CCLD1Cob4xpkv",
+      "name": "Romaco - Cheerful, Clear and Full",
+      "source": "preset"
+    }
+  }
+}

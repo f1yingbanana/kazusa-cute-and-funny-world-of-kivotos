@@ -1,0 +1,14 @@
+{
+  "style": "flat voice, low, rich, dignified voice with formal steady poise",
+  "recording": {
+    "source": "recording",
+    "file": "Hasumi_Gachaget.ogg"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "qbfQuoRJv1T3ei3qV4bc",
+      "name": "Kazuha - Warm & Friendly",
+      "source": "preset"
+    }
+  }
+}

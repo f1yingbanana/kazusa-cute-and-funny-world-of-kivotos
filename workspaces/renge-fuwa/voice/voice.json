@@ -1,0 +1,14 @@
+{
+  "style": "expressive, husky voice",
+  "recording": {
+    "source": "recording",
+    "file": "Renge_Gachaget.ogg"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "YGp6JB3tCVJQLgpNjJ4Y",
+      "name": "Sakshi - Relatable Reel Storyteller",
+      "source": "preset"
+    }
+  }
+}

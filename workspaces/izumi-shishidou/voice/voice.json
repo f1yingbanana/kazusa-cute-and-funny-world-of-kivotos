@@ -1,0 +1,14 @@
+{
+  "style": "slightly high voice with a expressive texture, high, sunny, bubbly voice with cheerful energy",
+  "recording": {
+    "source": "recording",
+    "file": "Izumi_Gachaget.ogg"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "UiDW9qKjB9LaJDdoINsZ",
+      "name": "Kurumin - Cute Japanese Anime",
+      "source": "preset"
+    }
+  }
+}

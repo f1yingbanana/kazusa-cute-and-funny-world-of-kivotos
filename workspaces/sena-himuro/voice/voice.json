@@ -1,0 +1,14 @@
+{
+  "style": "low, flat, clinical voice with calm, deadpan formality",
+  "recording": {
+    "source": "recording",
+    "file": "Sena_Gachaget.ogg"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "5I5dvUIAoHkJi5p41hL1",
+      "name": "Honoka - Clear & Composed",
+      "source": "preset"
+    }
+  }
+}

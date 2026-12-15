@@ -1,0 +1,14 @@
+{
+  "style": "very high voice with a expressive and bright texture, very high, bubbly, cheerful voice with bright leaps",
+  "recording": {
+    "source": "recording",
+    "file": "Hanae_Growup_4.ogg"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "UiDW9qKjB9LaJDdoINsZ",
+      "name": "Kurumin - Cute Japanese Anime",
+      "source": "preset"
+    }
+  }
+}

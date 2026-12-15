@@ -1,0 +1,14 @@
+{
+  "style": "slightly high, airy voice with dreamy, stretched vowels",
+  "recording": {
+    "source": "recording",
+    "file": "Natsu_Gachaget.ogg"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "6awt6FKyZGV0HyQEwisX",
+      "name": "Suzu - Cute, Clear & Calm",
+      "source": "preset"
+    }
+  }
+}

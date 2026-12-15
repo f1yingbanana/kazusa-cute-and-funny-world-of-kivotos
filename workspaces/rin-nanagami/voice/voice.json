@@ -1,0 +1,14 @@
+{
+  "style": "calm, crisp, formal young adult woman voice",
+  "recording": {
+    "source": "recording",
+    "file": "Rin_RaidLobby_In_2.ogg"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "g6xIsTj2HwM6VR4iXFCw",
+      "name": "Jessica Anne Bogart - Chatty and Friendly",
+      "source": "preset"
+    }
+  }
+}

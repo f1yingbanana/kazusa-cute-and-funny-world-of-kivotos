@@ -1,0 +1,14 @@
+{
+  "style": "slightly low, low, hushed, breathy voice with slow, calm delivery",
+  "recording": {
+    "source": "recording",
+    "file": "Shiroko＊Terror_Gachaget.ogg"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "JDbrk1l8iJW80Ln72Hoj",
+      "name": "kagura - Anime Tender Narrator",
+      "source": "preset"
+    }
+  }
+}

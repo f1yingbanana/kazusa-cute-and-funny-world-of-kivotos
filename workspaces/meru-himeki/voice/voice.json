@@ -1,0 +1,14 @@
+{
+  "style": "very high, squeaky bright voice with bouncy chatty lilt",
+  "recording": {
+    "source": "recording",
+    "file": "Meru_Gachaget.ogg"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "B8gJV1IhpuegLxdpXFOE",
+      "name": "Kuon - Cheerful, Clear and Steady",
+      "source": "preset"
+    }
+  }
+}

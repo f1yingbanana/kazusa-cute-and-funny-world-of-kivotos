@@ -1,0 +1,14 @@
+{
+  "style": "very high, bright, high, shaky, breathy voice bursting into squeaky excitement",
+  "recording": {
+    "source": "recording",
+    "file": "Nodoka_Gachaget.ogg"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "UiDW9qKjB9LaJDdoINsZ",
+      "name": "Kurumin - Cute Japanese Anime",
+      "source": "preset"
+    }
+  }
+}

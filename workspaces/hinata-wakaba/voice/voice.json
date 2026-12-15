@@ -1,0 +1,14 @@
+{
+  "style": "very high",
+  "recording": {
+    "source": "recording",
+    "file": "Hinata_Gachaget.ogg"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "yPWBURQS57P0VcJh4deb",
+      "name": "Lida - Aggressive and Muffled",
+      "source": "preset"
+    }
+  }
+}

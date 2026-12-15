@@ -1,0 +1,13 @@
+{
+  "recording": {
+    "source": "recording",
+    "file": "Hikari_Gachaget.ogg"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "OPMFuXBnkGNrWUx7xtZY",
+      "name": "Unya - Sweet & Expressive Japanese",
+      "source": "preset"
+    }
+  }
+}

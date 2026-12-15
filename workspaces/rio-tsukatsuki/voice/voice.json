@@ -1,0 +1,14 @@
+{
+  "style": "slightly low, flat, husky",
+  "recording": {
+    "source": "recording",
+    "file": "Rio_Gachaget.ogg"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "ndhXipMAqMr3FH1e3teh",
+      "name": "Rin - Bright & Energetic Anime",
+      "source": "preset"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "style": "low, warm, composed young adult voice with steady calm",
+  "recording": {
+    "source": "recording",
+    "file": "Chihiro_Gachaget.ogg"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "gARvXPexe5VF3cKZBian",
+      "name": "Mitsuki - inviting, Steady and Clear",
+      "source": "preset"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "style": "very high, high, bright, earnest voice with a flustered laugh",
+  "recording": {
+    "source": "recording",
+    "file": "Hifumi_Gachaget.ogg"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "UiDW9qKjB9LaJDdoINsZ",
+      "name": "Kurumin - Cute Japanese Anime",
+      "source": "preset"
+    }
+  }
+}

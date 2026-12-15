@@ -1,0 +1,14 @@
+{
+  "style": "high, bright",
+  "recording": {
+    "source": "recording",
+    "file": "Ayane_Gachaget.ogg"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "JTlYtJrcTzPC71hMLOxo",
+      "name": "Yuki",
+      "source": "preset"
+    }
+  }
+}

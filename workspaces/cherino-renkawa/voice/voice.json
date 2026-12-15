@@ -1,0 +1,14 @@
+{
+  "style": "high, expressive, bright",
+  "recording": {
+    "source": "recording",
+    "file": "Cherino_Gachaget.ogg"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "UiDW9qKjB9LaJDdoINsZ",
+      "name": "Kurumin - Cute Japanese Anime",
+      "source": "preset"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "style": "slightly low voice with a raspy texture",
+  "recording": {
+    "source": "recording",
+    "file": "Kazusa_Gachaget.ogg"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "gARvXPexe5VF3cKZBian",
+      "name": "Mitsuki - inviting, Steady and Clear",
+      "source": "preset"
+    }
+  }
+}
