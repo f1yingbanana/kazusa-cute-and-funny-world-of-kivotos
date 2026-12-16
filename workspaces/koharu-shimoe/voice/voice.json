@@ -1,0 +1,14 @@
+{
+  "style": "high, bright, breathy, high, flustered voice shifting from shy to defensive",
+  "recording": {
+    "source": "recording",
+    "file": "Koharu_Gachaget.ogg"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "etp1PCA4xqEUOa61C7BP",
+      "name": "Sky - Gentle Japanese Storyteller",
+      "source": "preset"
+    }
+  }
+}

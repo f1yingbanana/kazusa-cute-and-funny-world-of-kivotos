@@ -1,0 +1,14 @@
+{
+  "style": "very high-pitched voice, much higher than normal, bright, ringing voice with rapid broadcaster energy",
+  "recording": {
+    "source": "recording",
+    "file": "Shinon_UIBattlePassLobby_1.ogg"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "KgETZ36CCLD1Cob4xpkv",
+      "name": "Romaco - Cheerful, Clear and Full",
+      "source": "preset"
+    }
+  }
+}

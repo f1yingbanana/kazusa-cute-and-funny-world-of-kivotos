@@ -1,0 +1,14 @@
+{
+  "style": "delicate, airy, poised voice with a soft chuckle",
+  "recording": {
+    "source": "recording",
+    "file": "Himari_Gachaget.ogg"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "1SC3s5PLmDl2QCUJCTMN",
+      "name": "Sumomo - Cute Japanese Anime Girl",
+      "source": "preset"
+    }
+  }
+}

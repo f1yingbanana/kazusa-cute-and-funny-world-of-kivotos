@@ -1,0 +1,14 @@
+{
+  "style": "very high, bubbly, excited young child voice",
+  "recording": {
+    "source": "recording",
+    "file": "Ibuki_Gachaget.ogg"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "B8gJV1IhpuegLxdpXFOE",
+      "name": "Kuon - Cheerful, Clear and Steady",
+      "source": "preset"
+    }
+  }
+}

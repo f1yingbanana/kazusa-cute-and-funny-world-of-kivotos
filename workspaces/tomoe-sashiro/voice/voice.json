@@ -1,0 +1,14 @@
+{
+  "style": "high-pitched voice, higher than normal, warm, bright, polite voice with eager rising inflections",
+  "recording": {
+    "source": "recording",
+    "file": "Tomoe_Gachaget.ogg"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "9wuWjGIR6FYAWDzxx9um",
+      "name": "Amuro -  Cute & Mature",
+      "source": "preset"
+    }
+  }
+}

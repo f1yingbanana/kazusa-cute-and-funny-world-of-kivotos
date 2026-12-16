@@ -1,0 +1,14 @@
+{
+  "style": "bright, slow, poised, slightly breathy regal teen voice",
+  "recording": {
+    "source": "recording",
+    "file": "Kisaki_Gachaget.ogg"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "YrjQzSff84xpF7UDKIVg",
+      "name": "Nagisa - Bright, Friendly & Clear",
+      "source": "preset"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "style": "low, husky, weary voice with dry firm delivery",
+  "recording": {
+    "source": "recording",
+    "file": "Kanna_Gachaget.ogg"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "Y1MbyJQ0FaQzZkS0d9LB",
+      "name": "Hyein Ku - Japanese News",
+      "source": "preset"
+    }
+  }
+}

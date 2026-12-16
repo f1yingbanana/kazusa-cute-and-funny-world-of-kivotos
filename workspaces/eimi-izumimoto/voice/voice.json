@@ -1,0 +1,13 @@
+{
+  "recording": {
+    "source": "recording",
+    "file": "Eimi_Lobby_4.ogg"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "etp1PCA4xqEUOa61C7BP",
+      "name": "Sky - Gentle Japanese Storyteller",
+      "source": "preset"
+    }
+  }
+}

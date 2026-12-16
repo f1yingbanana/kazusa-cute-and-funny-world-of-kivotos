@@ -1,0 +1,14 @@
+{
+  "style": "low voice with a flat and husky texture",
+  "recording": {
+    "source": "recording",
+    "file": "Utaha_Relationship_Up_1.ogg"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "1SC3s5PLmDl2QCUJCTMN",
+      "name": "Sumomo - Cute Japanese Anime Girl",
+      "source": "preset"
+    }
+  }
+}

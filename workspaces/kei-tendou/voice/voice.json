@@ -1,0 +1,14 @@
+{
+  "style": "crisp, composed, clear young voice with cool formality",
+  "recording": {
+    "source": "recording",
+    "file": "Kei_Gachaget.ogg"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "gARvXPexe5VF3cKZBian",
+      "name": "Mitsuki - inviting, Steady and Clear",
+      "source": "preset"
+    }
+  }
+}

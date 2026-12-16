@@ -1,0 +1,14 @@
+{
+  "style": "extremely high-pitched voice, far higher than normal, brisk, excitable voice with chirpy bursts",
+  "recording": {
+    "source": "recording",
+    "file": "Izuna_Gachaget.ogg"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "KgETZ36CCLD1Cob4xpkv",
+      "name": "Romaco - Cheerful, Clear and Full",
+      "source": "preset"
+    }
+  }
+}

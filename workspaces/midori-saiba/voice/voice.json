@@ -1,0 +1,14 @@
+{
+  "style": "very high-pitched voice, much higher than normal, clear young girl voice with eager polite lilt",
+  "recording": {
+    "source": "recording",
+    "file": "Midori_Lobby_2.ogg"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "JTlYtJrcTzPC71hMLOxo",
+      "name": "Yuki",
+      "source": "preset"
+    }
+  }
+}

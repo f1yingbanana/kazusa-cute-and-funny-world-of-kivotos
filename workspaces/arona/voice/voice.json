@@ -1,0 +1,14 @@
+{
+  "style": "very high-pitched voice, much higher than normal, bright, chirpy voice with brisk eager cadence",
+  "recording": {
+    "source": "recording",
+    "file": "Arona_Work_Talk_3.ogg"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "UiDW9qKjB9LaJDdoINsZ",
+      "name": "Kurumin - Cute Japanese Anime",
+      "source": "preset"
+    }
+  }
+}

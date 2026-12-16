@@ -1,0 +1,14 @@
+{
+  "style": "low, firm, commanding voice with brisk clipped authority",
+  "recording": {
+    "source": "recording",
+    "file": "Marina_Gachaget.ogg"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "cJ9DlPzdKzPVRkzaS9eY",
+      "name": "Nerea - Natural and Upbeat",
+      "source": "preset"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "style": "high, bright",
+  "recording": {
+    "source": "recording",
+    "file": "Mimori_Gachaget.ogg"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "UiDW9qKjB9LaJDdoINsZ",
+      "name": "Kurumin - Cute Japanese Anime",
+      "source": "preset"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "style": "slightly lower-pitched than normal, relaxed, playful -range voice with breezy casual banter",
+  "recording": {
+    "source": "recording",
+    "file": "Konoka_Gachaget.ogg"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "S6gGWCDqT9PkVLNRMtGK",
+      "name": "Haru - Relaxing, Calm & Natural",
+      "source": "preset"
+    }
+  }
+}

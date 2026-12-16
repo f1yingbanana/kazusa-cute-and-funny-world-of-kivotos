@@ -1,0 +1,14 @@
+{
+  "style": "slightly high, smooth, delicate voice with refined, ladylike cadence",
+  "recording": {
+    "source": "recording",
+    "file": "Takane_Gachaget.ogg"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "1SC3s5PLmDl2QCUJCTMN",
+      "name": "Sumomo - Cute Japanese Anime Girl",
+      "source": "preset"
+    }
+  }
+}

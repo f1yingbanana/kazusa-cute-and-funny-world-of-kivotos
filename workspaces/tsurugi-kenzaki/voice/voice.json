@@ -1,0 +1,14 @@
+{
+  "style": "slightly higher-pitched than normal, flustered, shaky, raspy voice that lurches into manic shouting",
+  "recording": {
+    "source": "recording",
+    "file": "Tsurugi_Lobby_1.ogg"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "1SC3s5PLmDl2QCUJCTMN",
+      "name": "Sumomo - Cute Japanese Anime Girl",
+      "source": "preset"
+    }
+  }
+}

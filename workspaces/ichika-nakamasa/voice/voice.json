@@ -1,0 +1,14 @@
+{
+  "style": "warm, lively, friendly voice with casual upbeat endings",
+  "recording": {
+    "source": "recording",
+    "file": "Ichika_Gachaget.ogg"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "LKxkO9LRDlHs9Bn5f0J2",
+      "name": "Naomi - Inviting, Clear & Relaxing",
+      "source": "preset"
+    }
+  }
+}

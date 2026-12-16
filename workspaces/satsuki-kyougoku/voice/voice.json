@@ -1,0 +1,14 @@
+{
+  "style": "high voice, breathy, silky, teasing voice with slow, playful lilt",
+  "recording": {
+    "source": "recording",
+    "file": "Satsuki_Gachaget.ogg"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "OPMFuXBnkGNrWUx7xtZY",
+      "name": "Unya - Sweet & Expressive Japanese",
+      "source": "preset"
+    }
+  }
+}

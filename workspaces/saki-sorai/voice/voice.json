@@ -1,0 +1,14 @@
+{
+  "style": "slightly low, crisp, blunt voice with firm, serious delivery",
+  "recording": {
+    "source": "recording",
+    "file": "Saki_Gachaget.ogg"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "ndhXipMAqMr3FH1e3teh",
+      "name": "Rin - Bright & Energetic Anime",
+      "source": "preset"
+    }
+  }
+}

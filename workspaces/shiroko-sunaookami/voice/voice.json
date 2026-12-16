@@ -1,0 +1,14 @@
+{
+  "style": "quiet, soft, flat middle voice with slow, measured pauses",
+  "recording": {
+    "source": "recording",
+    "file": "Shiroko_Gachaget.ogg"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "OPMFuXBnkGNrWUx7xtZY",
+      "name": "Unya - Sweet & Expressive Japanese",
+      "source": "preset"
+    }
+  }
+}

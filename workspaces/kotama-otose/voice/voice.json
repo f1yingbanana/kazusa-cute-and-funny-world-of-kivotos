@@ -1,0 +1,14 @@
+{
+  "style": "soft, airy quiet voice with calm, measured phrasing",
+  "recording": {
+    "source": "recording",
+    "file": "Kotama_Gachaget.ogg"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "6awt6FKyZGV0HyQEwisX",
+      "name": "Suzu - Cute, Clear & Calm",
+      "source": "preset"
+    }
+  }
+}

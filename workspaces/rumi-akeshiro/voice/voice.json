@@ -1,0 +1,14 @@
+{
+  "style": "low voice with a husky texture",
+  "recording": {
+    "source": "recording",
+    "file": "Rumi_Gachaget.ogg"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "ee9JS5oQ8buXbjiHMnz8",
+      "name": "Kanami - Clear, Articulate",
+      "source": "preset"
+    }
+  }
+}

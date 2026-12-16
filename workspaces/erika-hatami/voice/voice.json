@@ -1,0 +1,14 @@
+{
+  "style": "breezy, upbeat, casual teen voice with playful greeting",
+  "recording": {
+    "source": "recording",
+    "file": "Erika_Gachaget.ogg"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "f20lVJazYTXciobwzp7T",
+      "name": "Yuka - Soothing",
+      "source": "preset"
+    }
+  }
+}

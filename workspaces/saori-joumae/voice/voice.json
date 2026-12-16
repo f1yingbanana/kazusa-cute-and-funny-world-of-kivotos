@@ -1,0 +1,14 @@
+{
+  "style": "low voice with a flat and husky texture, very low, husky, stoic voice with slow, measured pauses",
+  "recording": {
+    "source": "recording",
+    "file": "Saori_Gachaget.ogg"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "ycnVZkubCHmToWMFyb2N",
+      "name": "Itsuka - Calm Japanese",
+      "source": "preset"
+    }
+  }
+}

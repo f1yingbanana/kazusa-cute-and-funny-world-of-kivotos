@@ -1,0 +1,14 @@
+{
+  "style": "quiet, low, breathy voice with flat exhausted delivery",
+  "recording": {
+    "source": "recording",
+    "file": "Misaki_Gachaget.ogg"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "wcs09USXSN5Bl7FXohVZ",
+      "name": "Satomi - Calm, Smooth and Clear",
+      "source": "preset"
+    }
+  }
+}

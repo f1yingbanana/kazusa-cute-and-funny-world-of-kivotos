@@ -1,0 +1,14 @@
+{
+  "style": "very low-pitched voice, much lower than normal, quiet, breathy voice with sleepy, gentle cadence",
+  "recording": {
+    "source": "recording",
+    "file": "Rana_Gachaget.ogg"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "yPWBURQS57P0VcJh4deb",
+      "name": "Lida - Aggressive and Muffled",
+      "source": "preset"
+    }
+  }
+}

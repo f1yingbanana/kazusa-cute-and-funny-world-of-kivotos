@@ -1,0 +1,14 @@
+{
+  "style": "quiet, breathy, understated voice with flat measured pauses",
+  "recording": {
+    "source": "recording",
+    "file": "Azusa_Gachaget.ogg"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "6awt6FKyZGV0HyQEwisX",
+      "name": "Suzu - Cute, Clear & Calm",
+      "source": "preset"
+    }
+  }
+}

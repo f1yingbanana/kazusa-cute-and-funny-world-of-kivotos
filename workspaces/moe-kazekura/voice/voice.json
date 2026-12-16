@@ -1,0 +1,14 @@
+{
+  "style": "bright, slightly nasal casual voice with cheeky snicker",
+  "recording": {
+    "source": "recording",
+    "file": "Moe_Gachaget.ogg"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "uYwU1hsbnP5viqq9qhob",
+      "name": "Irohauta - Bratty Anime female",
+      "source": "preset"
+    }
+  }
+}

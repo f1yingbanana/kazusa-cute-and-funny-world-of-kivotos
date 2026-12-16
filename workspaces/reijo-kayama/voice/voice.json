@@ -1,0 +1,14 @@
+{
+  "style": "low, flat, husky, calm, low, composed young woman voice with formal poise",
+  "recording": {
+    "source": "recording",
+    "file": "Reijo_Gachaget.ogg"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "iTqcz0mjbxzCZAfsqojU",
+      "name": "Nao - Cute, Playful & Bright",
+      "source": "preset"
+    }
+  }
+}

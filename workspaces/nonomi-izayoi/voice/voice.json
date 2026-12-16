@@ -1,0 +1,14 @@
+{
+  "style": "high-pitched voice, higher than normal, sweet, sunny voice with relaxed, bubbly warmth",
+  "recording": {
+    "source": "recording",
+    "file": "Nonomi_Gachaget.ogg"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "yPWBURQS57P0VcJh4deb",
+      "name": "Lida - Aggressive and Muffled",
+      "source": "preset"
+    }
+  }
+}

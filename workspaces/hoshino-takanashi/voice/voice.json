@@ -1,0 +1,14 @@
+{
+  "style": "very high-pitched voice, much higher than normal, sleepy, soft, drawling voice starting with a yawn",
+  "recording": {
+    "source": "recording",
+    "file": "Hoshino_Gachaget.ogg"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "uYwU1hsbnP5viqq9qhob",
+      "name": "Irohauta - Bratty Anime female",
+      "source": "preset"
+    }
+  }
+}

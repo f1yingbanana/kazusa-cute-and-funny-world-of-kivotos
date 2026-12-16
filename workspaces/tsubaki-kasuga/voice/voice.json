@@ -1,0 +1,14 @@
+{
+  "style": "very high voice with a flat and bright texture",
+  "recording": {
+    "source": "recording",
+    "file": "Tsubaki_Gachaget.ogg"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "UiDW9qKjB9LaJDdoINsZ",
+      "name": "Kurumin - Cute Japanese Anime",
+      "source": "preset"
+    }
+  }
+}

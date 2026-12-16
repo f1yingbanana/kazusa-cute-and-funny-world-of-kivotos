@@ -1,0 +1,14 @@
+{
+  "style": "high, expressive",
+  "recording": {
+    "source": "recording",
+    "file": "Noa_Gachaget.ogg"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "OPMFuXBnkGNrWUx7xtZY",
+      "name": "Unya - Sweet & Expressive Japanese",
+      "source": "preset"
+    }
+  }
+}

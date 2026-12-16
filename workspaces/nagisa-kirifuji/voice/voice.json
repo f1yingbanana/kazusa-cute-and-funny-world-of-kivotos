@@ -1,0 +1,14 @@
+{
+  "style": "high voice with a bright texture",
+  "recording": {
+    "source": "recording",
+    "file": "Nagisa_Gachaget.ogg"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "H7OsgnLXrI3SazKbLfLC",
+      "name": "Lily - Warm, Friendly, Clear",
+      "source": "preset"
+    }
+  }
+}

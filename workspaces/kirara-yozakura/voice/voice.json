@@ -1,0 +1,14 @@
+{
+  "style": "high-pitched voice, higher than normal, bright, bubbly voice with playful upbeat energy",
+  "recording": {
+    "source": "recording",
+    "file": "Kirara_Gachaget.ogg"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "UiDW9qKjB9LaJDdoINsZ",
+      "name": "Kurumin - Cute Japanese Anime",
+      "source": "preset"
+    }
+  }
+}

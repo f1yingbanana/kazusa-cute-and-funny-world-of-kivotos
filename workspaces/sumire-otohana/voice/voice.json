@@ -1,0 +1,14 @@
+{
+  "style": "slightly low, clear, firm voice with earnest, focused delivery",
+  "recording": {
+    "source": "recording",
+    "file": "Sumire_Gachaget.ogg"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "ozfS3gQtjFX3kQyJ12dX",
+      "name": "Saori - Warm, Clear and Measured",
+      "source": "preset"
+    }
+  }
+}

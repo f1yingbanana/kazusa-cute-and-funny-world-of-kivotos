@@ -1,0 +1,14 @@
+{
+  "style": "very high-pitched voice, much higher than normal, excitable, squeaky child voice with bouncy energy",
+  "recording": {
+    "source": "recording",
+    "file": "Kaede_Gachaget.ogg"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "UiDW9qKjB9LaJDdoINsZ",
+      "name": "Kurumin - Cute Japanese Anime",
+      "source": "preset"
+    }
+  }
+}

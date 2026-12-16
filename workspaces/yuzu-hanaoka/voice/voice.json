@@ -1,0 +1,14 @@
+{
+  "style": "small, thin, timid voice with fragile wavering pauses",
+  "recording": {
+    "source": "recording",
+    "file": "Yuzu_Gachaget.ogg"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "UiDW9qKjB9LaJDdoINsZ",
+      "name": "Kurumin - Cute Japanese Anime",
+      "source": "preset"
+    }
+  }
+}

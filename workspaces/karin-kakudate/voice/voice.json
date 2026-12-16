@@ -1,0 +1,14 @@
+{
+  "style": "cool, low, smooth voice with deliberate calm pauses",
+  "recording": {
+    "source": "recording",
+    "file": "Karin_Gachaget.ogg"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "ngvNHfiCrXLPAHcTrZK1",
+      "name": "Aki - Friendly, Clear and Natural",
+      "source": "preset"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "style": "high voice with a flat and bright texture",
+  "recording": {
+    "source": "recording",
+    "file": "Juri_Gachaget.ogg"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "UiDW9qKjB9LaJDdoINsZ",
+      "name": "Kurumin - Cute Japanese Anime",
+      "source": "preset"
+    }
+  }
+}

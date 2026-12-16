@@ -1,0 +1,14 @@
+{
+  "style": "high-pitched voice, higher than normal, crisp, clear, formal voice with brisk businesslike delivery",
+  "recording": {
+    "source": "recording",
+    "file": "Ako_Gachaget.ogg"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "UiDW9qKjB9LaJDdoINsZ",
+      "name": "Kurumin - Cute Japanese Anime",
+      "source": "preset"
+    }
+  }
+}

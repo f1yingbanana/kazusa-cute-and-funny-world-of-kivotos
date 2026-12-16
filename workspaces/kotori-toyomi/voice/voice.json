@@ -1,0 +1,14 @@
+{
+  "style": "very high",
+  "recording": {
+    "source": "recording",
+    "file": "Kotori_Lobby_4.ogg"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "B8gJV1IhpuegLxdpXFOE",
+      "name": "Kuon - Cheerful, Clear and Steady",
+      "source": "preset"
+    }
+  }
+}

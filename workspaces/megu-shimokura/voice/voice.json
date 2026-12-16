@@ -1,0 +1,14 @@
+{
+  "style": "high voice with a expressive and bright texture, high, exuberant bright voice with playful singsong rises",
+  "recording": {
+    "source": "recording",
+    "file": "Megu_Gachaget.ogg"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "KgETZ36CCLD1Cob4xpkv",
+      "name": "Romaco - Cheerful, Clear and Full",
+      "source": "preset"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "style": "slightly higher-pitched than normal, cool, clear, composed voice with steady deliberate phrasing",
+  "recording": {
+    "source": "recording",
+    "file": "Kikyou_Gachaget.ogg"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "8PfKHL4nZToWC3pbz9U9",
+      "name": "Rose - Inviting, Clear and Steady",
+      "source": "preset"
+    }
+  }
+}

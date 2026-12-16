@@ -1,0 +1,14 @@
+{
+  "style": "slightly higher-pitched than normal, loud, theatrical, brash voice with booming manic laugh",
+  "recording": {
+    "source": "recording",
+    "file": "Kasumi_Gachaget.ogg"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "XdbTvfQSkW1sgZYKdZdF",
+      "name": "Sakshi - Warm Bedtime Storyteller",
+      "source": "preset"
+    }
+  }
+}

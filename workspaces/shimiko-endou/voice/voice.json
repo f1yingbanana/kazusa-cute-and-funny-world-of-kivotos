@@ -1,0 +1,14 @@
+{
+  "style": "very high, expressive",
+  "recording": {
+    "source": "recording",
+    "file": "Shimiko_Gachaget.ogg"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "KgETZ36CCLD1Cob4xpkv",
+      "name": "Romaco - Cheerful, Clear and Full",
+      "source": "preset"
+    }
+  }
+}

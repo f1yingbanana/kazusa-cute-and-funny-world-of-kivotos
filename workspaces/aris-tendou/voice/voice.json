@@ -1,0 +1,14 @@
+{
+  "style": "high-pitched voice, higher than normal, clear, earnest, polite bright teen voice",
+  "recording": {
+    "source": "recording",
+    "file": "Arisu_Growup_2.ogg"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "UiDW9qKjB9LaJDdoINsZ",
+      "name": "Kurumin - Cute Japanese Anime",
+      "source": "preset"
+    }
+  }
+}

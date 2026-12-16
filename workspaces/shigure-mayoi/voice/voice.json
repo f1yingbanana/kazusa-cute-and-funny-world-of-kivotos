@@ -1,0 +1,13 @@
+{
+  "recording": {
+    "source": "recording",
+    "file": "Shigure_Gachaget.ogg"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "orJJwOpc1v9dJbhXKsPq",
+      "name": "KawaIIchan - Cute & Friendly",
+      "source": "preset"
+    }
+  }
+}

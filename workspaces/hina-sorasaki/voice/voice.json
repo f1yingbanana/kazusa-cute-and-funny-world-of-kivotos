@@ -1,0 +1,14 @@
+{
+  "style": "calm, low, flat",
+  "recording": {
+    "source": "recording",
+    "file": "Hina_Gachaget.ogg"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "6awt6FKyZGV0HyQEwisX",
+      "name": "Suzu - Cute, Clear & Calm",
+      "source": "preset"
+    }
+  }
+}

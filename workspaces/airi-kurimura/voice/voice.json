@@ -1,0 +1,14 @@
+{
+  "style": "high, high, bright, cheerful young teen voice with polite lilt",
+  "recording": {
+    "source": "recording",
+    "file": "Airi_Gachaget.ogg"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "UiDW9qKjB9LaJDdoINsZ",
+      "name": "Kurumin - Cute Japanese Anime",
+      "source": "preset"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "style": "very high, expressive, high, expressive voice shifting from sulky to eager",
+  "recording": {
+    "source": "recording",
+    "file": "Junko_Gachaget.ogg"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "etp1PCA4xqEUOa61C7BP",
+      "name": "Sky - Gentle Japanese Storyteller",
+      "source": "preset"
+    }
+  }
+}

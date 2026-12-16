@@ -1,0 +1,14 @@
+{
+  "style": "husky",
+  "recording": {
+    "source": "recording",
+    "file": "Shizuko_Gachaget.ogg"
+  },
+  "voices": {
+    "elevenlabs": {
+      "id": "uYwU1hsbnP5viqq9qhob",
+      "name": "Irohauta - Bratty Anime female",
+      "source": "preset"
+    }
+  }
+}
