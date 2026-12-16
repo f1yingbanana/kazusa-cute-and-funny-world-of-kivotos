@@ -43,6 +43,23 @@ test("migrates wrapped duplicate plans without touching other commitments", () =
   assert.equal(upsertShift(next, "2026-11-26", shift), next);
 });
 
+test("names the desk's chat when the world has one, and moves a plan to it", () => {
+  const plain = upsertShift("# Memory\n", "2026-11-26", shift);
+  const next = upsertShift(plain, "2026-11-26", shift, "chat:group:office1");
+  assert.equal((next.match(/\[HARD_BLOCK\]/g) ?? []).length, 1);
+  assert.ok(
+    next.includes(
+      "My turn at the SCHALE desk and in its chat, chat:group:office1; [[schale_student_duty",
+    ),
+  );
+  assert.equal(
+    upsertShift(next, "2026-11-26", shift, "chat:group:office1"),
+    next,
+  );
+  assert.throws(() => settings({ chat: "group:office1" }));
+  assert.equal(settings({ chat: "chat:group:office1" }).chat, "chat:group:office1");
+});
+
 test("new two-line plans stay byte-identical on subsequent runs", () => {
   const next = upsertShift("# Memory\n", "2026-11-26", shift);
   assert.equal(upsertShift(next, "2026-11-26", shift), next);

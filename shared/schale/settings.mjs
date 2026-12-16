@@ -23,7 +23,16 @@ export function settings(input = {}) {
     startupDelayMs: input.startupDelayMs ?? 10000,
     daysAhead: input.daysAhead ?? 3,
     shifts: input.shifts ?? DEFAULT_SHIFTS,
+    chat: input.chat ?? null,
   };
+  if (
+    result.chat !== null &&
+    (typeof result.chat !== "string" ||
+      !/^chat:group:[a-z0-9][a-z0-9_-]*$/.test(result.chat))
+  )
+    throw new Error(
+      "chat must be a group chat's address, like chat:group:abc123.",
+    );
   for (const [key, min, max] of [
     ["intervalMs", 1000, 86400000],
     ["startupDelayMs", 0, 86400000],
