@@ -11,6 +11,7 @@
   },
   "private": true,
   "kazusa": {
+    "cover": "shared/backdrops/view-kivotos/day.webp",
     "systemAgent": "arona",
     "defaultGroup": "After-School Sweets Club",
     "defaultUserCharacter": "sensei",
