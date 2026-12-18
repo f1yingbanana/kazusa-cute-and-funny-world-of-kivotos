@@ -14,6 +14,7 @@ build them from any source is Kazusa's guide: the `kazusa` skill's
 | `art/`    | Stickers, portraits, backdrops                    | `art-sources/portraits/`, `art-sources/backdrops/` |
 | `voices/` | Each character's recording and ElevenLabs voice   | `art-sources/voices/`             |
 | `story/`  | The lore update (World Wiki and character wikis) | `story-sources/` (read its README) |
+| `vectors/` | The World Wiki's shipped search vectors         | none                              |
 
 `art-sources/` and `story-sources/` are git-ignored: plans, labels and picks by
 hand live there, on the machine that made them. Downloads are cached outside
@@ -159,3 +160,26 @@ writers' tasks, and the checks run on what they wrote (`lint.mjs`, `kept.py`,
 `dashes.py`, `notation.py`). How they fit together, and the decisions, are in
 `story-sources/README.md`. `lint.mjs` and `footprint.mjs` load Kazusa's own
 code: from `$KAZUSA`, else a `kazusa` checkout beside this world's folder.
+
+## Search vectors
+
+`shared/memory-vectors.sqlite` holds every World Wiki passage's vector from
+Kazusa's default memory search model (`openai/text-embedding-3-small`, whichever
+provider serves it), so a new world searches its wiki by meaning from the
+first turn. Kazusa reads it beneath a world's own vectors and never writes it;
+passages a world adds or edits are embedded as usual. Characters' own wikis
+are left out: about 40,000 passages, 250 MB.
+
+Rebuild it whenever World Wiki pages change, before a release:
+
+```sh
+node --experimental-transform-types tools/vectors/vectors.mjs \
+  --from <a world>/.state/kazusa/memory-vectors.sqlite ...
+```
+
+Vectors are keyed by a passage's text, so any played world's cache gives its
+work. Passages none has are embedded with `EMBEDDINGS_API_KEY` (an OpenAI key,
+or another OpenAI-compatible host's with `EMBEDDINGS_BASE_URL`); without one
+they are left out and each world embeds them itself. The file uses 64 KB pages
+(6.6 KB a passage, about 51 MB for 8,162), and is written whole with its rows
+in hash order, so a rebuild of unchanged pages gives the same bytes.
