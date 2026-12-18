@@ -170,16 +170,28 @@ first turn. Kazusa reads it beneath a world's own vectors and never writes it;
 passages a world adds or edits are embedded as usual. Characters' own wikis
 are left out: about 40,000 passages, 250 MB.
 
-Rebuild it whenever World Wiki pages change, before a release:
+Before each release, check how much of the wiki it covers:
+
+```sh
+node --experimental-transform-types tools/vectors/vectors.mjs --check
+```
+
+It fails below 95% (`--min <percent>` to change that). It doesn't need to be
+rebuilt for every edit: vectors are keyed by a passage's text, so the file
+keeps covering every passage that didn't change, and a world embeds the few
+that did in the background. A rebuild adds a new 51 MB copy to the repo's
+history, so rebuild only when the check fails, as after a big lore update:
 
 ```sh
 node --experimental-transform-types tools/vectors/vectors.mjs \
   --from <a world>/.state/kazusa/memory-vectors.sqlite ...
 ```
 
-Vectors are keyed by a passage's text, so any played world's cache gives its
-work. Passages none has are embedded with `EMBEDDINGS_API_KEY` (an OpenAI key,
+A rebuild reuses the file's own vectors, and `--from` adds any played world's
+cache. Passages none has are embedded with `EMBEDDINGS_API_KEY` (an OpenAI key,
 or another OpenAI-compatible host's with `EMBEDDINGS_BASE_URL`); without one
-they are left out and each world embeds them itself. The file uses 64 KB pages
-(6.6 KB a passage, about 51 MB for 8,162), and is written whole with its rows
-in hash order, so a rebuild of unchanged pages gives the same bytes.
+they are left out and each world embeds them itself. Both commands load
+Kazusa's own code: from `--kazusa <checkout>`, else `$KAZUSA`, else a `kazusa`
+checkout beside this world's folder. The file uses 64 KB pages (6.6 KB a
+passage, about 51 MB for 8,162), and is written whole with its rows in hash
+order, so a rebuild of unchanged pages gives the same bytes.
