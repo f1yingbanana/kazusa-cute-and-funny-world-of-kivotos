@@ -91,7 +91,8 @@ through the normal memory retrieval pipeline. This is relevance-based
 retrieval, not a forced instruction inserted into every turn.
 
 Duty is in person: the rostered student goes to the SCHALE Office for the
-shift and works there. There is no duty chat to join.
+shift and works there. The template has no duty chat; a world that sets
+`chat` gets it named in each duty note, and the wiki pages never mention it.
 
 The general character skills contain no SCHALE-specific rules, and Perception
 has no duty-specific attention override.
