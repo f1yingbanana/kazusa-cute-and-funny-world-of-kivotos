@@ -34,10 +34,17 @@ const MODEL = "openai/text-embedding-3-small";
 const BATCH = 96;
 
 const args = process.argv.slice(2);
+/** Every value given after `flag`; a flag with none stops the run. */
 const values = (flag) =>
-  args.flatMap((arg, at) =>
-    arg === flag && args[at + 1] ? [args[at + 1]] : [],
-  );
+  args.flatMap((arg, at) => {
+    if (arg !== flag) return [];
+    const value = args[at + 1];
+    if (!value || value.startsWith("--")) {
+      console.error(`${flag} needs a value.`);
+      process.exit(2);
+    }
+    return [value];
+  });
 // Like the story tools: `--kazusa`, else `$KAZUSA`, else a checkout beside this world.
 const kazusa = path.resolve(
   values("--kazusa")[0] ?? process.env.KAZUSA ?? "../kazusa",
