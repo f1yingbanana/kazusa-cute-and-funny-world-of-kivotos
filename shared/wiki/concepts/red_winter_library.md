@@ -7,7 +7,6 @@ known:
   knowledge_liberation_front: close
   red_winter_school: knows
 parent: red_winter_school
-backdrop: red-winter-federal-library
 place_id: red_winter_library
 entry_minutes: 4
 connections:

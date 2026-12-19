@@ -6,7 +6,6 @@ summary: "The academy's big canteen: soup, black bread, kasha, pudding on Friday
 known:
   red_winter_school: knows
 parent: red_winter_school
-backdrop: third-communal-cafeteria
 place_id: red_winter_cafeteria
 entry_minutes: 2
 connections:

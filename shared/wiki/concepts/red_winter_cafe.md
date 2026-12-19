@@ -4,7 +4,6 @@ summary: "Warm café with nesting-doll shelves and a big front window over 3rd S
 known:
   red_winter_school: knows
 parent: red_winter_3rd_street
-backdrop: cafe-matryoshka
 place_id: red_winter_cafe
 entry_minutes: 1
 connections:

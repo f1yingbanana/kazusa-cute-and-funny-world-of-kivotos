@@ -2,7 +2,6 @@
 name: Cherino's Room
 summary: "The president's private bedroom behind the Presidential Office: canopy bed, a second pudding fridge, a stand of spare mustaches; guarded, locked from inside."
 parent: red_winter_secretariat
-backdrop: cherino-room
 place_id: room_cherino
 entry_minutes: 1
 map:

@@ -4,7 +4,6 @@ summary: Third-year classroom upstairs; homeroom 08:30, lessons until 15:30; clu
 known:
   shanhaijing_senior_secondary_school: knows
 parent: shanhaijing_lecture_hall
-backdrop: shanhaijing-class-1-a
 place_id: shanhaijing_class_3a
 entry_minutes: 1
 map:
