@@ -7,7 +7,6 @@ known:
   special_class_227: close
   red_winter_school: knows
 parent: red_winter_spec227
-backdrop: no-227-bathhouse
 place_id: red_winter_227_bathhouse
 entry_minutes: 2
 connections:

@@ -2,7 +2,6 @@
 name: Nodoka and Shigure's Room
 summary: "The one warm former classroom the two suspended students share: a stove, two cots, a big telescope at the window, jars of fruit kompot; door barred at night."
 parent: red_winter_spec227
-backdrop: nodoka-and-shigure-s-room
 place_id: room_nodoka_shigure
 entry_minutes: 1
 map:

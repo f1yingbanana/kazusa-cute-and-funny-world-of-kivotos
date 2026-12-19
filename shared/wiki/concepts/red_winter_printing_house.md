@@ -7,7 +7,6 @@ known:
   publishing_department: close
   red_winter_school: knows
 parent: red_winter_3rd_street
-backdrop: red-bear-printing-house
 place_id: red_winter_printing_house
 entry_minutes: 2
 connections:

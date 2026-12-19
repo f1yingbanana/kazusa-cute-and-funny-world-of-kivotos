@@ -4,7 +4,6 @@ summary: "Shanhaijing's main teaching hall: classrooms around a stone courtyard;
 known:
   shanhaijing_senior_secondary_school: knows
 parent: shanhaijing_school
-backdrop: wenchang-lecture-hall
 place_id: shanhaijing_lecture_hall
 entry_minutes: 3
 connections:

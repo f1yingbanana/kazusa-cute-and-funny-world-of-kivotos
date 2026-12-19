@@ -5,7 +5,6 @@ known:
   plum_blossom_garden: close
   shanhaijing_senior_secondary_school: knows
 parent: plum_garden_staff_house
-backdrop: plum-blossom-staff-kitchenette
 place_id: plum_staff_kitchenette
 entry_minutes: 1
 map:

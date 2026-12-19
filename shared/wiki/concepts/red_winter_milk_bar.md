@@ -5,7 +5,6 @@ known:
   special_class_227: close
   red_winter_school: heard of
 parent: red_winter_227_bathhouse
-backdrop: no-227-bathhouse-milk-bar
 place_id: red_winter_milk_bar
 entry_minutes: 1
 map:

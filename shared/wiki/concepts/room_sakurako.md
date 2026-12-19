@@ -2,7 +2,6 @@
 name: Sakurako's Room
 summary: "An austere cell: a narrow bed, a confession schedule on the wall, a trend magazine full of notes; locked when she's out, which is rarely far."
 parent: trinity_cathedral_cloister
-backdrop: room
 place_id: room_sakurako
 entry_minutes: 1
 map:

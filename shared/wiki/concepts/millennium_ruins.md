@@ -7,7 +7,6 @@ known:
   everyone: heard of
   millennium_school: knows
 parent: millennium_district
-backdrop: ruins
 place_id: millennium_ruins
 entry_minutes: 45
 connections:

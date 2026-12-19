@@ -2,7 +2,6 @@
 name: Wild Hunt Cistern Ruins
 summary: "An old underground cistern beneath a bastion, reached by a loose grate: cold water, vaulted stone, chisel marks on the pillars. Nobody else seems to know it."
 parent: wildhunt_rampart
-backdrop: wild-hunt-cistern-ruins
 place_id: wildhunt_cistern
 entry_minutes: 6
 map:

@@ -2,7 +2,6 @@
 name: Mari's Room
 summary: "A neat, sparse cell with a prayer corner under the window and letters stacked on the desk; locked."
 parent: trinity_cathedral_cloister
-backdrop: room
 place_id: room_mari
 entry_minutes: 1
 map:
