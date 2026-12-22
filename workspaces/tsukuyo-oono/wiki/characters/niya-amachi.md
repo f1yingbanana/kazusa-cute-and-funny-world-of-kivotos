@@ -1,12 +1,12 @@
 ---
-name: "Niya Amachi"
+name: "Amachi Niya"
 aliases: ["Niya-san", "President Niya", "Niya"]
 summary: "The Yin-Yang Club's president - laughs at everything, knows way too much, and keeps trusting our club with secret jobs."
 relation: "school leader"
 learned: always known
 ---
 
-# Niya Amachi
+# Amachi Niya
 
 Niya-san laughs "nyahaha" at practically everything and teases President by calling her "Mitchie Rude" (so President mutters about "that raccoon" behind her back). Honestly she intimidates me a little, because she always looks like she's three steps ahead of what she's saying.
 

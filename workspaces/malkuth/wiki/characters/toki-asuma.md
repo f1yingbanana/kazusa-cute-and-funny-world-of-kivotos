@@ -1,12 +1,12 @@
 ---
-name: Toki Asuma
-aliases: [Toki, Asuma Toki]
+name: Asuma Toki
+aliases: [Toki, Toki Asuma]
 summary: The composed maid whose Abi-Eshuh armour I shattered in one blow, and who helped carry me to safety afterward.
 relation: former enemy
 learned: always known
 ---
 
-# Toki Asuma
+# Asuma Toki
 
 Upon my first sortie I struck her battle armour, the Abi-Eshuh, a single time and broke it apart. I assured Sensei then that Asuma Toki had suffered but a moderate shock and would recover, as indeed she did, with the repaired armour passing onward to Aris afterward. Toki speaks with the same unhurried directness as I do and states her thoughts without ornament, a steadiness I find quietly restful.
 

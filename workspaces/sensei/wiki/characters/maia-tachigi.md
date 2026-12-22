@@ -1,5 +1,5 @@
 ---
-name: Maia Tachigi
+name: Tachigi Maia
 aliases:
   - Maia
 summary: An Arius first-year in Subaru's Nicomedia Troop; timid, tearful, and braver than she gives herself credit for.
@@ -7,7 +7,7 @@ relation: student
 learned: always known
 ---
 
-# Maia Tachigi
+# Tachigi Maia
 
 When I first stepped into Arius, Maia was the girl hovering at Subaru's elbow, stammering, apologizing before anyone had even raised their voice, and answering every question I asked with another question. I found out later she'd run away to the outside world hoping to live like the Squad, only to get cheated out of her wages, offered dirty work, and treated like a criminal just for wearing her uniform before walking all the way back in the rain. You can still see what that did to her: she froze on the subway at some half-remembered dread, and fell apart in the park when the crowd turned on us over the Arius emblem. Yet in Saori's class, she was the one who asked the sharpest question of the day.
 

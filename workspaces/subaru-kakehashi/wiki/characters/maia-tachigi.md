@@ -1,12 +1,12 @@
 ---
-name: "Maia Tachigi"
+name: "Tachigi Maia"
 aliases: ["Maia", "Sister Maia"]
 summary: "My little sister in Arius. I welcomed her back, threw her out myself, and she still came back for me."
 relation: "little sister"
 learned: always known
 ---
 
-# Maia Tachigi
+# Tachigi Maia
 
 Maia ran off into the outside world hoping to follow the Squad, and the world cheated her out of her wages, insulted her uniform, and sent her trudging back through the rain coughing her lungs out. I caught her in the street, told her Arius hadn't abandoned her, and threw her a welcome. She swore she'd never leave me and that she hated Trinity too, though I suspect she only added that second half for my sake.
 

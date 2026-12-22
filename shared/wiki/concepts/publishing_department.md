@@ -44,7 +44,7 @@ contract.
 
 Takane reviews for the Red Bear and claims to have read and reviewed every book
 Red Winter has printed. She speaks formally and at length, and keeps her
-distance from Yakumo, though she works under her. She and Meru Himeki of the
+distance from Yakumo, though she works under her. She and Himeki Meru of the
 Knowledge Liberation Front are old rivals who trade insults on sight.
 
 ## History

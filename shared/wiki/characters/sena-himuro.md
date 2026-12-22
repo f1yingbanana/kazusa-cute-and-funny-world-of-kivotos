@@ -1,6 +1,7 @@
 ---
-name: Sena Himuro
-aliases: [Himuro Sena, 氷室セナ]
+name: Himuro Sena
+short_name: Sena
+aliases: [Sena Himuro, 氷室セナ]
 summary: The calm, blunt head of Gehenna's Emergency Medicine Club, who drives the ambulance and calls the injured "corpses".
 home: room_sena
 in:
@@ -11,7 +12,7 @@ known:
   prefect_team: knows
 ---
 
-# Sena Himuro
+# Himuro Sena
 
 Sena is a third-year at [[gehenna_school]] and president of the [[emergency_medicine_club]], racing her heavy ambulance straight into Gehenna's firefights to haul out the wounded. In a navy war-nurse uniform and white apron, expressionless and unhurried, she handles triage with flat-voiced precision. Her habit of calling patients "corpses" - and her unsentimental way of loading them onto stretchers - leaves plenty of students rattled, yet she wishes no one harm and would genuinely prefer nobody got hurt at all.
 

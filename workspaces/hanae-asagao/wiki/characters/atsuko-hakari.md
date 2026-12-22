@@ -1,5 +1,5 @@
 ---
-name: "Atsuko Hakari"
+name: "Hakari Atsuko"
 aliases: ["Atsuko"]
 summary:
   "An Arius Squad girl who called me an energy pill and joked about trading me for her friend."
@@ -7,7 +7,7 @@ relation: "joker"
 learned: always known
 ---
 
-# Atsuko Hakari
+# Hakari Atsuko
 
 Atsuko's with Arius Squad! She joked about swapping someone named Hiyori for me, and said my cheerfulness is like an energy pill - which I'm pretty sure is a big compliment! Teehee! We rescued her too when we marched into Arius.
 

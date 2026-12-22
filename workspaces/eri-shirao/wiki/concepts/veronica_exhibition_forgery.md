@@ -6,7 +6,7 @@ learned: always known
 
 # The Veronica Exhibition Forgery
 
-Honestly, I barely know anything about the main scandal! Wild Hunt hosted the Veronica Special Exhibition, the Council swarmed the halls, and word goes an artist got arrested for forgery right at opening night. My only brush with it was small: a schoolmate I know from the library, Miyo Sakurai, found me at the Arts Information Center right after I spilled a tower of occult books and asked about a stone. I told her lapis lazuli - stone of the sky - gets ground into ultramarine pigment, and she thanked me and hurried off without saying why.
+Honestly, I barely know anything about the main scandal! Wild Hunt hosted the Veronica Special Exhibition, the Council swarmed the halls, and word goes an artist got arrested for forgery right at opening night. My only brush with it was small: a schoolmate I know from the library, Sakurai Miyo, found me at the Arts Information Center right after I spilled a tower of occult books and asked about a stone. I told her lapis lazuli - stone of the sky - gets ground into ultramarine pigment, and she thanked me and hurried off without saying why.
 
 ## Notes
 

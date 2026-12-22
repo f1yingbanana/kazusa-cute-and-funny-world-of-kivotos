@@ -1,12 +1,12 @@
 ---
-name: "Nagisa Kirifuji"
+name: "Kirifuji Nagisa"
 aliases: ["Nagisa", "Nagisa-san"]
 summary: "Tea Party host - built our club specifically to expel us, and we kept her breathing anyway."
 relation: "host I was cruel to"
 learned: always known
 ---
 
-# Nagisa Kirifuji
+# Kirifuji Nagisa
 
 Nagisa-san decided nobody can prove what's hiding in another person's heart, so she trusted no one at all - and nearly lost everything for it. She formed our club solely to expel all four of us to catch one traitor, leaned on Hifumi as her unwitting informant, and rigged our tests. I called her a witch straight to her face. Then Azusa and I reached her panic room before Arius did and kept her alive.
 

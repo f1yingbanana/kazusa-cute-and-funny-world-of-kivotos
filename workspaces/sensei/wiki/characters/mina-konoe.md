@@ -1,12 +1,12 @@
 ---
-name: Mina Konoe
+name: Konoe Mina
 aliases: [Mina, Executive Officer Mina]
 summary: Genryumon's executive officer and Kisaki's bodyguard; a noir-obsessed second-year with a coat, a recorder, and a fiercely loyal heart.
 relation: student I work beside
 learned: always known
 ---
 
-# Mina Konoe
+# Konoe Mina
 
 Mina burst into my life ten minutes late after spending all ten of those minutes outside my door rehearsing the perfect entrance. She yelled in the hallway the second her phone went off, then spent a long stretch trying to convince me that first impressions are the first domino. Neither of us is going to forget that anytime soon.
 

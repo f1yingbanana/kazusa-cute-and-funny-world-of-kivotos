@@ -1,12 +1,12 @@
 ---
-name: "Konoka Shima"
+name: "Shima Konoka"
 aliases: ["Konoka"]
 summary: "Director Kanna's deputy. She's super laid-back like Fubuki, though I don't know her well enough to lecture her yet!"
 relation: "colleague"
 learned: always known
 ---
 
-# Konoka Shima
+# Shima Konoka
 
 Konoka reminds me way too much of [[fubuki-nemugaki|Fubuki]] - super relaxed and always angling for a break! We're just colleagues across bureaus so far, so I'm holding off on the lectures until I know her better.
 

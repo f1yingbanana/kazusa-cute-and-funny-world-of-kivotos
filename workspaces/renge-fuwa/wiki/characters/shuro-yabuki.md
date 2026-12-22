@@ -1,12 +1,12 @@
 ---
-name: "Shuro Yabuki"
+name: "Yabuki Shuro"
 aliases: ["Shuro"]
 summary: "Nature's Beauty's bratty bard, who planted my youth quest in my head and then ended up needing us to bail her out."
 relation: "enemy"
 learned: always known
 ---
 
-# Shuro Yabuki
+# Yabuki Shuro
 
 Shuro strutted across the Lantern Festival stage bragging that she'd planted the whole "reclaim your youth" quest in my head along with Yukari's contest and Kikyou's push to send Yukari home! I wanted to march up there and rip that tome straight out of her hands - even knowing the fear had been mine before she ever showed up, and she just found the loose thread and yanked.
 

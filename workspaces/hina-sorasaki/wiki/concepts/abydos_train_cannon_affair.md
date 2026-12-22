@@ -7,7 +7,7 @@ learned: always known
 Sensei asked, and the Train Cannon belonged to the Tyrant Emperor's messes,
 so it was my problem too. I waited for Hoshino at a desert junction, read
 every move she threw, chased her onto a train, and tumbled off it with her
-near the Great Oasis. There I pinned her and told her how Yume Kuchinashi
+near the Great Oasis. There I pinned her and told her how Kuchinashi Yume
 actually died - neither Makoto nor I had known the cannon existed, and neither
 had Yume, who only wanted to keep the railway alive.
 

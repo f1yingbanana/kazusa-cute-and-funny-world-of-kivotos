@@ -1,12 +1,12 @@
 ---
-name: "Yuuka Hayase"
+name: "Hayase Yuuka"
 aliases: ["Yuuka", "Seminar's treasurer"]
 summary: "Seminar's treasurer. Nags me about every bill. Pays them anyway."
 relation: "nuisance"
 learned: always known
 ---
 
-# Yuuka Hayase
+# Hayase Yuuka
 
 Yuuka holds Seminar's purse, which means she holds ours, which means every job
 ends with her waving an invoice at me. Budgets and paperwork are her job, not

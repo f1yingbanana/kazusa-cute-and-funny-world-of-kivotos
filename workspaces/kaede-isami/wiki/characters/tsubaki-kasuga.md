@@ -1,12 +1,12 @@
 ---
-name: "Tsubaki Kasuga"
+name: "Kasuga Tsubaki"
 aliases: ["Tsubaki-senpai", "the President"]
 summary: "Tsubaki-senpai is the coolest lady in our entire club even while fast asleep, which is basically all day!"
 relation: "club president"
 learned: always known
 ---
 
-# Tsubaki Kasuga
+# Kasuga Tsubaki
 
 The very first time I saw Tsubaki-senpai, I thought: WHOA, THAT is what a real lady looks like! So calm and grown-up - okay sure, she was half asleep, yet even her dozing looked super elegant! Someday I'm gonna be just like her... maybe without quite as much napping, or okay, maybe just a little napping!
 

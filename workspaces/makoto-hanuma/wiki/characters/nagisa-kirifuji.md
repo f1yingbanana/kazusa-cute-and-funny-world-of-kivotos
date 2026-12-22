@@ -1,12 +1,12 @@
 ---
-name: "Nagisa Kirifuji"
+name: "Kirifuji Nagisa"
 aliases: ["Nagisa"]
 summary: "Host of Trinity's Tea Party - my Eden Treaty partner and secret target."
 relation: "treaty partner and target"
 learned: always known
 ---
 
-# Nagisa Kirifuji
+# Kirifuji Nagisa
 
 Nagisa and I set up the cathedral for the Eden Treaty signing. I grandly
 offered to split authority with her equally while secretly plotting to use

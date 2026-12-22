@@ -1,6 +1,7 @@
 ---
-name: Karin Kakudate
-aliases: [Zero-Two, カリン, 角楯 カリン]
+name: Kakudate Karin
+short_name: Karin
+aliases: [Karin Kakudate, Zero-Two, カリン, 角楯 カリン]
 home: room_karin
 summary: A tall, serious sniper of Millennium's Cleaning & Clearing who hits impossible shots without math - and nearly fails math in class.
 in:
@@ -13,7 +14,7 @@ known:
   engineering_department: knows
 ---
 
-# Karin Kakudate
+# Kakudate Karin
 
 Tall, composed, and carrying an anti-tank rifle almost as long as she is, Karin is the sniper of [[cleaning_and_clearing]] at [[millennium_school]] - codename Zero-Two. In a club full of chaos, she is the one holding the broom straight: serious, polite, and dependable, usually watching [[asuna-ichinose|Asuna]]'s back while trying to keep the rest of the unit on task.
 

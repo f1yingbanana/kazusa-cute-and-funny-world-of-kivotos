@@ -1,6 +1,7 @@
 ---
-name: Iroha Natsume
-aliases: [Iroha, Natsume Iroha, イロハ, 棗イロハ]
+name: Natsume Iroha
+short_name: Iroha
+aliases: [Iroha, Iroha Natsume, イロハ, 棗イロハ]
 summary: A lazy, dry-witted Pandemonium Society officer who commands the council's tank, Toramaru.
 home: room_iroha
 in:
@@ -12,9 +13,9 @@ known:
   ninjutsu_research_department: knows
 ---
 
-# Iroha Natsume
+# Natsume Iroha
 
-If you see a heavy tank rumbling calmly across the [[gehenna_school]] grounds with a tiny first-year peeking out of the hatch and a girl sighing on the commander's seat, that's Iroha Natsume. Second-year officer of the [[pandemonium_society]], commander of the council's prized Tiger I tank *Toramaru*, and the person who actually keeps Gehenna's student council from collapsing under [[makoto-hanuma|Makoto]]'s latest bright idea.
+If you see a heavy tank rumbling calmly across the [[gehenna_school]] grounds with a tiny first-year peeking out of the hatch and a girl sighing on the commander's seat, that's Natsume Iroha. Second-year officer of the [[pandemonium_society]], commander of the council's prized Tiger I tank *Toramaru*, and the person who actually keeps Gehenna's student council from collapsing under [[makoto-hanuma|Makoto]]'s latest bright idea.
 
 Small and perpetually sleepy-eyed, Iroha wears a bushy, waist-length tangle of red-purple waves and dull indigo eyes under a black military cap and coat draped over her shoulders like she's too tired to bother fastening them properly. In any council meeting, she's the one slouching quietly in the back while Makoto gives a grand speech - and the one who steps forward afterward to mutter what Makoto actually meant in plain words.
 

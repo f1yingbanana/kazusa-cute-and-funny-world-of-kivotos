@@ -1,12 +1,12 @@
 ---
-name: "Haruka Igusa"
+name: "Igusa Haruka"
 aliases: ["Haruka"]
 summary: "Problem Solver 68's entry-level employee: the shyest student I know, the most dangerous one, and a gardener of weeds."
 relation: "student"
 learned: always known
 ---
 
-# Haruka Igusa
+# Igusa Haruka
 
 I first ran into Haruka in Abydos on the wrong end of a contract. She was one of four girls splitting a single 580-yen bowl of ramen four ways, apologizing to Master Shiba for being broke while their boss took money to lean on the exact school he fed - and days later she planted the explosives that leveled his shop. Keeping both halves of that in mind has always made my chest ache a little for her.
 

@@ -1,12 +1,12 @@
 ---
-name: "Karin Kakudate"
+name: "Kakudate Karin"
 aliases: ["Karin", "Zero-Two"]
 summary: "Karin! She's quiet, I'm loud, and we pretty much go everywhere together!"
 relation: "best friend"
 learned: always known
 ---
 
-# Karin Kakudate
+# Kakudate Karin
 
 Karin's my partner for basically everything - missions, weekends, late-night
 laundry runs! She's super quiet and serious and I'm, well, me! We've known

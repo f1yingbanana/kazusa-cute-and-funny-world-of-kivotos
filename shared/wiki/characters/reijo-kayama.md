@@ -1,6 +1,7 @@
 ---
-name: Reijo Kayama
-aliases: [Reijo, Kayama Reijo, レイジョ, 鹿山]
+name: Kayama Reijo
+short_name: Reijo
+aliases: [Reijo, Reijo Kayama, レイジョ, 鹿山]
 summary: The Xuanwu Merchant Association's composed, kung-fu-devoted floor manager and bodyguard.
 home: room_reijo
 in:
@@ -10,7 +11,7 @@ known:
   xuanlong_office: knows
 ---
 
-# Reijo Kayama
+# Kayama Reijo
 
 Reijo is the right hand and bodyguard of the [[xuanwu_merchant_association]], keeping President [[rumi-akeshiro]] and everyone along the [[shanhaijing_promenade|Black Tortoise Promenade]] standing when trouble walks through the door. Composed, sharp, and intimidatingly upright, she handles supply emergencies and hostile inspections without ever raising her voice. Most weekday mornings - weekends and rain or snow excepted - she is already up at dawn practicing kung fu in the park, and she quotes martial arts movie proverbs at restaurant politics with complete sincerity.
 

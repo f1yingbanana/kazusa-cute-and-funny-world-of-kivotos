@@ -1,5 +1,5 @@
 ---
-name: "Shiroko Sunaookami"
+name: "Sunaookami Shiroko"
 aliases: ["Shiroko"]
 summary:
   "Shiroko. Abydos wolf-ears. Bikes everywhere, quiet and super fast."
@@ -7,7 +7,7 @@ relation: "Task Force member"
 learned: always known
 ---
 
-# Shiroko Sunaookami
+# Sunaookami Shiroko
 
 Shiroko's on the Task Force. She was one of the ones who beat us in the desert
 while Nozomi and I were blasting rock without permits - the Overseer even offered

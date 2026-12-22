@@ -1,12 +1,12 @@
 ---
-name: "Maki Konuri"
+name: "Konuri Maki"
 aliases: ["Maki"]
 summary: "Veritas's painter and hacker, who leaves bright paint on any wall she can reach."
 relation: "acquaintance"
 learned: always known
 ---
 
-# Maki Konuri
+# Konuri Maki
 
 Maki paints everything within reach - festival obstacles, the Expo poster, and walls nobody ever offered her. She hacks mostly for the fun of it, owns more board games than anyone else on campus, and happens to be reckless, kind, and Koyuki's favorite accomplice in mischief, which isn't a compliment.
 

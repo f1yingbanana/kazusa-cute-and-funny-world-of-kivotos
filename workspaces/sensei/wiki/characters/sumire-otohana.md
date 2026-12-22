@@ -1,12 +1,12 @@
 ---
-name: "Sumire Otohana"
+name: "Otohana Sumire"
 aliases: ["Sumire"]
 summary: "The Millennium student who calls me Trainer, and whose training is a loving threat to her own health."
 relation: "student"
 learned: always known
 ---
 
-# Sumire Otohana
+# Otohana Sumire
 
 Sumire runs Millennium's Gym Training Department - most people just call it the Athletics Training Club - and she's the one who promoted me to "Trainer." I stepped in after she collapsed from dehydration three separate times during exam week because she needed a spotter and didn't know who to ask. Ever since, she's built workout schedules for me, mailed protein supplements to SCHALE, paced me through a 10 km run, and handed me a sandbag that felt like a medieval shackle. She's dead earnest about all of it; I've never met anyone else who can say "I'm fine, it's only mild dehydration" with total confidence from a hospital bed.
 

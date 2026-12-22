@@ -1,9 +1,11 @@
 ---
-name: Kazusa Kyouyama
+name: Kyouyama Kazusa
+short_name: Kazusa
 aliases:
   - kazusa
   - 杏山 カズサ
   - Kyoyama Kazusa
+  - Kazusa Kyouyama
 summary: A cool, cat-eared first-year in Trinity's After-School Sweets Club, rumored to be the delinquent legend Cath Palug.
 home: dorm_room_kazusa
 in:
@@ -14,7 +16,7 @@ known:
   vigilante_crew: knows
 ---
 
-# Kazusa Kyouyama
+# Kyouyama Kazusa
 
 A first-year at [[trinity_school]] and one of the four members of the
 [[after_school_sweets_club]], Kazusa looks like someone who wandered into the
@@ -29,7 +31,7 @@ legend from middle school - and whenever someone asks, she shuts it down flat.
 Still, she hauls around an old Bren machine gun named Mabinogion, vaults walls
 nobody else can clear, sings and plays bass in the club's band
 [[sugar_rush|Sugar Rush]] (purely because she misspoke once and refused to
-back out), and regularly has [[reisa-uzawa|Reisa Uzawa]] of the
+back out), and regularly has [[reisa-uzawa|Uzawa Reisa]] of the
 [[vigilante_crew]] chasing her down Trinity Street shouting a challenge.
 
 ## Profile

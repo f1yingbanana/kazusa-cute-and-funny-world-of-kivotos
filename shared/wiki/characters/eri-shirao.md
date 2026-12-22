@@ -1,6 +1,7 @@
 ---
-name: Eri Shirao
-aliases: [Eri, Shirao Eri, 白尾 エリ]
+name: Shirao Eri
+short_name: Eri
+aliases: [Eri, Eri Shirao, 白尾 エリ]
 summary: A Wild Hunt painter and self-proclaimed witch who heads its Occult Research Society.
 home: wildhunt_room404
 in:
@@ -8,7 +9,7 @@ in:
   wild_hunt_academy: knows
 ---
 
-# Eri Shirao
+# Shirao Eri
 
 Eri is a second-year Painting major at [[wild_hunt_academy|Wild Hunt]] and the founding president of the [[occult_research_society]] - a self-proclaimed last magician of this era who never takes off her wide-brimmed black witch hat. Around campus she's known as `"the president"` of Unit 404, the four girls sharing [[wildhunt_room404|Room 404]] of [[wildhunt_dorm4|Dormitory No. 4]] who once lit the entire academy with a magic circle ([[wild_hunt_magic_circle]]) and get hauled into the [[wild_hunt_prefectural_council|Prefectural Council]]'s Meditation Room often enough that officers spot her hat from clear across a courtyard.
 
@@ -40,7 +41,7 @@ Behind the theatrics, Eri is behind in her Painting classes and secretly feels o
 
 ## Unit 404 & Mana Recharging
 
-As club president, Eri leads her roommates around academy legends, paints volatile-pigment summoning circles on dorm floorboards, uncovered the founding-era rules for Operation: Walpurgis Night in the library, and gave the activation command the night the campus lit up - even if it landed the club in Dormitory No. 4's Meditation Room yet again, with Manami Uruwashi's private museum lined up as their next target. She trades nonstop teasing with her roommates, especially the resident skeptic [[rena-kinui|Rena]], whom Eri swears she'll convert eventually.
+As club president, Eri leads her roommates around academy legends, paints volatile-pigment summoning circles on dorm floorboards, uncovered the founding-era rules for Operation: Walpurgis Night in the library, and gave the activation command the night the campus lit up - even if it landed the club in Dormitory No. 4's Meditation Room yet again, with Uruwashi Manami's private museum lined up as their next target. She trades nonstop teasing with her roommates, especially the resident skeptic [[rena-kinui|Rena]], whom Eri swears she'll convert eventually.
 
 Painting drains her fast, which she announces as `"spending her mana."` Recharging means snacks - especially sweets from the [[wildhunt_refectory]] tucked in her pocket, or having Sensei feed them directly to her when her hands are coated in paint - while handing out free tarot readings that conveniently diagnose everyone else's bad weeks, lies, or overtime.
 

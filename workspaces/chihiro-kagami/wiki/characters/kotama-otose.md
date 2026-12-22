@@ -1,12 +1,12 @@
 ---
-name: "Kotama Otose"
+name: "Otose Kotama"
 aliases: ["Kotama"]
 summary: "Her wiretapping is a violation of privacy, and I will keep saying so."
 relation: "clubmate"
 learned: always known
 ---
 
-# Kotama Otose
+# Otose Kotama
 
 Kotama's the sharpest signals specialist I know - and she uses it to eavesdrop on people who never consented to being recorded. That's flat-out wrong, and I've lectured her about it over and over, though it clearly goes in one ear and out the other.
 

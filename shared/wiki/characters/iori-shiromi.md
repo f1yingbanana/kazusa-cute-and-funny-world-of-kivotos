@@ -1,5 +1,7 @@
 ---
-name: Iori Shiromi
+name: Shiromi Iori
+short_name: Iori
+aliases: [Iori Shiromi]
 summary: The fast, sharp-tongued field captain of Gehenna's Prefect Team, who runs down rule-breakers with her rifle.
 home: room_iori
 in:
@@ -7,9 +9,9 @@ in:
   gehenna_school: knows
 ---
 
-# Iori Shiromi
+# Shiromi Iori
 
-When trouble breaks out at [[gehenna_school]], the first sign of the [[prefect_team]] is usually a silver blur sliding around the corner with a bolt-action rifle leveled and a shout that carries down the block: "Brace yourselves! You rule-breakers!" That's Iori Shiromi, second-year assault-corps captain and the officer who actually leads the raids, chases, and arrests while [[hina-sorasaki|Hina]] holds the line and [[ako-amau|Ako]] works the desk.
+When trouble breaks out at [[gehenna_school]], the first sign of the [[prefect_team]] is usually a silver blur sliding around the corner with a bolt-action rifle leveled and a shout that carries down the block: "Brace yourselves! You rule-breakers!" That's Shiromi Iori, second-year assault-corps captain and the officer who actually leads the raids, chases, and arrests while [[hina-sorasaki|Hina]] holds the line and [[ako-amau|Ako]] works the desk.
 
 Small, light-brown-skinned, and built for speed, Iori stands out instantly in a firefight - long silver twin tails with black bows, bright red eyes under bangs covering her left eye, elven ears, a red military armband on her sleeve, and a black devil's tail that lashes or twitches in plain view whenever her temper spikes. Delinquents hauled off to the [[prefect_holding_cells]] know she hates the hours, the endless paperwork, and the budget cuts, yet takes enormous pride in that armband. Everyone at school also knows she has zero brakes once she spots a target, which is why the Helmet Gang and campus pranksters keep baiting her into pit traps and ambushes.
 

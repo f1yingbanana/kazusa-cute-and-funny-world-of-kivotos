@@ -1,6 +1,7 @@
 ---
-name: Junko Akashi
-aliases: [Junko, ジュンコ, 赤司ジュンコ]
+name: Akashi Junko
+short_name: Junko
+aliases: [Junko Akashi, Junko, ジュンコ, 赤司ジュンコ]
 summary: A hot-tempered Gourmet Research Society first-year at Gehenna who just wants to eat in peace and never quite gets to.
 home: room_junko
 in:
@@ -8,9 +9,9 @@ in:
   gehenna_school: knows
 ---
 
-# Junko Akashi
+# Akashi Junko
 
-All Junko Akashi wants is one decent, uninterrupted meal - and somehow Gehenna never lets her have it. First-year and youngest member of the [[gourmet_research_society]], she loves good food (especially dango, even if she insists she only buys it because it's cheap) and possesses the sharpest sense of fairness at the table. Unfortunately, catastrophic bad luck keeps knocking plates out of her hands seconds before the first bite, her clubmates keep dragging her into demolition-grade culinary stunts, and running out of patience on an empty stomach turns this 149 cm girl into a pint-sized firecracker.
+All Akashi Junko wants is one decent, uninterrupted meal - and somehow Gehenna never lets her have it. First-year and youngest member of the [[gourmet_research_society]], she loves good food (especially dango, even if she insists she only buys it because it's cheap) and possesses the sharpest sense of fairness at the table. Unfortunately, catastrophic bad luck keeps knocking plates out of her hands seconds before the first bite, her clubmates keep dragging her into demolition-grade culinary stunts, and running out of patience on an empty stomach turns this 149 cm girl into a pint-sized firecracker.
 
 In her dark red blazer, plaid skirt, red bob with long twintails tied in black ribbons, ram horns, red devil wings, and scarlet eyes, Junko talks fast, scolds freely, and checks the bill before praising the chef. Around [[gehenna_school]], she's known as the Gourmet Research Society member who yells at her friends the loudest, insists on paying her own way, and still winds up standing in the middle of the blast crater anyway. Campus also remembers her from the Halo Festival relay, where she face-planted right off the starting line, scrambled back up, and tore past the entire field to win the day for Gehenna.
 

@@ -1,5 +1,5 @@
 ---
-name: "Yakumo Aramaki"
+name: "Aramaki Yakumo"
 aliases: ["Yakumo"]
 summary:
   "The quick-tongued Red Winter seller whose books I hunted and then read."
@@ -7,7 +7,7 @@ relation: "seller I hunted"
 learned: always known
 ---
 
-# Yakumo Aramaki
+# Aramaki Yakumo
 
 She sold what the Tea Party had judged unfit and hid among Trinity students who
 would not give her up. The students were shielding her; I learned that at the

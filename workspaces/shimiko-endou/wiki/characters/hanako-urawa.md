@@ -1,5 +1,5 @@
 ---
-name: "Hanako Urawa"
+name: "Urawa Hanako"
 aliases: ["Hanako"]
 summary:
   "The Make-Up Work Club girl whose confiscated book ended up in the scripture box."
@@ -7,7 +7,7 @@ relation: "Make-Up Work Club member"
 learned: always known
 ---
 
-# Hanako Urawa
+# Urawa Hanako
 
 Hanako's confiscated book is the reason the altar held a kamasutra. Sensei had
 just taken it off her and meant to return it to the library, and Sensei and

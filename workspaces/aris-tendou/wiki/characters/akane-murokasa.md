@@ -1,5 +1,5 @@
 ---
-name: "Akane Murokasa"
+name: "Murokasa Akane"
 aliases: ["Akane"]
 summary:
   "C&C's polite maid with the explosives, who once offered to train Aris as a maid."
@@ -7,7 +7,7 @@ relation: "acquaintance"
 learned: always known
 ---
 
-# Akane Murokasa
+# Murokasa Akane
 
 Akane caught Aris during the raid on Seminar's tower and locked Aris inside the
 counselling room. While Aris waited there, Akane kindly offered to train Aris

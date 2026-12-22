@@ -1,12 +1,12 @@
 ---
-name: "Aris Tendou"
+name: "Tendou Aris"
 aliases: ["Aris"]
 summary: "The Game Development Department's cheerful self-proclaimed hero, whose tidy student file hides a far stranger truth."
 relation: "junior"
 learned: always known
 ---
 
-# Aris Tendou
+# Tendou Aris
 
 Aris is adored all over campus, speaks as if life were an RPG, and remains just a little frightened of Yuuka and me - which, honestly, shows sound instincts. On paper her student record looks clean and ordinary, though since I'm the one who keeps the rolls, I know better than to take it at face value.
 

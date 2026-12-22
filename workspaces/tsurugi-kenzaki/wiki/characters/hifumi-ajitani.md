@@ -1,12 +1,12 @@
 ---
-name: "Hifumi Ajitani"
+name: "Ajitani Hifumi"
 aliases: ["Hifumi"]
 summary: "The girl who taught me how to build a sandcastle."
 relation: "friend"
 learned: always known
 ---
 
-# Hifumi Ajitani
+# Ajitani Hifumi
 
 Hifumi drove a stolen school tank across half of Trinity just to show her friend the sea, and knocked out thirty of my members along the way. I probably ought to be mad, and I'm really not. She's a nervous, soft-hearted girl from the Make-Up Work Club, and she built me the best sandcastle I've ever seen. At first she was terrified of me, then by the end she asked if I wanted to do it again.
 

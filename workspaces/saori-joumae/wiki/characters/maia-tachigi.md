@@ -1,12 +1,12 @@
 ---
-name: "Maia Tachigi"
+name: "Tachigi Maia"
 aliases: ["Maia", "Tachigi"]
 summary: "A first-year who ran away following our example. That part is on me."
 relation: "junior"
 learned: always known
 ---
 
-# Maia Tachigi
+# Tachigi Maia
 
 Maia is one of the juniors who stayed under Subaru. Like several others, she ran away outside hoping for the kind of life the Squad seemed to have found, and crawled home through the rain cheated of her wages and called a criminal because of her uniform. I know exactly how that feels, and we set that example without meaning to.
 

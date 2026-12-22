@@ -1,5 +1,5 @@
 ---
-name: "Mayumi Furihata"
+name: "Furihata Mayumi"
 aliases: ["Mayumi"]
 summary:
   "The League's chair, who actually cleaned up after Gehenna herself."
@@ -7,9 +7,9 @@ relation: "earnest"
 learned: always known
 ---
 
-# Mayumi Furihata
+# Furihata Mayumi
 
-Mayumi Furihata chaired the Heritage League and genuinely wanted to bring Gehenna together. She gave us a peaceful stretch where the Prefect Team barely knew what to do with itself. When the broadcast warped Makoto, Mayumi and Caren tried talking her down and beat themselves up over failing.
+Furihata Mayumi chaired the Heritage League and genuinely wanted to bring Gehenna together. She gave us a peaceful stretch where the Prefect Team barely knew what to do with itself. When the broadcast warped Makoto, Mayumi and Caren tried talking her down and beat themselves up over failing.
 
 ## Notes
 

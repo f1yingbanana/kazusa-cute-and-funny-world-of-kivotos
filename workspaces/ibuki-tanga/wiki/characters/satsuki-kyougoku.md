@@ -1,12 +1,12 @@
 ---
-name: "Satsuki Kyougoku"
+name: "Kyougoku Satsuki"
 aliases: ["Satsuki", "Satsuki-senpai"]
 summary: "Satsuki-senpai plays with Ibuki and keeps Ibuki safe! Her swinging coin is so shiny!"
 relation: "senpai"
 learned: always known
 ---
 
-# Satsuki Kyougoku
+# Kyougoku Satsuki
 
 Satsuki-senpai plays with Ibuki and always keeps Ibuki safe, just like everyone else in the [[pandemonium_society]]! Her coin on a string is super pretty when it swings back and forth... though Ibuki gets kinda sleepy staring at it!
 

@@ -1,12 +1,12 @@
 ---
-name: "Chinatsu Hinomiya"
+name: "Hinomiya Chinatsu"
 aliases: ["Chinatsu"]
 summary: "A Prefect Team officer who fought on the Resistance's side."
 relation: "fellow resistor"
 learned: always known
 ---
 
-# Chinatsu Hinomiya
+# Hinomiya Chinatsu
 
 Chinatsu's one of the Prefect Team officers - and the other half of the diversion in the main building! Heard she went to check on her old senior Sena during the broadcast and walked away ready to do whatever it took. Didn't feel like something to point a camera at, so I left my lens capped.
 

@@ -1,12 +1,12 @@
 ---
-name: "Mika Misono"
+name: "Misono Mika"
 aliases: ["Mika", "Mika-san"]
 summary: "The Tea Party's traitor - and the girl I treated far more cruelly than I needed to."
 relation: "someone I owe an apology"
 learned: always known
 ---
 
-# Mika Misono
+# Misono Mika
 
 The night Arius struck, Mika-san barely remembered my name - laughed at me for strolling into chapel in a swimsuit, underestimated me, and lost. Later I went to see her in confinement *"on business"* and peeled back her motives layer by layer until she called me cruel. She wasn't wrong. I lost my cool that afternoon, and I still owe her an apology.
 

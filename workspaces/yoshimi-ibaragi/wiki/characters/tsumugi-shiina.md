@@ -1,12 +1,12 @@
 ---
-name: Tsumugi Shiina
+name: Shiina Tsumugi
 aliases: ["Tsumugi"]
 summary: "The street guitarist who picked songs for us."
 relation: guitar teacher, sort of
 learned: always known
 ---
 
-# Tsumugi Shiina
+# Shiina Tsumugi
 
 Wild Hunt's guitarist who agreed to choose our songs after Sensei and Airi
 found her asleep in a park at dawn. Her own concert is wild: she screams

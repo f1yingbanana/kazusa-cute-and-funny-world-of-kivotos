@@ -1,5 +1,5 @@
 ---
-name: "Hina Sorasaki"
+name: "Sorasaki Hina"
 aliases: ["Hina-chan", "Hina"]
 summary:
   "Gehenna's Head Prefect. Knows way more about me than most folks, and actually kept it to herself."
@@ -7,7 +7,7 @@ relation: "someone who knows"
 learned: always known
 ---
 
-# Hina Sorasaki
+# Sorasaki Hina
 
 Hina's ridiculously strong and works way too hard - you can spot it from all the way out in Abydos! She knows what I used to be like and respects it more than this old man's comfortable with. Uhee... let's skip past that part.
 

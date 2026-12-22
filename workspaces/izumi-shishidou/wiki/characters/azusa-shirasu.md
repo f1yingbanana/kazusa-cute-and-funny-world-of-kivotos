@@ -1,12 +1,12 @@
 ---
-name: "Azusa Shirasu"
+name: "Shirasu Azusa"
 aliases: ["Azusa"]
 summary: "Azusa shot my watermelon at the beach, and I lost to her!"
 relation: "rival, ally"
 learned: always known
 ---
 
-# Azusa Shirasu
+# Shirasu Azusa
 
 Azusa's that quiet Trinity girl with the rifle who treats literally everything like combat! She and Mashiro shot up a watermelon at the beach just for sport, so of course I charged them - and lost! Afterwards she sat down and ate watermelon with the rest of us anyway. Plus she and Hifumi helped defend Shiratori right beside us!
 

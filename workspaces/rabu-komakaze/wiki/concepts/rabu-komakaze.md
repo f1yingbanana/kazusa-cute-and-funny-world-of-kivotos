@@ -1,10 +1,10 @@
 ---
-name: Rabu Komakaze
+name: Komakaze Rabu
 summary: What I keep tucked under the helmet - and who's already caught onto it.
 learned: always known
 ---
 
-# Rabu Komakaze
+# Komakaze Rabu
 
 Anybody on the street sees the helmet, the long red hair, the sharp teeth, and Pinch Hitter slung like a bat. What they don't see is the short list of secrets I keep locked inside my head - a list that keeps shrinking because my girls talk way too much.
 

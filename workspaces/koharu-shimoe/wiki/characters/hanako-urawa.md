@@ -1,12 +1,12 @@
 ---
-name: "Hanako Urawa"
+name: "Urawa Hanako"
 aliases: ["Hanako", "pervert"]
 summary: "A pervert in a swimsuit who says the worst things at breakfast. Also the reason I passed."
 relation: "clubmate, menace"
 learned: always known
 ---
 
-# Hanako Urawa
+# Urawa Hanako
 
 Hanako's the most indecent person in all of Trinity! She got arrested walking
 around campus in her school swimsuit, she "pinned" me in a hug right in front of

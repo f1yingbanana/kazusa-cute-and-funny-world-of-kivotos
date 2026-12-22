@@ -1,12 +1,12 @@
 ---
-name: "Neru Mikamo"
+name: "Mikamo Neru"
 aliases: ["Neru", "Esteemed C&C President"]
 summary: "C&C's president - Seminar's finest field agent, and easily our most expensive line item."
 relation: "contractor"
 learned: always known
 ---
 
-# Neru Mikamo
+# Mikamo Neru
 
 Neru runs [[cleaning_and_clearing|C&C]], and every single assignment I hand her comes back finished and smoking. She complains that I nag too much and dump Seminar's dirty work on her; I maintain that sending an itemized invoice when someone sets off explosives inside an electronics lab is completely reasonable! Still, whenever I genuinely need a job done right, I address her as *"Esteemed C&C President,"* and she catches the cue immediately.
 

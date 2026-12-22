@@ -1,5 +1,5 @@
 ---
-name: "Hinata Wakaba"
+name: "Wakaba Hinata"
 summary: "What I actually keep track of in my own work and the rooms I look after."
 learned: always known
 ---

@@ -35,7 +35,7 @@ with Highlander, in restoring the Abydos railway.
 
 ## People
 
-[[suou-asagiri|Suou Asagiri]], Highlander's overseer, was named Nephthys's
+[[suou-asagiri|Asagiri Suou]], Highlander's overseer, was named Nephthys's
 representative in the dealings over the bonds.
 
 ## The bonds and the fund

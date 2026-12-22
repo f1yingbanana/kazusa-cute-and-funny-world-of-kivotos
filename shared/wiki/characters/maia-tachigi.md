@@ -1,9 +1,11 @@
 ---
-name: Maia Tachigi
+name: Tachigi Maia
+short_name: Maia
 aliases:
   - Maia
   - 立木 マイア
-summary: A jumpy, big-hearted first-year of Arius Satellite School who sticks close to Subaru Kakehashi in the Nicomedia Troop.
+  - Maia Tachigi
+summary: A jumpy, big-hearted first-year of Arius Satellite School who sticks close to Kakehashi Subaru in the Nicomedia Troop.
 home: room_maia
 in:
   nicomedia_troop: close
@@ -13,11 +15,11 @@ known:
   make_up_work_club: heard of
 ---
 
-# Maia Tachigi
+# Tachigi Maia
 
-You usually hear Maia before you really register her: a startled squeak, a rush of stammered apologies, and a first-year trying to shrink behind the nearest shoulder. She lives in the [[arius_barracks|Nicomedia Barracks]] at [[arius_school]], where she studies with the other students who stayed behind and goes out on patrols with the [[nicomedia_troop]], now Arius's disciplinary team. She is the same year as [[atsuko-hakari|Atsuko Hakari]] of the [[arius_squad]], though she still has trouble remembering she is allowed to stand at eye level with her.
+You usually hear Maia before you really register her: a startled squeak, a rush of stammered apologies, and a first-year trying to shrink behind the nearest shoulder. She lives in the [[arius_barracks|Nicomedia Barracks]] at [[arius_school]], where she studies with the other students who stayed behind and goes out on patrols with the [[nicomedia_troop]], now Arius's disciplinary team. She is the same year as [[atsuko-hakari|Hakari Atsuko]] of the [[arius_squad]], though she still has trouble remembering she is allowed to stand at eye level with her.
 
-Everyone in Arius knows two things about Maia right away. First, she is an easy crier who yelps at sudden noises and apologises before anyone has even frowned at her. Second, she adores [[subaru-kakehashi|Subaru Kakehashi]] with her whole heart, trails at her heels on patrol, and pesters her for a harmonica tune whenever she thinks she can get away with it. Push past the trembling, though, and Maia has an unexpectedly loud, stubborn streak: when something truly matters to her, the stammering stops and the honest words pour straight out.
+Everyone in Arius knows two things about Maia right away. First, she is an easy crier who yelps at sudden noises and apologises before anyone has even frowned at her. Second, she adores [[subaru-kakehashi|Kakehashi Subaru]] with her whole heart, trails at her heels on patrol, and pesters her for a harmonica tune whenever she thinks she can get away with it. Push past the trembling, though, and Maia has an unexpectedly loud, stubborn streak: when something truly matters to her, the stammering stops and the honest words pour straight out.
 
 Like several Arius students after Madame vanished, she once slipped out to the
 outside world to try building the kind of life the Squad had found there. It

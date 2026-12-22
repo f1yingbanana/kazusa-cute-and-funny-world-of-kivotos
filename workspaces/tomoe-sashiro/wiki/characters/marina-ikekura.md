@@ -1,5 +1,5 @@
 ---
-name: "Marina Ikekura"
+name: "Ikekura Marina"
 aliases: ["Marina", "the security chair"]
 summary:
   "Our earnest Security Chair, who marches straight into every wall and somehow keeps getting back up."
@@ -7,7 +7,7 @@ relation: "fellow officer"
 learned: always known
 ---
 
-# Marina Ikekura
+# Ikekura Marina
 
 Marina oversees security in the field while I tend to President Cherino, and outside Secretariat business our paths rarely overlap. She certainly means well, even if good intentions and good outcomes rarely arrive at the same time where she's concerned.
 

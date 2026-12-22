@@ -1,12 +1,12 @@
 ---
-name: Kaya Shiranui
+name: Shiranui Kaya
 aliases: [Kaya, Chief Kaya]
 summary: The Chief of Defense who seized the council by coup and got impeached over the Kousagi Station plot; my biggest headline of the season.
 relation: news subject
 learned: always known
 ---
 
-# Kaya Shiranui
+# Shiranui Kaya
 
 Kaya pushed Rin out with a no-confidence vote, declared herself acting president on a public broadcast, summoned Sensei live on air, turned D.U. over to Kaiser Security under bizarre rules nobody could keep straight, and then got impeached the second the Kousagi Station bombing plot blew up in her face. I laid the whole timeline out in one evening on "Kazamaki's Current Events" while the council stayed dead silent.
 

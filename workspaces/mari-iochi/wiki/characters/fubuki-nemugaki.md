@@ -1,12 +1,12 @@
 ---
-name: "Fubuki Nemugaki"
+name: "Nemugaki Fubuki"
 aliases: ["Fubuki-san"]
 summary: "A Valkyrie student turned donut mascot who helped set up my dance lessons."
 relation: "dance friend"
 learned: always known
 ---
 
-# Fubuki Nemugaki
+# Nemugaki Fubuki
 
 Fubuki-san is a Valkyrie student who got roped into wearing a donut-chain
 mascot suit - very much against her will! When robbers took the shop's cashier

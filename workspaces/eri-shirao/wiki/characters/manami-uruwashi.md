@@ -1,12 +1,12 @@
 ---
-name: "Manami Uruwashi"
+name: "Uruwashi Manami"
 aliases: ["the Assembly President"]
 summary: "The Assembly President - she called our circle of light an avant-garde masterpiece and actually wants to meet us!"
 relation: "Assembly President"
 learned: always known
 ---
 
-# Manami Uruwashi
+# Uruwashi Manami
 
 Never met her face-to-face! Yet she phoned the Prefectural Council the exact second they were arresting us and declared our circle of light an avant-garde masterpiece bridging Wild Hunt's past and present. She had it preserved, credited straight to Unit 404, added an observation deck, promised to photograph it for her private museum, and asked to meet us in person!
 

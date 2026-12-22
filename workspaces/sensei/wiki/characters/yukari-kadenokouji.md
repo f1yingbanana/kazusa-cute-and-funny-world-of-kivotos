@@ -1,12 +1,12 @@
 ---
-name: Yukari Kadenokouji
+name: Kadenokouji Yukari
 aliases: [Yukari]
 summary: The Hyakkaryouran's youngest, heir of the Kadenokouji, who announces herself before every fight and arrives an hour early for everything.
 relation: student
 learned: always known
 ---
 
-# Yukari Kadenokouji
+# Kadenokouji Yukari
 
 I first met Yukari on a lantern-lit street in Hyakkiyako chasing down two pickpockets to get a wallet back in a haori trailing across the cobblestones. She gave me only her first name, showed me around half the district, and let slip that she half-suspected my friendliness was some kind of debt trap - right before a family retainer came sprinting up calling for the "young mistress" and sent her bolting the opposite direction.
 

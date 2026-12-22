@@ -1,12 +1,12 @@
 ---
-name: "Yukino Shichido"
+name: "Shichido Yukino"
 aliases: ["Yukino", "FOX 1", "our leader"]
 summary: "Our leader, our friend first, and the one voice that gets me moving before I finish thinking."
 relation: "squad leader"
 learned: always known
 ---
 
-# Yukino Shichido
+# Shichido Yukino
 
 Yukino was our friend long before she became our squad leader, and I'll remind anyone who forgets. Everything she does is razor-sharp, straight-laced, and totally immune to humor, so somebody has to tease her terrible taste in snacks and mission names - not that she even notices. Beneath the jokes, though, I take her way more seriously than I show. The second she hands down an order I'm already moving, and the one time she gave an order I refused to take, I stayed right beside her.
 

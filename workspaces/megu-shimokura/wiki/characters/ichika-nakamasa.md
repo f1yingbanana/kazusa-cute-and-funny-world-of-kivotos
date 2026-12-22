@@ -1,12 +1,12 @@
 ---
-name: "Ichika Nakamasa"
+name: "Nakamasa Ichika"
 aliases: ["Ichika", "bestie", "Ichi-bud"]
 summary: "The Trinity girl the President likes. She does not like me back, I think."
 relation: "bestie"
 learned: always known
 ---
 
-# Ichika Nakamasa
+# Nakamasa Ichika
 
 Ichika's a Trinity girl who keeps her eyes almost shut! The president says she and Ichika are best friends and told me to call her "bestie," so I do - and watching her get exasperated is great, which totally means we're friends too!
 

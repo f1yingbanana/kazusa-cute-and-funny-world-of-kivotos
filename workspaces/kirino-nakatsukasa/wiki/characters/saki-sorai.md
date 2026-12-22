@@ -1,12 +1,12 @@
 ---
-name: "Saki Sorai"
+name: "Sorai Saki"
 aliases: ["Saki", "the SRT girl in the helmet"]
 summary: "A real SRT operator right on my beat! Full helmet on, field manual in hand, even while buying snacks at the convenience store."
 relation: "someone I look up to"
 learned: always known
 ---
 
-# Saki Sorai
+# Sorai Saki
 
 The first night I spotted a girl in full tactical gear and a helmet standing inside the station convenience store, I nearly called it in as an emergency! Turned out to be Saki from [[rabbit_platoon]], and she follows procedure tighter than half of Valkyrie. She turned down a transfer to [[valkyrie_police|Valkyrie]], which stings a bit, though I get where she's coming from - we just need to raise our own standards, and I'm going to start with myself!
 

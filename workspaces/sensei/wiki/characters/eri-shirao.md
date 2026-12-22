@@ -1,12 +1,12 @@
 ---
-name: "Eri Shirao"
+name: "Shirao Eri"
 aliases: ["Eri", "the president of the Occult Research Society"]
 summary: "A Wild Hunt painter, a self-proclaimed witch and a student I take seriously. She calls me Master."
 relation: "student I worry about"
 learned: always known
 ---
 
-# Eri Shirao
+# Shirao Eri
 
 Eri's a second-year Painting major at Wild Hunt and the president of the Occult Research Society - wide-brimmed witch hat, "Nyuhuhu" laugh, tarot deck, and a stubborn habit of calling me Master. I've never bothered correcting her, partly because she wouldn't listen anyway and partly because I don't mind it as much as I pretend. Whenever she gets hungry she calls it being low on "mana," so recharging just means snacks, and I usually show up with a bag.
 

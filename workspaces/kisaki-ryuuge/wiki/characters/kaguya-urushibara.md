@@ -1,12 +1,12 @@
 ---
-name: Kaguya Urushibara
+name: Urushibara Kaguya
 aliases: [Kaguya]
 summary: President of the Peking Opera Club, a fierce traditionalist who denounced me from the stage out of loyalty.
 relation: loyal critic
 learned: always known
 ---
 
-# Kaguya Urushibara
+# Urushibara Kaguya
 
 Kaguya denounced me from the stage in front of our Red Winter guests, and yet I
 could not bring myself to resent her for it. To her mind, true loyalty means

@@ -1,12 +1,12 @@
 ---
-name: "Seia Yurizono"
+name: "Yurizono Seia"
 aliases: ["Seia"]
 summary: "The Tea Party's Sanctus, who staged her own death and no longer has her foresight."
 relation: "Tea Party elder"
 learned: always known
 ---
 
-# Seia Yurizono
+# Yurizono Seia
 
 Seia is the Tea Party's Sanctus. She's alive, and the Sisterhood has known since the postmortem that her death was staged - arranged right after the attack by Seia, Azusa, and Mine, who hid her outside Trinity and cared for her. Her prophetic foresight is gone now, though she's recovered well.
 

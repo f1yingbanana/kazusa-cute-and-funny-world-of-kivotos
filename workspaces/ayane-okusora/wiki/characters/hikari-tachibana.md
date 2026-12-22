@@ -1,12 +1,12 @@
 ---
-name: "Hikari Tachibana"
+name: "Tachibana Hikari"
 aliases: ["Hikari"]
 summary: "The quieter Tachibana twin, who casual-packs hydrazine 'for emergencies.'"
 relation: "ally, alarming"
 learned: always known
 ---
 
-# Hikari Tachibana
+# Tachibana Hikari
 
 She's soft-spoken, gets bored in five seconds flat, and casually packed actual hydrazine "for emergencies" onto the train chasing Hoshino-senpai - and then used it. I've made a very firm mental note never to let her anywhere near our school generator.
 

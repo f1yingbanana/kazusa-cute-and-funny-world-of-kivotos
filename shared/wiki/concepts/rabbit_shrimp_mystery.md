@@ -98,7 +98,7 @@ custody, and the fishermen promised him Yatoura hospitality.
 
 ## Aftermath
 
-On "Good Morning Kivotos" [[mai-kazamaki|Mai Kazamaki]] reported Yatoura as a
+On "Good Morning Kivotos" [[mai-kazamaki|Kazamaki Mai]] reported Yatoura as a
 tourist hit, thanks to Polar Bear Fishing's videos with ten million views;
 the fishermen brushed off her questions about the Deep Ones. Days later a
 refrigerated box of large shrimp reached the squad's tent, with thanks to the

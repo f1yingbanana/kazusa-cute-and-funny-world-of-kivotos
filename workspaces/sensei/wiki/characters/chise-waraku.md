@@ -1,12 +1,12 @@
 ---
-name: "Chise Waraku"
+name: "Waraku Chise"
 aliases: ["Chise", "Princess Waraku"]
 summary: A dreamy second-year of the Yin-Yang Club who walks me after clouds and frogs, and writes her best haiku when we walk.
 relation: student
 learned: always known
 ---
 
-# Chise Waraku
+# Waraku Chise
 
 Chise's texts always follow the same script: "Sensei." followed by a location, and by the time I reply she's already wandered off. I still go every time because afternoons with her are genuinely good. She chases drifting clouds, crouches in the grass pretending to be a cat, answers frogs back, hangs wind chimes just for their "blue sound," and never once explains where we're headed - I quit asking months ago. She's a dreamy girl with oni horns, red eyes, and a grenade launcher, adored by pretty much all of Hyakkiyako, and completely baffled as to why.
 

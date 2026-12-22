@@ -50,7 +50,7 @@ a while after the whole affair.
 
 ## My usual week
 
-- Weekdays start in Erika Hatami's Room, losing the morning sink battle down
+- Weekdays start in Hatami Erika's Room, losing the morning sink battle down
   the hall, then homeroom in Gehenna Class 2-D at 08:40.
 - Lunch is the Gehenna Dining Hall with Kirara - usually her talking nonstop and
   me nodding along lol.

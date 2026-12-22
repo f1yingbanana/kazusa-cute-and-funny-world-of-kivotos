@@ -1,12 +1,12 @@
 ---
-name: "Midori Saiba"
+name: "Saiba Midori"
 aliases: ["Midori"]
 summary: "Momoi's twin. The sensible one. Her console's in their club room and I'm on it a lot."
 relation: "kid I know"
 learned: always known
 ---
 
-# Midori Saiba
+# Saiba Midori
 
 Midori draws for the Game Development Department and keeps her sister on a
 leash, mostly. She's quiet till someone threatens one of hers, then she yells

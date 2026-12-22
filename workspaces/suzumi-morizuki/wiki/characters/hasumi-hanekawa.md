@@ -1,5 +1,5 @@
 ---
-name: "Hasumi Hanekawa"
+name: "Hanekawa Hasumi"
 aliases: ["Hanekawa-san", "Hasumi"]
 summary:
   "Vice-captain of the Justice Task Force - we reclaimed SCHALE together, and she runs things properly."
@@ -7,7 +7,7 @@ relation: "respected colleague"
 learned: always known
 ---
 
-# Hasumi Hanekawa
+# Hanekawa Hasumi
 
 Hanekawa-san is vice-captain of the [[justice_task_force]], and the two of us fought side by side to help [[sensei]] retake SCHALE. She operates by the book - reports, clear orders, real authority - while the [[vigilante_crew]] mostly just walks the streets. I genuinely respect her, even if I suspect she considers us a bit untidy.
 

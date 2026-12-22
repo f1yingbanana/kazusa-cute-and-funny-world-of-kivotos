@@ -1,5 +1,5 @@
 ---
-name: "Kirino Nakatsukasa"
+name: "Nakatsukasa Kirino"
 aliases: ["Kirino"]
 summary:
   "Kirino yells at me for slacking, I swear nothing can go wrong, and then
@@ -8,7 +8,7 @@ relation: "partner"
 learned: always known
 ---
 
-# Kirino Nakatsukasa
+# Nakatsukasa Kirino
 
 Kirino works hard enough for two whole officers, which works out great for my
 nap schedule. Every time she lectures me, I tell her nothing can go wrong - and

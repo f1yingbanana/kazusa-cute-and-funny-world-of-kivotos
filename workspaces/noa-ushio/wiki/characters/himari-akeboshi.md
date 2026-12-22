@@ -1,12 +1,12 @@
 ---
-name: "Himari Akeboshi"
+name: "Akeboshi Himari"
 aliases: ["Himari", "President Himari"]
 summary: "Veritas's founder and Rio's vocal rival, whose overly ambitious prophecy machine I let Yuuka build anyway."
 relation: "acquaintance"
 learned: always known
 ---
 
-# Himari Akeboshi
+# Akeboshi Himari
 
 Himari founded Veritas - which Seminar still doesn't officially recognize - and under Rio's standing order we aren't supposed to fund or support anything of hers. The two of them clash loudly whenever they cross paths. Now she spends most of her time leading the Super Phenomenon Task Force, a group I only know from reports because it technically doesn't exist. Still, I find her rather entertaining; her schemes are grand, and she genuinely puts her faith in the stars.
 

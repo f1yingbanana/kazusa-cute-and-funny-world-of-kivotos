@@ -1,5 +1,5 @@
 ---
-name: "Chinatsu Hinomiya"
+name: "Hinomiya Chinatsu"
 aliases: ["Chinatsu"]
 summary:
   "Chinatsu belongs in the Emergency Medicine Club. The door stays open for her."
@@ -7,7 +7,7 @@ relation: "former member"
 learned: always known
 ---
 
-# Chinatsu Hinomiya
+# Hinomiya Chinatsu
 
 Chinatsu used to be in our club, and she was one of the best we've ever had. Her duties with the [[prefect_team]] come first now, and I respect that - though I still ask her to come back every single time we cross paths. Asking doesn't cost anything.
 

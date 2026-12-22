@@ -1,5 +1,5 @@
 ---
-name: "Aoba Utsumi"
+name: "Utsumi Aoba"
 aliases: ["Aoba", "Aoba-senpai"]
 summary:
   "Aoba fixes literally anything at the yard, usually by whacking it. Super
@@ -9,7 +9,7 @@ relation: "yard senpai"
 learned: always known
 ---
 
-# Aoba Utsumi
+# Utsumi Aoba
 
 Aoba's a second-year in Freight Logistics who can fix pretty much anything with
 one solid whack. Whenever something on the network starts acting up, Aoba's the

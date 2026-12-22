@@ -1,12 +1,12 @@
 ---
-name: "Neru Mikamo"
+name: "Mikamo Neru"
 aliases: ["Neru"]
 summary: "C&C's president, who fought Aris, defied Rio to protect her, and comes by to borrow my FlyStation."
 relation: "scary senior"
 learned: always known
 ---
 
-# Neru Mikamo
+# Mikamo Neru
 
 Neru terrified the daylights out of us at first. She stormed in after the tower raid to take Aris, and the two of them nearly brought a whole floor down. Then Rio ordered her to hand Aris over anyway, and Neru flatly refused and turned against Rio - I'm never forgetting that. At Eridu she fought Toki with a torn arm just to send us up the tower to save Aris.
 

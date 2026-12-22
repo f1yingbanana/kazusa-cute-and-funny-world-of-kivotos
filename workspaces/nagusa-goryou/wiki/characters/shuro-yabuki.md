@@ -1,12 +1,12 @@
 ---
-name: "Shuro Yabuki"
-aliases: ["Yabuki Shuro", "Shuro"]
+name: "Yabuki Shuro"
+aliases: ["Shuro Yabuki", "Shuro"]
 summary: "Nature's Beauty's bard, who laid my fears bare before everyone as a coward and a liar, then saved the Waraku Festival with an absurd tale."
 relation: "enemy"
 learned: always known
 ---
 
-# Shuro Yabuki
+# Yabuki Shuro
 
 Yabuki Shuro stood in the Great Snowfield the day Ayame left, and she's been eager to drag me back onto her stage ever since. At the Lantern Festival she used her tome to open my heart in front of the entire street, branding me a fraud clinging to Ayame's sleeve, a coward, and a liar. She was right about my lies, yet wrong about what they meant; I fired the White Lotus straight through her tome while crying, and she tore out a page to flee.
 

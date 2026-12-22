@@ -1,12 +1,12 @@
 ---
-name: "Mine Aomori"
+name: "Aomori Mine"
 aliases: ["Mine", "Captain Mine"]
 summary: "The Remedial Knights' captain. She beat me once. I still don't know what she was talking about."
 relation: "rival"
 learned: always known
 ---
 
-# Mine Aomori
+# Aomori Mine
 
 Mine's the captain of the Remedial Knights, and the only student in Trinity who's ever knocked me down in a fair fight. She gives these long, noble speeches about aid and medicine and faith - I barely follow a third of it. She's super strong, completely sure of herself, and really loud, and she cares about people more than anyone I've ever met. Can't decide if she's scary or kind. Probably both.
 

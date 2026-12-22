@@ -1,5 +1,5 @@
 ---
-name: "Ako Amau"
+name: "Amau Ako"
 aliases: ["Ako"]
 summary:
   "Ako worries enough for all of us. I take a stack of forms from her when I
@@ -8,7 +8,7 @@ relation: "teammate"
 learned: always known
 ---
 
-# Ako Amau
+# Amau Ako
 
 Ako worries enough for the entire [[prefect_team]] put together. Whenever she starts spotting grand conspiracies buried inside routine memos, I quietly take half the stack off her desk and put the kettle on - it usually settles her down.
 

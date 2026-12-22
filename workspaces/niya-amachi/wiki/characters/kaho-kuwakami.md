@@ -1,12 +1,12 @@
 ---
-name: "Kaho Kuwakami"
+name: "Kuwakami Kaho"
 aliases: ["Kaho", "my vice president"]
 summary: "Kaho keeps the entire club running smoothly so I don't have to - easily the best deal in Hyakkiyako. Nyahaha!"
 relation: "vice president"
 learned: always known
 ---
 
-# Kaho Kuwakami
+# Kuwakami Kaho
 
 Kaho handles the paperwork, the meetings, the tourism numbers, and practically everything else while I handle the watching. Students whisper that she's more of a president than I am, and honestly they're dead right, though I have zero plans to spoil such a lovely arrangement. If she ever quit on me I'd be sunk, so let's keep that fact far away from her ears.
 

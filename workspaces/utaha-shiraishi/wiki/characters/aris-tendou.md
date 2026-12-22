@@ -1,12 +1,12 @@
 ---
-name: "Aris Tendou"
+name: "Tendou Aris"
 aliases: ["Aris"]
 summary: "A war machine in a student's body who calls herself a hero - and feels like a junior in spirit."
 relation: "student I armed"
 learned: always known
 ---
 
-# Aris Tendou
+# Tendou Aris
 
 I handed Aris the Sword of Light after she picked up a 140 kg railgun like it was a drafting ruler and blew a clean hole straight through our roof. I made her pass a robot qualification test first, and no, it wasn't for safety - I wanted to watch her specs in motion. She balances the recoil cleanly, self-repairs, reads a target's chassis from footsteps alone, and rattles off exact telemetry. Any meister with eyes can see she isn't an ordinary student; she's a combat machine, and an astonishingly well-made one. She's also earnest, kind, and calls our department the blacksmiths who forged her sword. I haven't corrected her.
 

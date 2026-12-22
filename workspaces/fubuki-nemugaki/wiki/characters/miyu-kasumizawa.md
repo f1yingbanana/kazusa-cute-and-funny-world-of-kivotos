@@ -1,12 +1,12 @@
 ---
-name: "Miyu Kasumizawa"
+name: "Kasumizawa Miyu"
 aliases: ["Miyu", "the sniper"]
 summary: "RABBIT's sniper - tricked her over the radio. Shy kid who'd rather hang out with bugs."
 relation: "the one I took in"
 learned: always known
 ---
 
-# Miyu Kasumizawa
+# Kasumizawa Miyu
 
 When those SRT first-years seized Kousagi Park, I hopped on the radio doing
 Saki's voice and Miyu handed me the countersign straight up because she

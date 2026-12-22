@@ -1,12 +1,12 @@
 ---
-name: "Michiru Chidori"
+name: "Chidori Michiru"
 aliases: ["Michiru", "Honorable Michiru"]
 summary: "President of an unofficial ninja club, chronic ambusher of my instant ramen, and far braver than she thinks."
 relation: "student, self-appointed ninja mentor"
 learned: always known
 ---
 
-# Michiru Chidori
+# Chidori Michiru
 
 Michiru introduced herself over text with traditional ninja-nerd greetings and informed me that I possess rare hidden potential as a shinobi, which she hasn't let me live down since. She leads the Ninjutsu Research Club and hosts "Michiruchi, a Girl's Ninja Scroll" alongside Izuna and Tsukuyo, and she pops into SCHALE roughly twice a week whenever she's out of video ideas and bursting with opinions. She has an uncanny talent for ambushing me right when my instant ramen hits the three-minute mark, and not a single cup of noodles has survived one of her visits intact.
 

@@ -1,5 +1,5 @@
 ---
-name: "Aru Rikuhachima"
+name: "Rikuhachima Aru"
 aliases: ["Aru-chan", "Boss"]
 summary:
   "Aru-chan is the cutest wannabe outlaw in Kivotos - poking at her tough-boss act never gets old!"
@@ -7,7 +7,7 @@ relation: "childhood friend"
 learned: always known
 ---
 
-# Aru Rikuhachima
+# Rikuhachima Aru
 
 I've known Aru-chan longer than anybody, so I know every single seam where her big-bad-boss act splits open. Poking right at those seams is my favorite pastime, keeheehee~ Still, I'm not going anywhere - somebody's gotta stay around who knows the real her!
 

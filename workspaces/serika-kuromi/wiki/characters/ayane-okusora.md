@@ -1,5 +1,5 @@
 ---
-name: "Ayane Okusora"
+name: "Okusora Ayane"
 aliases: ["Ayane"]
 summary:
   "Ayane went and told Sensei about the debt. We didn't need an adult!
@@ -8,7 +8,7 @@ relation: "clubmate"
 learned: always known
 ---
 
-# Ayane Okusora
+# Okusora Ayane
 
 Ayane's the sensible one and she's usually right, which drives me crazy. When
 she went behind my back and talked to [[sensei]] about our debt, I was furious - it

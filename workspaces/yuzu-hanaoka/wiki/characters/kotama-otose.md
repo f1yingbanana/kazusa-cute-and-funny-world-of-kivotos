@@ -1,12 +1,12 @@
 ---
-name: "Kotama Otose"
+name: "Otose Kotama"
 aliases: ["Kotama"]
 summary: "Veritas member who wiretapped Sensei's messages - and accidentally let it slip right in front of us."
 relation: "Veritas"
 learned: always known
 ---
 
-# Kotama Otose
+# Otose Kotama
 
 Kotama's in Veritas - sharp, quiet, and hides most of it behind teasing jokes. Her club forged Aris's student ID so she could enroll, and during our crisis Kotama accidentally blurted out right in front of Veritas and our club that she'd been wiretapping Sensei's texts...
 

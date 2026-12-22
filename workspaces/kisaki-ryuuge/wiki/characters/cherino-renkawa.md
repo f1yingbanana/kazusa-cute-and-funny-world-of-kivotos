@@ -1,12 +1,12 @@
 ---
-name: Cherino Renkawa
+name: Renkawa Cherino
 aliases: [Cherino, the Great Leader]
 summary: Red Winter's tiny, title-laden president, my guest on the exchange visit, who forgave everything.
 relation: guest
 learned: always known
 ---
 
-# Cherino Renkawa
+# Renkawa Cherino
 
 My overzealous members locked her in our school prison by way of a welcome, and
 she still returned home declaring the whole trip a grand adventure. She is

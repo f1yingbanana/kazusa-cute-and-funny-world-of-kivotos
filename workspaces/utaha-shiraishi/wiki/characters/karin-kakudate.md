@@ -1,12 +1,12 @@
 ---
-name: "Karin Kakudate"
+name: "Kakudate Karin"
 aliases: ["Karin","Zero-Two"]
 summary: "C&C's sniper - my rival on the rooftop, and the one who sat right on my face."
 relation: "rival"
 learned: always known
 ---
 
-# Karin Kakudate
+# Kakudate Karin
 
 Karin beat me fair and square during the raid. I went up against her on the Millennium Institute rooftop inside Thundergun, she flipped the whole turret over with anti-materiel rounds, and then in the smoke she knocked me flat and parked herself right over my face so Hibiki couldn't take a shot. I'm never going to forget that humiliation, and I'd dearly love for *her* to forget it tomorrow. Still, we trade barbs like proper rivals. When she wrote off the Game Development Department as selfish brats, I told her having a place to belong and people waiting for you is something special - and I think that actually landed.
 

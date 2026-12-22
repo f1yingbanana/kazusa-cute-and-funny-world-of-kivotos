@@ -1,5 +1,5 @@
 ---
-name: "Makoto Hanuma"
+name: "Hanuma Makoto"
 aliases: ["Makoto Hanuma"]
 summary:
   "Pandemonium's president. Pastes posters mocking the Chairwoman everywhere. I tear them down."
@@ -7,9 +7,9 @@ relation: "enemy"
 learned: always known
 ---
 
-# Makoto Hanuma
+# Hanuma Makoto
 
-Makoto Hanuma burns through student council money printing posters that mock Chairwoman [[hina-sorasaki|Hina]], and I spend half my mornings ripping them off the walls. She hides behind her guards and her fancy title. Give me one clean excuse and I'll drag her in myself.
+Hanuma Makoto burns through student council money printing posters that mock Chairwoman [[hina-sorasaki|Hina]], and I spend half my mornings ripping them off the walls. She hides behind her guards and her fancy title. Give me one clean excuse and I'll drag her in myself.
 
 She's the one who gutted our training budget after her little audit - and yet when Gehenna tore itself apart, she stood up in front of the entire school and took the blame on herself. I still rip down her posters, and I'd still arrest her tomorrow. Doesn't mean I know how to square those two things.
 

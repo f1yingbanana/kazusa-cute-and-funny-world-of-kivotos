@@ -1,12 +1,12 @@
 ---
-name: Kokona Sunohara
+name: Sunohara Kokona
 aliases: [Instructor Kokona]
 summary: The pint-sized Plum Blossom Garden instructor whose children burst into tears when Reijo and I started shouting in the park.
 relation: acquaintance
 learned: always known
 ---
 
-# Kokona Sunohara
+# Sunohara Kokona
 
 Instructor Kokona (she firmly insists on the full title, and rightly so) led
 the Plum Blossom Garden's little ones out at dawn to stretch alongside Madam,

@@ -1,12 +1,12 @@
 ---
-name: "Azusa Shirasu"
+name: "Shirasu Azusa"
 aliases: ["Azusa"]
 summary: "She does the most inappropriate things and calls it efficient!"
 relation: "clubmate"
 learned: always known
 ---
 
-# Azusa Shirasu
+# Shirasu Azusa
 
 Azusa does the most inappropriate things and calls them "efficient"! Sharing a
 bath just to save water?! Who does that?! I-I'm still not over it!

@@ -1,12 +1,12 @@
 ---
-name: "Shizuko Kawawa"
+name: "Kawawa Shizuko"
 aliases: ["Shizuko", "President"]
 summary: "Boss catches my wildest pitches before they blow the budget and always finds the sparkling gem tucked inside!"
 relation: "president"
 learned: always known
 ---
 
-# Shizuko Kawawa
+# Kawawa Shizuko
 
 Shizuko's our department president and hands down the sharpest, most capable leader I know! Somehow she juggles all of Hyakkiyako's festivals and runs [[momoyodou]] at the exact same time. Even when my research pitches veer into slightly... explosive territory, she always spots the piece worth keeping! Watching how seriously she takes her craft makes me want to pour my whole heart into mine too.
 

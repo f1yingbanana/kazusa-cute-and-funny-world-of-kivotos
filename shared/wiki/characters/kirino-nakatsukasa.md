@@ -1,6 +1,7 @@
 ---
-name: Kirino Nakatsukasa
-aliases: [Kirino, Officer Nakatsukasa, 中務キリノ]
+name: Nakatsukasa Kirino
+short_name: Kirino
+aliases: [Kirino Nakatsukasa, Kirino, Officer Nakatsukasa, 中務キリノ]
 summary: An eager Valkyrie Public Safety Bureau officer who dreams of heroic police work and cannot shoot straight.
 home: room_kirino
 in:
@@ -10,9 +11,9 @@ known:
   rabbit_platoon: knows
 ---
 
-# Kirino Nakatsukasa
+# Nakatsukasa Kirino
 
-Kirino Nakatsukasa is the loudest, most earnest first-year in the [[valkyrie_police]]'s [[valkyrie_public_safety]], permanently paired with her polar opposite, the perpetually lounging [[fubuki-nemugaki]]. With hip-length white hair tied into twin pigtails, bright blue eyes, a crisp police overcoat, and a purple megaphone clipped to her waist, she looks like the poster recruit straight off a Valkyrie brochure - right up until she draws her revolver.
+Nakatsukasa Kirino is the loudest, most earnest first-year in the [[valkyrie_police]]'s [[valkyrie_public_safety]], permanently paired with her polar opposite, the perpetually lounging [[fubuki-nemugaki]]. With hip-length white hair tied into twin pigtails, bright blue eyes, a crisp police overcoat, and a purple megaphone clipped to her waist, she looks like the poster recruit straight off a Valkyrie brochure - right up until she draws her revolver.
 
 Her aim is legendarily, terrifyingly awful, and her smoke grenades have an uncanny habit of bouncing right back onto her own boots or rolling into bystanders. That marksmanship is the exact reason she walks the beat handling lost kids, stray cats, and crosswalk duty instead of chasing major felons, though she insists to anyone listening that her regulation pistol is simply defective. Nobody can question her heart, though: she knows every neighborhood shortcut, every shopkeeper's name, the going price of eggs, and which food stall fries the crispiest croquettes - and when trouble breaks out in close quarters, she moves with startling speed and zero hesitation.
 

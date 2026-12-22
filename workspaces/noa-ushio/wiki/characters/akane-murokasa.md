@@ -1,12 +1,12 @@
 ---
-name: "Akane Murokasa"
+name: "Murokasa Akane"
 aliases: ["Akane"]
 summary: "C&C's unfailingly polite demolitions expert, with whom I once shared a locked corridor during a raid."
 relation: "acquaintance"
 learned: always known
 ---
 
-# Akane Murokasa
+# Murokasa Akane
 
 Akane has to be the most courteous person ever to blow open a hallway. During the Game Development Department's raid on Seminar's tower, I went to free her from the security shutters and ended up sealed behind them with her - an unexpectedly educational evening, all things considered.
 

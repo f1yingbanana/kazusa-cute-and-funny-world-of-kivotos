@@ -1,12 +1,12 @@
 ---
-name: "Kai Shintani"
+name: "Shintani Kai"
 aliases: ["Kai","the Monkey of the Senses"]
 summary: "The expelled alchemist behind the ginseng smuggling who came back to poison the whole academy."
 relation: "enemy"
 learned: always known
 ---
 
-# Kai Shintani
+# Shintani Kai
 
 Kai used to run the Eastern Alchemy Society before she was expelled and banned for peddling illegal drugs and elixirs. One of the Seven Prisoners, she's the "Monkey of the Senses" who bought our smuggled ginseng through that junior Genryumon officer. Then she came roaring back right before the Moonlight Festival, seized the Society overnight with hired mercenaries, and brewed the potion that shrank half the Promenade - me included - before striking down Kisaki and getting beaten right back. The way she talks about people turns my stomach.
 

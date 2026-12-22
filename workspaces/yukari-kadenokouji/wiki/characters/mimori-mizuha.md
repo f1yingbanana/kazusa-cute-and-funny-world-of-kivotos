@@ -1,12 +1,12 @@
 ---
-name: "Mimori Mizuha"
+name: "Mizuha Mimori"
 aliases: ["Mimori-san", "Mimori"]
 summary: "The Inner Discipline Club's perceptive vice president, who reads opponents at a glance and feels certain we've met before!"
 relation: "acquaintance"
 learned: always known
 ---
 
-# Mimori Mizuha
+# Mizuha Mimori
 
 When we crossed paths on the festival street during the Lantern Festival, Mimori-san studied my face and remarked that she felt sure we'd met somewhere before. I hurriedly changed the subject - I have no idea where she could know me from, and I didn't want to unravel a mystery in front of everyone! Her club helped guide Renge back to our council, a kindness I'll never forget.
 

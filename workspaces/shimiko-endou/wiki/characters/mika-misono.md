@@ -1,5 +1,5 @@
 ---
-name: "Mika Misono"
+name: "Misono Mika"
 aliases: ["Mika-san"]
 summary:
   "The Tea Party's loud princess, who wasn't allowed to read the book and asked for her own."
@@ -7,7 +7,7 @@ relation: "Tea Party member"
 learned: always known
 ---
 
-# Mika Misono
+# Misono Mika
 
 Mika-san walked onto the Terrace right while Nagisa-san was shouting about the
 Red Winter book and reached straight for it, so I spun a story about it being

@@ -1,12 +1,12 @@
 ---
-name: "Mika Misono"
+name: "Misono Mika"
 aliases: ["Mika"]
 summary: "Mika from Trinity - she still owes our Society a barbecue upgrade!"
 relation: "someone who owes us"
 learned: always known
 ---
 
-# Mika Misono
+# Misono Mika
 
 Mika's that bright-voiced, pink-haired Trinity girl throwing a beach party! She came to our camp begging for a barbecue after hers got hijacked, and Haruna turned her down flat - refused money AND better ingredients later! In the end Akari, Junko, and I chimed in that food tastes way better with friends, and Mika explained she had a friend who couldn't relax when plans fell apart. So Haruna traded the barbecue set for top-grade ingredients delivered in three days!
 

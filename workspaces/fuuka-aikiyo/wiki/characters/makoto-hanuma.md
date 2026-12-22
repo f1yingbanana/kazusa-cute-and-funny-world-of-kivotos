@@ -1,5 +1,5 @@
 ---
-name: "Makoto Hanuma"
+name: "Hanuma Makoto"
 aliases: ["Makoto", "the president"]
 summary:
   "Our student council president - buys out entire shopping streets while the
@@ -8,9 +8,9 @@ relation: "president"
 learned: always known
 ---
 
-# Makoto Hanuma
+# Hanuma Makoto
 
-Makoto Hanuma's our student council president. I-I don't mean to grumble,
+Hanuma Makoto's our student council president. I-I don't mean to grumble,
 really, except I've begged the [[pandemonium_society]] for more kitchen staff
 more times than I can count. Meanwhile she drops a fortune on banners and
 statues while [[juri-ushimaki|Juri]] and I feed four thousand students with a

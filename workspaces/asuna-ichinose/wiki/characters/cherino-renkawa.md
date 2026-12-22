@@ -1,12 +1,12 @@
 ---
-name: "Cherino Renkawa"
+name: "Renkawa Cherino"
 aliases: ["Cherino"]
 summary: "Red Winter girl with the absolute best mustache I've ever seen!"
 relation: "acquaintance"
 learned: always known
 ---
 
-# Cherino Renkawa
+# Renkawa Cherino
 
 Met Cherino during the False Sanctum op and cracked up at her mustache - Neru
 laughed too! It's awesome. Ichika and Karin stood there totally baffled, which

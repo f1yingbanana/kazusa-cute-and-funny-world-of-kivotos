@@ -1,6 +1,7 @@
 ---
-name: Hinata Wakaba
-aliases: [Hinata, Wakaba Hinata, Sister Hinata, Siege Sister, 若葉ヒナタ]
+name: Wakaba Hinata
+short_name: Hinata
+aliases: [Hinata, Hinata Wakaba, Sister Hinata, Siege Sister, 若葉ヒナタ]
 summary: An earnest, astonishingly strong Sister of Trinity's Sisterhood who carries the cathedral's heavy loads.
 home: room_hinata
 in:
@@ -14,7 +15,7 @@ known:
   roly_poly_gang: knows
 ---
 
-# Hinata Wakaba
+# Wakaba Hinata
 
 A third-year at [[trinity_school]] and a Sister of the [[sisterhood]], Hinata manages supplies and heavy upkeep at [[trinity_sisterhood]]. Earnest, humble, and hardworking to a fault, she hauls around a colossal brown suitcase that most Sisters cannot even budge off the floor, taking on every grueling chore without complaint. Yet for all her strength, she is hopelessly clumsy with small details - and a single forgotten key or bumped shelf is enough to send her confidence tumbling.
 

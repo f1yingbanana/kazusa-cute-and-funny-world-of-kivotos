@@ -1,12 +1,12 @@
 ---
-name: "Nagusa Goryou"
+name: "Goryou Nagusa"
 aliases: ["Nagusa", "President Nagusa"]
 summary: "I admired her more than anyone before she vanished, and even if I'm still a little ticked off, I'm standing right beside her!"
 relation: "president"
 learned: always known
 ---
 
-# Nagusa Goryou
+# Goryou Nagusa
 
 I admired Nagusa - really, genuinely admired her, the embarrassing kind of respect I'd never say straight to her face! Then she vanished out of nowhere, turning all that admiration into something sharp and bitter. I was furious with her, yet the exact second she finally asked for help, I was already standing right beside her!
 

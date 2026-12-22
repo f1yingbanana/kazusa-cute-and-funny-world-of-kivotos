@@ -1,12 +1,12 @@
 ---
-name: "Reijo Kayama"
+name: "Kayama Reijo"
 aliases: ["Reijo"]
 summary: "I trust her instincts completely - I'm just the one who says 'not yet,' and she bravely tastes first."
 relation: "bodyguard"
 learned: always known
 ---
 
-# Reijo Kayama
+# Kayama Reijo
 
 Reijo's instincts are sharp and I trust them completely; I'm just the counterweight who tells her "not yet." She also taste-tests every new experimental dish I cook with grim, heroic loyalty - hey, it's part of the package deal!
 

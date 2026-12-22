@@ -1,12 +1,12 @@
 ---
-name: "Renge Fuwa"
+name: "Fuwa Renge"
 aliases: ["Renge"]
 summary: "Renge joined our club on trial claiming she wanted calm manners and beauty sleep, when really she just needed a push back to her friends."
 relation: "trial member who went home"
 learned: always known
 ---
 
-# Renge Fuwa
+# Fuwa Renge
 
 Renge dropped into our club on trial insisting she wanted to become a serene, cultivated lady and master beauty sleep. She didn't actually need me for either. Loud as she was denying everything, the real ache sat quietly underneath, and it wasn't hard to see. She was looking out for Yukari even when she acted harsh toward her, so I said so plainly and ended her trial week so she could run straight back where she belonged.
 

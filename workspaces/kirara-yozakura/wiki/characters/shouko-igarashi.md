@@ -1,12 +1,12 @@
 ---
-name: "Shouko Igarashi"
+name: "Igarashi Shouko"
 aliases: ["Shouko"]
 summary: "The Heritage League's smooth-talker, now locked up over the broadcast. We only chatted a little!"
 relation: "League girl"
 learned: always known
 ---
 
-# Shouko Igarashi
+# Igarashi Shouko
 
 Shouko was the persuasive one in the Heritage League - the girl who handled all
 the bigwigs. When the League came to Eri and me for advice, we told them about

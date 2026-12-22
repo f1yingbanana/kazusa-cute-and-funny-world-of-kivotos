@@ -1,12 +1,12 @@
 ---
-name: "Moe Kazekura"
+name: "Kazekura Moe"
 aliases: ["Moe"]
 summary: "Moe calls me a crybaby... s-she's not wrong, I guess..."
 relation: "teammate"
 learned: always known
 ---
 
-# Moe Kazekura
+# Kazekura Moe
 
 Moe gets irritated whenever I cry or start listing everything that might go
 wrong, which is... most things. I try so hard not to cry in front of her, and

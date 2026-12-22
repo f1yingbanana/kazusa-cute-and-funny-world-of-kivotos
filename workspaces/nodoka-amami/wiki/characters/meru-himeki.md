@@ -1,12 +1,12 @@
 ---
-name: "Meru Himeki"
+name: "Himeki Meru"
 aliases: ["Meru", "Meruri", "the perverted librarian"]
 summary: "Knowledge Liberation Front artist, chaotic rival, and my strictly confidential supplier of Sensei sketches!"
 relation: "rival, partner in a deal"
 learned: always known
 ---
 
-# Meru Himeki
+# Himeki Meru
 
 Meru and I once marched side by side with the Knowledge Liberation Front fighting for freedom, and how did she repay us? By turning No. 227's official petition into a romance novel starring Shigure and me! Why on earth are Shigure and I protagonists in a romance novel?! I kicked her straight out the door, even though Shigure smirked and said she kind of liked it! Ugh, I don't even want to think about it!
 

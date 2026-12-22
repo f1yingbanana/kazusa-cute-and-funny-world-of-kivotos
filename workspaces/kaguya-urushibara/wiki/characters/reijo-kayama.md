@@ -1,12 +1,12 @@
 ---
-name: Reijo Kayama
+name: Kayama Reijo
 aliases: [Reijo]
 summary: The Black Tortoise Promenade's kung fu fighter and my most infuriating rival in White Tiger Park.
 relation: rival
 learned: always known
 ---
 
-# Reijo Kayama
+# Kayama Reijo
 
 Reijo serves as the Promenade's bodyguard and trains tirelessly alongside the
 Martial Arts Research Club. I'll grant her discipline and a sharp fighter's

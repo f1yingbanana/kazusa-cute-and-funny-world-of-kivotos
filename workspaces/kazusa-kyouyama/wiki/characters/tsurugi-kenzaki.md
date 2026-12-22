@@ -1,12 +1,12 @@
 ---
-name: Tsurugi Kenzaki
+name: Kenzaki Tsurugi
 aliases: [Tsurugi]
 summary: The Justice Task Force's president. She sat in on our Monday meeting and it was the scariest hour of my life.
 relation: frightening
 learned: always known
 ---
 
-# Tsurugi Kenzaki
+# Kenzaki Tsurugi
 
 The president of the [[justice_task_force]], and the one everybody at Trinity's terrified of. One Monday she just walked into our club meeting and sat there sighing, then suddenly shrieked, then let out that laugh of hers. Airi, Yoshimi, and I just whispered to each other the whole time and didn't dare breathe too loud.
 

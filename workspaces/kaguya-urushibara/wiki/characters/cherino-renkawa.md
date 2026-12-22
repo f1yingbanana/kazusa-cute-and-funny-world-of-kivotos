@@ -1,12 +1,12 @@
 ---
-name: Cherino Renkawa
+name: Renkawa Cherino
 aliases: [Great Leader Cherino]
 summary: Red Winter's boisterous president, who wept openly at my death scene and then cheerfully helped crush our protest the very next day.
 relation: admirer
 learned: always known
 ---
 
-# Cherino Renkawa
+# Renkawa Cherino
 
 The Great Leader of Red Winter is loud, irrepressible, and possesses genuinely
 discerning taste in theater! Watching her weep over our death scene and demand

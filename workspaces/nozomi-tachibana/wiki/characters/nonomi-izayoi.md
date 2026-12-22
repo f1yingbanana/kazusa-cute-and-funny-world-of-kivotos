@@ -1,12 +1,12 @@
 ---
-name: "Nonomi Izayoi"
+name: "Izayoi Nonomi"
 aliases: ["Nonomi", "the Nephthys heir"]
 summary: "Task Force girl who's secretly Nephthys's heir and turned Highlander down flat. Our board's still salty about it!"
 relation: "Task Force girl"
 learned: always known
 ---
 
-# Nonomi Izayoi
+# Izayoi Nonomi
 
 Sweet voice, gold card, does everybody's laundry for the Task Force. Oh, and
 she's the heir Nephthys tried to drop onto Highlander as president before she

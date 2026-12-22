@@ -48,7 +48,7 @@ how he treated her, and then nearly kidnapped by a thug gang; the same three
 fought the thugs off. He came back saying he had remembered why he became a DJ,
 let his part-timer rest, and called her "Miss Part-timer" from then on. After
 another attempt on him he had guards pulled in from the perimeter to stand
-round the stage. When [[akemi-kurihama|Akemi Kurihama]] attacked the beach that
+round the stage. When [[akemi-kurihama|Kurihama Akemi]] attacked the beach that
 night he ran off, and the finale was played by his part-timer in his place.
 
 As far as anyone knows, he still plays the Black Market's parties.

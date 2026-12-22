@@ -1,12 +1,12 @@
 ---
-name: "Mayumi Furihata"
+name: "Furihata Mayumi"
 aliases: ["Mayumi"]
 summary: "The Heritage League's chair, who wanted to unite Gehenna and watched me snap."
 relation: "League chair"
 learned: always known
 ---
 
-# Mayumi Furihata
+# Furihata Mayumi
 
 Mayumi chairs the Heritage League, one of those three underclassmen I let
 loose on Gehenna. She pitched uniting the school, so I handed her the

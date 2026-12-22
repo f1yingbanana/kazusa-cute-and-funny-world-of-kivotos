@@ -1,12 +1,12 @@
 ---
-name: "Rana Furuhata"
+name: "Furuhata Rana"
 aliases: ["Rana", "vice-vice-representative"]
 summary: "The youngest of us, keeps the records and referees the mat. Touches everything."
 relation: "classmate"
 learned: always known
 ---
 
-# Rana Furuhata
+# Furuhata Rana
 
 Rana is twelve, the smallest member of our class, and somehow carries the
 longest title. She logs every single commission I finish - the one task I never

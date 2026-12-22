@@ -1,12 +1,12 @@
 ---
-name: Reijo Kayama
-aliases: [Reijo, Kayama Reijo]
+name: Kayama Reijo
+aliases: [Reijo, Reijo Kayama]
 summary: Rumi's bodyguard; a kung fu purist who freezes up stiff whenever she gets embarrassed, and still lets me call her Rei.
 relation: student I worry about quietly
 learned: always known
 ---
 
-# Reijo Kayama
+# Kayama Reijo
 
 I first met Reijo standing behind Rumi's table during the ginseng affair - upright, immaculate, and polite to a fault, watching the room like someone might flip a chair at any second. Calling her "Rei" slipped out without thinking, and I watched it catch her completely off guard; she later told me she'd logged it as a psychological tactic, and she still only half-believes it was just a slip.
 

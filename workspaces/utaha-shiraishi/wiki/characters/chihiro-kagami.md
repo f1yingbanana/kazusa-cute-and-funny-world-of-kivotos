@@ -1,12 +1,12 @@
 ---
-name: "Chihiro Kagami"
+name: "Kagami Chihiro"
 aliases: ["Chihiro"]
 summary: "Veritas's security conscience - the one whose lectures I dread precisely because she's right every time."
 relation: "rival, auditor"
 learned: always known
 ---
 
-# Chihiro Kagami
+# Kagami Chihiro
 
 Chihiro is the one person in Millennium whose scolding actually makes me shrink in my lab coat. She traced the unsigned behavior file I downloaded for the Leisure Mechagator straight through the server logs, caught me trying to bluff my way out of it, and stood there while I confessed. Then she lectured me on basic security for what felt like an hour, and the worst part was she was right on every single count. Our clubs aren't exactly friendly - we build machines, Veritas breaks into them - yet during the Ark crisis I passed her the Shar-Kali-Sharri's coordinates over comms and trusted her to run with it. I still tense up when she walks into the hangar, but my designs are cleaner because she exists.
 

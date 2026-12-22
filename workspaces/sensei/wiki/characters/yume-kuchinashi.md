@@ -1,12 +1,12 @@
 ---
-name: Yume Kuchinashi
+name: Kuchinashi Yume
 aliases: [Yume]
 summary: The Abydos president I never met alive, who I have come to know through everyone she left behind.
 relation: the one I never met
 learned: always known
 ---
 
-# Yume Kuchinashi
+# Kuchinashi Yume
 
 I never got to meet her while she was alive. Everything I know comes from what Hoshino told us, what Hina shared out at the oasis, and one dream while I was hovering on the edge of dying.
 

@@ -1,12 +1,12 @@
 ---
-name: Hinata Wakaba
+name: Wakaba Hinata
 aliases: [Hinata, Hinata-san]
 summary: The Sisterhood sister who stormed the slum fortress with us. Natsu calls her the Siege Sister!
 relation: ally
 learned: always known
 ---
 
-# Hinata Wakaba
+# Wakaba Hinata
 
 Hinata-san from the Sisterhood fought right alongside us for the Miracle 5,000 cakes - Natsu immediately dubbed her the "tank" and the "Siege Sister." She needed that cake just as badly as we did and told us why she'd come, so I told her our side too and nudged Yoshimi to be nice when she was getting prickly.
 

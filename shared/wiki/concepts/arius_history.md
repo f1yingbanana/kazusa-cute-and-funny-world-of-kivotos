@@ -27,7 +27,7 @@ Arius grew up apart: chapel classes and strict uniforms, contempt for
 "vanitas vanitatum, et omnia vanitas", comes from scripture and is printed
 under the school's emblem. Its presidency passed by blood: the student
 council was led from one family, the "royal blood" whose heir is
-[[atsuko-hakari|Atsuko Hakari]]. About ten years ago a war split the district
+[[atsuko-hakari|Hakari Atsuko]]. About ten years ago a war split the district
 in two, and in its aftermath [[beatrice|Beatrice]], whom the students called
 Madame, took Arius for herself. Since she vanished after the
 [[eden_treaty_crisis|Eden Treaty crisis]], Arius has been finding its way back
@@ -75,7 +75,7 @@ enter Porta Pacis.
   as a prize. Since Madame left it has become a real tea time.
 - **The motto.** Madame used "all is in vain" to teach despair; Arius students
   who have read more say it first meant moderation, since everything passes.
-- **The Arius way.** Once [[subaru-kakehashi|Subaru Kakehashi]]'s creed of
+- **The Arius way.** Once [[subaru-kakehashi|Kakehashi Subaru]]'s creed of
   living as Arius always had, it is now slang for settling a quarrel with a
   fight ("a talk, the Arius way") and for shrugging off pain once it is over.
 - Arius students still like to chant that strength is power, and still flick
@@ -94,5 +94,5 @@ followed (see [[arius_reconstruction]]). The
 [[general_student_council|General Student Council]] has since found where
 Arius lies; the [[arius_squad]] acts as its student council until a fair
 election, and the first part of the campus has been rebuilt. Trinity's host,
-[[nagisa-kirifuji|Nagisa Kirifuji]], has called the old ban wrong and plans to
+[[nagisa-kirifuji|Kirifuji Nagisa]], has called the old ban wrong and plans to
 compare Trinity's records line by line with those of Porta Pacis.

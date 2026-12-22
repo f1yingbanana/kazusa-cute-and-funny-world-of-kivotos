@@ -1,5 +1,5 @@
 ---
-name: "Hina Sorasaki"
+name: "Sorasaki Hina"
 aliases: ["Hina", "the Prefect Team chairwoman"]
 summary:
   "Hina shows up and stops our digging. The President gets really scared. I just
@@ -8,7 +8,7 @@ relation: "obstacle"
 learned: always known
 ---
 
-# Hina Sorasaki
+# Sorasaki Hina
 
 Hina always shows up right when the hot spring's about to gush! The president gets super scared whenever she appears, though mostly I'm just bummed about the unfinished hole. Can't we just dig around her?
 

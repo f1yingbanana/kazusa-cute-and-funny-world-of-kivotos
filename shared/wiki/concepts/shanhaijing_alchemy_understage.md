@@ -24,6 +24,6 @@ chance.
 
 Even the Society's president, [[saya-yakushi|Saya]], did not know it existed.
 During the [[tyke_syndrome_outbreak|Tyke Syndrome outbreak]] a traitor in the
-Society led [[kai-shintani|Kai Shintani]] here, and Kai brewed her potion in it
+Society led [[kai-shintani|Shintani Kai]] here, and Kai brewed her potion in it
 while she held the Society. She was beaten and sent back to the Corrections
 Bureau.

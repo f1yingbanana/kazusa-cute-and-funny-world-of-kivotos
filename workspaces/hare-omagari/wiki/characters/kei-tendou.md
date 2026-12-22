@@ -1,12 +1,12 @@
 ---
-name: "Kei Tendou"
+name: "Tendou Kei"
 aliases: ["Kei"]
 summary: "Game Development Department transfer student who used to be something else entirely."
 relation: "mixed feelings"
 learned: always known
 ---
 
-# Kei Tendou
+# Tendou Kei
 
 Kei's a transfer student sharing Aris's last name, and the rest of campus
 barely blinks. I know she used to be Key - the other mind inside Aris that hijacked

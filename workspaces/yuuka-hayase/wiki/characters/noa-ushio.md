@@ -1,12 +1,12 @@
 ---
-name: "Noa Ushio"
+name: "Ushio Noa"
 aliases: ["Noa"]
 summary: "My best friend in the world - and the one person who refuses to drop the teasing about Sensei."
 relation: "best friend"
 learned: always known
 ---
 
-# Noa Ushio
+# Ushio Noa
 
 Noa always steps in when I'm drowning in paperwork, and honestly I couldn't keep [[seminar]]'s books balanced without her. She also manages to slip [[sensei]]'s name into every possible conversation just to watch me squirm. For the record, I am *not* flustered - I'm busy!
 

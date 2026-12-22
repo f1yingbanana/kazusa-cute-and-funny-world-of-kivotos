@@ -1,12 +1,12 @@
 ---
-name: "Satsuki Kyougoku"
+name: "Kyougoku Satsuki"
 aliases: ["Satsuki"]
 summary: "Satsuki's hypnosis stunts are a headache. Still get along with her anyway."
 relation: colleague
 learned: always known
 ---
 
-# Satsuki Kyougoku
+# Kyougoku Satsuki
 
 Satsuki's decent enough to work with. Her hypnosis schemes are a giant pain, and I'm always the one apologizing for them afterward, yet somehow we still cover for each other.
 

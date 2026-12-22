@@ -1,12 +1,12 @@
 ---
-name: "Kanae Miyauchi"
+name: "Miyauchi Kanae"
 aliases: ["Kanae"]
 summary: "Genryumon's public-relations manager, who played along with Rumi's scheme and looked worn out by the end."
 relation: "acquaintance"
 learned: always known
 ---
 
-# Kanae Miyauchi
+# Miyauchi Kanae
 
 Kanae handles public relations for Genryumon, and during the valley meeting she called in right on cue to play her part in Rumi's little plan. She looked completely wrung out afterward, poor thing - I really couldn't help feeling for her.
 

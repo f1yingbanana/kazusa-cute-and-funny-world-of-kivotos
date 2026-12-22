@@ -1,12 +1,12 @@
 ---
-name: "Konoka Shima"
+name: "Shima Konoka"
 aliases: ["Konoka", "Deputy Director"]
 summary: "Konoka gets the art of slacking. We barely talk - talking's work."
 relation: "fellow slacker"
 learned: always known
 ---
 
-# Konoka Shima
+# Shima Konoka
 
 We both appreciate the finer points of doing nothing, and that's plenty.
 Different rank, different bureau, so we hardly ever cross paths - and neither

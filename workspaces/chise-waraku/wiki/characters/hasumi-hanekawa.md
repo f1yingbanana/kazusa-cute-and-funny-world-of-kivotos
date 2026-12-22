@@ -1,12 +1,12 @@
 ---
-name: "Hasumi Hanekawa"
+name: "Hanekawa Hasumi"
 aliases: ["Hasumi"]
 summary: "A Trinity girl with big wings who coached our cavalry team, even though she didn't want to compete herself."
 relation: "coach"
 learned: always known
 ---
 
-# Hasumi Hanekawa
+# Hanekawa Hasumi
 
 Hasumi came to the Halo Festival for Trinity's Tea Party and spent the whole day working. After our president fainted, she sat down with the four of us and showed us how to win the cavalry final, and we actually won. She said she hadn't joined any events because it felt improper, though she ended up running the last relay anyway.
 

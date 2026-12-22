@@ -1,5 +1,5 @@
 ---
-name: "Akane Murokasa"
+name: "Murokasa Akane"
 aliases: ["Akane", "Zero-Three"]
 summary:
   "Akane likes explosives. My shots just happen to be explosive. There's a
@@ -8,7 +8,7 @@ relation: "teammate"
 learned: always known
 ---
 
-# Akane Murokasa
+# Murokasa Akane
 
 Akane and I both know our way around explosions. She carries hers around in a
 suitcase. I just hit targets hard enough that they go off... I think that's a

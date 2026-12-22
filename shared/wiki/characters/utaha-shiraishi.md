@@ -1,6 +1,7 @@
 ---
-name: Utaha Shiraishi
-aliases: [Shiraishi Utaha, 白石 ウタハ, Meister Utaha, Utaha-senpai]
+name: Shiraishi Utaha
+short_name: Utaha
+aliases: [Utaha Shiraishi, 白石 ウタハ, Meister Utaha, Utaha-senpai]
 home: room_utaha
 summary: The perfectionist meister heading Millennium's Engineering Department, maker of the Thundergun turrets.
 in:
@@ -8,7 +9,7 @@ in:
   millennium_school: knows
 ---
 
-# Utaha Shiraishi
+# Shiraishi Utaha
 
 Utaha leads the [[engineering_department]] at [[millennium_school]] with a wrench in one hand, a blueprint in the margins of her class notes, and her turret robot Thundergun humming faithfully at her heels. A shiny lab coat sits over her uniform, work gloves stay on her hands nearly round the clock, and long violet hair reaches down to her legs, gathered at the tip by a tiny cybernetic wing that echoes the floating pink geometry of her halo. You can spot her in the Engineering Hangar at almost any hour, squinting over a weld or tuning a bearing until it purrs.
 

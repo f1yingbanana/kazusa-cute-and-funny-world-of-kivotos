@@ -1,12 +1,12 @@
 ---
-name: "Yukari Kadenokouji"
+name: "Kadenokouji Yukari"
 aliases: ["Yukari", "my underling"]
 summary: "My underling - easily the proudest, hardest-working junior in the Hyakkaryouran, even if I'd never let her hear me brag like that!"
 relation: "underling"
 learned: always known
 ---
 
-# Yukari Kadenokouji
+# Kadenokouji Yukari
 
 Yukari is my underling, and I say that with my whole chest! She throws herself into every drill like her life depends on it and refuses to ever quit. During the succession campaign I beat her and tried sending her home thinking I was shielding her, which was a total mistake - so I showed up when it really mattered, and she let me stand beside her again.
 

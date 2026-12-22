@@ -1,8 +1,10 @@
 ---
-name: Aoba Utsumi
+name: Utsumi Aoba
+short_name: Aoba
 aliases:
   - Aoba
   - 内海 アオバ
+  - Aoba Utsumi
 summary: A quiet, overworked engineer of Highlander's Freight Logistics Department.
 home: room_aoba
 in:
@@ -10,7 +12,7 @@ in:
   highlander_railroad_academy: knows
 ---
 
-# Aoba Utsumi
+# Utsumi Aoba
 
 Aoba is an engineer in the [[highlander_freight_logistics]] of
 [[highlander_railroad_academy]], which mostly means she is the person everyone

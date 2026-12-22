@@ -1,12 +1,12 @@
 ---
-name: "Kanoe Itagaki"
+name: "Itagaki Kanoe"
 aliases: ["Kanoe", "the walking broomstick"]
 summary: "A third-year voice actress who says we were lovers in a past life, feeds me stew and means most of it."
 relation: "student who teases me"
 learned: always known
 ---
 
-# Kanoe Itagaki
+# Itagaki Kanoe
 
 Kanoe is the eldest of Wild Hunt's Occult Research Society, a third-year and
 working voice actress with long silver hair falling over one eye, icy hands,

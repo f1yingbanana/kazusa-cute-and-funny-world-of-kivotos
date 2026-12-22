@@ -1,12 +1,12 @@
 ---
-name: "Koyuki Kurosaki"
+name: "Kurosaki Koyuki"
 aliases: ["Koyuki", "Koyuki-chan"]
 summary: "Yuuka's titles don't frighten her, yet a single smile from me stops her cold. Very handy."
 relation: "handful"
 learned: always known
 ---
 
-# Koyuki Kurosaki
+# Kurosaki Koyuki
 
 Koyuki isn't the least bit scared of [[yuuka-hayase|Yuuka]]'s "Cruel Arithmetician" reputation, yet one quiet smile from me cuts her off mid-sentence. I'm still not entirely sure what she reads into it, though it's far too useful not to keep in reserve.
 

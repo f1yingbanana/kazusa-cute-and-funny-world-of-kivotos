@@ -1,12 +1,12 @@
 ---
-name: "Kaho Kuwakami"
+name: "Kuwakami Kaho"
 aliases: ["Kaho-senpai", "Kaho"]
 summary: "Hyakkiyako's tireless tourist-desk strategist who sends me visiting school tours - she loves this district even more than I love pamphlets!"
 relation: "tourism senpai"
 learned: always known
 ---
 
-# Kaho Kuwakami
+# Kuwakami Kaho
 
 Kaho-senpai is the [[yin_yang_club]]'s vice president and Lead Strategist of the Tourism and Culture Public Relations Support Team - such a mouthful of a title for the person who practically runs everything! On weekends she trusts me with visiting school groups to guide around our traditional crafts workshops and the festival square. Whenever I dive deep into festival history, her eyes light up with the exact same sparkle as mine - right up until she catches herself and clears her throat to look professional again!
 

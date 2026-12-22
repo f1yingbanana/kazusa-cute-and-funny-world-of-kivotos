@@ -1,12 +1,12 @@
 ---
-name: Anna Niki
+name: Niki Anna
 aliases: [Anna]
 summary: Red Winter's mechanical engineer and representative of No. 183, a proud student who wants her work noticed.
 relation: engineer student
 learned: always known
 ---
 
-# Anna Niki
+# Niki Anna
 
 Anna's sixteen, a Red Winter second-year, and the representative of No. 183 Special Class - the mountain dumping ground where the Office sends science and engineering students it's punishing. She used to be a promising researcher before an ambitious project ended in an accident, and she still wears her old medals on her jacket. She builds out of salvage, carries a nailgun she designed herself, and holds together a class of three: her, Erina, and Rana.
 

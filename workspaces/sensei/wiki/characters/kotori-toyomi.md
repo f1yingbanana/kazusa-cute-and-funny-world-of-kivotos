@@ -1,12 +1,12 @@
 ---
-name: Kotori Toyomi
+name: Toyomi Kotori
 aliases: [Kotori, Walking Encyclopedia]
 summary: "Millennium's first-year engineer who explains everything at length, and has started to explain herself to me."
 relation: student
 learned: always known
 ---
 
-# Kotori Toyomi
+# Toyomi Kotori
 
 Kotori is a first-year in Millennium's Engineering Department, better known
 around campus as the Walking Encyclopedia. I genuinely enjoy her, and the

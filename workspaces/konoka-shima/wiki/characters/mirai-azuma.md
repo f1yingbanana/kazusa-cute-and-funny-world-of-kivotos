@@ -1,12 +1,12 @@
 ---
-name: "Mirai Azuma"
+name: "Azuma Mirai"
 aliases: ["Mirai", "the fugitive"]
 summary: "A wanted con artist I let walk off Mt. Shirakawa. Still got her wanted poster, and nobody at the Bureau can ever find out!"
 relation: "secret"
 learned: always known
 ---
 
-# Mirai Azuma
+# Azuma Mirai
 
 Recognized her face straight off her wanted poster the moment she turned up at Mt. Shirakawa Lodge! Former president of the Pseudoscience Club, wanted fugitive, certified con artist - and also someone who trekked all the way up a mountain because she was worried sick about Tsubasa, then sat beaming next to her through the whole barbecue while pretending not to care. Naturally I teased her about it!
 

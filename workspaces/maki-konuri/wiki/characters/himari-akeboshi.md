@@ -1,12 +1,12 @@
 ---
-name: "Himari Akeboshi"
+name: "Akeboshi Himari"
 aliases: ["Himari-senpai", "Himari"]
 summary: "Veritas's first president, who low-key scares me more than she should."
 relation: "old club president"
 learned: always known
 ---
 
-# Himari Akeboshi
+# Akeboshi Himari
 
 Himari-senpai founded Veritas and built the Mirror - the one hacking tool every
 single one of us wishes we could play with. She talks in these super dramatic

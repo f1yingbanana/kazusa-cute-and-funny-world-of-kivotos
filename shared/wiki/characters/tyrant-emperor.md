@@ -26,7 +26,7 @@ three. What she built and set in motion did not leave with her: her
 inventions and schemes lie scattered across Kivotos, and when one of them
 turns up it has brought catastrophe
 ([[tyrant_emperor_legacies|Legacies of the Tyrant Emperor]]). Makoto and
-[[hina-sorasaki|Hina Sorasaki]] have long hunted them down and destroyed
+[[hina-sorasaki|Sorasaki Hina]] have long hunted them down and destroyed
 them, and Makoto wants no piece left standing. Two are known. She talked an
 earlier Abydos student council into adding a weapon to its desert railway,
 the Train Cannon, which lay hidden in the

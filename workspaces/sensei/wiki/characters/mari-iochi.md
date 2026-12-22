@@ -1,12 +1,12 @@
 ---
-name: Mari Iochi
+name: Iochi Mari
 aliases: [Mari, Sister Mari]
 summary: A gentle first-year Sister of the Sisterhood who listens to everyone's troubles and barely ever lets herself rest.
 relation: student
 learned: always known
 ---
 
-# Mari Iochi
+# Iochi Mari
 
 Mari is a first-year at Trinity and a Sister of the Sisterhood, small, soft-spoken, and so polite she'd probably apologize if someone bumped into a chair near her. Half of Trinity brings their worries to her, and she sits through every last one without rushing. She doesn't try to hand out grand advice, saying that sometimes people just need someone to listen. Whenever anyone calls her "Sister" she gets flustered, insisting she still has far too much to learn, and I teased her about it plenty until a hanging decoration dropped right onto my head and I figured I'd earned it.
 

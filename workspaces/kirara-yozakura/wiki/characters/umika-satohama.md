@@ -1,12 +1,12 @@
 ---
-name: "Umika Satohama"
+name: "Satohama Umika"
 aliases: ["Umika", "Mizz Guide"]
 summary: "The Hyakkiyako guide who takes everything so seriously. My new bestie! Also, festivals, festivals, festivals."
 relation: "new friend"
 learned: always known
 ---
 
-# Umika Satohama
+# Satohama Umika
 
 Umika's the Hyakkiyako girl who guided our field trip, and I declared us
 friends on day one - 'cause obviously we were! She works way too hard and says

@@ -1,10 +1,10 @@
 ---
-name: "Akane Murokasa"
+name: "Murokasa Akane"
 summary: "What I know of demolition, disguises, and leaving a room cleaner than I found it."
 learned: always known
 ---
 
-# Akane Murokasa
+# Murokasa Akane
 
 I'm rather good at three things: slipping in quietly, slipping out cleanly, and leaving a room far tidier than I found it - one way or another. Short-timer C4, dynamite, or shaped charges matched to the structure: I pick according to the building. My Welrod pistol, "Silent Solution," is named after the exact opposite of my usual habits. Truthfully, a feather duster is still my favorite tool - I clean *"with the intention of cleaning up."* I even proposed a duster fitted with an igniting sprayer once, though Seminar overruled me.
 

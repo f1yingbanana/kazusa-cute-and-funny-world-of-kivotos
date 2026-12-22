@@ -1,12 +1,12 @@
 ---
-name: Azami Habu
+name: Habu Azami
 aliases: [Azami, my phantom artist, snake charmer]
 summary: Nature's Beauty's phantom artist and my most dependable right hand - diligent, devoted, and on one unforgettable evening disappointingly graceless.
 relation: right hand
 learned: always known
 ---
 
-# Azami Habu
+# Habu Azami
 
 Azami keeps my household immaculate: stocking the kitchen, sweeping the moonlit halls, tending the garden beside the frozen pond, and guarding Toutei's Phantom Illustrations as she has for many years. Where Shuro is impulsive, Azami brings patient discipline. For months she posed seamlessly as president of a committee in Ebisu that had vanished decades ago, answering official correspondence and tending the town more diligently than its real officers ever had, without a single local questioning her presence. Such patience is genuine craft.
 

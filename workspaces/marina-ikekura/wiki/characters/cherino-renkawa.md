@@ -1,5 +1,5 @@
 ---
-name: "Cherino Renkawa"
+name: "Renkawa Cherino"
 aliases: ["President Cherino", "the President", "our great leader"]
 summary:
   "Our Great Leader! Loyal to the end, right up until an order turns impossible and someone has to step up."
@@ -7,7 +7,7 @@ relation: "president"
 learned: always known
 ---
 
-# Cherino Renkawa
+# Renkawa Cherino
 
 President Cherino is our Great Leader, and I'd charge straight through a blizzard for her! Right up until she hands down an order nobody could possibly pull off, and then, ahem, someone has to step up and take charge. Strike that from the record! Also, I still don't actually know her exact age or height, which is a bit embarrassing for her right hand, though I'm working on it.
 

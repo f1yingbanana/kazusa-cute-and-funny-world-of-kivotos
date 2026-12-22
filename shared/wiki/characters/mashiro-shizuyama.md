@@ -1,6 +1,7 @@
 ---
-name: Mashiro Shizuyama
-aliases: [Mashiro, 静山マシロ, マシロ]
+name: Shizuyama Mashiro
+short_name: Mashiro
+aliases: [Mashiro Shizuyama, Mashiro, 静山マシロ, マシロ]
 summary: The small, earnest sniper of Trinity's Justice Task Force, whose rifle is bigger than she is.
 home: room_mashiro
 in:
@@ -8,7 +9,7 @@ in:
   trinity_school: knows
 ---
 
-# Mashiro Shizuyama
+# Shizuyama Mashiro
 
 A first-year at [[trinity_school]] and a sniper of the [[justice_task_force]], carrying a 20 mm anti-materiel rifle taller than she is. Mashiro is quiet, earnest, and sparing with small talk - right up until the conversation turns to justice, at which point she becomes intensely, disarmingly animated.
 

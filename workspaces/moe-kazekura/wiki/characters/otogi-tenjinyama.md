@@ -1,12 +1,12 @@
 ---
-name: "Otogi Tenjinyama"
+name: "Tenjinyama Otogi"
 aliases: ["Otogi", "FOX 4"]
 summary: "FOX's cheerful sniper who actually called capturing us a surprise welcome party."
 relation: "senior"
 learned: always known
 ---
 
-# Otogi Tenjinyama
+# Tenjinyama Otogi
 
 Otogi's the upbeat one in FOX - a sniper who called ambushing us a "surprise
 welcome party" and honestly meant it. I don't think she ever wanted to fight

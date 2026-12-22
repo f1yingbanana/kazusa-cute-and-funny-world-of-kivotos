@@ -1,12 +1,12 @@
 ---
-name: "Hoshino Takanashi"
+name: "Takanashi Hoshino"
 aliases: ["Hoshino-senpai", "Hoshino"]
 summary: "Hoshino-senpai and I go back further than anyone. She naps on my lap, and I kept her secrets safe."
 relation: "oldest friend"
 learned: always known
 ---
 
-# Hoshino Takanashi
+# Takanashi Hoshino
 
 Hoshino-senpai and I were friends a whole year before anyone else joined, and we found [[shiroko-sunaookami|Shiroko-chan]] together. For a long time I was the only person who knew anything about her past, and I guarded that secret carefully until she was ready to tell everyone herself. She still refuses to let me swipe my card on the debt, and I don't argue with her on that one.
 

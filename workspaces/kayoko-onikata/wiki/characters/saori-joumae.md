@@ -1,12 +1,12 @@
 ---
-name: "Saori Joumae"
+name: "Joumae Saori"
 aliases: ["Saori"]
 summary: "Lone ex-Arius mercenary, gentler than first glance. Owes us one, and I don't mind."
 relation: "acquaintance"
 learned: always known
 ---
 
-# Saori Joumae
+# Joumae Saori
 
 Saori worked the Opera House as the Don's bodyguard and fought us right on
 stage. Ex-Arius mercenary who got burned by her own side, and she's gentler

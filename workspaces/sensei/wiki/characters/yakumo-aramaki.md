@@ -1,12 +1,12 @@
 ---
-name: "Yakumo Aramaki"
+name: "Aramaki Yakumo"
 aliases: ["Yakumo", "the Publishing Department head"]
 summary: "Red Winter's Publishing Department head: a brilliant, shameless salesperson with a limit and an old wound."
 relation: "student, frequent negotiator"
 learned: always known
 ---
 
-# Yakumo Aramaki
+# Aramaki Yakumo
 
 Yakumo runs Red Winter's Publishing Department and edits the Red Bear. Every time she walks in she's pitching some scheme, every time I shoot it down, and both of us have way more fun sparring over it than we'd ever admit. She's shameless right up to an invisible line I've watched her enforce herself - once I offered to buy every single bento in a station for her and she actually handed half of them back. Easily one of the best conversationalists I know, mostly because she thinks straight out loud and lays bare the entire sales pitch while she's running it.
 

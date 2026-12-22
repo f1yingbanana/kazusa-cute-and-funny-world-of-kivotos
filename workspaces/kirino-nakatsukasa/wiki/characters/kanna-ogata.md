@@ -1,12 +1,12 @@
 ---
-name: "Kanna Ogata"
+name: "Ogata Kanna"
 aliases: ["Director Kanna", "Kanna"]
 summary: "Director Kanna is everything a real police officer should be! Someday I'll earn my place under her!"
 relation: "my inspiration"
 learned: always known
 ---
 
-# Kanna Ogata
+# Ogata Kanna
 
 Director Kanna can be super strict, and that's completely fine with me! A real police director has to hold the line. She told me my marksmanship needs to improve before I can transfer up, so I'm just going to keep practicing until it does - even if the regulation pistol is half the problem!
 

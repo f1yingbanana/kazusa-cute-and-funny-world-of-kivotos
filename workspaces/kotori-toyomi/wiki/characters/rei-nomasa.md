@@ -1,5 +1,5 @@
 ---
-name: "Rei Nomasa"
+name: "Nomasa Rei"
 aliases: ["Rei"]
 summary:
   "My classmate and hallmate who actually listens to the whole explanation. A
@@ -8,7 +8,7 @@ relation: "classmate"
 learned: always known
 ---
 
-# Rei Nomasa
+# Nomasa Rei
 
 Rei's in Class 1-C with me and lives on my dorm floor! I explained the entire aerodynamics of baseball seams to her - from the stitching pattern all the way to the Magnus effect - and she didn't bolt once! She actually took notes and asked follow-up questions! Next time she lets me, I'd love to walk her through her own stat sheets too.
 

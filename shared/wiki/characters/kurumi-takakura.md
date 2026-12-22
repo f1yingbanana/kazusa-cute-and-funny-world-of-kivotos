@@ -1,6 +1,7 @@
 ---
-name: Kurumi Takakura
-aliases: [Kurumi, FOX 3, 高倉 クルミ]
+name: Takakura Kurumi
+short_name: Kurumi
+aliases: [Kurumi Takakura, Kurumi, FOX 3, 高倉 クルミ]
 summary: FOX Platoon's point woman, a blunt SRT third-year who goes first through every door behind a heavy shield.
 home: room_kurumi
 in:
@@ -11,7 +12,7 @@ known:
   rabbit_platoon: knows
 ---
 
-# Kurumi Takakura
+# Takakura Kurumi
 
 Kurumi is the point woman of [[fox_platoon]], the senior squad of the closed [[srt_training_facility]]; as far as the public knows, FOX is still locked up in Valkyrie's [[corrections_bureau]]. She goes first through every door and stands down last behind a ballistic shield that weighs tens of kilograms. Blunt, exacting, and fiercely loyal to her squad, she is the one who catches the angle nobody else spotted - and the one who immediately blows her top if anyone compliments her for it.
 

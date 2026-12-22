@@ -1,5 +1,5 @@
 ---
-name: "Ui Kozeki"
+name: "Kozeki Ui"
 aliases: ["Ui-senpai", "Ui"]
 summary:
   "She lets me touch her books! I clean her hideout and open the curtains. She
@@ -8,7 +8,7 @@ relation: "senior I look after"
 learned: always known
 ---
 
-# Ui Kozeki
+# Kozeki Ui
 
 Ui-senpai actually lets me touch her books, which practically nobody else gets
 to do. In return I tidy up her hideout and pull open the curtains - she hisses

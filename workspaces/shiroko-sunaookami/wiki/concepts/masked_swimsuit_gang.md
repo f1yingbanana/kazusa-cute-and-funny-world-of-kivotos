@@ -10,7 +10,7 @@ I'd mapped out the whole First Central Bank job: a hundred million in five minut
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): We're the Foreclosure Task Force, with Hifumi Ajitani from Trinity as our boss "Faust", No. 5, wearing a taiyaki bag. Hoshino-senpai, me as "Blue", Serika, and Nonomi as "Christina" went in with her; Ayane stayed on comms and Sensei directed.
+- 2026-11-01 (seen it, sure): We're the Foreclosure Task Force, with Ajitani Hifumi from Trinity as our boss "Faust", No. 5, wearing a taiyaki bag. Hoshino-senpai, me as "Blue", Serika, and Nonomi as "Christina" went in with her; Ayane stayed on comms and Sensei directed.
 - 2026-11-01 (seen it, sure): We grabbed the bank's transport logs and left the cash on Hoshino-senpai's orders: cross that line once and the next time gets easier.
 - 2026-11-01 (seen it, sure): We told Problem Solver 68 we're idols by day and masked vigilantes in swimsuits by night. Aru bought it completely.
 - 2026-11-01 (seen it, sure): In the Eden Treaty battle Hifumi declared herself Faust beside Azusa, and we showed up masked to back her before unmasking. The Make-Up Work Club and Arius Squad saw us.

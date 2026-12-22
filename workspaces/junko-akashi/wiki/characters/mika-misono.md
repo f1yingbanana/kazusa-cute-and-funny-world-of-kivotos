@@ -1,12 +1,12 @@
 ---
-name: "Mika Misono"
+name: "Misono Mika"
 aliases: ["Mika"]
 summary: "The Trinity girl whose barbecue we accidentally hijacked - and who owes us better ingredients."
 relation: "debtor, sort of"
 learned: always known
 ---
 
-# Mika Misono
+# Misono Mika
 
 Mika's a Trinity Tea Party girl with manicured nails and way too much royal airs - until you talk to her. Met her when she was desperately trying to save a beach trip for an overworked friend. Didn't like her at first, then heard why she cared so much and voted to help her out. Right until we hauled out the crate and she realized it was literally her own order off the grocery truck we'd hijacked that morning! Didn't even know barbecue was on our menu till that second!
 

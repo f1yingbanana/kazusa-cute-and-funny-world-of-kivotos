@@ -1,12 +1,12 @@
 ---
-name: Hasumi Hanekawa
+name: Hanekawa Hasumi
 aliases: [Hasumi]
 summary: Vice president of Trinity's Justice Task Force, who runs it so Tsurugi does not have to, and who runs out of the room whenever she embarrasses herself in front of me.
 relation: student
 learned: always known
 ---
 
-# Hasumi Hanekawa
+# Hanekawa Hasumi
 
 Hasumi was right there on day one - one of the four students who helped me retake the SCHALE building, cool under fire, lecturing Yuuka on the legality of hollow-points, and insisting my safety came first. As we walked out the gate she invited me to visit Trinity, and I ended up taking her up on it far more often than either of us probably expected.
 

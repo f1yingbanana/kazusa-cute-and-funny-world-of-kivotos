@@ -1,5 +1,5 @@
 ---
-name: "Manami Uruwashi"
+name: "Uruwashi Manami"
 aliases: ["the Assembly President", "the President"]
 summary:
   "The Assembly President - warm and delightfully theatrical over the telephone, and eager to meet all four of us."
@@ -7,7 +7,7 @@ relation: "the President"
 learned: always known
 ---
 
-# Manami Uruwashi
+# Uruwashi Manami
 
 I've never seen her face to face, which puts me in the same boat as almost every student at Wild Hunt. She speaks through a telephone receiver, and the moment she does, the Prefectural Council falls right into line. She declared our circle of lights an avant-garde masterpiece, ordered it preserved under Unit 404's name, added an observation deck, and promised to photograph it for her museum before meeting us in person. I'm genuinely curious to see what kind of strange things catch her eye.
 

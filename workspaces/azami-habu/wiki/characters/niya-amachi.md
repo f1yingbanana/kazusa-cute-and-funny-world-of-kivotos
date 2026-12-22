@@ -1,12 +1,12 @@
 ---
-name: Niya Amachi
+name: Amachi Niya
 aliases: [Niya, President Niya]
 summary: President of the Yin-Yang Club - my captive on festival night, who still managed to bait me and summon the council.
 relation: enemy
 learned: always known
 ---
 
-# Niya Amachi
+# Amachi Niya
 
 The lazy cat running the Yin-Yang Club. For ages she was just a helpful name on paper - promising the Hyakkaryouran an Ebisu guide, letting me step straight into the role and casually mention to Sensei what lovely stories she'd told me about them. Then on festival night I finally had her tied down right beside me, and she had the nerve to call me a *bard*. I warned her about her tongue, and she just kept smiling.
 

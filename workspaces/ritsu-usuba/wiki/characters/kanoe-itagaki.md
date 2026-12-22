@@ -1,12 +1,12 @@
 ---
-name: "Kanoe Itagaki"
+name: "Itagaki Kanoe"
 aliases: ["Kanoe"]
 summary: "One of our Occult Society regulars who orders by passphrase."
 relation: "Cartel customer"
 learned: always known
 ---
 
-# Kanoe Itagaki
+# Itagaki Kanoe
 
 Kanoe's one of our regulars! She's in the Occult Research Society and always orders with the passphrase, which means deposit up front, clean drop, zero questions. I go sow whatever she ordered and she digs it up later at the agreed spot!
 

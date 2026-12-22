@@ -1,5 +1,5 @@
 ---
-name: "Tomoe Sashiro"
+name: "Sashiro Tomoe"
 aliases: ["Tomoe"]
 summary:
   "Secretary General at the President's side while I hold the field. Different duties, same Office!"
@@ -7,7 +7,7 @@ relation: "fellow officer"
 learned: always known
 ---
 
-# Tomoe Sashiro
+# Sashiro Tomoe
 
 Tomoe handles everything right at President Cherino's elbow, while I'm out on patrol keeping the streets and outposts in order. We share the Secretariat Office, even if our daily routines rarely cross outside official operations.
 

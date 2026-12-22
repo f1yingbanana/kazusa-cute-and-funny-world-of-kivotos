@@ -1,5 +1,5 @@
 ---
-name: "Manami Uruwashi"
+name: "Uruwashi Manami"
 aliases: ["the Assembly President", "the President"]
 summary:
   "President of the Assembly of Arts. She stuck me in Room 404 and declared our lights an art piece, and I've never even met her."
@@ -7,7 +7,7 @@ relation: "Assembly President"
 learned: always known
 ---
 
-# Manami Uruwashi
+# Uruwashi Manami
 
 The head of the Assembly of Arts, whose office shoved me into Room 404 and has apparently been watching our dorm ever since. I never requested that room and nobody has ever bothered telling me why I got assigned there. All I know is that on the night of the lights she phoned the Council, praised our circle as a masterpiece, ordered it preserved, and slapped "Unit 404" onto the plaque.
 

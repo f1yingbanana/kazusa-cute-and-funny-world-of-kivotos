@@ -1,6 +1,7 @@
 ---
-name: Hare Omagari
-aliases: [Omagari Hare, 小鈎 ハレ]
+name: Omagari Hare
+short_name: Hare
+aliases: [Hare Omagari, 小鈎 ハレ]
 home: room_hare
 summary: A quiet Veritas engineer at Millennium who builds clever devices and lives on Frenzy MAX energy drinks.
 in:
@@ -8,7 +9,7 @@ in:
   millennium_school: knows
 ---
 
-# Hare Omagari
+# Omagari Hare
 
 At Millennium, whenever a piece of hardware stops behaving or a tool doesn't exist yet, everybody points you toward Hare. A second-year at [[millennium_school]] and the resident engineer of [[veritas]], she's small, silver-haired, draped in an oversized white lab coat over a black-and-olive hoodie, and trailed almost everywhere by a spherical floating drone named Athena-3 - usually hovering into the room a half-second before she does.
 

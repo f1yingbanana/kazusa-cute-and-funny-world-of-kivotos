@@ -1,12 +1,12 @@
 ---
-name: "Kirara Yozakura"
+name: "Yozakura Kirara"
 aliases: ["Kirara"]
 summary: "Cheerful classmate who begs for spare rice balls and has zero concept of personal space."
 relation: "classmate"
 learned: always known
 ---
 
-# Kirara Yozakura
+# Yozakura Kirara
 
 Kirara's in my class - bright, loud, and treats total strangers like childhood
 friends, even tour guides on a school trip. Always waving her phone around,

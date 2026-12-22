@@ -1,12 +1,12 @@
 ---
-name: "Chiaki Motomiya"
+name: "Motomiya Chiaki"
 aliases: ["Chiaki"]
 summary: "The Pandemonium Society secretary with the little camera who brought the Resistance our warning."
 relation: "informant of the Resistance"
 learned: always known
 ---
 
-# Chiaki Motomiya
+# Motomiya Chiaki
 
 Chiaki's always walking around with that little camera of hers, making friends
 with everybody. Back during the Affair, she was the one who ran over to warn

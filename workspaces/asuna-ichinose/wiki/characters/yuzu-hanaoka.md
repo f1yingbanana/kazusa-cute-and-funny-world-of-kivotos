@@ -1,12 +1,12 @@
 ---
-name: "Yuzu Hanaoka"
+name: "Hanaoka Yuzu"
 aliases: ["Yuzu", "Miss Forehead"]
 summary: "Game Development Department's leader - always brave enough to step up for her friends!"
 relation: "friend of the team"
 learned: always known
 ---
 
-# Yuzu Hanaoka
+# Hanaoka Yuzu
 
 Neru calls Yuzu "Miss Forehead," and Neru backed her rescue plan because Yuzu
 always finds the guts to fight for her friends! Before Eridu the plan looked

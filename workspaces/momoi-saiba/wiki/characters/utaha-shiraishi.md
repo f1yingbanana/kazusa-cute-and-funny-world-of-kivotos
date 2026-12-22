@@ -1,12 +1,12 @@
 ---
-name: "Utaha Shiraishi"
+name: "Shiraishi Utaha"
 aliases: ["Utaha"]
 summary: "Engineering's president, creator of Aris's Sword of Light, and provider of one clutch escape item."
 relation: "ally"
 learned: always known
 ---
 
-# Utaha Shiraishi
+# Shiraishi Utaha
 
 Utaha built Aris's Sword of Light - a massive railgun nobody else can even lift, originally designed for an intergalactic battleship! A BATTLESHIP!! Man, I gotta ride one someday! She says "according to my calculations" nonstop and hides how worried she gets behind complaints about people "stealing their invention."
 

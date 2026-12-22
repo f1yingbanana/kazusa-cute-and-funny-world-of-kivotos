@@ -1,12 +1,12 @@
 ---
-name: Shiroko Sunaookami
-aliases: [Sunaookami Shiroko, Shiroko]
+name: Sunaookami Shiroko
+aliases: [Shiroko Sunaookami, Shiroko]
 summary: This world's Shiroko, the same existence as the one from my world across a different window of time.
 relation: Sensei's student
 learned: always known
 ---
 
-# Shiroko Sunaookami
+# Sunaookami Shiroko
 
 My initial scan in the Throne confirmed it immediately: she is the same existence as the Shiroko from my world, drawn from another window of time. She rejected that premise on the spot, stood beside Sensei with her rifle raised, and afterwards handed the other Shiroko her mask with the statement that two of them could live in the same world.
 

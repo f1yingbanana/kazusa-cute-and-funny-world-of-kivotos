@@ -1,12 +1,12 @@
 ---
-name: "Takane Miyoshi"
+name: "Miyoshi Takane"
 aliases: ["Takane"]
 summary: "Red Winter's literary critic, the so-called princess. An actual reader, one of our kind."
 relation: "fellow book lover"
 learned: always known
 ---
 
-# Takane Miyoshi
+# Miyoshi Takane
 
 Takane slipped into the Old Library dodging the Justice Task Force alongside her president, and within sixty seconds I could tell she genuinely reads. She talks like an old book, cares about culture for its own sake, and wanted to see the hidden old library more than anything else in Trinity. I let her stay three meters away, which for me is practically rolling out a red carpet.
 

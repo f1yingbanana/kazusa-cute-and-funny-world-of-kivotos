@@ -1,12 +1,12 @@
 ---
-name: "Mine Aomori"
+name: "Aomori Mine"
 aliases: ["Mine"]
 summary: "The Knight captain Atsuko joked about trading me for. That stung a little."
 relation: "a brave stranger"
 learned: always known
 ---
 
-# Mine Aomori
+# Aomori Mine
 
 Mine is the Remedial Knights' captain, who showed up in Arius under a fake name running a tent infirmary. Atsuko joked about trading me to Hanae for her, which... okay, I almost felt insulted. Then Mine stepped straight in front of a blow meant for Atsuko and went down, and it hit me just how insanely brave you have to be to stand up and shout like that in front of everyone. Even better, she woke up and immediately made her whole ward start studying.
 

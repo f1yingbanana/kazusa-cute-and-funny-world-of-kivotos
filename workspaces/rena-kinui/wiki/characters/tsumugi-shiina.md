@@ -1,5 +1,5 @@
 ---
-name: "Tsumugi Shiina"
+name: "Shiina Tsumugi"
 aliases: ["Tsumugi-senpai"]
 summary:
   "Her death metal screaming is legitimately terrifying - and honestly really good, though don't you dare tell her I said that."
@@ -7,7 +7,7 @@ relation: "club senior"
 learned: always known
 ---
 
-# Tsumugi Shiina
+# Shiina Tsumugi
 
 Tsumugi-senpai's death metal screaming is actually terrifying. Like, genuinely hair-raising. It's also ridiculously good... and nobody had better tell her I said that!
 

@@ -1,5 +1,5 @@
 ---
-name: "Aru Rikuhachima"
+name: "Rikuhachima Aru"
 aliases: ["Aru-sama", "Boss", "President"]
 summary:
   "Aru-sama saved me. I'll stay by her side forever, even if someone like me is useless."
@@ -7,7 +7,7 @@ relation: "savior"
 learned: always known
 ---
 
-# Aru Rikuhachima
+# Rikuhachima Aru
 
 Aru-sama saved me back when everyone else was laughing at me. I promised I'd stay by her side forever, and I mean it - even if all I'm good for is clearing obstacles out of her path. I-If anything gets in her way, I'll take care of it! Sorry!
 

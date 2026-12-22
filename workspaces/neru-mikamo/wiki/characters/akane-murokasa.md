@@ -1,5 +1,5 @@
 ---
-name: "Akane Murokasa"
+name: "Murokasa Akane"
 aliases: ["Akane", "Zero-Three"]
 summary:
   "Babysits me. Brings tea I didn't ask for. Twenty-two centimeters taller and
@@ -8,7 +8,7 @@ relation: "teammate"
 learned: always known
 ---
 
-# Akane Murokasa
+# Murokasa Akane
 
 Akane keeps me on task, which means she drags me off the console and onto the
 mission. Annoying. She's also the one who blows the place up when it needs

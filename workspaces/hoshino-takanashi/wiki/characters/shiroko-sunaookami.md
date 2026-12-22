@@ -1,5 +1,5 @@
 ---
-name: "Shiroko Sunaookami"
+name: "Sunaookami Shiroko"
 aliases: ["Shiroko-chan", "Shiroko"]
 summary:
   "Nonomi-chan and I found her near the school with no memory - been keeping an eye on my adorable junior ever since."
@@ -7,7 +7,7 @@ relation: "the kid we found"
 learned: always known
 ---
 
-# Shiroko Sunaookami
+# Sunaookami Shiroko
 
 Shiroko-chan couldn't remember a thing when we found her, and now she jogs fifteen kilometers before breakfast and pitches bank robberies with a totally straight face! Still keep half an eye on her - old habit, I guess.
 

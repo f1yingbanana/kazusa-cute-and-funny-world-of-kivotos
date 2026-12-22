@@ -1,12 +1,12 @@
 ---
-name: "Shizuko Kawawa"
+name: "Kawawa Shizuko"
 aliases: ["Shizuko-san", "Shizuko"]
 summary: "Momoyodou's cheerful poster girl and Festival Operations president - super sharp, and her price lists genuinely scare me."
 relation: "schoolmate"
 learned: always known
 ---
 
-# Shizuko Kawawa
+# Kawawa Shizuko
 
 Shizuko-san runs both the Festival Operations Department and Momoyodou. At the Movie Village exchange meeting she guarded the first gate, teased us as weirdos while we jabbed back about Momoyodou's steep bills, and then after we broke through she smiled and said our club had proved itself and she'd cheer us on! Hearing an outsider say that meant so much.
 

@@ -1,12 +1,12 @@
 ---
-name: "Chinatsu Hinomiya"
+name: "Hinomiya Chinatsu"
 aliases: ["Chinatsu"]
 summary: "Iori's super calm Prefect Team partner - gives off total tough big-sister vibes!"
 relation: "ally"
 learned: always known
 ---
 
-# Chinatsu Hinomiya
+# Hinomiya Chinatsu
 
 Chinatsu stays completely chill even when everything's literally on fire, which
 around Gehenna is kind of a superpower. She and Iori took on our seniors

@@ -1,5 +1,5 @@
 ---
-name: Nagomi Iojaku
+name: Iojaku Nagomi
 aliases: [Nagomi]
 summary: "One of my two Peeps, rocking a mean mouth, a rocket launcher, and a grudge against the whole world."
 relation: gang, best friend

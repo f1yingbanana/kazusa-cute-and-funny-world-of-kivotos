@@ -1,12 +1,12 @@
 ---
-name: "Makoto Hanuma"
+name: "Hanuma Makoto"
 aliases: ["Makoto", "Makoto-senpai"]
 summary: "Makoto cooks up the dumb schemes. I clean up after them. Every single time."
 relation: chairwoman
 learned: always known
 ---
 
-# Makoto Hanuma
+# Hanuma Makoto
 
 Makoto comes up with the plans, and I mop up the wreckage when they blow up. Sometimes literally. I'd quit, except quitting sounds like way too much paperwork.
 

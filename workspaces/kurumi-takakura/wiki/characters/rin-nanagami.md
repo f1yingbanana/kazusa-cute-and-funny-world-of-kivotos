@@ -1,12 +1,12 @@
 ---
-name: "Rin Nanagami"
+name: "Nanagami Rin"
 aliases: ["Rin", "the Chief Officer"]
 summary: "The council officer we hurt people to outvote, then helped our boss lock under house arrest."
 relation: "the council's face"
 learned: always known
 ---
 
-# Rin Nanagami
+# Nanagami Rin
 
 Rin held the council together while the President was gone, and our orders were to keep her outvoted. Yukino told us Kaya had to hold a majority over her by any means necessary, so right before SRT closed we raided Sanctum Tower and put her Board supporters down - the Culture and Medical officers took the worst of it, and I still remember their names. Later Kaya put Rin under house arrest using a letter I carried straight out of SCHALE's basement.
 

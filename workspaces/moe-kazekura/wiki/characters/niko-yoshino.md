@@ -1,12 +1,12 @@
 ---
-name: "Niko Yoshino"
+name: "Yoshino Niko"
 aliases: ["Niko", "inarizushi senpai"]
 summary: "FOX's cook - her inarizushi is the best thing SRT ever fed me, and she still blocked my hack."
 relation: "senior"
 learned: always known
 ---
 
-# Niko Yoshino
+# Yoshino Niko
 
 Niko is the FOX senior who always keeps everyone fed. Her inarizushi uses some
 secret marinade with more toppings than I can keep track of, plus a salmon-roe

@@ -1,12 +1,12 @@
 ---
-name: "Iori Shiromi"
+name: "Shiromi Iori"
 aliases: ["Iori"]
 summary: "The Prefect Team's fighter, who stood against me in the main building during the broadcast."
 relation: "fought me"
 learned: always known
 ---
 
-# Iori Shiromi
+# Shiromi Iori
 
 Iori and Chinatsu fought me and Hina inside the main building while that mind
 control still had us. Afterward I teased Iori for shaking like a leaf during

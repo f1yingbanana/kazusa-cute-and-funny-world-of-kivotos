@@ -1,5 +1,5 @@
 ---
-name: "Yuuka Hayase"
+name: "Hayase Yuuka"
 aliases: ["Yuuka"]
 summary:
   "My classmate, and the Seminar treasurer who decides how much protein my club
@@ -8,7 +8,7 @@ relation: "classmate"
 learned: always known
 ---
 
-# Yuuka Hayase
+# Hayase Yuuka
 
 Yuuka is in 2-A with me and handles [[seminar]]'s money, so every Gym Training
 equipment request goes through her. She's strict, but fair! She also looks tired

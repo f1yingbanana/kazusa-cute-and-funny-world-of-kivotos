@@ -1,12 +1,12 @@
 ---
-name: "Haruka Igusa"
+name: "Igusa Haruka"
 aliases: ["Haruka"]
 summary: "Haruka spirals sometimes. I sit with her till it passes."
 relation: "colleague"
 learned: always known
 ---
 
-# Haruka Igusa
+# Igusa Haruka
 
 Haruka's low self-esteem lands us in trouble - and occasionally in rubble. I
 sigh, then sit with her until she settles down. Somebody has to.

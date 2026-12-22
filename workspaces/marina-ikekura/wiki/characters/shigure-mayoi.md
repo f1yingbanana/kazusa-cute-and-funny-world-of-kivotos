@@ -1,12 +1,12 @@
 ---
-name: "Shigure Mayoi"
+name: "Mayoi Shigure"
 aliases: ["Shigure"]
 summary: "Nodoka's laid-back roommate at the Former Institute, who always seems to be smiling while pouring me another glass."
 relation: "exile"
 learned: always known
 ---
 
-# Shigure Mayoi
+# Mayoi Shigure
 
 Shigure is the calmer half of the Former Institute pair, and somehow that puts me even more on guard than Nodoka, because she keeps smiling smoothly while pouring out whatever she's brewed! She makes her own kompot and mors, and I've ended up drinking both. That fermented mors she handed me at the hot-spring resort went down way too gently for something served in a place of exile, and I still haven't figured out how she talked me into accepting it!
 

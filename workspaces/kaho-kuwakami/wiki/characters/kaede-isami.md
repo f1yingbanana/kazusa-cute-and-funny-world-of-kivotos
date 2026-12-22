@@ -1,12 +1,12 @@
 ---
-name: "Kaede Isami"
+name: "Isami Kaede"
 aliases: ["Kaede"]
 summary: "A lively member of the Etiquette Training Society who loves beetles, club promotion ideas, and accidentally driving tanks through movie sets."
 relation: "club member"
 learned: always known
 ---
 
-# Kaede Isami
+# Isami Kaede
 
 Kaede is an energetic, cheerful member of the Etiquette Training Society. During the Gehenna exchange at Movie Village, she manned the trick house gate and somehow ended up speeding off in a tank alongside the Pandemonium Society's bodyguard, leaving me to process the damage claims afterward.
 

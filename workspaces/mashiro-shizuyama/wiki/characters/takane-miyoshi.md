@@ -1,5 +1,5 @@
 ---
-name: "Takane Miyoshi"
+name: "Miyoshi Takane"
 aliases: ["Takane", "Princess Takane"]
 summary:
   "The Red Winter seller who was a princess, as I was told, and an unwilling one."
@@ -7,7 +7,7 @@ relation: "seller I hunted"
 learned: always known
 ---
 
-# Takane Miyoshi
+# Miyoshi Takane
 
 Rumor has it she is the youngest of four sisters from a purged Red Winter noble house, rescued by a loyal retainer and writing under a pen name drawn from her sisters' initials. She seemed mortified at being called a princess before delivering an unexpectedly stirring defense of her books in front of everyone - I admired the nerve, even while failing to shut her stall down in time.
 

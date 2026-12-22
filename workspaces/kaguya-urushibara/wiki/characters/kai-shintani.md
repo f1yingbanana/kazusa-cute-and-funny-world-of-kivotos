@@ -1,12 +1,12 @@
 ---
-name: Kai Shintani
-aliases: [Shintani Kai, the expelled one]
+name: Shintani Kai
+aliases: [Kai Shintani, the expelled one]
 summary: The expelled former president of the Eastern Alchemy Society, whom I alone remembered, and who nudged me toward writing my protest opera.
 relation: old schoolmate
 learned: always known
 ---
 
-# Kai Shintani
+# Shintani Kai
 
 I remember Shintani Kai clearly from her days on campus: president of the
 Eastern Alchemy Society, brilliant and deeply dangerous. Given what she did, I

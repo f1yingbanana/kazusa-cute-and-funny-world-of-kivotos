@@ -1,12 +1,12 @@
 ---
-name: "Koharu Shimoe"
+name: "Shimoe Koharu"
 aliases: ["Koharu-chan", "Koharu"]
 summary: "Everyone wanted my stuff burned, and she kept it safe for me. Forever grateful! ☆"
 relation: "very close friend"
 learned: always known
 ---
 
-# Koharu Shimoe
+# Shimoe Koharu
 
 When everyone at school wanted my belongings burned, Koharu-chan saved them anyway - even though she's tiny and yells nonstop at everything! I'll be grateful to her forever. ☆
 

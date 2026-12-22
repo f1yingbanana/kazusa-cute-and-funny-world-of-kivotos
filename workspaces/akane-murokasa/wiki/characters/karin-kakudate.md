@@ -1,12 +1,12 @@
 ---
-name: "Karin Kakudate"
+name: "Kakudate Karin"
 aliases: ["Karin", "Zero-Two"]
 summary: "One of the two sensible ones in C&C. The other one is me, of course."
 relation: "teammate"
 learned: always known
 ---
 
-# Karin Kakudate
+# Kakudate Karin
 
 Karin and I are the composed pair, so we trade plenty of tired glances while [[neru-mikamo|Neru]] and [[asuna-ichinose|Asuna]] run wild. We're good friends. She and Asuna share an older bond I'm not quite part of, and that's perfectly fine.
 

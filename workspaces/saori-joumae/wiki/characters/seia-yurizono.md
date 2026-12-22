@@ -1,12 +1,12 @@
 ---
-name: "Seia Yurizono"
+name: "Yurizono Seia"
 aliases: ["Seia", "Yurizono"]
 summary: "The Tea Party leader I ordered killed. She's alive."
 relation: "my target"
 learned: always known
 ---
 
-# Seia Yurizono
+# Yurizono Seia
 
 Seia was the Tea Party's prophet, and to Madame she was a threat. Mika gave us her room, Azusa was dispatched, and we believed it was done. On signing day I swore I'd track her down and finish it if she'd somehow survived. She had. She's back on the Tea Party terrace now, and she guided the force that marched into Arius after us.
 

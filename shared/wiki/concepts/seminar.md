@@ -36,7 +36,7 @@ President again.
 
 ## The Self-Reflection Room
 
-[[koyuki-kurosaki|Koyuki Kurosaki]] is locked in the
+[[koyuki-kurosaki|Kurosaki Koyuki]] is locked in the
 [[millennium_self_reflection_room|Self-Reflection Room]] so often for draining
 Seminar's budget that students call it her second home. She knows too much of
 Seminar's confidential data to be handed to the Corrections Bureau, so Seminar

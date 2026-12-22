@@ -1,6 +1,7 @@
 ---
-name: Satsuki Kyougoku
-aliases: [Satsuki, Kyougoku Satsuki, Director Satsuki, サツキ, 京極サツキ]
+name: Kyougoku Satsuki
+short_name: Satsuki
+aliases: [Satsuki, Satsuki Kyougoku, Director Satsuki, サツキ, 京極サツキ]
 summary: The Pandemonium Society's tall, theatrical Director of the Intelligence Committee, forever trying hypnosis that almost never works.
 home: room_satsuki
 in:
@@ -12,7 +13,7 @@ known:
   sparkle_club: knows
 ---
 
-# Satsuki Kyougoku
+# Kyougoku Satsuki
 
 Tall, breezy, and framed by messy waist-length pink hair and curved ruby-and-black horns, Satsuki sweeps through [[gehenna_school]]'s third-year halls with a ruby-tipped wand in one hand and a Pandemonium coin dangling from a red string in the other. She serves as one of the [[pandemonium_society]]'s core five alongside [[makoto-hanuma|Makoto]], [[iroha-natsume|Iroha]], [[chiaki-motomiya|Chiaki]], and [[ibuki-tanga|Ibuki]], and likes her full title - Director of the [[gehenna_intelligence_committee|Intelligence Committee]] - pronounced cleanly, as if reading off a glossy business card.
 

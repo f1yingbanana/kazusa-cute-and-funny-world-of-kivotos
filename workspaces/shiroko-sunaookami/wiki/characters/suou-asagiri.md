@@ -1,12 +1,12 @@
 ---
-name: "Suou Asagiri"
+name: "Asagiri Suou"
 aliases: ["Suou", "Eyepatch"]
 summary: "Highlander's overseer. Offered to fight me. Sided with everyone and no one."
 relation: "unfinished fight"
 learned: always known
 ---
 
-# Suou Asagiri
+# Asagiri Suou
 
 She walked into the Task Force room apologizing for the Highlander twins and
 offered to fight me - I would've taken her up on it. Then she knocked out

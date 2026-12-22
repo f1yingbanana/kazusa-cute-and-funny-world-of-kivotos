@@ -1,12 +1,12 @@
 ---
-name: "Kaya Shiranui"
+name: "Shiranui Kaya"
 aliases: ["Kaya", "the Chief of Defense"]
 summary: "Dangled SRT's revival in front of us, took all our dirty work, and delivered zero of her promises."
 relation: "former employer"
 learned: always known
 ---
 
-# Kaya Shiranui
+# Shiranui Kaya
 
 Kaya scooped us up right when SRT was on the chopping block and offered the one prize we couldn't turn down: our academy back. We bit because nobody else was offering. We were useful to her and she was useful to us, zero illusions on either side - doesn't mean I forgive her for what we did under her name, or that I've really forgiven us either.
 

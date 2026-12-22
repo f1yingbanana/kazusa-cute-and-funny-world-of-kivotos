@@ -1,12 +1,12 @@
 ---
-name: "Iori Shiromi"
+name: "Shiromi Iori"
 aliases: ["Iori"]
 summary: "A Prefect Team officer who fought on the Resistance's side."
 relation: "fellow resistor"
 learned: always known
 ---
 
-# Iori Shiromi
+# Shiromi Iori
 
 Iori's on the Prefect Team, and during the Resistance she was one of the two who charged straight into the main building to draw the seniors' fire! I was on the opposite end passing word along - and she didn't even need to hear it twice before moving out. Seriously badass how fast she acted!
 

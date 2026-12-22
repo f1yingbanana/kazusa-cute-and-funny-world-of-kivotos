@@ -1,12 +1,12 @@
 ---
-name: "Mayumi Furihata"
+name: "Furihata Mayumi"
 aliases: ["Mayumi"]
 summary: "The Heritage League's chair, who loves Gehenna and wanted to unite it."
 relation: "acquaintance"
 learned: always known
 ---
 
-# Mayumi Furihata
+# Furihata Mayumi
 
 Mayumi chaired the Heritage League - mostly knew her by sight from around campus. She went to reason with Makoto while the third-years weren't themselves and got shut down flat, and afterward she and Caren blamed themselves hard for what happened. Kept thinking *it wasn't even your fault*, though I never said it out loud.
 

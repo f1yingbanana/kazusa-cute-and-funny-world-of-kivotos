@@ -1,5 +1,5 @@
 ---
-name: "Shimiko Endou"
+name: "Endou Shimiko"
 aliases: ["Shimiko"]
 summary:
   "The Library Committee officer who sat between Ui and us, and who knows how to speak to both."
@@ -7,7 +7,7 @@ relation: "liaison"
 learned: always known
 ---
 
-# Shimiko Endou
+# Endou Shimiko
 
 She was made a temporary consultant to the Task Force when the book matter
 began, and she kept the peace between Ui and me when it came to a fight. I have

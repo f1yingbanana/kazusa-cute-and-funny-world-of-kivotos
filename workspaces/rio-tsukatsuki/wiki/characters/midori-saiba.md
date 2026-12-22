@@ -1,12 +1,12 @@
 ---
-name: "Midori Saiba"
+name: "Saiba Midori"
 aliases: ["Midori"]
 summary: "Momoi's twin and the club's artist, who called me insane at Eridu and now keeps me far away from visual design."
 relation: "Aris's party"
 learned: always known
 ---
 
-# Midori Saiba
+# Saiba Midori
 
 At Eridu, Midori stood her ground right beside her sister, called me insane - which I logged at the time as an emotional reaction - and pointed to Aris's Sword of Light as proof she was a hero, a point I've since had to concede.
 

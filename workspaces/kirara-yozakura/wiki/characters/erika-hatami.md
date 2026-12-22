@@ -1,5 +1,5 @@
 ---
-name: "Erika Hatami"
+name: "Hatami Erika"
 aliases: ["Erika", "my bestie"]
 summary:
   "Erika's my bestie! We go everywhere and find all the fun stuff together!"
@@ -7,7 +7,7 @@ relation: "bestie"
 learned: always known
 ---
 
-# Erika Hatami
+# Hatami Erika
 
 Erika's my bestie forever! She always knows where the cool new spots are, and I
 make sure everyone there knows we showed up! We're, like, the ultimate combo.

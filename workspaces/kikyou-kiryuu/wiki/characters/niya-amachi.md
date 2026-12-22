@@ -1,12 +1,12 @@
 ---
-name: "Niya Amachi"
+name: "Amachi Niya"
 aliases: ["Niya", "President Niya"]
 summary: "President of the Yin-Yang Club. Famously indolent on the surface, a relentless schemer beneath it, and our most exasperating ally."
 relation: "ally"
 learned: always known
 ---
 
-# Niya Amachi
+# Amachi Niya
 
 Niya's preferred method of governance is to irritate you until you solve the crisis yourself, then step forward to claim a generous share of the credit. Everyone remarks on her laziness, yet far fewer people calculate how much she quietly orchestrates behind the scenes. The Yin-Yang Club oversees the Hyakkaryouran, summons us when diplomacy fails, and traditionally provides the outside witness for our succession contests. Niya sidestepped that custom for Yukari by appointing Sensei as witness instead - a shrewd maneuver that also kept her own hands conveniently clean.
 

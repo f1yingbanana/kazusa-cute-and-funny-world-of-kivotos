@@ -34,7 +34,7 @@ interrogation room for questioning. See [[red_winter_coups]] for the rules it en
 ## Allies and rivals
 
 The Council answers to the Office and works hand in glove with Secretary General
-[[tomoe-sashiro|Tomoe Sashiro]]. Its usual opponents are the students it
+[[tomoe-sashiro|Sashiro Tomoe]]. Its usual opponents are the students it
 punishes: the [[red_winter_public_works|Labor Party]], the
 [[knowledge_liberation_front|Knowledge Liberation Front]] and the suspended
 students of [[special_class_227|No. 227 Special Class]], who have all fought

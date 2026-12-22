@@ -1,5 +1,5 @@
 ---
-name: "Iori Shiromi"
+name: "Shiromi Iori"
 aliases: ["Iori"]
 summary:
   "Iori does the fieldwork, and I do the paperwork her fieldwork creates."
@@ -7,7 +7,7 @@ relation: "colleague"
 learned: always known
 ---
 
-# Iori Shiromi
+# Shiromi Iori
 
 Iori charges straight into trouble, and I spend my evenings processing the
 damage reports her charging produces. We butt heads over tactics practically

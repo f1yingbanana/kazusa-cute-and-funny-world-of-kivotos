@@ -1,12 +1,12 @@
 ---
-name: Serina Sumi
+name: Sumi Serina
 aliases: [Serina]
 summary: The Remedial Knights nurse who turns up wherever I have so much as a papercut, and who I am trying to get to rest.
 relation: student who looks after me
 learned: always known
 ---
 
-# Serina Sumi
+# Sumi Serina
 
 Serina's a Trinity second-year and a nurse with the Remedial Knights - small, gentle-voiced, pink-haired, quick to blush, and completely impossible to talk out of pulling out her first-aid kit. She's so motherly that other students call her "Mom" straight to her face, and she deflects the compliment every time by asking if I've eaten yet. Usually I haven't.
 

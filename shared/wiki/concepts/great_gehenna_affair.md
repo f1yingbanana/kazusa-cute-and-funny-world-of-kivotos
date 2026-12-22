@@ -16,9 +16,9 @@ known:
 Three underclassmen nobody knew re-formed the
 [[gehenna_heritage_league|Gehenna Heritage League]] at
 [[gehenna_school|Gehenna Academy]]: its chair
-[[mayumi-furihata|Mayumi Furihata]], her assistant
-[[caren-myouraku|Caren Myouraku]] and the negotiator
-[[shouko-igarashi|Shouko Igarashi]]. With [[sensei|Sensei]]'s backing and
+[[mayumi-furihata|Furihata Mayumi]], her assistant
+[[caren-myouraku|Myouraku Caren]] and the negotiator
+[[shouko-igarashi|Igarashi Shouko]]. With [[sensei|Sensei]]'s backing and
 [[makoto-hanuma|Makoto]]'s approval they won the students over to a "Great
 Gehenna": a school-sanctioned [[gehenna_trigger_happy_zone|Trigger-Happy Zone]]
 with no rules, queues and "first come, first served", time limits, a mileage

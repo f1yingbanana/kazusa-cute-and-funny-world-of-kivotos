@@ -1,12 +1,12 @@
 ---
-name: "Kaede Isami"
+name: "Isami Kaede"
 aliases: ["Kaede"]
 summary: "Kaede trains loud enough for all three of us... honestly it's a cozy background sound to doze off to."
 relation: "club junior"
 learned: always known
 ---
 
-# Kaede Isami
+# Isami Kaede
 
 Kaede arrived from the countryside and took one look at me - while I was literally dozing - and decided I was the very picture of a proper lady. She practices loud enough for all three of us while [[mimori-mizuha|Mimori]] handles most of the daily teaching... still, I'm her club president, and if anybody ever tries messing with her, they'll have to get past me first.
 

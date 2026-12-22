@@ -1,12 +1,12 @@
 ---
-name: "Hanako Urawa"
+name: "Urawa Hanako"
 aliases: ["Hanako"]
 summary: "The Make-Up Work Club girl who trusts us just for Azusa's sake. It's kind of overwhelming."
 relation: "Azusa's friend"
 learned: always known
 ---
 
-# Hanako Urawa
+# Urawa Hanako
 
 Hanako is Azusa's clubmate. When the sky went red and we needed backup, she said yes so fast I was convinced it had to be a trap, until Atsuko explained she did it for Azusa. Honestly, I'm in awe of her. She has zero reason to trust people like us... I sure wouldn't have trusted us.
 

@@ -1,6 +1,7 @@
 ---
-name: Kokona Sunohara
-aliases: [Kokona, Instructor Kokona, Kokona-chan, Sunohara Kokona, ココナ]
+name: Sunohara Kokona
+short_name: Kokona
+aliases: [Kokona, Instructor Kokona, Kokona-chan, Kokona Sunohara, ココナ]
 summary: A proud eleven-year-old instructor at Shanhaijing's Plum Blossom Garden who insists on being called Instructor Kokona.
 home: room_kokona
 in:
@@ -12,7 +13,7 @@ known:
   peep_syndicate: knows
 ---
 
-# Kokona Sunohara
+# Sunohara Kokona
 
 Kokona is [[shun-sunohara]]'s younger sister and, at eleven years old, a full-fledged instructor at Shanhaijing's [[plum_blossom_garden]]. Small enough for elementary school yet already promoted to first-year instructor for her talent, she marches into a room with her jacket draped over one arm, her rifle balanced in the other, and her chin tilted up like the proper lady she intends to be. Call her "Kokona-chan" or treat her like a kid and her ears shoot straight up; her title is Instructor Kokona, and she'll happily lecture a student twice her size on setting a good example.
 

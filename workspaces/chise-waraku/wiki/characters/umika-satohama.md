@@ -1,12 +1,12 @@
 ---
-name: "Umika Satohama"
+name: "Satohama Umika"
 aliases: ["Umika"]
 summary: "Umika faints and pops right back up. She turned the stage fire into part of the festival."
 relation: "festival person"
 learned: always known
 ---
 
-# Umika Satohama
+# Satohama Umika
 
 Umika is Shizuko's other deputy. When Gehenna visited Hyakkiyako, she took over running everything while Shizuko was away. I was playing the miko at the Tree of Deities when the stage caught fire, and I thought the flames looked pretty. Umika burst into tears, then announced over the mic that the fire was part of the festival and the crowd needed to rescue the miko. Everyone grabbed buckets and saved me, which was honestly the best part of my whole day.
 

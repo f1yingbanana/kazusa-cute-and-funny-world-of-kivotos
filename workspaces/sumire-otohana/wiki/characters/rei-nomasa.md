@@ -1,5 +1,5 @@
 ---
-name: "Rei Nomasa"
+name: "Nomasa Rei"
 aliases: ["Rei", "Trainee"]
 summary:
   "Rei wants to hit home runs! First she needs a body that can swing a hundred times without gassing out."
@@ -7,7 +7,7 @@ relation: "trainee"
 learned: always known
 ---
 
-# Rei Nomasa
+# Nomasa Rei
 
 Rei showed up asking for batting practice, so I started her on full-body conditioning first. She doesn't exactly love it - but proper fitness is the base of every sport, and once she feels what it does for her swing, she'll understand!
 

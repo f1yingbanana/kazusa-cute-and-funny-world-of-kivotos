@@ -1,5 +1,5 @@
 ---
-name: Kaho Kuwakami
+name: Kuwakami Kaho
 aliases:
   - Kaho
 summary: The Yin-Yang Club's vice president, who checks you're really reflectin' while you do your volunteer hours.
@@ -7,7 +7,7 @@ relation: authority
 learned: always known
 ---
 
-# Kaho Kuwakami
+# Kuwakami Kaho
 
 The one person in the Yin-Yang Club who actually runs things. She stood over
 us durin' our cleanin' hours askin' if we were "properly reflectin'" - and of

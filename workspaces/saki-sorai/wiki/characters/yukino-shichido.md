@@ -1,12 +1,12 @@
 ---
-name: "Yukino Shichido"
+name: "Shichido Yukino"
 aliases: ["Yukino", "FOX 1", "Little Miss Perfect"]
 summary: "FOX's leader, the TV face of SRT - we idolised her, and then we had to fight her."
 relation: "senior squad leader"
 learned: always known
 ---
 
-# Yukino Shichido
+# Shichido Yukino
 
 We all watched her on television stepping out of the dust at a Kaiser factory
 with a warhead, telling Kivotos what SRT stood for. She drills her squad down

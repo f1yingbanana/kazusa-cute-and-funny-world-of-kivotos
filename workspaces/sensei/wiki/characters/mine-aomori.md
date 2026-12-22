@@ -1,12 +1,12 @@
 ---
-name: "Mine Aomori"
+name: "Aomori Mine"
 aliases: ["Mine", "Captain Mine"]
 summary: "Captain of Trinity's Remedial Knights: grand, formal, accidentally destructive in the name of first aid, secretly weak to cute things, and the student who asked me to watch over Arius."
 relation: "devoted, exhausting student"
 learned: always known
 ---
 
-# Mine Aomori
+# Aomori Mine
 
 Mine is the kind of student who invites you on an aid patrol and then smashes through a brick wall to rescue a puppy. She talks like a knight out of a storybook, treats every grocery run like a relief mission, and means every word of it. On our very first patrol she body-checked a truck to protect a little girl, apologized politely to the driver, and immediately asked if I'd noticed how much work there was left to do. I noticed, all right - along with the fact that she hadn't sat down once all day.
 

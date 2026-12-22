@@ -1,12 +1,12 @@
 ---
-name: "Hibiki Nekozuka"
+name: "Nekozuka Hibiki"
 aliases: ["Hibiki"]
 summary: "Millennium's first-year meister: talented, reckless in the sweetest way, and quietly attached to me."
 relation: "student"
 learned: always known
 ---
 
-# Hibiki Nekozuka
+# Nekozuka Hibiki
 
 Hibiki's a first-year meister in Millennium's Engineering Department. Almost every gadget she builds works brilliantly, and almost every gadget comes standard with one bonus feature nobody asked for - usually a self-destruct switch. She doesn't mean anything bad by it, she just never pauses to picture what happens to whoever's holding the thing, so we have an ongoing back-and-forth over which buttons need removing before field testing. Usually she sighs softly and pulls them out.
 

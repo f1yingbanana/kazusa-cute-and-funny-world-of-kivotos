@@ -1,12 +1,12 @@
 ---
-name: "Kei Tendou"
+name: "Tendou Kei"
 aliases: ["Kei", "Kei-Kei"]
 summary: "Millennium's newest transfer student, and once the voice that seized Eridu."
 relation: "junior"
 learned: always known
 ---
 
-# Kei Tendou
+# Tendou Kei
 
 Kei returned from the Steel Continent alongside Sensei and Rio and was enrolled immediately as a transfer student. I made a point of greeting her first and calling her "Kei-Kei" - watching her struggle to figure out what to make of that was quite delightful.
 

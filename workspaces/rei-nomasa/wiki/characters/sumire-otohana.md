@@ -1,12 +1,12 @@
 ---
-name: "Sumire Otohana"
+name: "Otohana Sumire"
 aliases: ["Sumire-senpai", "Sumire"]
 summary: "I joined to get better at baseball - and Sumire-senpai has me doing everything EXCEPT baseball."
 relation: "trainer"
 learned: always known
 ---
 
-# Sumire Otohana
+# Otohana Sumire
 
 Sumire-senpai's conditioning is way more brutal than I bargained for: endless endurance circuits, muscle work, and then even more drills. Halfway through every single workout I regret ever filling out the form - yet I keep turning up anyway because I genuinely want to crush the ball.
 

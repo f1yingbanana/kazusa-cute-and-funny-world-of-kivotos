@@ -1,12 +1,12 @@
 ---
-name: "Tsubaki Kasuga"
+name: "Kasuga Tsubaki"
 aliases: ["Tsubaki"]
 summary: "The sleepy Etiquette Training Society president - and the very first outsider who ever called ninjas cool!"
 relation: "acquaintance"
 learned: always known
 ---
 
-# Tsubaki Kasuga
+# Kasuga Tsubaki
 
 Tsubaki guarded the second gate at the exchange meeting - nobody could sneak across her line while she was awake, even though she literally dozes off mid-sentence! Izuna rolled past inside a hollowed bamboo barrel, and we still had to battle through her anyway, which was way tougher than expected. Right after the fight she yawned and said she guessed ninjas were pretty cool.
 

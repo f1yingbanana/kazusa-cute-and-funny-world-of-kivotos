@@ -1,5 +1,5 @@
 ---
-name: "Hare Omagari"
+name: "Omagari Hare"
 aliases: ["Hare-san", "Hare"]
 summary:
   "Hare-san hates trouble. I talk her into it anyway - strictly for field testing."
@@ -7,7 +7,7 @@ relation: "clubmate"
 learned: always known
 ---
 
-# Hare Omagari
+# Omagari Hare
 
 Hare-san would rather stay out of trouble, though the moment I frame a scheme
 as a great stress test for her newest hardware, she's on board. And usually it

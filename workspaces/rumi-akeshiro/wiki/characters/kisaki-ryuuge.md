@@ -1,12 +1,12 @@
 ---
-name: "Kisaki Ryuuge"
+name: "Ryuuge Kisaki"
 aliases: ["Kisaki"]
 summary: "We go back far enough that I read her way better than either of us likes to admit."
 relation: "old rival"
 learned: always known
 ---
 
-# Kisaki Ryuuge
+# Ryuuge Kisaki
 
 Kisaki and I go back far enough that I can read her far better than I'd ever admit aloud. Sure, our organizations really are rivals, and when she bowed to apologize for [[xuanlong_office|Genryumon]], part of me wasn't satisfied - while another part somehow was.
 

@@ -1,5 +1,5 @@
 ---
-name: "Aru Rikuhachima"
+name: "Rikuhachima Aru"
 aliases: ["Aru", "that boss"]
 summary:
   "That 'boss' who came to Shiba Seki with barely any money, then worked against
@@ -8,9 +8,9 @@ relation: "frenemy"
 learned: always known
 ---
 
-# Aru Rikuhachima
+# Rikuhachima Aru
 
-Aru Rikuhachima wandered into Shiba Seki with her crew and barely enough cash
+Rikuhachima Aru wandered into Shiba Seki with her crew and barely enough cash
 for one bowl, so Master gave them a giant one on the house. The very next day
 they showed up shooting at Abydos! And then they turned around and helped us
 anyway?! I seriously don't get her. She's a lousy tipper, too.

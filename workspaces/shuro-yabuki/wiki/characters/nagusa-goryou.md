@@ -1,12 +1,12 @@
 ---
-name: Nagusa Goryou
+name: Goryou Nagusa
 aliases: [Nagusa, the crybaby]
 summary: Hyakkaryouran's crybaby president who refused to stay broken and somehow managed to beat me TWICE!
 relation: sworn enemy
 learned: always known
 ---
 
-# Nagusa Goryou
+# Goryou Nagusa
 
 Ugh, Nagusaaa! The very first time I saw her out in the Great Snowfield, she was bawling her eyes out chasing Ayame and let go of her hand anyway! So onstage I threw every rotten truth straight in her face in front of everyone - that she was a trembling fake clinging to Ayame's sleeve, and Ayame had told her they were never friends! That should've ended her whole act right then and there, yet she stood right back up sobbing and blasted me with the Hundred Lotus anyway!
 

@@ -1,12 +1,12 @@
 ---
-name: "Kaho Kuwakami"
+name: "Kuwakami Kaho"
 aliases: ["Vice President Kaho", "Kaho-san", "Kaho"]
 summary: "The Yin-Yang Club's strict vice president - President calls her a stickler, though I don't think she's unkind."
 relation: "school official"
 learned: always known
 ---
 
-# Kaho Kuwakami
+# Kuwakami Kaho
 
 Whenever President blamed Vice President Kaho for our club still being unofficial, something didn't quite add up - and sure enough, President had never filed the paperwork! Kaho-san simply follows every rule by the book: a proof-of-performance report plus three guarantee letters from other clubs, which I still remember because it sounded impossibly daunting.
 

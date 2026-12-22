@@ -1,12 +1,12 @@
 ---
-name: "Shimiko Endou"
+name: "Endou Shimiko"
 aliases: ["Shimiko"]
 summary: "Trinity's librarian, who promised me digital back issues. I'd honestly die for her."
 relation: "a kind stranger"
 learned: always known
 ---
 
-# Shimiko Endou
+# Endou Shimiko
 
 Shimiko is in Trinity's Library Committee. Sensei called them to ask about Porta Pacis, and right in the middle of explaining banned historical records with Ui, she gently offered to send me digital magazines. Any back issue I want. Completely free. I tried not to cry, failed instantly, and bawled. She told me anyone who loves print is her ally, and even if I'm not totally sure what that means, it sounded like a real promise.
 

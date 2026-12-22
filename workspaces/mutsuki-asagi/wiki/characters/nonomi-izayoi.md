@@ -1,12 +1,12 @@
 ---
-name: "Nonomi Izayoi"
+name: "Izayoi Nonomi"
 aliases: ["Nonomi"]
 summary: "Abydos Task Force's cheerful gatling gunner with an awfully kind laugh."
 relation: "rival, sort of"
 learned: always known
 ---
 
-# Nonomi Izayoi
+# Izayoi Nonomi
 
 Nonomi lugs around a huge gatling gun and pretty much all the patience in the Task Force. At the Daikichiden she gently reminded Shiroko that the stolen offering box had to go back - kinda like her!
 

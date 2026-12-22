@@ -1,12 +1,12 @@
 ---
-name: Atsuko Hakari
+name: Hakari Atsuko
 aliases: [the royal blood, Atsuko]
 summary: The masked Arius girl carrying the royal blood that let me sculpt the guardians, and who guided me to the doctrines beneath Trinity.
 relation: my material
 learned: always known
 ---
 
-# Atsuko Hakari
+# Hakari Atsuko
 
 A quiet child behind a mask who communicated solely with her hands. To my craft, she was the indispensable key to the commandment guardians' lineage: through the mandates carried in her blood, I raised the Saint Justina Council as Mimesis. She honoured her side of the bargain cleanly and led me straight into the passages beneath the cathedral where the doctrines lay. While her classmates shrieked at the sight of me moving, she didn't so much as flinch.
 

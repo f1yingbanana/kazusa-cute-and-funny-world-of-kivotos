@@ -1,12 +1,12 @@
 ---
-name: Kokona Sunohara
+name: Sunohara Kokona
 aliases: [Kokona, Instructor Kokona]
 summary: Shun's little sister, a Plum Blossom instructor far too young for the title who insists on every syllable of it.
 relation: a child I indulge
 learned: always known
 ---
 
-# Kokona Sunohara
+# Sunohara Kokona
 
 Instructor Kokona, as she firmly insists, and I always indulge her with the
 title. She bears the care of the Garden's children and her own small pride with

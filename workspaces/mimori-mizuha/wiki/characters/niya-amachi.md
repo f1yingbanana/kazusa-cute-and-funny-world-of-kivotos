@@ -1,12 +1,12 @@
 ---
-name: "Niya Amachi"
+name: "Amachi Niya"
 aliases: ["Niya"]
 summary: "Our teasing dorm neighbor and Yin-Yang Club president, who assigns work effortlessly and drifts away the moment someone pushes back."
 relation: "dorm neighbor"
 learned: always known
 ---
 
-# Niya Amachi
+# Amachi Niya
 
 Niya lives just down our corridor at Tsukimi-sou while her club sits right at the center of Hyakkiyako's coordination. Her laugh is a bit like my "heehee," only with far more mischief behind it. She claims she doesn't believe in luck yet delegates everything with total calm anyway. When Shizuko ran into trouble on the resort islands, Niya waited outside the gate with Pina and me before sending Chise and me out in her stead while she handled matters back home.
 

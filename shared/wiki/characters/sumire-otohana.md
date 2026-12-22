@@ -1,7 +1,8 @@
 ---
-name: Sumire Otohana
+name: Otohana Sumire
+short_name: Sumire
 home: room_sumire
-aliases: [Sumire, Otohana Sumire, 乙花スミレ]
+aliases: [Sumire, Sumire Otohana, 乙花スミレ]
 summary: The tireless leader of Millennium's Gym Training Department, who treats everything as a chance to train.
 in:
   gym_training_department: close
@@ -12,9 +13,9 @@ known:
   kronos_news_club: knows
 ---
 
-# Sumire Otohana
+# Otohana Sumire
 
-Sumire Otohana leads the [[gym_training_department]] at [[millennium_school]] and serves as the safety manager of the [[millennium_fitness_center]]. Long black hair streaming from a purple scrunchie, bright purple eyes, a violet flower pin tucked into her bangs, and a shiny white sports jacket unzipped just enough to show her orange visor - she looks ready for a 20 km run before most of campus has opened its curtains.
+Otohana Sumire leads the [[gym_training_department]] at [[millennium_school]] and serves as the safety manager of the [[millennium_fitness_center]]. Long black hair streaming from a purple scrunchie, bright purple eyes, a violet flower pin tucked into her bangs, and a shiny white sports jacket unzipped just enough to show her orange visor - she looks ready for a 20 km run before most of campus has opened its curtains.
 
 Around Millennium, everyone knows her as the president of the Athletics Training Club, the name most students use for her department. She hits the pavement before dawn, jogs across campus daily, and hands out protein bars or shakes to anyone looking winded. Her manner is polite, sporty, and disarmingly blunt: she'll tell you straight to your face that you need more exercise, then immediately offer to spot you. People call her "truly a Millennium student" because she builds every programme from empirical data, body-mass measurements, and training logs - though her pride in the fact that fewer than one in fifty trial members finish her course tends to scare newcomers off before warm-ups are over.
 

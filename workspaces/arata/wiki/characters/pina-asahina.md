@@ -1,5 +1,5 @@
 ---
-name: Pina Asahina
+name: Asahina Pina
 aliases:
   - Pina
 summary: Festival Operations; talks like a movie and caught me out on how fireworks are normally set up.
@@ -7,7 +7,7 @@ relation: festival staff
 learned: always known
 ---
 
-# Pina Asahina
+# Asahina Pina
 
 The festival girl who talks like she walked straight off a vigilante movie
 set. Right when I announced my grand daytime-fireworks scheme, she's the one

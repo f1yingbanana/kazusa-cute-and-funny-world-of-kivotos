@@ -1,12 +1,12 @@
 ---
-name: Kanna Ogata
+name: Ogata Kanna
 aliases: [Kanna, Director Kanna]
 summary: Valkyrie's "Feral Hound" who carried out my dirty work in Kousagi Town and conveniently absorbed the scandal afterward.
 relation: former subordinate
 learned: always known
 ---
 
-# Kanna Ogata
+# Ogata Kanna
 
 Director of Valkyrie's Public Peace Bureau, right underneath my Defense Office. She marched into my room looking like she expected to lose her head, so I smiled sweetly, reassured her she wasn't in trouble, and gently asked why the "elite of the elite" couldn't clear a handful of squatters out of Kousagi Town. I mentioned how much I admire people who take responsibility - and joked that people who disappoint me tend to wind up just like those homeless SRT students! Then I gave her the Lesson of Three Arrows: if one bureau snaps too easily, bundle more strength together. She caught on right away - Kaiser's weapons, Kaiser's rebate, the evictions - and when RABBIT raided Valkyrie's vault and leaked the receipt to Kronos, Kanna took the entire public beating while my own share never even surfaced.
 

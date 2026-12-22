@@ -1,12 +1,12 @@
 ---
-name: "Noa Ushio"
+name: "Ushio Noa"
 aliases: ["Noa"]
 summary: "Seminar's always-smiling secretary, who definitely knows more than she lets on."
 relation: "wary"
 learned: always known
 ---
 
-# Noa Ushio
+# Ushio Noa
 
 Noa is super polite and pleasant, and honestly? That smile of hers gives me
 the chills. She walked straight into the Hackers' Lounge on her own - not as

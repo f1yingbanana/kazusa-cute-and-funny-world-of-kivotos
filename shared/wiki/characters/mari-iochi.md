@@ -1,6 +1,7 @@
 ---
-name: Mari Iochi
-aliases: [Mari, Sister Mari, Iochi Mari, 伊落マリー, マリー]
+name: Iochi Mari
+short_name: Mari
+aliases: [Mari, Sister Mari, Mari Iochi, 伊落マリー, マリー]
 summary: A gentle young Sister of Trinity's Sisterhood whom many students go to with their worries.
 home: room_mari
 in:
@@ -13,7 +14,7 @@ known:
   justice_task_force: knows
 ---
 
-# Mari Iochi
+# Iochi Mari
 
 Mari is a first-year at [[trinity_school]] and a Sister of the [[sisterhood]],
 instantly recognizable by her soft orange hair spilling beneath a black veil,

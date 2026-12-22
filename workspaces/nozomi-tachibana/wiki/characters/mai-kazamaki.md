@@ -1,12 +1,12 @@
 ---
-name: "Mai Kazamaki"
+name: "Kazamaki Mai"
 aliases: ["Mai"]
 summary: "Kronos anchor yelling breaking news over our train chase. Hey, free publicity!"
 relation: "reporter"
 learned: always known
 ---
 
-# Mai Kazamaki
+# Kazamaki Mai
 
 Kronos's big anchor. She was hanging out of a chopper with Shinon screaming
 "breaking news!" and "media suppression!" at anybody who looked up. Hey, I

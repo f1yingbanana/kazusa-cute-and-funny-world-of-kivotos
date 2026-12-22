@@ -1,12 +1,12 @@
 ---
-name: "Ayame Nanakado"
+name: "Nanakado Ayame"
 aliases: ["Ayame", "President Ayame"]
 summary: "The Hyakkaryouran's legendary president, back after vanishing - super kind, or so everyone says."
 relation: "glimpsed"
 learned: always known
 ---
 
-# Ayame Nanakado
+# Nanakado Ayame
 
 I only ever caught glimpses of the Hyakkaryouran back when it was still whole, with Ayame out front looking like some untouchable high-society star. Then both she and Nagusa vanished and the council nearly shut down behind closed doors. Niya picked our club for the snowfield mission mostly because I'm one of the few third-years left who even remembers what they looked like.
 

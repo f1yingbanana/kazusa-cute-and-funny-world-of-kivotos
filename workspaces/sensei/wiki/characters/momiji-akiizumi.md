@@ -1,12 +1,12 @@
 ---
-name: Momiji Akiizumi
+name: Akiizumi Momiji
 aliases: [Momiji]
 summary: The Knowledge Liberation Front's tiny librarian, who hunts rare editions with a rocket launcher and bursts into tears whenever the trail goes cold.
 relation: student at Red Winter, my fellow book lover
 learned: always known
 ---
 
-# Momiji Akiizumi
+# Akiizumi Momiji
 
 Momiji is a Red Winter first-year and the Knowledge Liberation Front's librarian: pint-sized, green-haired, endlessly polite, and liable to get flustered at the drop of a hat. She lugs a rocket launcher everywhere she goes, though as far as I've seen she's never aimed it at a quiet reader. I take her seriously because she treats both books and me seriously - flooding my inbox with excited updates, apologizing before every single favor, and getting just a little bolder each time she asks.
 

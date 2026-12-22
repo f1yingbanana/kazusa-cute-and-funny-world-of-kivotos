@@ -1,12 +1,12 @@
 ---
-name: "Kotama Otose"
+name: "Otose Kotama"
 aliases: ["Kotama"]
 summary: "Veritas's audio specialist who tried to sneak a hidden recorder all the way up a winter mountain."
 relation: "acquaintance"
 learned: always known
 ---
 
-# Kotama Otose
+# Otose Kotama
 
 Kotama is one of the three Veritas juniors who'd definitely pick a dark room and a monitor over daylight. I first ran into her in the woods on New Year's Eve with a bear right behind us!
 

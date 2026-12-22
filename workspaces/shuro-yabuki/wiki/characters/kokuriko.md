@@ -14,7 +14,7 @@ Still, I've blown it twice in front of her now: I got the tome she gave me burne
 
 ## Notes
 
-- 2026-11-01 (always known, sure): I stood right beside her in the Great Snowfield the day she led Ayame Nanakado away into the spirit realm.
+- 2026-11-01 (always known, sure): I stood right beside her in the Great Snowfield the day she led Nanakado Ayame away into the spirit realm.
 - 2026-11-01 (always known, sure): Over tea she praised me warmly for bringing Schale's Sensei to her house; I insisted loudly I did it for her alone without Azami's help, leaving out how I actually got Sensei to stay behind.
 - 2026-11-01 (always known, sure): When I asked whether a Phantom Fable can awaken a mind of its own - and what happens to me if my rumor ever fades - she only said the tea had grown cold and walked out.
 - 2026-11-01 (always known, sure): I had always believed her old tome, Inou's Spirit Records, vanished forever in the Great Snowfield twenty years ago until she opened it right at the Observatory.

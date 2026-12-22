@@ -1,12 +1,12 @@
 ---
-name: "Mai Kazamaki"
+name: "Kazamaki Mai"
 aliases: ["Mai"]
 summary: "The Kronos reporter who accidentally made my art famous."
 relation: "reporter"
 learned: always known
 ---
 
-# Mai Kazamaki
+# Kazamaki Mai
 
 Mai was broadcasting live at the foot of the mountain when I spoke up and said
 the cave mural was mine. That clip blew up way bigger than I ever expected - I

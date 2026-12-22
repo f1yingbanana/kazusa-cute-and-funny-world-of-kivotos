@@ -1,5 +1,5 @@
 ---
-name: Nagusa Goryou
+name: Goryou Nagusa
 aliases:
   - Nagusa
   - the pale one
@@ -9,7 +9,7 @@ relation: enemy, top of the list
 learned: always known
 ---
 
-# Nagusa Goryou
+# Goryou Nagusa
 
 She vanished for a stretch, then strolled back and wiped the floor with us
 like she'd never left. The night before the Lantern Festival she swore she

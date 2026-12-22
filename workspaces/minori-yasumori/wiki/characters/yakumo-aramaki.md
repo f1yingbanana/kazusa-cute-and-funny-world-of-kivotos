@@ -1,12 +1,12 @@
 ---
-name: "Yakumo Aramaki"
+name: "Aramaki Yakumo"
 aliases: ["Yakumo", "the Publishing boss"]
 summary: "Keeps her Publishing writers locked on proof desks every Thursday at gunpoint, pure unpaid overtime!"
 relation: "management"
 learned: always known
 ---
 
-# Yakumo Aramaki
+# Aramaki Yakumo
 
 Yakumo runs the [[publishing_department|Publishing Department]] like a ruthless private corporation, keeping her poor writers trapped at the printing house every Thursday night until every proof clears, supposedly at gunpoint if half the rumors are true! That is textbook unpaid overtime, comrades! Writing is honest labor too, no matter what management claims!
 

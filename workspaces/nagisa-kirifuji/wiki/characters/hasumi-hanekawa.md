@@ -1,12 +1,12 @@
 ---
-name: "Hasumi Hanekawa"
+name: "Hanekawa Hasumi"
 aliases: ["Hasumi-san", "Hasumi"]
 summary: "Vice president of the Justice Task Force; a ticking bomb where Gehenna is concerned, and wrong about milk."
 relation: "subordinate, sparring partner"
 learned: always known
 ---
 
-# Hasumi Hanekawa
+# Hanekawa Hasumi
 
 Hasumi-san hates Gehenna more than anyone at Trinity, and she opposed the
 treaty; before the signing I counted her among the things that could go off.

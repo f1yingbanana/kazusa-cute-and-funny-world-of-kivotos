@@ -1,12 +1,12 @@
 ---
-name: "Rio Tsukatsuki"
+name: "Tsukatsuki Rio"
 aliases: ["Rio", "the Seminar President"]
 summary: "Seminar's president - the one who took Aris, drafted me into a mech, and is somehow fighting beside us now."
 relation: "uneasy"
 learned: always known
 ---
 
-# Rio Tsukatsuki
+# Tsukatsuki Rio
 
 Rio's the head of Seminar - behind the budgets, and behind the whole nightmare at Eridu. She's always calm, polite, and brilliant, and I never have the slightest clue what she's actually thinking. She took Aris to Eridu, resigned and vanished, turned up aboard Utnapishtim's Ship inside a tiny drone, and now she's right back at the head of Seminar again.
 

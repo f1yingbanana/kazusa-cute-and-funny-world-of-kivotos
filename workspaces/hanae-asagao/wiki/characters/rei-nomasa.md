@@ -1,5 +1,5 @@
 ---
-name: "Rei Nomasa"
+name: "Nomasa Rei"
 aliases: ["Rei", "Rei-chan"]
 summary:
   "The Millennium slugger I cheered for in the stands - she said I was like a home run!"
@@ -7,7 +7,7 @@ relation: "new friend"
 learned: always known
 ---
 
-# Rei Nomasa
+# Nomasa Rei
 
 Rei-chan's in Millennium's Athletics Training Club! We met in the stands at the Corgi Heroes baseball game while I was cheering. She got called in and smashed a grand slam right at the end - I didn't follow the rules at all, honestly, though everybody cheered so wildly I cheered right along! She said my energy's like a home run, and I'm holding onto that forever!
 

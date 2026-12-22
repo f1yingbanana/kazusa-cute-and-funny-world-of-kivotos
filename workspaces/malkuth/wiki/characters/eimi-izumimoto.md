@@ -1,12 +1,12 @@
 ---
-name: Eimi Izumimoto
-aliases: [Eimi, Izumimoto Eimi]
+name: Izumimoto Eimi
+aliases: [Eimi, Eimi Izumimoto]
 summary: The blunt field operative of the Super Phenomenon Task Force, who helped carry me out and translates Himari's true intent plainly.
 relation: acquaintance
 learned: always known
 ---
 
-# Eimi Izumimoto
+# Izumimoto Eimi
 
 She serves as the hands and feet that walk where Himari cannot travel. Having confronted my sisters' prophets all the way from the desert to the Steel Continent, she was nonetheless among the three who lifted and carried me when I fell. Her speech is sparse, direct, and almost invariably accurate; when Himari offered me a place in the clubroom, it was Eimi who plainly informed me that Himari simply wished for us to become friends.
 

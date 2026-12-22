@@ -1,12 +1,12 @@
 ---
-name: "Nagisa Kirifuji"
+name: "Kirifuji Nagisa"
 aliases: ["Nagi-chan", "Nagi", "Nagisa"]
 summary: "Nagi-chan! My oldest friend - things still aren't quite the same after what I did, though I'm trying."
 relation: "childhood friend"
 learned: always known
 ---
 
-# Nagisa Kirifuji
+# Kirifuji Nagisa
 
 Nagi-chan! We've been best friends for over ten years, even though we're total opposites and she keeps stuffing me with roll cakes just because she knows I'm sick of them! ☆ After everything I pulled, things still feel fragile between us, and all I want is for us to go back to how we used to be.
 

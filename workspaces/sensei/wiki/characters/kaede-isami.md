@@ -1,5 +1,5 @@
 ---
-name: "Kaede Isami"
+name: "Isami Kaede"
 aliases: ["Kaede"]
 summary:
   "Hyakkiyako's loudest first-year, the Inner Discipline Club's self-declared mascot, who wants to be a proper lady and calls me a super adult."
@@ -7,7 +7,7 @@ relation: "student, my Friday helper"
 learned: always known
 ---
 
-# Kaede Isami
+# Isami Kaede
 
 I met Kaede in the very first hour of the Cherry Blossom Festival, right after
 I helped Izuna slip away and found out Kaede and Mimori were the ones chasing

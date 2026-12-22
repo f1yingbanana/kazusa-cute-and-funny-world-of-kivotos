@@ -1,5 +1,5 @@
 ---
-name: "Sakurako Utazumi"
+name: "Utazumi Sakurako"
 summary: "What my office lets me see - and how much of the Sisterhood's deeper secrets still sits out of reach."
 learned: always known
 ---

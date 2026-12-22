@@ -1,12 +1,12 @@
 ---
-name: "Kasumi Kinugawa"
+name: "Kinugawa Kasumi"
 aliases: ["Kasumi", "the president of the Hot Spring Development Department"]
 summary: A loud, clever Gehenna wanted girl who blasts for hot springs, and who is a better listener than she lets on.
 relation: student
 learned: always known
 ---
 
-# Kasumi Kinugawa
+# Kinugawa Kasumi
 
 Kasumi is a second-year at Gehenna and president of the Hot Spring
 Development Department: active bounty, deep boyish voice, scuffed slippers,

@@ -1,12 +1,12 @@
 ---
-name: "Nodoka Amami"
+name: "Amami Nodoka"
 aliases: ["Nodoka"]
 summary: "No. 227's stargazer, who ambushed the Front for her club's stove."
 relation: "Special Class 227"
 learned: always known
 ---
 
-# Nodoka Amami
+# Amami Nodoka
 
 Nodoka is from the suspended No. 227. I know her through the stove: her side
 wants heating and an end to the suspension, which is a motive I understand

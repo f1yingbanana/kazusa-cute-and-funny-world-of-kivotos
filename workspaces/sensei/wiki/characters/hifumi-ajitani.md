@@ -1,12 +1,12 @@
 ---
-name: Hifumi Ajitani
+name: Ajitani Hifumi
 aliases: [Hifumi]
 summary: The Make-Up Work Club's president, who swears she's ordinary and keeps proving otherwise.
 relation: student I lean on, a little
 learned: always known
 ---
 
-# Hifumi Ajitani
+# Ajitani Hifumi
 
 Hifumi insists she's the most ordinary girl at Trinity: average grades, average
 looks, no special talents. She's also the girl I first met getting chased

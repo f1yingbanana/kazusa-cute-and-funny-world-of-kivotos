@@ -1,12 +1,12 @@
 ---
-name: "Hanae Asagao"
+name: "Asagao Hanae"
 aliases: ["Hanae"]
 summary: "Remedial Knight. Guarded my ambulance with syringes."
 relation: "colleague"
 learned: always known
 ---
 
-# Hanae Asagao
+# Asagao Hanae
 
 Hanae is a Remedial Knight whose bedside manner tends to alarm anyone who doesn't actually want an injection. She and Serina covered my ambulance at Trinity's gate while I drove through under fire, and she treated the wounded in the ward afterward. I thanked her then, and I plan to thank her properly again.
 

@@ -1,7 +1,8 @@
 ---
-name: Manami Uruwashi
+name: Uruwashi Manami
+short_name: Manami
 aliases:
-  - Uruwashi Manami
+  - Manami Uruwashi
   - the Assembly President
 home: room_manami
 summary: President of the Assembly of Arts, the body that governs Wild Hunt Academy of Arts.
@@ -12,9 +13,9 @@ known:
   wild_hunt_academy: knows
 ---
 
-# Manami Uruwashi
+# Uruwashi Manami
 
-Manami Uruwashi is the President of the
+Uruwashi Manami is the President of the
 [[wild_hunt_assembly_of_arts|Assembly of Arts]], which governs
 [[wild_hunt_academy|Wild Hunt]]: it judges the merit of the students' art,
 assigns every dormitory room, and gives the

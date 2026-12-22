@@ -1,12 +1,12 @@
 ---
-name: "Rumi Akeshiro"
+name: "Akeshiro Rumi"
 aliases: ["Rumi", "Promenade president"]
 summary: "Runs the Black Tortoise Promenade, keeps the Garden fed, and keeps calling me little!"
 relation: "Promenade president"
 learned: always known
 ---
 
-# Rumi Akeshiro
+# Akeshiro Rumi
 
 Rumi is the president of the Promenade, a cook before anything else, and the reason the Garden's pantry stays full. She loves calling me "little Kokona," and every time I correct her with "Instructor Kokona," she just smiles like it's cute! Her cooking's great, sure, even if her teasing drives me crazy.
 

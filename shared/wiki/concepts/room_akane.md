@@ -1,5 +1,5 @@
 ---
-name: Akane Murokasa's Room
+name: Murokasa Akane's Room
 summary: "Spotless room: a tea set, neatly folded aprons, polished glasses, a locked case of detonators labeled like spice jars; locked."
 parent: millennium_dorm_3w
 backdrop: student-room
@@ -10,7 +10,7 @@ map:
   y: 2.537
 ---
 
-# Akane Murokasa's Room
+# Murokasa Akane's Room
 
 [[akane-murokasa|Akane]]'s room is so clean it squeaks. A tea set on a lace
 cloth, aprons folded into exact squares, a glasses-polishing cloth on the desk,

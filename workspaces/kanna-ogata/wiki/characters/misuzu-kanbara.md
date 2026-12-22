@@ -1,12 +1,12 @@
 ---
-name: "Misuzu Kanbara"
+name: "Kanbara Misuzu"
 aliases: ["Misuzu", "Director Kanbara"]
 summary: "Director of the Corrections Bureau. My counterpart at the far end of the process: I bring suspects in, she keeps them inside."
 relation: "fellow director"
 learned: always known
 ---
 
-# Misuzu Kanbara
+# Kanbara Misuzu
 
 We run into each other in Valkyrie's meeting rooms, compliment each other's impossible workloads with completely straight faces, and mean every word of it. She apologizes more than anybody else I know, laughs behind her hand, and oversees a prison that lost the Seven Prisoners - a topic I make sure never to bring up in public. Truthfully, her bureau has the tougher end of the job, since mine stops at the cell door.
 

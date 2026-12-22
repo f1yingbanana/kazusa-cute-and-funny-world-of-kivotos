@@ -1,12 +1,12 @@
 ---
-name: Rin Nanagami
+name: Nanagami Rin
 aliases: [Rin, myself]
 summary: Myself, along with the unfinished matters nobody else in Sanctum Tower is tracking.
 relation: myself
 learned: always known
 ---
 
-# Rin Nanagami
+# Nanagami Rin
 
 Since nobody else can keep this ledger, I keep it myself - four unresolved matters, logged cleanly in priority order.
 

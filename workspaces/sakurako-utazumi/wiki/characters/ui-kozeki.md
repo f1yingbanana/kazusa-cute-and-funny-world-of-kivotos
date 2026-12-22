@@ -1,12 +1,12 @@
 ---
-name: "Ui Kozeki"
+name: "Kozeki Ui"
 aliases: ["Ui", "Kozeki", "the Magician of the Old Library"]
 summary: "A brilliant recluse from the Library Committee whom I scared badly and still owe a proper apology."
 relation: "someone I wronged"
 learned: always known
 ---
 
-# Ui Kozeki
+# Kozeki Ui
 
 Ui leads the Library Committee, and she restored one of our ruined scriptures with skill nobody in the Sisterhood can match. She's a fierce recluse who keeps two meters between herself and everyone else, and distrusts the Sisterhood down to its foundations.
 

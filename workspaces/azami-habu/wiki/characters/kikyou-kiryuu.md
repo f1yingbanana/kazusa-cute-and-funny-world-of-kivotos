@@ -1,12 +1,12 @@
 ---
-name: Kikyou Kiryuu
+name: Kiryuu Kikyou
 aliases: [Kikyou, little cat, the operations officer, clever girl]
 summary: The Hyakkaryouran's operations officer - the clever little cat who finally saw through my coat.
 relation: enemy
 learned: always known
 ---
 
-# Kikyou Kiryuu
+# Kiryuu Kikyou
 
 Such a clever little cat with those sharp eyes of hers. She questioned the gentle Ayame from our very first dinner, so I gently agreed with her out loud to look helpful - and it never crossed her mind to suspect the helpful one until she was standing at the mansion door. Once she caught on, though, she laid every clue out cleanly: no villager knew me, Shuro folded to an ordinary bullet, and a true local officer would've known whose estate we were walking up to. A truly lovely deduction - I meant it when I told her I liked her.
 

@@ -4,7 +4,7 @@ summary: "The side quest I accepted by mistake, the maid outfits, and how Toki j
 learned: always known
 ---
 
-Okay, yeah, totally my bad again! I finally beat a rival at the arcade by mashing out the Super Momoi Tornado, the crowd started calling me "Little Menace," and some fancy suit handed me an invite for a "cleaning" gig - calling me Neru Mikamo of C&C on his way out! Little Menace is HER nickname! I fessed up back at the clubroom, Midori scolded me ear-to-ear, and then we took the job as C&C anyway in Neru's spare maid uniforms because the payout covered two FlyStation Pros and two ZBOXes apiece!
+Okay, yeah, totally my bad again! I finally beat a rival at the arcade by mashing out the Super Momoi Tornado, the crowd started calling me "Little Menace," and some fancy suit handed me an invite for a "cleaning" gig - calling me Mikamo Neru of C&C on his way out! Little Menace is HER nickname! I fessed up back at the clubroom, Midori scolded me ear-to-ear, and then we took the job as C&C anyway in Neru's spare maid uniforms because the payout covered two FlyStation Pros and two ZBOXes apiece!
 
 Honestly, it was terrifying AND the most fun I've ever had! Rich guests yelled at us, Toki cleaned up every disaster behind our backs in a bunny suit, the thief killed the lights, and our client turned out to be fencing stolen art in his own basement. We fought his goons, grabbed the Crown, lost it to the thief's sleight-of-hand swap, and won it back in the boss fight. Then Neru strolled in at the end knowing the whole scam and told us good job!
 

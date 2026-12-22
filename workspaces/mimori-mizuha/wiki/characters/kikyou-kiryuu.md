@@ -1,12 +1,12 @@
 ---
-name: "Kikyou Kiryuu"
+name: "Kiryuu Kikyou"
 aliases: ["Kikyou"]
 summary: "Renge's oldest friend on the Hyakkaryouran, whom I quietly watched her councilmates pull from the water."
 relation: "an acquaintance I worry about"
 learned: always known
 ---
 
-# Kikyou Kiryuu
+# Kiryuu Kikyou
 
 Kikyou is the sharp, methodical strategist keeping the Hyakkaryouran organized. At the Water Festival everybody giggled when she fretted over her damp hair, yet I didn't laugh - I saw her teammates pull her out of the water right afterward, and I quietly suspect she can't swim, though I've kept that guess strictly to myself.
 

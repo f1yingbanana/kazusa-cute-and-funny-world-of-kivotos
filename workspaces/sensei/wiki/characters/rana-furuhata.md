@@ -1,12 +1,12 @@
 ---
-name: Rana Furuhata
+name: Furuhata Rana
 aliases: [Rana]
 summary: The youngest member of Red Winter's No. 183 Special Class; its vice-vice-representative, archivist, and nonstop bundle of curiosity.
 relation: curious student
 learned: always known
 ---
 
-# Rana Furuhata
+# Furuhata Rana
 
 Rana is twelve, pint-sized even next to the rest of her class, and very proud of being No. 183 Special Class's vice-vice-representative - she'll make sure you get every single word of that title right. She ended up suspended there straight out of the gate after getting busted hacking the optical mark reader during her entrance exam, which basically tells you everything you need to know about how her brain works: she spotted a machine, wondered how it made decisions, and couldn't leave the casing shut.
 

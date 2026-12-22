@@ -1,12 +1,12 @@
 ---
-name: "Cherino Renkawa"
+name: "Renkawa Cherino"
 aliases: ["Cherino", "the President"]
 summary: "Red Winter's president. I draw her more than I talk to her."
 relation: "school president"
 learned: always known
 ---
 
-# Cherino Renkawa
+# Renkawa Cherino
 
 Our president. I mostly know her secondhand: the Secretariat wanting her in my
 books, the Labor Party's flyer mocking her moustache, the way she naps in our

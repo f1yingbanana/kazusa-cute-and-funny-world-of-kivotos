@@ -1,5 +1,5 @@
 ---
-name: "Yakumo Aramaki"
+name: "Aramaki Yakumo"
 aliases: ["Yakumo", "our department head", "the President"]
 summary:
   "She'd put a price on the library if she could. Her methods work, which is the
@@ -8,7 +8,7 @@ relation: "department head"
 learned: always known
 ---
 
-# Yakumo Aramaki
+# Aramaki Yakumo
 
 Our department head, who would put a price on the library if she could. I keep
 a full list of objections to her methods, which I'll spare you, except to note

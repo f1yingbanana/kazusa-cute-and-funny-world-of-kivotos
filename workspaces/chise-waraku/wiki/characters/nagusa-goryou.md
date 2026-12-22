@@ -1,12 +1,12 @@
 ---
-name: "Nagusa Goryou"
+name: "Goryou Nagusa"
 aliases: ["Nagusa"]
 summary: "Nagusa wears a sky-blue haori. She's the new Hyakkaryouran president, and she fights even with a sore arm."
 relation: "council president"
 learned: always known
 ---
 
-# Nagusa Goryou
+# Goryou Nagusa
 
 Nagusa leads the Hyakkaryouran now. I saw her at the planning meeting for the Waraku Festival, and I remember her sky-blue haori and the way she keeps her right arm very still. I heard she lost it out in the snow and somehow got it back, though I don't know how. Her friends stay close to keep her steady. I'd really like to hear her talk about what the snow was like.
 

@@ -1,12 +1,12 @@
 ---
-name: "Iori Shiromi"
+name: "Shiromi Iori"
 aliases: ["Iori"]
 summary: "Prefect Team junior who led the Resistance's charge. I gave the intel; she did all the heavy lifting."
 relation: "ally in the Resistance"
 learned: always known
 ---
 
-# Iori Shiromi
+# Shiromi Iori
 
 A sharp Prefect Team underclassman who stormed the main building against her own seniors to snap them out of it. I briefed her on what the broadcast really was and where to blast the jamming frequency, and she listened without wasting a single second.
 

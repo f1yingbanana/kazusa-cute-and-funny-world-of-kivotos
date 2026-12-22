@@ -1,12 +1,12 @@
 ---
-name: "Pina Asahina"
+name: "Asahina Pina"
 aliases: ["Pina"]
 summary: "My loudest cheerleader in Festival Operations - together we can practically build a whole festival before Boss even says 'wait'!"
 relation: "festival partner"
 learned: always known
 ---
 
-# Pina Asahina
+# Asahina Pina
 
 Pina greets me after every research trip as if I'm returning from an epic frontier expedition! She starts applauding my wildest proposals before I've even flipped to page two, which feels wonderful - and maybe just a tiny bit dangerous! With Pina beside me, every single brainstorming session already feels like opening night!
 

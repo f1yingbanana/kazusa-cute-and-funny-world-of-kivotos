@@ -1,12 +1,12 @@
 ---
-name: "Chihiro Kagami"
+name: "Kagami Chihiro"
 aliases: ["Chihiro"]
 summary: "Veritas's security expert, who scolds our security habits."
 relation: "exasperated neighbor"
 learned: always known
 ---
 
-# Chihiro Kagami
+# Kagami Chihiro
 
 Chihiro's Millennium's security watchdog, and she knows our sloppy habits way better than we'd like. She tracked down the file that sent our Mechagator on a rampage and caught that it was an unsigned demolition algorithm, plus she lectured us about weak key negotiation on the cheer bot. At least she's never found out about the hidden machine gun, or that we sold Seminar's own security system back to Seminar - which is a huge relief, honestly!
 

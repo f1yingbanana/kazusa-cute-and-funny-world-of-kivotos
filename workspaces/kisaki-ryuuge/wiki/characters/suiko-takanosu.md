@@ -1,12 +1,12 @@
 ---
-name: Suiko Takanosu
+name: Takanosu Suiko
 aliases: [Suiko]
 summary: Leader of the Peep Syndicate, a kindergarten gang in the valley who recruited Kiki and later dared to take me hostage.
 relation: a child gang leader
 learned: always known
 ---
 
-# Suiko Takanosu
+# Takanosu Suiko
 
 The ringleader of the Peep Syndicate, flanked by Nagomi and Youko: three
 kindergarteners who had claimed the valley's shopping street as their turf and

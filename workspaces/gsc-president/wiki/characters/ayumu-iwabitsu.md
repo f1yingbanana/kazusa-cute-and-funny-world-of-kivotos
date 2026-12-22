@@ -1,12 +1,12 @@
 ---
-name: Ayumu Iwabitsu
+name: Iwabitsu Ayumu
 aliases: [Ayumu]
 summary: Of the Regulatory Committee; timid and stammering, yet far steadier than she gives herself credit for.
 relation: officer
 learned: always known
 ---
 
-# Ayumu Iwabitsu
+# Iwabitsu Ayumu
 
 Ayumu handles the Regulatory Committee - meaning the academies, the remote calls, the extraditions, and a different desk for every school. She stammers whenever nerves catch up with her, which is pretty often, and then finishes the job cleanly anyway. She even stepped into Rin's meeting with the Tea Party when Rin was finally forced to rest, and she was the one who gently suggested Rin was just overworked the night I returned.
 

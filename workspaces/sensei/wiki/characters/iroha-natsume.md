@@ -1,12 +1,12 @@
 ---
-name: "Iroha Natsume"
+name: "Natsume Iroha"
 aliases: ["Iroha", "the poison of Pandemonium"]
 summary: "Pandemonium's tank commander and middle manager, who told me the plan to lure me out of work and then lay down on my sofa."
 relation: sofa regular
 learned: always known
 ---
 
-# Iroha Natsume
+# Natsume Iroha
 
 Iroha walked into SCHALE under orders from the Pandemonium Society to lure me
 in by any means necessary, and spilled the whole plan inside sixty seconds:

@@ -1,12 +1,12 @@
 ---
-name: "Koyuki Kurosaki"
+name: "Kurosaki Koyuki"
 aliases: ["Koyuki"]
 summary: "Seminar's resident escape artist - we formed an alliance in the kitchen."
 relation: "escape alliance"
 learned: always known
 ---
 
-# Koyuki Kurosaki
+# Kurosaki Koyuki
 
 Koyuki knows Seminar's cameras, locks, and drones better than Seminar does,
 which is how we ended up forming an escape alliance in their kitchen on New

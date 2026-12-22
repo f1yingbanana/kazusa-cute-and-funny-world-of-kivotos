@@ -1,6 +1,7 @@
 ---
-name: Moe Kazekura
-aliases: [Moe, RABBIT3, RABBIT 3, モエ, 風倉モエ]
+name: Kazekura Moe
+short_name: Moe
+aliases: [Moe Kazekura, Moe, RABBIT3, RABBIT 3, モエ, 風倉モエ]
 summary: RABBIT Platoon's thrill-seeking operator and Black Hawk pilot with a sweet tooth and an itchy trigger finger for big red buttons.
 home: room_moe
 in:
@@ -8,7 +9,7 @@ in:
   srt_training_facility: knows
 ---
 
-# Moe Kazekura
+# Kazekura Moe
 
 Moe is [[rabbit_platoon]]'s technical backbone: hacker, drone pilot,
 demolitions specialist, and the one flying the squad's attack helicopter out

@@ -1,12 +1,12 @@
 ---
-name: "Moe Kazekura"
+name: "Kazekura Moe"
 aliases: ["Moe", "RABBIT 3"]
 summary: "Adores my cooking, blows doors off hinges, and kept me on my toes as a first-year."
 relation: "junior"
 learned: always known
 ---
 
-# Moe Kazekura
+# Kazekura Moe
 
 Moe gave my patience a thorough workout back when she was a first-year, and honestly I enjoyed every second of it. She adores my cooking and lights up at pretty much anything on a plate. She hacks, she sets off explosives, and she laughs right through the smoke - down in the silo, after I locked out the lift controls remotely, she didn't even bother hacking back and just blew the door with ten pounds of Semtex. Definitely braced for the wrong entry point there.
 

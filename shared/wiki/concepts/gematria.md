@@ -32,7 +32,7 @@ see as their greatest threat.
 ## What Gematria has done
 
 - **Abydos.** Black Suit spent years trying to obtain
-  [[hoshino-takanashi|Hoshino Takanashi]], whose Mystic he judged the greatest
+  [[hoshino-takanashi|Takanashi Hoshino]], whose Mystic he judged the greatest
   in Kivotos, working through Kaiser and its debts. Kaiser built him a
   laboratory at Abydos's old main building. Hoshino finally signed herself over
   to him, and Sensei and her friends took her back, voiding the contract
@@ -41,7 +41,7 @@ see as their greatest threat.
   estate: for years she ruled the hidden Arius district, taught its students
   that all is in vain, and used them to attack the Eden Treaty signing, with
   Maestro's Mimesis marching alongside ([[eden_treaty_crisis]]). Sensei, the
-  Arius Squad and [[mika-misono|Mika Misono]] beat her at the Arius Basilica
+  Arius Squad and [[mika-misono|Misono Mika]] beat her at the Arius Basilica
   and took back [[atsuko-hakari|Atsuko]], the girl she meant to sacrifice
   ([[arius_rescue]]).
 - **The Chroma.** Beatrice's unfinished ritual let the Chroma glimpse Kivotos,

@@ -1,5 +1,5 @@
 ---
-name: "Midori Saiba"
+name: "Saiba Midori"
 aliases: ["Midori"]
 summary:
   "Midori taught Aris how to talk to people through games, and passed down her own clothes to Aris."
@@ -7,7 +7,7 @@ relation: "party member"
 learned: always known
 ---
 
-# Midori Saiba
+# Saiba Midori
 
 Midori taught Aris how to converse with people by sitting down and playing
 games side by side. Many of Aris's clothes belonged to Midori first, meaning

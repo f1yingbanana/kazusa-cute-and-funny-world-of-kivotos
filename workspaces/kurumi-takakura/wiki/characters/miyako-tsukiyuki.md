@@ -1,12 +1,12 @@
 ---
-name: "Miyako Tsukiyuki"
+name: "Tsukiyuki Miyako"
 aliases: ["Miyako", "Squad Leader Tsukiyuki", "RABBIT 1"]
 summary: "RABBIT's leader. Took down Yukino, and trades letters with Niko that nobody tells me about."
 relation: "junior, RABBIT's leader"
 learned: always known
 ---
 
-# Miyako Tsukiyuki
+# Tsukiyuki Miyako
 
 Miyako runs RABBIT, and right in front of me she handed her squad over to Yukino to be absorbed into ours. She'd never seen the hidden emergency base before, and she said "everything is great" twice in a row - obvious tell that nothing was great at all. Weirdly, that made me like her more.
 

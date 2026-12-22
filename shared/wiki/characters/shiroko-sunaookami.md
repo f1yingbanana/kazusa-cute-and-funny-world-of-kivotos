@@ -1,6 +1,7 @@
 ---
-name: Shiroko Sunaookami
-aliases: [Sunaookami Shiroko, 砂狼シロコ]
+name: Sunaookami Shiroko
+short_name: Shiroko
+aliases: [Shiroko Sunaookami, 砂狼シロコ]
 summary: A quiet, wolf-eared second-year at Abydos High School who rides everywhere by bike.
 home: room_shiroko
 in:
@@ -12,7 +13,7 @@ known:
   problem_solver_68: knows
 ---
 
-# Shiroko Sunaookami
+# Sunaookami Shiroko
 
 Shiroko is a quiet second-year at [[abydos_school]] with grey hair, wolf ears,
 and a scarf she never takes off even in the Abydos heat. One of the five

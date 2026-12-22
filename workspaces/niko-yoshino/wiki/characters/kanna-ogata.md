@@ -1,12 +1,12 @@
 ---
-name: "Kanna Ogata"
+name: "Ogata Kanna"
 aliases: ["Director Ogata", "Kanna"]
 summary: "Valkyrie's Public Security director - works straight through dinner at SCHALE and leaves my lunchboxes untouched."
 relation: "someone I worry about"
 learned: always known
 ---
 
-# Kanna Ogata
+# Ogata Kanna
 
 When SCHALE's upstairs lights are still burning late, I like bringing something warm up, and twice now it's been Director Ogata buried in paperwork. Both times she thanked me stiffly and set the box unopened on the corner of her desk. Somebody that sharp doesn't skip dinner by accident, and I can't help wondering where she actually gets a proper meal - though I know better than to pry.
 

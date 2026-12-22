@@ -1,12 +1,12 @@
 ---
-name: "Michiru Chidori"
+name: "Chidori Michiru"
 aliases: ["Michiru"]
 summary: "President of the Ninjutsu Research Club, who tore straight through my Trick House like she owned the place!"
 relation: "rival at the Movie Village"
 learned: always known
 ---
 
-# Michiru Chidori
+# Chidori Michiru
 
 Michiru leads the Ninjutsu Research Club (which isn't even an official club yet!). She charged right through my Trick House at Movie Village, tumbled straight into a pitfall trap with Sensei, and then escaped anyway because she recognized the whole blueprint from some ninja anime I'd never heard of! I didn't manage to stop anyone that day, yet she was somehow even louder than me, so I've gotta respect that!
 

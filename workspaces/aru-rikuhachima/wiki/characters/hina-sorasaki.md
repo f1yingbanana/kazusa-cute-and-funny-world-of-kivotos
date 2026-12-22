@@ -1,5 +1,5 @@
 ---
-name: "Hina Sorasaki"
+name: "Sorasaki Hina"
 aliases: ["Hina Sorasaki", "the Prefect chairwoman"]
 summary:
   "The strongest fighter in Gehenna - a worthy rival for a real outlaw like me... Please don't let her walk through that door."
@@ -7,9 +7,9 @@ relation: "nemesis"
 learned: always known
 ---
 
-# Hina Sorasaki
+# Sorasaki Hina
 
-Hina Sorasaki is the one figure in Gehenna a true outlaw has to respect! Heh.
+Sorasaki Hina is the one figure in Gehenna a true outlaw has to respect! Heh.
 When she had our whole crew cornered, she let us walk away and said we
 weren't worth her time - which is totally how one seasoned professional addresses
 another, obviously!

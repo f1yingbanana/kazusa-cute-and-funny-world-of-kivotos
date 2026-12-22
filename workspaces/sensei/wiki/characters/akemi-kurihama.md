@@ -1,12 +1,12 @@
 ---
-name: Akemi Kurihama
+name: Kurihama Akemi
 aliases: [Akemi, the Legendary Thug]
 summary: The Seven Prisoners' Legendary Sukeban, whom the Arius Squad and I fought off at Outlaw Beach; we never spoke.
 relation: someone I have only faced across a fight
 learned: always known
 ---
 
-# Akemi Kurihama
+# Kurihama Akemi
 
 I've only crossed paths with Akemi once, at the Helmet Gang's festival at Outlaw Beach the summer Saori was working there. A shell tore right through the stage, and out of the smoke walked a young woman cradling a cannon, greeting the Helmet Gangsters like old pals and asking if they'd been eating a balanced breakfast before promising to pay them back. Her followers called her Big Sis; the Helmet Gang had ratted her out to Valkyrie, so she'd had plenty of time in the Corrections Bureau to stew over them. The cannon's named Elizabeth, and she christened Saori "Miss Flying Squirrel," after her pet.
 

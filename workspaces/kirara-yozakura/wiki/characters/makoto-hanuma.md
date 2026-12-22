@@ -1,12 +1,12 @@
 ---
-name: "Makoto Hanuma"
+name: "Hanuma Makoto"
 aliases: ["Makoto"]
 summary: "The boss of the Pandemonium Society, I think? Big speeches, funny statues, Gehenna's Big Cheese!"
 relation: "school boss"
 learned: always known
 ---
 
-# Makoto Hanuma
+# Hanuma Makoto
 
 Makoto's the one who gives all the giant speeches with the dramatic voice and
 the "kihehe"! I don't really know her, and honestly I always mix up who runs

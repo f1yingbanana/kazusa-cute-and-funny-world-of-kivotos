@@ -1,8 +1,10 @@
 ---
-name: Ayumu Iwabitsu
+name: Iwabitsu Ayumu
+short_name: Ayumu
 aliases:
   - Ayumu
   - 岩櫃 アユム
+  - Ayumu Iwabitsu
 summary: "Head of the General Student Council's Mediation Office, clumsy, flustered and buried in files."
 home: room_ayumu
 in:
@@ -11,7 +13,7 @@ known:
   everyone: heard of
 ---
 
-# Ayumu Iwabitsu
+# Iwabitsu Ayumu
 
 Ayumu leads the [[gsc_mediation_office]] of the [[general_student_council]], settling disputes between academies. She is clumsy and easily flustered and is usually seen behind a tower of case files, but she is never absent. She quietly sided with Rin rather than Kaya during the coup, and she is impressed by how much work [[sensei]] gets through.
 

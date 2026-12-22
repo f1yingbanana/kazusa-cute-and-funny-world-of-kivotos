@@ -1,12 +1,12 @@
 ---
-name: "Eri Shirao"
+name: "Shirao Eri"
 aliases: ["Eri"]
 summary: "The painter in the huge witch hat who accidentally handed me the key to the Thief's riddle."
 relation: "acquaintance"
 learned: always known
 ---
 
-# Eri Shirao
+# Shirao Eri
 
 Eri's in the Painting department, wears an enormous witch hat everywhere, and leads the Occult Research Society - a small group that causes a surprisingly large amount of commotion. She has a laugh I couldn't possibly transcribe on a typewriter. We're from the same academy, which is about as close as I get to calling us friends.
 

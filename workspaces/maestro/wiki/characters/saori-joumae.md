@@ -1,12 +1,12 @@
 ---
-name: Saori Joumae
+name: Joumae Saori
 aliases: [Saori, the Squad's leader]
 summary: Commander of the Arius Squad, who struck our bargain for the Council and fielded my failed tactical weapon.
 relation: client
 learned: always known
 ---
 
-# Saori Joumae
+# Joumae Saori
 
 A hardened little soldier through and through, and Beatrice's blunt instrument. Her half of our arrangement delivered the treaty signing and the royal blood; mine raised the Saint Justina Council through Mimesis. When she pressed me for a "tactical weapon" to smash through the catacombs, I handed over a failed draft pulled from the doctrine of antiquity. Imperfect art, certainly, yet serviceable enough for her purposes, and she fired it without a flicker of curiosity about what it was - caring only for what it destroyed, exactly as one expects from a child of Arius.
 

@@ -1,12 +1,12 @@
 ---
-name: "Mika Misono"
+name: "Misono Mika"
 aliases: ["Mika-san"]
 summary: "The Tea Party's strongest member, who betrayed Trinity and whom we had to arrest."
 relation: "someone I pray for"
 learned: always known
 ---
 
-# Mika Misono
+# Misono Mika
 
 I stood beside Sakurako-sama and Hinata-senpai when the Sisterhood broke custom
 and arrested Mika-san on the night Arius attacked. On the surface she seems so

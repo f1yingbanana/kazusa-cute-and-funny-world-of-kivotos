@@ -1,12 +1,12 @@
 ---
-name: "Kanna Ogata"
+name: "Ogata Kanna"
 aliases: ["Director Ogata", "the Feral Hound"]
 summary: "Valkyrie's Public Peace director, who scaled a whole building just to catch us."
 relation: "opponent, then ally"
 learned: always known
 ---
 
-# Kanna Ogata
+# Ogata Kanna
 
 Kanna runs Valkyrie's Public Peace Bureau. She's intimidating, sharp, and
 always looks exhausted. I only really met her up on Valkyrie's roof after

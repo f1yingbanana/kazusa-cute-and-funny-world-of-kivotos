@@ -61,4 +61,4 @@ reel-less pole and talked him through landing a big mackerel. The next
 morning, filming in thick fog at [[yatoura_devils_reef|Devil's Reef]], he
 caught the ship the villagers called cursed on camera. His videos of Yatoura
 went on to make the village famous, and the reporter
-[[mai-kazamaki|Mai Kazamaki]] credited him with its new tourist trade.
+[[mai-kazamaki|Kazamaki Mai]] credited him with its new tourist trade.

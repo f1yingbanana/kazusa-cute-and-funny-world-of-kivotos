@@ -1,12 +1,12 @@
 ---
-name: Yukari Kadenokouji
+name: Kadenokouji Yukari
 aliases: [Yukari, little Kadenokouji]
 summary: The Hyakkaryouran's youngest - a Kadenokouji daughter who strolled right into her own family's old mansion without a clue.
 relation: enemy
 learned: always known
 ---
 
-# Yukari Kadenokouji
+# Kadenokouji Yukari
 
 The dramatic little first-year who gushed over me guarding my lonely school out in the tundra - positively delightful! She gasped over the glass snowflakes and ate up the white weasel story. Any real committee president would've recognized the Kadenokouji name on sight, of course, and letting it slip past me was one of the little tells Kikyou pounced on.
 

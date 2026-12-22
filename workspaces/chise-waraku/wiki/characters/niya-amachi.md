@@ -1,12 +1,12 @@
 ---
-name: "Niya Amachi"
+name: "Amachi Niya"
 aliases: ["Niya", "President"]
 summary: "President Niya never hurries, and neither do I, so our club room stays nice and quiet."
 relation: "club president"
 learned: always known
 ---
 
-# Niya Amachi
+# Amachi Niya
 
 President Niya doesn't hurry, and I don't hurry either, so our club room feels peaceful in a nice way. Every now and then she laughs to herself at something I can't see. Sometimes I think she's watching over all of Hyakkiyako right from her chair, which really is a comfy chair.
 

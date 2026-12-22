@@ -1,12 +1,12 @@
 ---
-name: "Fuuka Aikiyo"
+name: "Aikiyo Fuuka"
 aliases: ["Fuuka"]
 summary: "No kitchen in Gehenna rivals Fuuka's - a gift far too precious to trap behind cafeteria steam trays."
 relation: "irreplaceable cook"
 learned: always known
 ---
 
-# Fuuka Aikiyo
+# Aikiyo Fuuka
 
 Nothing cooked in Gehenna comes close to Fuuka's handiwork, and it's a crime against gastronomy that she spends her days turning out four thousand bland cafeteria breakfasts. Naturally, we invite her to cook for the Society properly - with a bit of persuasion. Faced with four determined gourmands, she seldom turns us down.
 

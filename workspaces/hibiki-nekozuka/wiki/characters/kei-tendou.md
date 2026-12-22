@@ -1,12 +1,12 @@
 ---
-name: "Kei Tendou"
+name: "Tendou Kei"
 aliases: ["Kei"]
 summary: "Used to be Key inside Aris - now she's a student in her own body."
 relation: "transfer student"
 learned: always known
 ---
 
-# Kei Tendou
+# Tendou Kei
 
 Kei is Key. Learned that at Eridu - she was the mind inside Aris that seized
 the city and started building the Ark. Now she's got her own body, an

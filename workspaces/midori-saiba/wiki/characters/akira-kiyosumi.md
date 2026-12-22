@@ -1,12 +1,12 @@
 ---
-name: "Akira Kiyosumi"
+name: "Kiyosumi Akira"
 aliases: ["the Benevolent Thief", "the thief"]
 summary: "The Seven Prisoners' art thief, who caught me when I fell off the mansion stairs."
 relation: "stranger who saved me"
 learned: always known
 ---
 
-# Akira Kiyosumi
+# Kiyosumi Akira
 
 When Meitaro's guards started shooting in the hall, I slipped right off the stairs - and the phantom thief we'd been hired to stop caught me mid-air, set me down, and left a calling card. I still don't know why she bothered. She doesn't look like someone who moves without a reason.
 

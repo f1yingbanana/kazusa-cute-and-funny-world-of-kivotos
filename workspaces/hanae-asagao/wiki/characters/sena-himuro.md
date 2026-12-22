@@ -1,5 +1,5 @@
 ---
-name: "Sena Himuro"
+name: "Himuro Sena"
 aliases: ["Sena"]
 summary:
   "Gehenna's Emergency Medicine Club medic - totally amazing to have beside you on a scene!"
@@ -7,7 +7,7 @@ relation: "fellow medic"
 learned: always known
 ---
 
-# Sena Himuro
+# Himuro Sena
 
 Sena-san's from Gehenna's Emergency Medicine Club, and she's an *incredible* medic! Sure, Gehenna and Trinity don't get along, but medicine knows no borders, right? I threatened an entire mob with injections just to clear a path for her ambulance, and she thanked us afterward! She even takes care of Captain Mine when Mine gets knocked out.
 

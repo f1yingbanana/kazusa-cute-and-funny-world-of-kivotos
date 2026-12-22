@@ -6,7 +6,7 @@ learned: always known
 
 # Eden Treaty Crisis
 
-We were the ones who attacked the treaty signing. I led the third team against Hina Sorasaki and couldn't hold her at all; she walked straight through us. Underground I heard the treaty got signed anyway and Maestro's soldiers poured up beneath the old cathedral. In the catacombs and sewers Azusa rigged traps everywhere, and I was the first one hit because I'm the sniper. It hurt so much. I kept muttering that life is suffering and people die when they're killed, and it felt awfully true. Leader and Atsuko got caught in one of Azusa's blasts too, and in the end we lost. We're on parole now, even if my head still thinks like a fugitive.
+We were the ones who attacked the treaty signing. I led the third team against Sorasaki Hina and couldn't hold her at all; she walked straight through us. Underground I heard the treaty got signed anyway and Maestro's soldiers poured up beneath the old cathedral. In the catacombs and sewers Azusa rigged traps everywhere, and I was the first one hit because I'm the sniper. It hurt so much. I kept muttering that life is suffering and people die when they're killed, and it felt awfully true. Leader and Atsuko got caught in one of Azusa's blasts too, and in the end we lost. We're on parole now, even if my head still thinks like a fugitive.
 
 ## Notes
 

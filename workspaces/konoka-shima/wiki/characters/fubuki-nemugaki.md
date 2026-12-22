@@ -1,12 +1,12 @@
 ---
-name: "Fubuki Nemugaki"
+name: "Nemugaki Fubuki"
 aliases: ["Fubuki"]
 summary: "Fubuki genuinely gets the fine art of slacking off. We'd swap tips, except scheduling a chat sounds like effort."
 relation: "kindred spirit"
 learned: always known
 ---
 
-# Fubuki Nemugaki
+# Nemugaki Fubuki
 
 Different bureau, different floor, so our paths barely cross - and obviously neither of us is burning calories walking up or down stairs just to hang out. If we ever do sit down together, I'm immediately introducing her to showroom massage chairs. Total game changer.
 

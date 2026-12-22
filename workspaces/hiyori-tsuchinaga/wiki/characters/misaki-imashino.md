@@ -1,12 +1,12 @@
 ---
-name: "Misaki Imashino"
+name: "Imashino Misaki"
 aliases: ["Misaki"]
 summary: "Misaki tells me to stop crying because it's annoying. Then she sticks around anyway."
 relation: "family"
 learned: always known
 ---
 
-# Misaki Imashino
+# Imashino Misaki
 
 Misaki never says anything sweet. She just snaps at me to stop crying because I'm being annoying. Except she never actually leaves, so I figure that's her weird way of caring. At least, I hope so... unless I really am just annoying her.
 

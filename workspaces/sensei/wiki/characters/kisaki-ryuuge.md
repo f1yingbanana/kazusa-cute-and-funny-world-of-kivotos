@@ -1,12 +1,12 @@
 ---
-name: Kisaki Ryuuge
+name: Ryuuge Kisaki
 aliases: [Kisaki, Madam Kisaki]
 summary: Genryumon's president, a small, formal, mischievous student carrying an illness and a whole academy, who trusts me with both.
 relation: student I'm keeping a secret for
 learned: always known
 ---
 
-# Kisaki Ryuuge
+# Ryuuge Kisaki
 
 The first time we crossed paths during the ginseng mess, she told me she'd
 heard rumours I was some crafty mastermind, then took one look at me and

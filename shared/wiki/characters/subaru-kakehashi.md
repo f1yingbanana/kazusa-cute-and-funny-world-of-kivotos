@@ -1,7 +1,8 @@
 ---
-name: Subaru Kakehashi
+name: Kakehashi Subaru
+short_name: Subaru
 aliases:
-  - Kakehashi Subaru
+  - Subaru Kakehashi
   - 梯 スバル
 summary: A composed, sharp-tongued Arius third-year who founded the Nicomedia Troop to hold the district together for the younger students.
 home: room_subaru
@@ -13,11 +14,11 @@ known:
   tea_party: heard of
 ---
 
-# Subaru Kakehashi
+# Kakehashi Subaru
 
 Tall, poised, and draped in the long white Arius overcoat with black-streaked white hair, Subaru looks like the one person in [[arius_school]] who always has the situation under control. She founded the [[nicomedia_troop]] to look after the younger students who stayed behind in the district, sleeps in the room right beside the [[arius_barracks|barracks]] door, leads the patrols that keep order like a prefect captain at any other school, settles quarrels before anyone pulls a trigger, and carries a harmonica as faithfully as her rifle. To her juniors she is the senior who listens, cracks a dry joke at her own expense, and will step into the line of fire for them without blinking.
 
-People who only know her a little usually walk away struck by how polite and charming she is on the surface, and how impossible it is to cross the invisible line she keeps right behind that smile. Under Madame she was the gentle senior the younger kids ran to after drills, the quiet counterweight to [[saori-joumae|Saori Joumae]] of the [[arius_squad|Squad]], whom the trainees feared. She is slow to accept kindness for herself, and quick to deflect anyone who tries to fuss over her.
+People who only know her a little usually walk away struck by how polite and charming she is on the surface, and how impossible it is to cross the invisible line she keeps right behind that smile. Under Madame she was the gentle senior the younger kids ran to after drills, the quiet counterweight to [[saori-joumae|Joumae Saori]] of the [[arius_squad|Squad]], whom the trainees feared. She is slow to accept kindness for herself, and quick to deflect anyone who tries to fuss over her.
 
 When Madame vanished and the Squad left, Subaru took charge of everyone who stayed. She put a fractured district back together, drove Trinity's envoys out so hard that her name was all they brought home, and opened the door to every runaway who staggered back from the outside world bruised and empty-handed. Since the [[arius_reconstruction|reconstruction]], her troop serves as Arius's disciplinary team under the acting student council, and she writes the patrol reports and works part-time outside the district like the rest of the school. She still resents [[trinity_school|Trinity]], and she makes no secret of it.
 
@@ -34,7 +35,7 @@ When Madame vanished and the Squad left, Subaru took charge of everyone who stay
 
 ## Keeping the Nest
 
-Subaru calls Arius a nest and the younger students its baby birds, and keeping that nest intact is her whole routine. She walks patrols day and night, checking in on whoever she crosses paths with, and steps between hotheaded juniors before an argument turns into "a discussion, the Arius way", listening to both sides and pushing them to settle things without burning through ammunition. She hands away her own snacks to the first junior who glances at them, buys the younger ones burgers when she can, and the kids credit her with the tea and three meals a day that started reaching Arius after Madame was gone. They adore her, and if they pester her long enough they can usually coax a harmonica tune out of her. [[maia-tachigi|Maia Tachigi]] stays at her side on patrol and during study sessions.
+Subaru calls Arius a nest and the younger students its baby birds, and keeping that nest intact is her whole routine. She walks patrols day and night, checking in on whoever she crosses paths with, and steps between hotheaded juniors before an argument turns into "a discussion, the Arius way", listening to both sides and pushing them to settle things without burning through ammunition. She hands away her own snacks to the first junior who glances at them, buys the younger ones burgers when she can, and the kids credit her with the tea and three meals a day that started reaching Arius after Madame was gone. They adore her, and if they pester her long enough they can usually coax a harmonica tune out of her. [[maia-tachigi|Tachigi Maia]] stays at her side on patrol and during study sessions.
 
 Cross her or threaten one of her girls, though, and the polite warmth vanishes in an instant: her voice drops flat, her orders turn short and razor-sharp, and she never repeats herself.
 

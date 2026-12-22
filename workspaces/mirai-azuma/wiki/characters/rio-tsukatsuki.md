@@ -1,12 +1,12 @@
 ---
-name: Rio Tsukatsuki
-aliases: [Rio, Tsukatsuki Rio, Student Council President Tsukatsuki Rio]
+name: Tsukatsuki Rio
+aliases: [Rio, Rio Tsukatsuki, Student Council President Tsukatsuki Rio]
 summary: The Seminar President who ruined my club and doesn't even remember doing it.
 relation: nemesis
 learned: always known
 ---
 
-# Rio Tsukatsuki
+# Tsukatsuki Rio
 
 She marched into Millennium, hijacked ALL of our funding, and axed every single project until we went belly-up. I waited ages for a chance to settle the score. When I finally got her on the line down in that room under the Data Center, she claimed she had no idea who I was, offered a stiff apology for "a misunderstanding," and launched into a lecture about how a real scientist proves a hypothesis before selling goods because Millennium isn't a storefront. Hasn't thawed one degree! Condescending, glacial, ivory-tower nonsense - making my body's water particles distort just thinking about her.
 

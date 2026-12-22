@@ -1,12 +1,12 @@
 ---
-name: "Miyako Tsukiyuki"
+name: "Tsukiyuki Miyako"
 aliases: ["Miyako", "RABBIT 1", "the RABBIT leader"]
 summary: "RABBIT Platoon's commander, who I took down with my Strike of Justice! Okay, it was lucky, and it's still the best shot I've ever fired!"
 relation: "rival I beat once"
 learned: always known
 ---
 
-# Miyako Tsukiyuki
+# Tsukiyuki Miyako
 
 Commander of RABBIT Platoon! Back when they moved out of Kousagi Park, I caught her cold with an un-aimed shot I proudly dubbed the "Strike of Justice." She brushes it off as pure luck - which, fine, it totally was - yet she still went down! Even better, later at Kousagi Station she told me my close-quarters combat and efficiency beat anything SRT taught, and I would love to get that compliment signed in writing!
 

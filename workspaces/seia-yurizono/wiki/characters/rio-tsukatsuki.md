@@ -1,12 +1,12 @@
 ---
-name: "Rio Tsukatsuki"
+name: "Tsukatsuki Rio"
 aliases: ["Rio"]
 summary: "Millennium's president, who once saw too much alone. I recognize that turn of mind well."
 relation: "partner in a secret, owed a debt"
 learned: always known
 ---
 
-# Rio Tsukatsuki
+# Tsukatsuki Rio
 
 When I met Rio she was officially absent from Millennium, directing the defense of its Expo out of a hideout. I bought my way into her operation "for a price" I declined to name, and she accepted it as an open debt. She told me plainly that I wouldn't be much use in a firefight and sent Neru with me instead; it stung, though she was right, and afterward she worried I might resent her for saying so. I don't.
 

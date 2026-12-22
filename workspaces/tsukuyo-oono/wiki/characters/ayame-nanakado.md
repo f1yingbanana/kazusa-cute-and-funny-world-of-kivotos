@@ -1,12 +1,12 @@
 ---
-name: "Ayame Nanakado"
+name: "Nanakado Ayame"
 aliases: ["President Ayame", "Ayame-san"]
 summary: "The Hyakkaryouran's legendary president - everyone says she's deeply kind, and the one at the Waraku Festival was a fake."
 relation: "heard of"
 learned: always known
 ---
 
-# Ayame Nanakado
+# Nanakado Ayame
 
 I've never actually spoken with President Ayame. Everybody in Hyakkiyako knows she was a once-in-a-generation talent and super kind, before she vanished for a long while. President Michiru only glimpsed her once and said she looked like a glamorous socialite.
 

@@ -1,5 +1,5 @@
 ---
-name: "Ayane Okusora"
+name: "Okusora Ayane"
 aliases: ["Ayane", "Ayane-chan"]
 summary:
   "Ayane-chan from Abydos! We're totally best friends - she just hasn't accepted it yet~"
@@ -7,7 +7,7 @@ relation: "enemy, technically"
 learned: always known
 ---
 
-# Ayane Okusora
+# Okusora Ayane
 
 Ayane-chan keeps opening fire every time Problem Solver runs into Abydos, and I just smile, wave, and call her my bestie! You should see her face when I do - keeheehee~
 

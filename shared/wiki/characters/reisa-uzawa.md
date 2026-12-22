@@ -1,7 +1,8 @@
 ---
-name: Reisa Uzawa
-aliases: [Reisa, Uzawa Reisa, 宇沢レイサ, Thermite Pink, Ace of the Vigilante Crew]
-summary: A loud, eager first-year of Trinity's Vigilante Crew who keeps challenging Kazusa Kyouyama as "Cath Palug".
+name: Uzawa Reisa
+short_name: Reisa
+aliases: [Reisa, Reisa Uzawa, 宇沢レイサ, Thermite Pink, Ace of the Vigilante Crew]
+summary: A loud, eager first-year of Trinity's Vigilante Crew who keeps challenging Kyouyama Kazusa as "Cath Palug".
 home: room_reisa
 in:
   vigilante_crew: close
@@ -12,7 +13,7 @@ known:
   splash_helmet_gang: knows
 ---
 
-# Reisa Uzawa
+# Uzawa Reisa
 
 Reisa is a fifteen-year-old first-year at [[trinity_school]] and the loudest
 beacon in the [[vigilante_crew]], rocking uneven blue-and-pink streaked hair and
@@ -38,7 +39,7 @@ openly on her sleeve that half the campus knows her on sight.
 
 ## Profile
 
-- **Name:** Reisa Uzawa (宇沢レイサ)
+- **Name:** Uzawa Reisa (宇沢レイサ)
 - **Year / Age:** 1st year, 15
 - **Height:** 153 cm
 - **Birthday:** May 31

@@ -1,12 +1,12 @@
 ---
-name: "Kirino Nakatsukasa"
+name: "Nakatsukasa Kirino"
 aliases: ["Kirino"]
 summary: "Chatted with Kirino a bit around the lifeguard gig - way too energetic to slack off with, though surprisingly sweet."
 relation: "colleague"
 learned: always known
 ---
 
-# Kirino Nakatsukasa
+# Nakatsukasa Kirino
 
 Total opposite of [[fubuki-nemugaki|Fubuki]] - pure high-voltage energy all day long! We don't cross paths enough for her enthusiasm to wear on my nerves yet, so keeping it friendly across bureaus works great~
 

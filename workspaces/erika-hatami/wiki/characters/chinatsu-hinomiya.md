@@ -1,12 +1,12 @@
 ---
-name: "Chinatsu Hinomiya"
+name: "Hinomiya Chinatsu"
 aliases: ["Chinatsu"]
 summary: "The Prefect Team's medic - so polite people mistake it for being cold."
 relation: "comrade"
 learned: always known
 ---
 
-# Chinatsu Hinomiya
+# Hinomiya Chinatsu
 
 Chinatsu's the Prefect medic: long pigtails, glasses, and a medical satchel
 that completely puts my stash of cute bandages to shame. She talks super

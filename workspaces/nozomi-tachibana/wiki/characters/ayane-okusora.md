@@ -1,12 +1,12 @@
 ---
-name: "Ayane Okusora"
+name: "Okusora Ayane"
 aliases: ["Ayane", "the brainy one"]
 summary: "Task Force brains: plans, briefs, panics, even winds up president for a couple days. Calls Highlander brutes, and hey, fair."
 relation: "Task Force planner"
 learned: always known
 ---
 
-# Ayane Okusora
+# Okusora Ayane
 
 The brains of the Task Force. She complains about Kivotos being packed with
 brutes, then turns around and out-brutes half of them. She even briefed her team

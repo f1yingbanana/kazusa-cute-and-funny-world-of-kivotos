@@ -1,12 +1,12 @@
 ---
-name: "Marina Ikekura"
+name: "Ikekura Marina"
 aliases: ["Marina", "the Security chair"]
 summary: "Chair of the Security Council and briefly Red Winter's usurper, whom I struck against the exact day she took the chair!"
 relation: "enforcer, once the new president"
 learned: always known
 ---
 
-# Marina Ikekura
+# Ikekura Marina
 
 Marina commands Red Winter's Security Council and State Guard, and for one dramatic stretch before the Ivan Kupala Festival she seized the presidency herself! The second word reached us that someone new was sitting in that chair, I did my union duty and marched the entire Labor Party straight at her regardless of who wore the uniform! Soon after, Cherino stormed back with her coalition and sentenced Marina to a full month of scrubbing bathrooms, and I can't say I shed a tear for management's enforcer.
 

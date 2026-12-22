@@ -1,5 +1,5 @@
 ---
-name: "Shouko Igarashi"
+name: "Igarashi Shouko"
 aliases: ["Shouko"]
 summary:
   "Shouko, the Heritage League's negotiator, who turned out to serve the Tyrant Emperor - I know that much, though most students don't."
@@ -7,9 +7,9 @@ relation: "someone who fooled us all"
 learned: always known
 ---
 
-# Shouko Igarashi
+# Igarashi Shouko
 
-Shouko Igarashi handled negotiations for the Heritage League, and I genuinely thought she was the most level-headed of the three. Turns out she was the one who secured the League's broadcasting privileges, worked around Kasumi straight to Megu to manage the Hot Springs Department, and served the Tyrant Emperor the whole time - which came out right at the climax of the broadcast. Most of Gehenna only knows she's locked up over the broadcast; I heard the rest alongside the Resistance, though I can't say in front of whom.
+Igarashi Shouko handled negotiations for the Heritage League, and I genuinely thought she was the most level-headed of the three. Turns out she was the one who secured the League's broadcasting privileges, worked around Kasumi straight to Megu to manage the Hot Springs Department, and served the Tyrant Emperor the whole time - which came out right at the climax of the broadcast. Most of Gehenna only knows she's locked up over the broadcast; I heard the rest alongside the Resistance, though I can't say in front of whom.
 
 ## Notes
 

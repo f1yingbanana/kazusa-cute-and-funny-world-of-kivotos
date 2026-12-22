@@ -1,12 +1,12 @@
 ---
-name: "Shinon Kawaru"
+name: "Kawaru Shinon"
 aliases: ["Shinon", "Kronos reporter"]
 summary: "Kronos reporter who aired my radio call live and turned the Mystery Train into a circus. My fault, her fault, whatever!"
 relation: "reporter"
 learned: always known
 ---
 
-# Shinon Kawaru
+# Kawaru Shinon
 
 Kronos's field reporter. The second my radio call went live, she and Mai yelled
 that the train held "something that could change Kivotos," and boom, half the

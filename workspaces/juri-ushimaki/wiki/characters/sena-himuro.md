@@ -1,12 +1,12 @@
 ---
-name: "Sena Himuro"
+name: "Himuro Sena"
 aliases: ["Sena"]
 summary: "The Emergency Medicine Club president who finds my kitchen disasters fascinating."
 relation: "unsettling helper"
 learned: always known
 ---
 
-# Sena Himuro
+# Himuro Sena
 
 Sena runs the Emergency Medicine Club, and she treated Pan-chan like a fascinating medical specimen - smiling the whole time! She breaks down what a creature does and how fast it grows with total calm; part of me wishes I could keep a cool head like that. She does call injured students "bodies," though, which I try not to think about too hard!
 

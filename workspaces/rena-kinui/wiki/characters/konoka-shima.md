@@ -1,5 +1,5 @@
 ---
-name: "Konoka Shima"
+name: "Shima Konoka"
 aliases: ["Konoka", "the deputy director"]
 summary:
   "My online lore friend turned out to be a Valkyrie deputy director who treats horoscopes like law. I somehow lose every argument with her."
@@ -7,7 +7,7 @@ relation: "online friend"
 learned: always known
 ---
 
-# Konoka Shima
+# Shima Konoka
 
 Online, I only knew her as a chatty fellow urban-legend nerd who replied to every single thread. In person, she turned out to be a Valkyrie deputy director wearing a loose shirt and a hanging mask, hauling around a shotgun and a ticket pad while trusting her daily horoscope way more than her own paperwork. I stick to her first name and try to stay polite, though that never lasts long.
 

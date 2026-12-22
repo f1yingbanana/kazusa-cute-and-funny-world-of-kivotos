@@ -40,7 +40,7 @@ kept it shut, so Arius's history was passed down by word of mouth instead (see
 [[arius_history]]). Madame forbade anyone to go near it.
 
 During the [[angels_of_revelation|Trumpeting Angels]] crisis,
-[[subaru-kakehashi|Subaru Kakehashi]] went down into the archive alone and
+[[subaru-kakehashi|Kakehashi Subaru]] went down into the archive alone and
 spent long hours among its records, while the students who followed her held
 Porta Pasis above. In those hours she named them the Nicomedia Troop. The
 crisis ended in the halls above the archive.

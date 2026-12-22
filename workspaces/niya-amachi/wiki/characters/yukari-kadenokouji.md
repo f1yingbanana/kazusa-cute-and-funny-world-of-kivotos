@@ -1,12 +1,12 @@
 ---
-name: "Yukari Kadenokouji"
+name: "Kadenokouji Yukari"
 aliases: ["Yukari", "Lady Kadenokouji"]
 summary: "The Hyakkaryouran's proud self-styled elite first-year from the old miko house, who stormed into my club demanding a succession contest."
 relation: "the Hyakkaryouran's youngest"
 learned: always known
 ---
 
-# Yukari Kadenokouji
+# Kadenokouji Yukari
 
 Yukari marched straight into the Yin-Yang Club announcing herself as an elite first-year and demanding a formal succession contest to claim the Hyakkaryouran presidency from Nagusa. With the council already teetering on dissolution, signing off myself would've looked like a Yin-Yang Club power grab, so I asked point-blank whether her prestigious family had put her up to it. Seeing how shaken she looked told me right away it was all her own desperation, so I named Sensei outside witness instead, stamped a special exception, and kept my club's hands spotless. She lost every contest she provoked and still walked away with what she truly wanted: her council reunited.
 

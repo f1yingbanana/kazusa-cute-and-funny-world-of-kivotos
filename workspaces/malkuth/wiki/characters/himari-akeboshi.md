@@ -1,12 +1,12 @@
 ---
-name: Himari Akeboshi
-aliases: [Himari, Akeboshi Himari]
+name: Akeboshi Himari
+aliases: [Himari, Himari Akeboshi]
 summary: President of the Super Phenomenon Task Force, who sheltered my sisters, offered me a seat among them, and swore to enrol me should I stray.
 relation: open invitation
 learned: always known
 ---
 
-# Himari Akeboshi
+# Akeboshi Himari
 
 My sisters knew her name well before I awakened, remembering her as the hacker who first pursued our master. Upon meeting her inside the laboratory, I greeted her by her full name. She travels in a wheeled chair the others tease her by calling a bike, styles herself a delicate genius in far more syllables than clarity requires, and carries, I suspect, a gentler heart than her lofty manner admits. When my sisters were hunted through the maze, she chose to hide them.
 

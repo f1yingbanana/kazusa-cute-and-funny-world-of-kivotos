@@ -1,5 +1,5 @@
 ---
-name: "Subaru Kakehashi"
+name: "Kakehashi Subaru"
 aliases: ["Subaru"]
 summary:
   "The Arius student who saw straight through our disguise on day one - and let us stay anyway."
@@ -7,7 +7,7 @@ relation: "prickly"
 learned: always known
 ---
 
-# Subaru Kakehashi
+# Kakehashi Subaru
 
 Subaru keeps order among the Arius students who stayed behind. She spotted right through our Anonymous Community Service Club disguise in two seconds flat, then agreed to let us stay as long as we kept the act up! Funny part is, she called the Remedial Knights captain a bulldozer and a blockhead right in front of Mine without knowing who she was talking to! I kept my mouth shut!
 

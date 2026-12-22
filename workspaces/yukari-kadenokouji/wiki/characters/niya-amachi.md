@@ -1,12 +1,12 @@
 ---
-name: "Niya Amachi"
+name: "Amachi Niya"
 aliases: ["President Niya", "Niya"]
 summary: "The Yin-Yang Club's clever president, who gently tested my resolve and then quietly aided me by naming Sensei my witness."
 relation: "ally"
 learned: always known
 ---
 
-# Niya Amachi
+# Amachi Niya
 
 When I charged into the Yin-Yang Club demanding news of Nagusa, Niya confirmed the rumor and then softly asked whether my succession contest was secretly my family's scheme, warning it could look like treason. That shook me to my boots - I insisted it was entirely my own idea, and meant it! By naming Sensei as my outside witness she kept her club cleanly out of Kadenokouji politics, a quiet kindness I only appreciated in hindsight.
 

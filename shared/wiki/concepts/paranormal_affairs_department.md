@@ -24,13 +24,13 @@ Eimi was its first member; Himari joined afterward at
 [[rio-tsukatsuki|Rio]]'s demand. Himari feels the cold and Eimi feels the
 heat, so the thermostat is a daily fight. The department led the
 investigation into [[decagrammaton_crisis|Decagrammaton]], and
-[[kei-tendou|Kei Tendou]] joins its hunts for the prophets that remain.
+[[kei-tendou|Tendou Kei]] joins its hunts for the prophets that remain.
 
 Rio founded the Task Force to prepare for unknown phenomena that could
 devastate Kivotos, and it answers directly to [[seminar]]: it has an activity
 budget, and Rio pays its electricity. It lay idle with a single member until a
 president was appointed. [[sensei]] came next, then
-[[toki-asuma|Toki Asuma]] of [[cleaning_and_clearing|C&C]], who still works
+[[toki-asuma|Asuma Toki]] of [[cleaning_and_clearing|C&C]], who still works
 with it, and finally Kei. Its journey took it through a desert, a factory and
 the ruins to the Glacial Sea.
 

@@ -1,12 +1,12 @@
 ---
-name: Chihiro Kagami
+name: Kagami Chihiro
 aliases: [Chihiro]
 summary: "Veritas's conscience and my unofficial security auditor, who works through the night and keeps one secret with me."
 relation: student
 learned: always known
 ---
 
-# Chihiro Kagami
+# Kagami Chihiro
 
 Chihiro keeps Veritas running in Himari's absence, still goes by "vice president," and treats SCHALE's network like her own turf. We first met over a sticky note: someone poked at SCHALE's servers, she swung by to audit them, and found my password taped right under the monitor. Offering "12345" as a backup earned me an hour-long lecture that also covered the spare key sitting in my mailbox - and annoying as it was, she had a point on every single count.
 

@@ -1,5 +1,5 @@
 ---
-name: "Mai Kazamaki"
+name: "Kazamaki Mai"
 aliases: ["Mai", "Kronos anchor"]
 summary:
   "Mai. Kronos Channel anchor. Calm voice, hyped our train up as a superweapon."
@@ -7,7 +7,7 @@ relation: "Kronos anchor"
 learned: always known
 ---
 
-# Mai Kazamaki
+# Kazamaki Mai
 
 Mai anchors the Kronos Channel. She and Shinon turned Nozomi's radio call into
 the Mystery Train circus, telling the whole city the train might carry treasure

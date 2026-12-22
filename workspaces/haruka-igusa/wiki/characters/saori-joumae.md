@@ -1,12 +1,12 @@
 ---
-name: "Saori Joumae"
+name: "Joumae Saori"
 aliases: ["Saori"]
 summary: "A quiet mercenary we ran into twice - she saved us once, and I apologized to her for existing."
 relation: "acquaintance"
 learned: always known
 ---
 
-# Saori Joumae
+# Joumae Saori
 
 She's a lone mercenary, quiet and exhausted-looking, and the first time I got close to her at the Opera House she blasted me straight back out of a doorway before I could blink. Still, she called us the best of the best - Aru-sama nearly floated off the floor. Nobody's ever called me that, and she probably wasn't talking about me, though I still held onto it.
 

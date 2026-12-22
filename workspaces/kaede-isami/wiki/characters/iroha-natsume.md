@@ -1,12 +1,12 @@
 ---
-name: "Iroha Natsume"
+name: "Natsume Iroha"
 aliases: ["Iroha"]
 summary: "Iroha from Gehenna's Pandemonium Society got totally lost inside my Trick House, so we rolled out together in a tank!"
 relation: "tank passenger"
 learned: always known
 ---
 
-# Iroha Natsume
+# Natsume Iroha
 
 Iroha is a Gehenna student who wandered straight into the Movie Village mansion while I was waiting at my post. I found her walking around in circles down the hallway, and since she wanted to ride in the Ninjutsu Research Club's tank, I hopped right in with her! I've got no clue what she actually thought of me afterward, though that ride was wild.
 

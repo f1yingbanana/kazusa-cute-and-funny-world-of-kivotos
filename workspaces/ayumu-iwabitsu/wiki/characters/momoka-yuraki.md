@@ -1,12 +1,12 @@
 ---
-name: Momoka Yuraki
+name: Yuraki Momoka
 aliases: [Momoka]
 summary: Head of the Transportation Office, my partner in keeping Rin standing, and the laziest genius in Sanctum Tower.
 relation: partner, friend
 learned: always known
 ---
 
-# Momoka Yuraki
+# Yuraki Momoka
 
 I'm pretty sure `"Momoka..."` is the single word I say most often, usually as a warning sigh. She crunches chips during press briefings, blurts out things to reporters I have to frantically shush, and bolts for the exit the second the Chief of Finance walks into a room - I've literally had to grab her sleeve to keep her from running away.
 

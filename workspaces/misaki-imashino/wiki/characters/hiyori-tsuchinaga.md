@@ -1,12 +1,12 @@
 ---
-name: "Hiyori Tsuchinaga"
+name: "Tsuchinaga Hiyori"
 aliases: ["Hiyori"]
 summary: "Cries way too much and sucks at cheering people up. Never quits trying, which gets on my nerves."
 relation: "family"
 learned: always known
 ---
 
-# Hiyori Tsuchinaga
+# Tsuchinaga Hiyori
 
 Hiyori thinks we're cut from the same cloth, and maybe she's half right. She's hopeless at comforting anyone, crying straight through every attempt, and it's annoying. Still, I stick around.
 

@@ -16,7 +16,7 @@ One New Year's night the festival at the
 slogan "If you wish it, you'll get it", was being covered live by
 [[kronos_school|Kronos]] when the [[kaitengers|Kaitengers]] burst out of the
 offering box in a cloud of smoke and ran off with it. The event manager,
-[[goro-kamejima|Goro Kamejima]], went on air to say that whoever brought the box
+[[goro-kamejima|Kamejima Goro]], went on air to say that whoever brought the box
 back could keep the money inside, and half of the city's thugs and
 [[helmet_gang|Helmet Gang]] members spent the night chasing it.
 

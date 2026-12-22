@@ -13,7 +13,7 @@ Decagrammaton was an AI that set out to prove its own divinity through
 machines it called prophets, while a continent of steel spread across the polar
 sea far to the north. Students of [[millennium_school]], with [[sensei]],
 confronted it and defeated it. Afterward [[kei-tendou|Kei]] had a body of her
-own, and [[rio-tsukatsuki|Rio Tsukatsuki]] came back to Millennium.
+own, and [[rio-tsukatsuki|Tsukatsuki Rio]] came back to Millennium.
 
 What reached Seminar was a dry report and, later, Sensei's own retelling: for
 days Sensei, Rio, Millennium's secret Super Phenomenon Task Force and the
@@ -159,7 +159,7 @@ They took Hod, then Kether by drop pod, and Chesed while Momoi and Midori held
 the ship; then Chokmah, Geburah, a copy of Tiphareth and Yesod. The engineers
 came to plead with them to go home, and refused when the students offered to
 enrol them at Millennium. Malkuth met Aris and Kei in the air and was overcome;
-Aris called her friend "Kei Tendou", since family shares a name.
+Aris called her friend "Tendou Kei", since family shares a name.
 
 ## The sacrifice
 
@@ -199,7 +199,7 @@ of her earlier actions.
 - **Rio** went to Yuuka, who scolded her for the embezzlement and the rest, then
   decided Millennium judged by merit: Rio stays President, and Sensei is to keep
   her in line. Himari forbade her to go back into hiding.
-- **Kei** is enrolled as the transfer student Kei Tendou. Her body is the flawed
+- **Kei** is enrolled as the transfer student Tendou Kei. Her body is the flawed
   prototype vessel from the Continent. She is in the Game Development
   Department and the Task Force, and wears Aris's uniform only on special
   occasions.

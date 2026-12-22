@@ -1,12 +1,12 @@
 ---
-name: "Mashiro Shizuyama"
+name: "Shizuyama Mashiro"
 aliases: ["Mashiro"]
 summary: "The sniper who hunted me, and later wanted the next volume."
 relation: "Trinity Justice Task Force"
 learned: always known
 ---
 
-# Mashiro Shizuyama
+# Shizuyama Mashiro
 
 Mashiro ran the hunt for us and refused to read the book on principle. She
 mobilised so many Task Force members that Trinity students hid every book that

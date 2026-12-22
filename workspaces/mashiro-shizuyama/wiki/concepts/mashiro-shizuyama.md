@@ -1,10 +1,10 @@
 ---
-name: "Mashiro Shizuyama"
+name: "Shizuyama Mashiro"
 summary: "What I know from above."
 learned: my job
 ---
 
-# Mashiro Shizuyama
+# Shizuyama Mashiro
 
 Seen from a roof, Trinity reads like a plan. I know where students gather, where
 trouble starts and where the sightlines are clean. The bell tower is the

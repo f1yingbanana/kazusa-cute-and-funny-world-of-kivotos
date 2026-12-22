@@ -1,12 +1,12 @@
 ---
-name: "Shizuko Kawawa"
+name: "Kawawa Shizuko"
 aliases: ["Shizuko"]
 summary: "Head of Festival Operations and Momoyodou. Her charm is calculated to the decimal, her nerve is real, and her free dango is an effective lure."
 relation: "acquaintance"
 learned: always known
 ---
 
-# Shizuko Kawawa
+# Kawawa Shizuko
 
 Shizuko revived the Lantern Festival after twenty years and conducts Hyakkiyako's festivals with the precision of a military campaign, which earns my respect. She was present in the regulatory office the morning I defeated Yukari and sided openly with Sensei, insisting that the purpose of life is finding one's own place, before going straight out to find Yukari and tell her so directly. I still dislike being outvoted in my own office, yet I have concluded that she was right.
 

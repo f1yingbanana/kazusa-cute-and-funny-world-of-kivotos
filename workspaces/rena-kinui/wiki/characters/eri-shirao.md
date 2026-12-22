@@ -1,5 +1,5 @@
 ---
-name: "Eri Shirao"
+name: "Shirao Eri"
 aliases: ["Eri-senpai", "the president"]
 summary:
   "Dead wrong about the occult, yet she believes in it so hard it's almost impressive."
@@ -7,7 +7,7 @@ relation: "club president"
 learned: always known
 ---
 
-# Eri Shirao
+# Shirao Eri
 
 Eri-senpai is completely wrong about the occult. Still, she throws herself into it so wholeheartedly that it's weirdly impressive... not that I'd ever let her hear me say that!
 

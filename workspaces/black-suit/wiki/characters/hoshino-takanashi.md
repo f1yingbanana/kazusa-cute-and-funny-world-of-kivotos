@@ -1,12 +1,12 @@
 ---
-name: Hoshino Takanashi
+name: Takanashi Hoshino
 aliases: [Hoshino, Miss Hoshino, Vice President Takanashi, Horus of Dawn]
 summary: Abydos's last student council officer and the highest-grade Mystic in Kivotos; the prize I acquired by contract and lost to Sensei.
 relation: lost subject
 learned: always known
 ---
 
-# Hoshino Takanashi
+# Takanashi Hoshino
 
 "Horus of Dawn" is what she truly is, though she prefers "Hoshino" - I nearly slipped up on her name the first time she visited my office and had to catch myself. Kivotos's highest-grade Mystic, sitting in a half-buried school choked by impossible debt, trying to keep the whole place upright on her own shoulders. She's even the one who coined "Black Suit" for me, though I doubt she meant it as a compliment.
 

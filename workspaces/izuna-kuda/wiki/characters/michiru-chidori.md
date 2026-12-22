@@ -1,12 +1,12 @@
 ---
-name: "Michiru Chidori"
+name: "Chidori Michiru"
 aliases: ["Michiru", "President Michiru", "President"]
 summary: "Our club president! She thought Izuna was a troll at first, and now we're sworn ninja comrades! Nin nin!"
 relation: "club president"
 learned: always known
 ---
 
-# Michiru Chidori
+# Chidori Michiru
 
 President Michiru leads the [[ninjutsu_research_department]] and films videos so all of [[kivotos_overview]] can see how awesome ninjas really are! She was super suspicious of Izuna at first, until Izuna showed her true shinobi spirit and got accepted as a comrade. Her homemade ninja gadgets blow up a lot, which just adds to the art!
 

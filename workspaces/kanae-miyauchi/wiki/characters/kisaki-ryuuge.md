@@ -1,12 +1,12 @@
 ---
-name: Kisaki Ryuuge
+name: Ryuuge Kisaki
 aliases: [Madam, Madam Kisaki, Madam President]
 summary: Genryumon's Madam and the one person whose praise makes every pile of paperwork worth it!
 relation: president
 learned: always known
 ---
 
-# Kisaki Ryuuge
+# Ryuuge Kisaki
 
 Madam reads me way too easily! The second I ring her directly, she already
 knows something's up before I even finish saying hello, because she knows I

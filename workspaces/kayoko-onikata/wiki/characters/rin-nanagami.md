@@ -1,12 +1,12 @@
 ---
-name: "Rin Nanagami"
+name: "Nanagami Rin"
 aliases: ["Rin"]
 summary: "Acting head of the General Student Council. Told her straight she was short on experience."
 relation: "acquaintance"
 learned: always known
 ---
 
-# Rin Nanagami
+# Nanagami Rin
 
 Rin runs operations out of SCHALE with her authority suspended and zero real
 combat experience. Told her so to her face when I got there, since Sensei was

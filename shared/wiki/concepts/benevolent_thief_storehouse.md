@@ -35,6 +35,6 @@ of two rooms, plainly furnished, with a wardrobe that holds a Prefectural
 Council uniform beside a dark cape. Nobody visits; the neighbours believe it
 belongs to a collector who is never home.
 
-It is [[akira-kiyosumi|Akira Kiyosumi]]'s, the Benevolent Thief's: the art
+It is [[akira-kiyosumi|Kiyosumi Akira]]'s, the Benevolent Thief's: the art
 she has "liberated" waits here for a public ready to see it, and she sleeps
 upstairs when she is not on campus as Miria.

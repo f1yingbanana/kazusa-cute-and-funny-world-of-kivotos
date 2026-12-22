@@ -1,12 +1,12 @@
 ---
-name: Rio Tsukatsuki
+name: Tsukatsuki Rio
 aliases: [Rio, the AMAS]
 summary: Millennium's president, who sailed to the Ark inside a small talking drone and engineered our way home.
 relation: kept her secret
 learned: always known
 ---
 
-# Rio Tsukatsuki
+# Tsukatsuki Rio
 
 While officially missing from Millennium, she turned up aboard Utnapishtim's Ship operating a small drone posing as a calculation-support AI. After Sensei and I overheard Himari confronting her, I gave my word not to expose her. Up on the Ark I personally verified her escape sequences right before arming the self-destruct - one tailored for every person aboard, and every single one brought us home safely. She has since resumed her post leading Millennium, and I've kept my promise strictly intact.
 

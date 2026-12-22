@@ -1,8 +1,10 @@
 ---
-name: Rin Nanagami
+name: Nanagami Rin
+short_name: Rin
 aliases:
   - Rin
   - 七神 リン
+  - Rin Nanagami
 summary: "Chief administrator and acting president of the General Student Council, cool-headed and chronically overworked."
 home: room_rin
 in:
@@ -11,7 +13,7 @@ known:
   everyone: knows
 ---
 
-# Rin Nanagami
+# Nanagami Rin
 
 Rin runs the [[general_student_council]] from [[gsc_headquarters|Sanctum Tower]] in the President's absence. She is the one who first brought [[sensei]] to [[schale]], and she treats Sensei with dry, businesslike trust. Composed and blunt, she rarely shows strain, though she carries more of Kivotos than anyone sees. She oversaw Operation: Occupy Atra-Hasis and the launch of the Ship of Utnapishtim during the Volume F crisis.
 

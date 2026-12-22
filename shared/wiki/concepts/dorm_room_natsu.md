@@ -1,5 +1,5 @@
 ---
-name: Natsu Yutori's Room
+name: Yutori Natsu's Room
 aliases:
   - Natsu's dorm room
 summary: "Top-floor room: poetry books, a mini fridge of milk cartons, a beanbag by the window; the door is usually ajar."
@@ -12,7 +12,7 @@ map:
   y: 2.3167
 ---
 
-# Natsu Yutori's Room
+# Yutori Natsu's Room
 
 [[natsu-yutori|Natsu]]'s room on the top floor of [[trinity_dorm]]: stacks of
 poetry books, a mini fridge of small milk cartons, and a beanbag by the window

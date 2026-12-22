@@ -1,6 +1,7 @@
 ---
-name: Nonomi Izayoi
-aliases: [Izayoi Nonomi, 十六夜 ノノミ]
+name: Izayoi Nonomi
+short_name: Nonomi
+aliases: [Nonomi Izayoi, 十六夜 ノノミ]
 summary: A cheerful, very rich second-year at Abydos High School who carries a minigun and a bag of snacks.
 home: room_nonomi
 in:
@@ -11,7 +12,7 @@ known:
   problem_solver_68: knows
 ---
 
-# Nonomi Izayoi
+# Izayoi Nonomi
 
 Nonomi is the sunshine of [[abydos_school]] - a warm, big-hearted second-year in
 the five-member [[foreclosure_task_force]] who lives on her own at
@@ -38,7 +39,7 @@ one of its five sitting officers.
 
 ## Profile
 
-- **Name:** Nonomi Izayoi (十六夜 ノノミ)
+- **Name:** Izayoi Nonomi (十六夜 ノノミ)
 - **Year / Age:** 2nd year, 16
 - **Height:** 160 cm
 - **Birthday:** September 1

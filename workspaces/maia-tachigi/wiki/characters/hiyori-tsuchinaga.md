@@ -1,5 +1,5 @@
 ---
-name: Hiyori Tsuchinaga
+name: Tsuchinaga Hiyori
 aliases:
   - Hiyori
 summary: The Squad member who's just as scared as me, helped me speak up, cried right along with me, and is my rank-four buddy!
@@ -7,7 +7,7 @@ relation: friend
 learned: always known
 ---
 
-# Hiyori Tsuchinaga
+# Tsuchinaga Hiyori
 
 I honestly didn't think anyone in the Squad was ever scared of anything. Then Hiyori admitted she's terrified too, of adults and the outside world and pretty much everything, and I felt so relieved I could breathe again. She's the one who gently got me to tell everyone what happened at the Basilica, reassuring me that Sensei always helps (Sensei even bought her stomach medicine and magazines once), and then she burst out crying louder than I was! Down at Porta Pacis, she gave me the push I needed to finally speak up to Subaru.
 

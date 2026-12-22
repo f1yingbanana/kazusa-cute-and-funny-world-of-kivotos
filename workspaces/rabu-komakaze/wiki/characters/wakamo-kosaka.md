@@ -1,12 +1,12 @@
 ---
-name: "Wakamo Kosaka"
+name: "Kosaka Wakamo"
 aliases: ["the Fox", "Wakamo"]
 summary: "Seven Prisoners nightmare I called in as backup - who took my crew and my ship in a single punch."
 relation: "feared ex-ally"
 learned: always known
 ---
 
-# Wakamo Kosaka
+# Kosaka Wakamo
 
 Calling her in as backup on the island was easily the dumbest decision I've ever made. She talks like a storybook empress, cackles like a maniac, and took one look at Sensei standing on the beach before deciding Sensei had been kidnapped. One punch put me face-down in the sand, and next thing I knew she'd hijacked my crew, retrofitted our ship for war, and insisted to my face she was "rescuing" me - couldn't care less when I shouted that the ship was our home.
 

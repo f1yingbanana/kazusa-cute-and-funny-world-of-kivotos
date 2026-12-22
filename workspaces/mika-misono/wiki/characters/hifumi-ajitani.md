@@ -1,12 +1,12 @@
 ---
-name: "Hifumi Ajitani"
+name: "Ajitani Hifumi"
 aliases: ["Hifumi"]
 summary: "The 'totally normal girl' whose club somehow beat me."
 relation: "one of the four"
 learned: always known
 ---
 
-# Hifumi Ajitani
+# Ajitani Hifumi
 
 I dismissed her as just an ordinary girl - which she totally is, and that's exactly why losing to her club stung so badly! She's president of the Make-Up Work Club, completely obsessed with Peroro, and the one who refused to leave Azusa-chan alone when things got ugly. The Tea Party really liked her too; back then we'd practically penciled her in as one of our future recruits.
 

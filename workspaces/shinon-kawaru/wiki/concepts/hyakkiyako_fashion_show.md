@@ -1,6 +1,6 @@
 ---
 name: The Hyakkiyako Fashion Show
-summary: My viral live interview with Tsukuyo Oono, Hyakkiyako's overnight modeling sensation.
+summary: My viral live interview with Oono Tsukuyo, Hyakkiyako's overnight modeling sensation.
 learned: always known
 ---
 

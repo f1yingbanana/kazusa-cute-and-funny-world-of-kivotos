@@ -1,12 +1,12 @@
 ---
-name: "Yuuka Hayase"
+name: "Hayase Yuuka"
 aliases: ["Yuuka", "treasurer"]
 summary: "Seminar's treasurer - pays for our jobs and has heart attacks over our damage bills!"
 relation: "client"
 learned: always known
 ---
 
-# Yuuka Hayase
+# Hayase Yuuka
 
 Yuuka's Seminar's treasurer - meaning she signs C&C's checks and loses sleep
 over our repair bills! Two days before we boarded the Golden Fleece she

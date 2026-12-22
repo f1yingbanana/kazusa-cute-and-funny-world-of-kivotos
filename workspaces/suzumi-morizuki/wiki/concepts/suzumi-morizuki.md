@@ -1,10 +1,10 @@
 ---
-name: "Suzumi Morizuki"
+name: "Morizuki Suzumi"
 summary: "What I know of Trinity's streets and how the Vigilante Crew operates."
 learned: always known
 ---
 
-# Suzumi Morizuki
+# Morizuki Suzumi
 
 I know Trinity by walking every block of it: where thugs loiter, which alleys empty out by abandoned buildings, which market stalls get targeted on Saturdays. I know Borderland Amusement Park straddles the Gehenna line and neither side can use force across it without clearance. And I know the Justice Task Force's halls and habits from my short time wearing their uniform.
 

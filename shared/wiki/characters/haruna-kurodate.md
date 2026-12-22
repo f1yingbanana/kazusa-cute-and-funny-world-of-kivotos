@@ -1,6 +1,7 @@
 ---
-name: Haruna Kurodate
-aliases: [Haruna, ハルナ, 黒舘ハルナ, the Gourmet Research Society president]
+name: Kurodate Haruna
+short_name: Haruna
+aliases: [Haruna Kurodate, Haruna, ハルナ, 黒舘ハルナ, the Gourmet Research Society president]
 summary: The elegant president of Gehenna's Gourmet Research Society, notorious for blowing up restaurants that disappoint her.
 home: room_haruna
 in:
@@ -11,7 +12,7 @@ known:
   gehenna_school: knows
 ---
 
-# Haruna Kurodate
+# Kurodate Haruna
 
 Haruna is a third-year at [[gehenna_school]] and the silver-braided president of the [[gourmet_research_society]]. She carries herself like an aristocratic hostess - admiral's hat angled just so, one small black demon wing at her back, voice calm and unhurried - right up until the conversation turns to food. The moment a kitchen compromises its craft, she delivers a polite verdict and leaves a charge of high explosives under the table.
 

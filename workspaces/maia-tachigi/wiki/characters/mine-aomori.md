@@ -1,5 +1,5 @@
 ---
-name: Mine Aomori
+name: Aomori Mine
 aliases:
   - Mine
   - the Remedial Knights captain
@@ -8,7 +8,7 @@ relation: protector
 learned: always known
 ---
 
-# Mine Aomori
+# Aomori Mine
 
 I recognized the Remedial Knights the second they stepped onto our street, right before Sensei pulled everyone aside and had them pretend to be an "Anonymous Community Service Club." The tall one told us to just call her "Mine." Some of our students still remembered the Knights' captain from the day Madame vanished and were terrified of her. Then the angels attacked, and she threw herself in front of a hit meant for Atsuko, stood back up shouting that the Remedial Knights would protect everyone, and collapsed. She really was the captain the whole time.
 

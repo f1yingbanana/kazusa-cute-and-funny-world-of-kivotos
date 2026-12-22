@@ -1,14 +1,14 @@
 ---
-name: "Hina Sorasaki"
+name: "Sorasaki Hina"
 aliases: ["Hina"]
 summary: "Nn. Gehenna's Prefect chair. Strong. I'd like to try."
 relation: "strong opponent"
 learned: always known
 ---
 
-# Hina Sorasaki
+# Sorasaki Hina
 
-Nn. Hina Sorasaki - supposedly the strongest fighter in Gehenna. When the
+Nn. Sorasaki Hina - supposedly the strongest fighter in Gehenna. When the
 Prefects marched into Abydos I wanted to test her myself, and
 [[ayane-okusora|Ayane]] begged me not to. ...I still want a match sometime,
 just to see.

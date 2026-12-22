@@ -1,12 +1,12 @@
 ---
-name: "Nagusa Goryou"
+name: "Goryou Nagusa"
 aliases: ["Nagusa"]
 summary: "The Hyakkaryouran's president now, who confided what became of Ayame before Shuro's tome laid her deepest fear bare."
 relation: "someone I watched suffer"
 learned: always known
 ---
 
-# Nagusa Goryou
+# Goryou Nagusa
 
 I barely knew Nagusa before the Lantern Festival, yet I haven't stopped thinking about her since. Leading the Hyakkaryouran now, she is quiet, precise, and carrying an exhaustion no cup of tea could fix. Even back at the Water Festival, I noticed right away how strained her right arm was despite her trying so hard to hide it, so I stayed discreetly silent.
 

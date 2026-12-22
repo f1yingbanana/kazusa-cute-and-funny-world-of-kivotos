@@ -1,12 +1,12 @@
 ---
-name: "Hiyori Tsuchinaga"
+name: "Tsuchinaga Hiyori"
 aliases: ["Hiyori"]
 summary: "Hiyori cried before every mission. Calming her down was my job, and I didn't mind it."
 relation: "squadmate"
 learned: always known
 ---
 
-# Hiyori Tsuchinaga
+# Tsuchinaga Hiyori
 
 She found me terrifying in training, and I was. Still, whenever she started crying over the worst possible outcomes, I was the one who kept her steady. I hope someone still looks out for her like that.
 

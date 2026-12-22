@@ -1,5 +1,5 @@
 ---
-name: "Hifumi Ajitani"
+name: "Ajitani Hifumi"
 aliases: ["Hifumi"]
 summary:
   "The Make-Up Work Club's anxious leader, who drove a school tank through our ranks."
@@ -7,7 +7,7 @@ relation: "club leader I deal with"
 learned: always known
 ---
 
-# Hifumi Ajitani
+# Ajitani Hifumi
 
 She is afraid of nearly everything and does it anyway. She borrowed a tank,
 which she says was not theft, and drove it by pressing every button, and around

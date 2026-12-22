@@ -38,7 +38,7 @@ fortress and hid the Train Cannon in it.
 
 In the [[abydos_train_cannon_affair|Train Cannon Affair]]
 [[hoshino-takanashi|Hoshino]] came here alone to destroy the cannon and fought
-Highlander's overseer [[suou-asagiri|Suou Asagiri]]; the
+Highlander's overseer [[suou-asagiri|Asagiri Suou]]; the
 [[foreclosure_task_force]] followed to stop Hoshino, and the cannon was
 launched out of the valley. Afterwards [[makoto-hanuma|Makoto]] and
 [[hina-sorasaki|Hina]], with [[pandemonium_society|Pandemonium Society]]

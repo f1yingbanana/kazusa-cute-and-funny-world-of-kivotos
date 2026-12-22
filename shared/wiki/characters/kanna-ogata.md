@@ -1,6 +1,7 @@
 ---
-name: Kanna Ogata
-aliases: [Feral Hound, Mad Dog, Director Kanna, 尾刃 カンナ]
+name: Ogata Kanna
+short_name: Kanna
+aliases: [Kanna Ogata, Feral Hound, Mad Dog, Director Kanna, 尾刃 カンナ]
 summary: Director of Valkyrie's Public Peace Bureau, a disciplined officer feared across D.U. as the Feral Hound.
 known:
   everyone: heard of
@@ -10,9 +11,9 @@ in:
   valkyrie_police_academy: knows
 ---
 
-# Kanna Ogata
+# Ogata Kanna
 
-Kanna Ogata runs the [[valkyrie_public_peace]], the branch of the [[valkyrie_police]] that handles terrorism and serious crime, and she is easily the most feared officer in D.U. Tall, sharp-toothed, and perpetually in uniform, with long blonde hair, pointed German Shepherd ears, and bangs draped over her right eye, she looks like she could break a suspect just by staring across a metal table. Underclassmen speak of her in hushed tones as the "Feral Hound" (or "Mad Dog"), and criminals dread the sound of her boots coming down to the basement interrogation rooms.
+Ogata Kanna runs the [[valkyrie_public_peace]], the branch of the [[valkyrie_police]] that handles terrorism and serious crime, and she is easily the most feared officer in D.U. Tall, sharp-toothed, and perpetually in uniform, with long blonde hair, pointed German Shepherd ears, and bangs draped over her right eye, she looks like she could break a suspect just by staring across a metal table. Underclassmen speak of her in hushed tones as the "Feral Hound" (or "Mad Dog"), and criminals dread the sound of her boots coming down to the basement interrogation rooms.
 
 Step inside her top-floor office, though, and the monster turns out to be a disciplined third-year buried behind a wall of stamped forms and black coffee. She greets officers with a crisp "At ease," clocks every report to the exact minute, and handles mistakes with calm correction rather than shouting. Anyone who works closely with her learns quickly that she is fairer than her reputation, impossible to rush past a missing signature, and far more likely to take the blame herself than pass it down the chain.
 
@@ -39,7 +40,7 @@ She runs almost entirely on strong black coffee, which she also brews for visito
 
 ## Across the Bureaus & Under Fire
 
-Her deputy, [[konoka-shima|Konoka Shima]], casually calls her "Sis," dodges her own paperwork, and schemes behind Kanna's back to force her to rest; Kanna scolds her constantly and trusts her implicitly. Downstairs in Public Safety, [[kirino-nakatsukasa|Kirino]] practically worships her while [[fubuki-nemugaki|Fubuki]] teases her to her face (and still holds an IOU for a dozen limited-edition Master Donuts crullers). Across the aisle in Corrections, [[misuzu-kanbara|Misuzu]] is her polite counterpart in mutual overwork, and whenever [[schale]] requests a Valkyrie representative on duty, Kanna takes the shift herself.
+Her deputy, [[konoka-shima|Shima Konoka]], casually calls her "Sis," dodges her own paperwork, and schemes behind Kanna's back to force her to rest; Kanna scolds her constantly and trusts her implicitly. Downstairs in Public Safety, [[kirino-nakatsukasa|Kirino]] practically worships her while [[fubuki-nemugaki|Fubuki]] teases her to her face (and still holds an IOU for a dozen limited-edition Master Donuts crullers). Across the aisle in Corrections, [[misuzu-kanbara|Misuzu]] is her polite counterpart in mutual overwork, and whenever [[schale]] requests a Valkyrie representative on duty, Kanna takes the shift herself.
 
 Her record over the past year is a ledger of hard lessons and harder calls:
 - **[[srt_closure_crisis|Kousagi Park & the Kaiser Scandal]]:** After [[rabbit_platoon|RABBIT]] humiliated Valkyrie on live TV, Kanna placed her remaining force under SCHALE's command and personally interrogated [[saki-sorai|Saki]], hoping to fold the squad into Valkyrie rather than see their records erased. Under pressure from above, her bureau later accepted Kaiser weapons to clear Kousagi Town's homeless and gave RABBIT an eviction deadline, leaving Kanna holding a public scandal and an apology letter when the receipt leaked.

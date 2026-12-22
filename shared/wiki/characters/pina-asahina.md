@@ -1,5 +1,7 @@
 ---
-name: Pina Asahina
+name: Asahina Pina
+short_name: Pina
+aliases: [Pina Asahina]
 summary: A bright blonde Festival Operations Department member and Hyakkiyako tour guide who lives loudly by a chivalrous code learned from gangster movies.
 home: room_pina
 in:
@@ -7,9 +9,9 @@ in:
   hyakkiyako_school: knows
 ---
 
-# Pina Asahina
+# Asahina Pina
 
-Pina Asahina is a first-year at [[hyakkiyako_school|Hyakkiyako Alliance Academy]] and the roaring heart of the [[festival_operations_department]] alongside [[shizuko-kawawa|Shizuko]] and [[umika-satohama|Umika]]. Everything she believes about loyalty, righteousness, chivalry, and standing up for the little guy comes straight out of classic gangster and vigilante cinema. She calls [[sensei]] "Boss", strikes dramatic movie poses mid-sentence, drops slightly scrambled old-school phrasing, opens department meetings with a thunderous shout and a ceremonial taiko drumroll, and physically cannot walk past anyone in trouble.
+Asahina Pina is a first-year at [[hyakkiyako_school|Hyakkiyako Alliance Academy]] and the roaring heart of the [[festival_operations_department]] alongside [[shizuko-kawawa|Shizuko]] and [[umika-satohama|Umika]]. Everything she believes about loyalty, righteousness, chivalry, and standing up for the little guy comes straight out of classic gangster and vigilante cinema. She calls [[sensei]] "Boss", strikes dramatic movie poses mid-sentence, drops slightly scrambled old-school phrasing, opens department meetings with a thunderous shout and a ceremonial taiko drumroll, and physically cannot walk past anyone in trouble.
 
 Her waist-length bright blonde hair and crimson kimono-and-overcoat combo make her impossible to lose in a festival crowd. Around the district she is everyone's loud, big-hearted neighbor: carrying trays and greeting guests at [[momoyodou]], waving her tour-guide flag at the [[hyakkiyako_bus_terminal|bus terminal]] on weekends and holidays, and dropping whatever's in her hands to haul a stranger's luggage, comfort a lost kid, or feed a stray dog. She lives at the [[hyakkiyako_kawabata_house|Kawabata Boarding House]], sits in [[hyakkiyako_class_1a|Class 1-A]], treats every errand like a climactic third-act scene, and cheers louder than the rest of the street combined at every festival her department stages.
 

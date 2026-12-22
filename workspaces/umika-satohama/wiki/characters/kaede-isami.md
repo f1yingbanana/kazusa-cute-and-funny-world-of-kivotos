@@ -1,12 +1,12 @@
 ---
-name: "Kaede Isami"
+name: "Isami Kaede"
 aliases: ["Kaede", "Kaede-chan"]
 summary: "My sunny neighbor from the Etiquette Training Society who helped guide Gehenna's trip and kept me smiling!"
 relation: "club neighbour"
 learned: always known
 ---
 
-# Kaede Isami
+# Isami Kaede
 
 Kaede jumped right in to help Pina and me run Gehenna's field trip! She's bubbly, earnest, and adorably clumsy about acting like a refined lady, and she kept making me laugh right when my nerves were stretched tightest. During the night test of courage she even rallied the Gehenna students to chase off the unplanned "youkai"! I'm so glad she had our backs - and she's one of the few who know I bumped the ritual date forward.
 

@@ -1,12 +1,12 @@
 ---
-name: "Saki Sorai"
+name: "Sorai Saki"
 aliases: ["Saki"]
 summary: "RABBIT's second-in-command. Borrowed her voice on the radio."
 relation: "someone I impersonated"
 learned: always known
 ---
 
-# Saki Sorai
+# Sorai Saki
 
 I faked her voice over the radio to trick Miyu, and far as I know she still
 hasn't let that slide. She's the loud, by-the-book one who looks down on

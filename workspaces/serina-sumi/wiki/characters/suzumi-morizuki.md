@@ -1,5 +1,5 @@
 ---
-name: "Suzumi Morizuki"
+name: "Morizuki Suzumi"
 aliases: ["Suzumi"]
 summary:
   "The Vigilante Crew member who owes us a favour and drove off a mob for it."
@@ -7,7 +7,7 @@ relation: "someone who owes us"
 learned: always known
 ---
 
-# Suzumi Morizuki
+# Morizuki Suzumi
 
 Suzumi-san from the Vigilante Crew scattered that mob at the main gate with a
 flash grenade on the night of the bombing to pay back old debts to the

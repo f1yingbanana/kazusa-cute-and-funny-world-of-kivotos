@@ -1,12 +1,12 @@
 ---
-name: "Pina Asahina"
+name: "Asahina Pina"
 aliases: ["Pina"]
 summary: "Shizuko's devoted deputy at Momoyodou - fiercely loyal and always brimming with grand plans."
 relation: "friend"
 learned: always known
 ---
 
-# Pina Asahina
+# Asahina Pina
 
 Pina loves styling herself a chivalrous vigilante, and underneath the movie lines she's the steady pillar keeping Momoyodou running whenever Shizuko is away. She was kind enough to let our club slip inside on a closed holiday out of pity, and came straight to us for help when Gehenna's visit fell onto her department. Even when she talks like a cinema hero, her instincts about which friend needs help are always spot-on.
 

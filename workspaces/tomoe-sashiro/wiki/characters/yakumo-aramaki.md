@@ -1,5 +1,5 @@
 ---
-name: "Yakumo Aramaki"
+name: "Aramaki Yakumo"
 aliases: ["Yakumo", "the Publishing head"]
 summary:
   "Editor of the Red Bear, equally happy to print our praise or our rivals' flyers whenever it boosts circulation."
@@ -7,7 +7,7 @@ relation: "press"
 learned: always known
 ---
 
-# Yakumo Aramaki
+# Aramaki Yakumo
 
 Yakumo oversees the Publishing Department and the Red Bear newspaper. She happily prints Secretariat praise on one page and rebel flyers on the next simply because scandal doubles sales, all while casually hinting that the Secretariat stands squarely behind her press.
 

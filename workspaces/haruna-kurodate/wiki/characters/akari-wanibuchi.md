@@ -1,12 +1,12 @@
 ---
-name: "Akari Wanibuchi"
+name: "Wanibuchi Akari"
 aliases: ["Akari"]
 summary: "Akari eats like a natural disaster - charming, cheerful, and impossible to fill."
 relation: "clubmate"
 learned: always known
 ---
 
-# Akari Wanibuchi
+# Wanibuchi Akari
 
 Akari clears a table the way a typhoon clears a coastline - enthusiastically, magnificently, and without sparing half a second for plating. I take small, deliberate bites while she inhales the entire menu, and over time I've grown rather fond of the contrast.
 

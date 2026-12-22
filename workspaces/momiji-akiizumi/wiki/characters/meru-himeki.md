@@ -1,5 +1,5 @@
 ---
-name: "Meru Himeki"
+name: "Himeki Meru"
 aliases: ["Meru", "Meruly"]
 summary:
   "My senior in the Front who sees the worth in things everybody else ignores,
@@ -8,7 +8,7 @@ relation: "Front comrade"
 learned: always known
 ---
 
-# Meru Himeki
+# Himeki Meru
 
 Meru understands why battered old books and weird little fanzines matter, just
 like I do, though she delivers her honest opinions with zero warning! I

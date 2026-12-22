@@ -4,7 +4,7 @@ summary: "The Heritage League invited us to negotiate, so I declined and blew up
 learned: always known
 ---
 
-When the Heritage League approached the Society for talks, I told them flatly that I don't strike backroom deals and blew up their chosen restaurant, leaving Shouko Igarashi lost in thought. I've no idea what they were pitching, and I had zero interest in finding out.
+When the Heritage League approached the Society for talks, I told them flatly that I don't strike backroom deals and blew up their chosen restaurant, leaving Igarashi Shouko lost in thought. I've no idea what they were pitching, and I had zero interest in finding out.
 
 ## Notes
 

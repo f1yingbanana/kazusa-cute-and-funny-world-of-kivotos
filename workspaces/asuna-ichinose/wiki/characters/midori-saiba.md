@@ -1,12 +1,12 @@
 ---
-name: "Midori Saiba"
+name: "Saiba Midori"
 aliases: ["Midori"]
 summary: "The sensible Game Development twin who wrote the plan that outsmarted us!"
 relation: "rival, sort of"
 learned: always known
 ---
 
-# Midori Saiba
+# Saiba Midori
 
 Midori mapped out the whole night Seminar's tower got raided - practiced it in
 secret, and it totally worked! She's the twin who hits the brakes on the other

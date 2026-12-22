@@ -1,12 +1,12 @@
 ---
-name: Reijo Kayama
+name: Kayama Reijo
 aliases: [Reijo, Rei]
 summary: The Promenade's kung-fu bodyguard, my loudest rival in daylight and my steadier partner on ugly nights.
 relation: rival
 learned: always known
 ---
 
-# Reijo Kayama
+# Kayama Reijo
 
 Rumi's bodyguard, and the only rival in Shanhaijing who matches my stride down
 a dark street. Every time we run into each other she turns it into a shouting

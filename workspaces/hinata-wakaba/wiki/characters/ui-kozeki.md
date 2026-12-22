@@ -1,5 +1,5 @@
 ---
-name: "Ui Kozeki"
+name: "Kozeki Ui"
 aliases: ["Ui-san"]
 summary:
   "The Old Library's head. I help move her shelves, and she chose not to read what wasn't hers."
@@ -7,7 +7,7 @@ relation: "friend"
 learned: always known
 ---
 
-# Ui Kozeki
+# Kozeki Ui
 
 Ui-san looks after the [[trinity_old_library]], and on my days off I help her shift the heavy shelves. When we went down into the old ruins with [[hanako-urawa|Hanako-san]] and [[koharu-shimoe|Koharu-san]], we found memories the old students had left behind, and Ui-san chose to leave them private. I thought that was really beautiful. She keeps reminding me to lock the doors - and I keep forgetting...
 

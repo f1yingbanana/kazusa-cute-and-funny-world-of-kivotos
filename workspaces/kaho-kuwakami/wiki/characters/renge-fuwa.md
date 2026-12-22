@@ -1,12 +1,12 @@
 ---
-name: "Renge Fuwa"
+name: "Fuwa Renge"
 aliases: ["Renge"]
 summary: "The Hyakkaryouran's spirited volunteer, who has joined and quit more clubs than I have processed."
 relation: "Hyakkaryouran member"
 learned: always known
 ---
 
-# Renge Fuwa
+# Fuwa Renge
 
 Renge once asked Sensei about humanities clubs around the academy, so I compiled a full directory for them. I can't even keep track of how many she joined and dropped right after. She's easily the most dramatic member of the council, and I can't help liking her for it.
 

@@ -1,12 +1,12 @@
 ---
-name: "Fubuki Nemugaki"
+name: "Nemugaki Fubuki"
 aliases: ["Fubuki"]
 summary: "The lazy Valkyrie officer who mimicked my voice on the radio to trick Miyu."
 relation: "Valkyrie officer"
 learned: always known
 ---
 
-# Fubuki Nemugaki
+# Nemugaki Fubuki
 
 She proudly does zero work on principle and stuffs her face with donuts. She
 also imitated my voice over our own radio net when we held the park, well

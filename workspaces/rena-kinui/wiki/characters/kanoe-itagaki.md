@@ -1,5 +1,5 @@
 ---
-name: "Kanoe Itagaki"
+name: "Itagaki Kanoe"
 aliases: ["Kanoe-senpai"]
 summary:
   "Past lives and a crow that supposedly 'isn't hers.' None of it's real... even when stuff weirdly lines up."
@@ -7,7 +7,7 @@ relation: "club senior"
 learned: always known
 ---
 
-# Kanoe Itagaki
+# Itagaki Kanoe
 
 Kanoe-senpai and her past-life stories, plus that crow that supposedly "isn't hers." None of it's real! Even if the eerie stuff she predicts happens to come true once in a while, that's just coincidence!
 

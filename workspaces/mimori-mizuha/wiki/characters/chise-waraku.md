@@ -1,12 +1,12 @@
 ---
-name: "Chise Waraku"
+name: "Waraku Chise"
 aliases: ["Chise"]
 summary: "A gentle, slightly dreamy dorm neighbor who quietly pulls off victories when nobody expects it."
 relation: "dorm neighbor"
 learned: always known
 ---
 
-# Chise Waraku
+# Waraku Chise
 
 Chise lives right down my hallway at Tsukimi-sou, and she might honestly be the calmest person I've ever met. She calls Sensei "Sensei" and Shizuko "little raccoon", asks completely earnest questions about running across water, and delights in sparkly ladybug cards - all while playing karuta and card games with startling poise.
 

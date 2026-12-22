@@ -1,12 +1,12 @@
 ---
-name: "Shinon Kawaru"
+name: "Kawaru Shinon"
 aliases: ["Shinon"]
 summary: "The Kronos reporter shoving a microphone in my face during the osechi cook-off."
 relation: "reporter"
 learned: always known
 ---
 
-# Shinon Kawaru
+# Kawaru Shinon
 
 Met Shinon at the osechi cook-off - broadcasting everything live and shouting
 questions right over our prep stations. I had my hands full and she was super

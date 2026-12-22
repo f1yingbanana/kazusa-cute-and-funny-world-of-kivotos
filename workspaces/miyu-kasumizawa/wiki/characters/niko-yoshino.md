@@ -1,12 +1,12 @@
 ---
-name: "Niko Yoshino"
+name: "Yoshino Niko"
 aliases: ["Niko", "FOX 2"]
 summary: "The FOX senior who was gentle with me when I was new, and who still found me hiding."
 relation: "senior, FOX deputy"
 learned: always known
 ---
 
-# Niko Yoshino
+# Yoshino Niko
 
 Niko is FOX's second-in-command. She's patient and mothers everyone on her
 team, and she never loses track of an ammo count. Back when I first arrived at

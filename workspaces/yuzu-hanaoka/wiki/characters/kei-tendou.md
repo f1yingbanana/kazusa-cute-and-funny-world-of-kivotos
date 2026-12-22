@@ -1,12 +1,12 @@
 ---
-name: "Kei Tendou"
+name: "Tendou Kei"
 aliases: ["Kei", "Kei-Kei"]
 summary: "Kei catches every game trope I reference - and forgave me for calling her 'Kei-Kei.' She gave up everything for Aris."
 relation: "clubmate"
 learned: always known
 ---
 
-# Kei Tendou
+# Tendou Kei
 
 Kei has settled in as the club's strict big sister now. She nags us to eat real food and sleep on time, watches over our servers, and gets every single game trope I throw out - which I appreciate way more than I say out loud. Once I accidentally called her *"Kei-Kei"* out of pure nerves and braced for the worst, and she forgave me right on the spot.
 

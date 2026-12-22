@@ -1,12 +1,12 @@
 ---
-name: "Mika Misono"
+name: "Misono Mika"
 aliases: ["Mika"]
 summary: "Pater's host on probation - she ordered the attack on my patient, yet she's a patient in need of aid too."
 relation: "patient I distrust"
 learned: always known
 ---
 
-# Mika Misono
+# Misono Mika
 
 Mika always calls me "Captain Mine." She ordered the raid on Seia, whom I kept hidden from all of Trinity, and I certainly haven't forgotten that. Even so, a girl whose quarters were ransacked and burned while crowds screamed "witch" outside her cell is someone who plainly needs aid regardless of her crimes - which is why I spoke up and looked into her case myself.
 

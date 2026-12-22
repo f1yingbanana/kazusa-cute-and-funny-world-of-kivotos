@@ -1,5 +1,5 @@
 ---
-name: "Hina Sorasaki"
+name: "Sorasaki Hina"
 aliases: ["Chairwoman Hina", "the Chairwoman"]
 summary:
   "The Chairwoman carries more than anyone should. I try to keep her well enough
@@ -8,7 +8,7 @@ relation: "chairwoman"
 learned: always known
 ---
 
-# Hina Sorasaki
+# Sorasaki Hina
 
 The Chairwoman is the whole reason I trust the [[prefect_team]]. She carries far more than anyone her age ought to, and I respect her deeply for it - I only wish she'd let me check her vitals once in a while.
 

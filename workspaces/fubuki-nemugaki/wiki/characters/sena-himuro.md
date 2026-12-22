@@ -1,12 +1,12 @@
 ---
-name: "Sena Himuro"
+name: "Himuro Sena"
 aliases: ["Sena"]
 summary: "Emergency Medicine Club. Hunts for casualties - and 'corpses' - with way too much enthusiasm."
 relation: "patrol companion"
 learned: always known
 ---
 
-# Sena Himuro
+# Himuro Sena
 
 Tag-along from Gehenna's Emergency Medicine Club who joined our Valentine's
 patrol because her club follows disaster zones. Keeps having to correct

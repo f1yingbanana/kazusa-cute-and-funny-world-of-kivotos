@@ -1,12 +1,12 @@
 ---
-name: "Hibiki Nekozuka"
+name: "Nekozuka Hibiki"
 aliases: ["Hibiki"]
 summary: "She blinded me with flash shells and made sure not to hit me."
 relation: "rival, sort of"
 learned: always known
 ---
 
-# Hibiki Nekozuka
+# Nekozuka Hibiki
 
 Hibiki shelled my rooftop with a mortar from the far side of Millennium Tower
 and dropped flash shells right on top of me. I didn't spot her once. Snipers

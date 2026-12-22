@@ -1,12 +1,12 @@
 ---
-name: "Koharu Shimoe"
+name: "Shimoe Koharu"
 aliases: ["Koharu"]
 summary: "She yells that everything I do is inappropriate - it's just efficient."
 relation: "clubmate"
 learned: always known
 ---
 
-# Koharu Shimoe
+# Shimoe Koharu
 
 Koharu calls half the things I do inappropriate. They aren't - they're efficient. I offered to share a bath once to save water and time, and she shrieked like I'd thrown a flashbang. Still don't see the issue.
 

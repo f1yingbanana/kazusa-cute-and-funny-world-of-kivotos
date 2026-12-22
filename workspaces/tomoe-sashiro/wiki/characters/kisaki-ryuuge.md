@@ -1,5 +1,5 @@
 ---
-name: "Kisaki Ryuuge"
+name: "Ryuuge Kisaki"
 aliases: ["Kisaki", "the Genryumon president"]
 summary:
   "Genryumon's enigmatic president: polished beyond her years, and quietly guarding something she won't show."
@@ -7,7 +7,7 @@ relation: "host, and a puzzle"
 learned: always known
 ---
 
-# Kisaki Ryuuge
+# Ryuuge Kisaki
 
 Kisaki hosted our delegation in Shanhaijing with impeccable poise, yet she remained oddly difficult to read. She carries herself with a weary maturity far beyond a normal student president, as though she's been bearing that weight for much longer than anyone ought to. The way she arranged the exchange so eagerly and then vanished from the afternoon tour left an uneasy impression I couldn't quite shake.
 

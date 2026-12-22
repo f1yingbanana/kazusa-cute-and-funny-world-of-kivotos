@@ -1,12 +1,12 @@
 ---
-name: "Hare Omagari"
+name: "Omagari Hare"
 aliases: ["Hare"]
 summary: "The Veritas member who called camping 'mid' and then quietly admitted she was glad she went."
 relation: "met at New Year camp"
 learned: always known
 ---
 
-# Hare Omagari
+# Omagari Hare
 
 Hare's the third member of the Veritas trio. When our group got back with the bear story, she had to hear the whole thing retold at camp and muttered that camping was "mid" - yet later I heard she admitted looking back on the year up on the mountain had actually been worth it. Honestly, that's about the best review anyone could give a freezing hike!
 

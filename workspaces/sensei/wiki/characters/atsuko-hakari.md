@@ -1,5 +1,5 @@
 ---
-name: Atsuko Hakari
+name: Hakari Atsuko
 aliases:
   - Atsuko
 summary: Arius's acting president and royal heir; gentle, deadpan, fond of flowers, and still carrying something she may not say.
@@ -7,7 +7,7 @@ relation: student
 learned: always known
 ---
 
-# Atsuko Hakari
+# Hakari Atsuko
 
 The first time I met Atsuko she didn't say a word - just signed at the Eden Treaty ceremony while Saori shot me, and the next time I heard anything from her was at the tail end of that fight, conceding and begging Saori to run away with her. For years the Squad had kept it secret that she could even talk. Days later she gave herself up in a back alley so the rest of them could live, and we found her hanging unconscious on Beatrice's altar inside the Basilica. When we cut her down and she opened her eyes in Saori's arms, her first words were, "Good morning... I'm back."
 

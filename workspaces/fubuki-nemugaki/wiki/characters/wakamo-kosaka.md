@@ -1,12 +1,12 @@
 ---
-name: "Wakamo Kosaka"
+name: "Kosaka Wakamo"
 aliases: ["Wakamo", "the Fox of Calamity"]
 summary: "The Fox of Calamity. Fainted on Valentine's, blew out of transport, still on the loose."
 relation: "the one who got away"
 learned: always known
 ---
 
-# Wakamo Kosaka
+# Kosaka Wakamo
 
 One of the Seven Prisoners - strolled straight into D.U. on Valentine's Day and
 dropped a building. We cornered her in the shopping district, she randomly

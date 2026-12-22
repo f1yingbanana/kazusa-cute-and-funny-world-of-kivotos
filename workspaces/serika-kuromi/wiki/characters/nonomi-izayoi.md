@@ -1,5 +1,5 @@
 ---
-name: "Nonomi Izayoi"
+name: "Izayoi Nonomi"
 aliases: ["Nonomi-senpai", "Nonomi"]
 summary:
   "Nonomi-senpai trusted Sensei right away. I didn't. Somebody had to be
@@ -8,7 +8,7 @@ relation: "clubmate"
 learned: always known
 ---
 
-# Nonomi Izayoi
+# Izayoi Nonomi
 
 She's way too nice to everybody, total stalkers included. Still, she's always
 the one who turns up right after I find out I got scammed again, and she never

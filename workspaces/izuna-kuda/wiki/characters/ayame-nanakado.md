@@ -1,12 +1,12 @@
 ---
-name: "Ayame Nanakado"
+name: "Nanakado Ayame"
 aliases: ["Ayame", "President Ayame"]
 summary: "The Hyakkaryouran's former president, who's kind and would never attack Hyakkiyako - that attacker was a fake!"
 relation: "heard of"
 learned: always known
 ---
 
-# Ayame Nanakado
+# Nanakado Ayame
 
 Izuna's never really spoken with President Ayame, but everyone knows how kind she is. The Ayame who attacked the Waraku Festival was just a fake cooked up by Nature's Beauty, because the Yin-Yang Club and the Hyakkaryouran announced it together! Besides, there's no way she'd ever do something like that with Nagusa right beside her. Izuna knows how awful it feels to be tricked by bad people into ruining a festival, and they did the same dirty trick using her face.
 

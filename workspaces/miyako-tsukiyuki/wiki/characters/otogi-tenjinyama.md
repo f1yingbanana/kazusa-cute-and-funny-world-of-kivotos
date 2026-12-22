@@ -1,12 +1,12 @@
 ---
-name: "Otogi Tenjinyama"
+name: "Tenjinyama Otogi"
 aliases: ["Otogi", "FOX 4"]
 summary: "FOX's loud sniper who loves showing off. Miyu got behind her first."
 relation: "senior"
 learned: always known
 ---
 
-# Otogi Tenjinyama
+# Tenjinyama Otogi
 
 Otogi is easily the loudest sniper I've ever encountered, and she still calls
 us "bun buns". Inside the silo hangar she picked off my scouting drone in one

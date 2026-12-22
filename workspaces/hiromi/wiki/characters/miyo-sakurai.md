@@ -1,12 +1,12 @@
 ---
-name: Miyo Sakurai
+name: Sakurai Miyo
 aliases: [Miyo]
 summary: My Literature classmate and the one person at Wild Hunt I never have to suspect.
 relation: friend, classmate
 learned: always known
 ---
 
-# Miyo Sakurai
+# Sakurai Miyo
 
 Miyo's my classmate in the Literature department - small enough that we see plenty of each other. She's gentle, a bit anxious, apologizes for practically breathing, and holds the cleanest record in the entire academy. Whenever I'm sitting with her, I can finally stop scanning the room for trouble. She picks up on everything too: when I'm worn out, when my voice drops, when something's gnawing at me before I've even said a word. Writers really can be so observant.
 

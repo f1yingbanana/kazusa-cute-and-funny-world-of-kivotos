@@ -14,7 +14,7 @@ known:
 One New Year's morning, hikers in the [[higashi_alps|Higashi Alps]] found what
 looked like an ancient mural in a cave: a giant tower with machine parts and a
 horned monster perched on top. A live [[kronos_news_club|Kronos]] broadcast by
-[[mai-kazamaki|Mai Kazamaki]] spread the find, panicked students called it a
+[[mai-kazamaki|Kazamaki Mai]] spread the find, panicked students called it a
 prophecy of the apocalypse, and the scare shook [[du_downtown|the D.U.]]. It
 ended when [[sensei|Sensei]] and [[maki-konuri|Maki]] of [[veritas]] gave
 Kronos an exclusive interview explaining that Maki had painted it the day

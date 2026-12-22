@@ -1,5 +1,5 @@
 ---
-name: "Fuuka Aikiyo"
+name: "Aikiyo Fuuka"
 aliases: ["Fuuka", "our cook"]
 summary:
   "Fuuka's cooking is the best in Gehenna, so naturally we invite her over. Very warmly ★"
@@ -7,7 +7,7 @@ relation: "our favorite cook"
 learned: always known
 ---
 
-# Fuuka Aikiyo
+# Aikiyo Fuuka
 
 Fuuka's cooking is easily the best in Gehenna, so whenever the club needs a real meal, I roll the catering truck around and extend a warm invitation. She always ends up cooking for us anyway, so I really don't see what all the fuss is about!
 

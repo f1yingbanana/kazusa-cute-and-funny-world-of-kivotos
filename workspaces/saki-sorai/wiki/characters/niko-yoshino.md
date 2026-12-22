@@ -1,12 +1,12 @@
 ---
-name: "Niko Yoshino"
+name: "Yoshino Niko"
 aliases: ["Niko", "FOX 2"]
 summary: "FOX's squad mother and inarizushi cook - the only one who said out loud that what they did was wrong."
 relation: "senior"
 learned: always known
 ---
 
-# Niko Yoshino
+# Yoshino Niko
 
 Niko never loses track of an ammo count or how anyone's holding up. At FOX's
 welcome party she stood up for us while the others tore into us, and fed us

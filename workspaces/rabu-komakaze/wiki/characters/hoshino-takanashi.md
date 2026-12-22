@@ -1,12 +1,12 @@
 ---
-name: "Hoshino Takanashi"
+name: "Takanashi Hoshino"
 aliases: ["the sleepy Abydos one"]
 summary: "Abydos girl who looks half asleep right before sweeping my crew off a resort island twice."
 relation: "old opponent"
 learned: always known
 ---
 
-# Hoshino Takanashi
+# Takanashi Hoshino
 
 Her Abydos crew and my girls brawled over that busted resort island, and don't let her sleepy act fool you - she yawns like she's ready for a nap and then suddenly she's right in your face. Cram it, I'm not still sore about losing. Mostly.
 

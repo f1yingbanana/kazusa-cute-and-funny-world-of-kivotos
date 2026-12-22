@@ -1,5 +1,5 @@
 ---
-name: "Ichika Nakamasa"
+name: "Nakamasa Ichika"
 aliases: ["Ichika", "the Trinity girl"]
 summary:
   "Trinity Justice Task Force girl who ended up on the runaway train with Sensei."
@@ -7,9 +7,9 @@ relation: "witness"
 learned: always known
 ---
 
-# Ichika Nakamasa
+# Nakamasa Ichika
 
-Ichika Nakamasa is from Trinity's Justice Task Force, though on the runaway train I mistook her for some random bystander and treated her like a witness. Misread that one completely - she jumped straight into the brawl and held her own against the whole crew. Funny enough, she seemed to know my name already.
+Nakamasa Ichika is from Trinity's Justice Task Force, though on the runaway train I mistook her for some random bystander and treated her like a witness. Misread that one completely - she jumped straight into the brawl and held her own against the whole crew. Funny enough, she seemed to know my name already.
 
 ## Notes
 

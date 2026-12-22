@@ -1,12 +1,12 @@
 ---
-name: "Aris Tendou"
+name: "Tendou Aris"
 aliases: ["Aris"]
 summary: "Millennium's Game Development Department newcomer who carries our Supernova, and a machine I keep quiet about."
 relation: "friend of the department"
 learned: always known
 ---
 
-# Aris Tendou
+# Tendou Aris
 
 Aris is the only person who could lift Supernova - the 140 kg railgun we built for our battleship - and she talks like an RPG party member, which is honestly delightful and impossible to argue with! She blew a hole straight through our roof with it on her very first shot, and everybody in the department just treated that like Tuesday.
 

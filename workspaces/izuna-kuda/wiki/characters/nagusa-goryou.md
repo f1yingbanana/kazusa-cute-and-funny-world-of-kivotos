@@ -1,12 +1,12 @@
 ---
-name: "Nagusa Goryou"
+name: "Goryou Nagusa"
 aliases: ["Nagusa", "President Nagusa"]
 summary: "The Hyakkaryouran's president now, whom our ninja club tracked down twice when nobody else could!"
 relation: "found her twice"
 learned: always known
 ---
 
-# Nagusa Goryou
+# Goryou Nagusa
 
 We first tracked Nagusa down in the Great Snowfield on the day the sky turned red. She opened fire on us, then claimed she was just a cosplayer with a heart camera - and Izuna totally bought it for a minute! Then she coughed and admitted she was the Hyakkaryouran's vice president, handed over an old scroll from President Ayame for my lord, made us promise not to tell anyone we'd seen her, and vanished back into the snow.
 

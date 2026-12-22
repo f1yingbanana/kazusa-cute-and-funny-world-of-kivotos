@@ -1,5 +1,5 @@
 ---
-name: "Kei Tendou"
+name: "Tendou Kei"
 aliases: ["Kei"]
 summary:
   "Our newest member - and the sole soul on campus who times my speeches with a stopwatch."
@@ -7,7 +7,7 @@ relation: "club member"
 learned: always known
 ---
 
-# Kei Tendou
+# Tendou Kei
 
 Kei reports to the Task Force Room after school, sits up straight as a ruler,
 and lets me hold court - which already puts her ahead of half my staff.

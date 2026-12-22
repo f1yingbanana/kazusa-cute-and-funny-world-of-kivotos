@@ -1,5 +1,5 @@
 ---
-name: "Hoshino Takanashi"
+name: "Takanashi Hoshino"
 aliases: ["Hoshino-senpai", "Hoshino"]
 summary:
   "Hoshino-senpai's ideas are always laid-back and always a little bizarre - which leaves me to figure out if she's joking."
@@ -7,7 +7,7 @@ relation: "senior"
 learned: always known
 ---
 
-# Hoshino Takanashi
+# Takanashi Hoshino
 
 Hoshino-senpai sleeps through half our club meetings, wakes up in the last five minutes, and casually drops some oddball proposal that turns out to be weirdly sharp. Then I'm stuck trying to figure out whether she's being serious or pulling my leg - usually it's both at once.
 

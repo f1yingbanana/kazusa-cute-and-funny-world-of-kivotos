@@ -1,12 +1,12 @@
 ---
-name: "Takane Miyoshi"
+name: "Miyoshi Takane"
 aliases: ["Takane", "our critic"]
 summary: "Talks in circles, shoots at feet, and moves copies even while hating my methods."
 relation: "department critic"
 learned: always known
 ---
 
-# Takane Miyoshi
+# Miyoshi Takane
 
 Takane is our resident critic: she lectures in roundabout sentences, fires at
 people's feet when debates drag, and moves copies without even trying. She

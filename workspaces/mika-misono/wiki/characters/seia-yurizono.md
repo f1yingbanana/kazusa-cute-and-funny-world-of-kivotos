@@ -1,12 +1,12 @@
 ---
-name: "Seia Yurizono"
+name: "Yurizono Seia"
 aliases: ["Seia-chan", "Seia"]
 summary: "She talks in riddles nonstop! Like, just say the actual thing! Still matters to me a ton, though."
 relation: "Tea Party colleague"
 learned: always known
 ---
 
-# Seia Yurizono
+# Yurizono Seia
 
 Seia-chan talks in riddles all the time - like, just say what you mean already!! So naturally I tease her about it, she gets huffy, and that's pretty much our whole routine. Even after everything I did, she matters to me more than I can easily put into words.
 

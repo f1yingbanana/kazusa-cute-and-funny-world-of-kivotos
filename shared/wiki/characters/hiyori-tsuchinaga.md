@@ -1,6 +1,7 @@
 ---
-name: Hiyori Tsuchinaga
-aliases: [Hiyori, 槌永 ヒヨリ]
+name: Tsuchinaga Hiyori
+short_name: Hiyori
+aliases: [Hiyori Tsuchinaga, Hiyori, 槌永 ヒヨリ]
 summary: The Arius Squad's gloomy sniper, who hauls a huge survival backpack and loves magazines.
 known:
   make_up_work_club: knows
@@ -11,7 +12,7 @@ in:
   arius_school: knows
 ---
 
-# Hiyori Tsuchinaga
+# Tsuchinaga Hiyori
 
 Hiyori is the sniper of the [[arius_squad]] from [[arius_school]]. She lugs around a survival backpack nearly twice her size, devours every fashion and lifestyle magazine she can find, and bursts into loud, messy tears the moment something goes sideways - which she fully expects it to. A brutal upbringing taught her to look at every small kindness and brace for the catch.
 
@@ -35,13 +36,13 @@ At a glance she is a small, pale second-year in a black brando hat and a white p
 
 Since the parole, Hiyori has her own room in the [[arius_shelter]], eats breakfast with the Squad in the shelter kitchen, and walks the catacombs with them to exam classes at the [[trinity_old_school_building]]. As council secretary she hauls boxes, brews tea, and writes down every decision and promise. For pocket money she takes day jobs hauling rubble at the [[arius_repair_depot]] and spends it at the magazine rack on Lantern Street. Having grown up without an address, school, or electricity, she still hunts instinctively for free Wi-Fi and wall outlets; her old phone can't even send photos.
 
-To Hiyori, _Ron-ro_ and _BiBi_ aren't light reading - they are proof that a softer world with nice things really exists. She once had to burn over twenty issues of _BiBi_ just to keep warm in winter and still mourns the unread articles; another time she sold an entire collection to buy a gift and panicked afterward. She takes magazine advice at face value and tries it on herself (swapping sunscreen for sesame oil at the beach, measuring her belly button against model standards), usually ending up hurt or in tears. Lately [[shimiko-endou|Shimiko Endou]] of Trinity's Library Committee offered to send her digital back issues.
+To Hiyori, _Ron-ro_ and _BiBi_ aren't light reading - they are proof that a softer world with nice things really exists. She once had to burn over twenty issues of _BiBi_ just to keep warm in winter and still mourns the unread articles; another time she sold an entire collection to buy a gift and panicked afterward. She takes magazine advice at face value and tries it on herself (swapping sunscreen for sesame oil at the beach, measuring her belly button against model standards), usually ending up hurt or in tears. Lately [[shimiko-endou|Endou Shimiko]] of Trinity's Library Committee offered to send her digital back issues.
 
 ## Through the Ruins & to the Sea
 
-During the [[eden_treaty_crisis|Eden Treaty crisis]], Hiyori led the third team sent to stall Hina Sorasaki and failed to hold her, then became the first target of Azusa's catacomb traps. Scattered after the fight, she hid in the slums until Sensei and Saori found her and guided them toward [[arius_rescue|Atsuko's rescue]] at the Basilica. While Saori wandered alone afterward, Hiyori lived as a fugitive in abandoned buildings with Atsuko and Misaki, often hungry, sick, and freezing.
+During the [[eden_treaty_crisis|Eden Treaty crisis]], Hiyori led the third team sent to stall Sorasaki Hina and failed to hold her, then became the first target of Azusa's catacomb traps. Scattered after the fight, she hid in the slums until Sensei and Saori found her and guided them toward [[arius_rescue|Atsuko's rescue]] at the Basilica. While Saori wandered alone afterward, Hiyori lived as a fugitive in abandoned buildings with Atsuko and Misaki, often hungry, sick, and freezing.
 
-Sensei brought the Squad to the festival at Outlaw Beach ([[arius_beach_festival]]), where Hiyori played booth games, picked a photo-booth strip of all four of them smiling as her keepsake, got painfully sunburned using sesame oil, dropped her popsicle, and tried setting off leftover fireworks in a tin can. During the [[chroma_crisis|Chroma crisis]] the four reunited to guard the rear of a sanctum assault, and she still calls Saori "Leader" and asks her to call now and then. When Sensei returned to Arius during the [[arius_reconstruction|reconstruction]], Hiyori taught the hit class on outside fashion, studied hard from a book Sensei gave her, coaxed first-year Maia Tachigi into opening up, cried over Maia's story, and tied with her for fourth on the mock exam.
+Sensei brought the Squad to the festival at Outlaw Beach ([[arius_beach_festival]]), where Hiyori played booth games, picked a photo-booth strip of all four of them smiling as her keepsake, got painfully sunburned using sesame oil, dropped her popsicle, and tried setting off leftover fireworks in a tin can. During the [[chroma_crisis|Chroma crisis]] the four reunited to guard the rear of a sanctum assault, and she still calls Saori "Leader" and asks her to call now and then. When Sensei returned to Arius during the [[arius_reconstruction|reconstruction]], Hiyori taught the hit class on outside fashion, studied hard from a book Sensei gave her, coaxed first-year Tachigi Maia into opening up, cried over Maia's story, and tied with her for fourth on the mock exam.
 
 ## Inside Hiyori's Head
 

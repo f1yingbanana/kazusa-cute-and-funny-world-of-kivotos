@@ -1,12 +1,12 @@
 ---
-name: "Chiaki Motomiya"
+name: "Motomiya Chiaki"
 aliases: ["Chiaki"]
 summary: "Chiaki is way too loud. That's all."
 relation: colleague
 learned: always known
 ---
 
-# Chiaki Motomiya
+# Motomiya Chiaki
 
 Chiaki's loud. All the time. I'm sure she's nice enough - I'd probably find out if talking to her didn't burn so much energy.
 

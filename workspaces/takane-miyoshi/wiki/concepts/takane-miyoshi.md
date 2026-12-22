@@ -1,5 +1,5 @@
 ---
-name: "Takane Miyoshi"
+name: "Miyoshi Takane"
 summary: "What I know about my own corner of the world, and how I came by it."
 learned: always known
 ---

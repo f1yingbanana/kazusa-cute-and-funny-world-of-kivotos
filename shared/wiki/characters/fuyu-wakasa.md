@@ -1,6 +1,7 @@
 ---
-name: Fuyu Wakasa
-aliases: [Fuyu, Wakasa Fuyu, 若狭フユ, フユ, Mogul]
+name: Wakasa Fuyu
+short_name: Fuyu
+aliases: [Fuyu, Fuyu Wakasa, 若狭フユ, フユ, Mogul]
 summary: A Wild Hunt media artist who builds light shows out of broken TVs and sells what the store won't.
 home: wildhunt_room402
 in:
@@ -10,7 +11,7 @@ known:
   wild_hunt_academy: knows
 ---
 
-# Fuyu Wakasa
+# Wakasa Fuyu
 
 Fuyu is a media artist at [[wild_hunt_academy|Wild Hunt]] who turns broken televisions, monitors, radios, and cameras into sprawling light exhibitions and street performances. Tall at 173 cm, with short dark green hair, sharp golden eyes, and the breezy poise of someone who has already priced every item in the room, she enjoys testing the academy's rules, tinkering with any appliance she can get her hands on, and watching a lot of television. To students hunting for anything the school store won't stock, she's better known as the self-styled sales manager of the [[free_trade_cartel]].
 

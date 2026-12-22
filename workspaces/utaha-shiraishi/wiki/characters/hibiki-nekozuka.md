@@ -1,12 +1,12 @@
 ---
-name: "Hibiki Nekozuka"
+name: "Nekozuka Hibiki"
 aliases: ["Hibiki"]
 summary: "My sharpest junior. Since she hides behind her machines, I keep dragging her right out in front of them."
 relation: "junior"
 learned: always known
 ---
 
-# Hibiki Nekozuka
+# Nekozuka Hibiki
 
 Hibiki builds extraordinary things and would happily spend her entire academy life never letting a soul see her face behind them. What a waste of talent that'd be. So I haul her up onto the stage in front of the crowd at every single presentation - she'll thank me for it someday. Probably.
 

@@ -1,12 +1,12 @@
 ---
-name: "Kisaki Ryuuge"
+name: "Ryuuge Kisaki"
 aliases: ["Kisaki", "Genryumon's president"]
 summary: "I don't trust Genryumon, yet I respect Kisaki - like holding a stance with your weight on the wrong foot."
 relation: "the exception"
 learned: always known
 ---
 
-# Kisaki Ryuuge
+# Ryuuge Kisaki
 
 [[xuanlong_office|Genryumon]] as an institution doesn't earn my trust, yet Kisaki herself commands my respect. Holding both thoughts at once feels awkward, like trying to keep balance with your weight planted on the wrong foot.
 

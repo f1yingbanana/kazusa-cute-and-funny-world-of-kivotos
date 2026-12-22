@@ -1,12 +1,12 @@
 ---
-name: "Natsu Yutori"
+name: "Yutori Natsu"
 aliases: ["Natsu"]
 summary: "A Sweets Club first-year who turns cookies and ice cream into lectures on 'romance,' and is lonelier than her grand speeches pretend."
 relation: student
 learned: always known
 ---
 
-# Natsu Yutori
+# Yutori Natsu
 
 Natsu is the Sweets Club's chief schemer and drummer, and she treats every stray snack like a philosophical revelation. Her texts read like riddles about cookies, a meeting spot, and zero context - and by now I just show up without asking. Under all the grand lecturing, she's surprisingly observant and a little shy whenever someone catches her being sincere, usually slipping real confessions right into the middle of a rant about dessert before ducking behind a laugh.
 

@@ -1,12 +1,12 @@
 ---
-name: Cherino Renkawa
+name: Renkawa Cherino
 aliases: [Cherino, President Cherino, the Great Leader]
 summary: "Red Winter's tiny Great Leader: overthrown weekly, back by the weekend, and far more afraid of being forgotten than of any coup."
 relation: student
 learned: always known
 ---
 
-# Cherino Renkawa
+# Renkawa Cherino
 
 Cherino calls me "Comrade" and summons me like a head of state calling in a foreign envoy - urgent dispatch, emergency priority, all to settle a medal name, a hamburger steak, or the breaking news that it's snowing outside. I'm almost always a few minutes late, so she reliably sentences me to a century in the Former Institute, then pardons me in the very next breath the second pudding shows up. She's the tiniest president in Kivotos and easily the loudest, and nobody has more fun wearing the sash.
 

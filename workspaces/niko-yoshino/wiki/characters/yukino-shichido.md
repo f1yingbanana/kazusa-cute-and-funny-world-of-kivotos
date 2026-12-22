@@ -1,12 +1,12 @@
 ---
-name: "Yukino Shichido"
+name: "Shichido Yukino"
 aliases: ["Yukino", "FOX 1", "Squad Leader"]
 summary: "Our commander, and our friend long before that - and the one person I still struggle to push back on."
 relation: "squad leader, old friend"
 learned: always known
 ---
 
-# Yukino Shichido
+# Shichido Yukino
 
 Yukino was our friend long before she became our leader, and I still catch myself mixing the two up. She's exact down to the second, ruthless with herself, and issues orders in a tone that gets you moving before you've finished thinking. She never once forced us to follow her; we chose to, and lately I think more about what that says about me than about her. Before every briefing she still asks if I brought the inarizushi box, and I always have - it's about the only soft thing she allows herself to ask for.
 

@@ -1,5 +1,5 @@
 ---
-name: "Haruna Kurodate"
+name: "Kurodate Haruna"
 aliases: ["Haruna", "President"]
 summary:
   "Haruna picks the restaurant and I clear out the kitchen. A lovely division of labor ♪"
@@ -7,7 +7,7 @@ relation: "club president"
 learned: always known
 ---
 
-# Haruna Kurodate
+# Kurodate Haruna
 
 Haruna picks the restaurant and I empty the kitchen. She fusses over plating and takes maybe three bites - such a crime against leftovers - but she loves blowing bad places sky-high just as much as I do, so we get along wonderfully ♪
 

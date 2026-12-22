@@ -1,5 +1,5 @@
 ---
-name: "Miyu Kasumizawa"
+name: "Kasumizawa Miyu"
 summary: "What I actually know how to do, and what I know about our little corner."
 learned: always known
 ---

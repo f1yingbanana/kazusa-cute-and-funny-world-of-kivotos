@@ -1,5 +1,5 @@
 ---
-name: "Aru Rikuhachima"
+name: "Rikuhachima Aru"
 aliases: ["Aru", "Problem Solver 68"]
 summary:
   "Problem Solver 68's boss, who actually thinks she's some hardboiled outlaw."
@@ -7,9 +7,9 @@ relation: "menace"
 learned: always known
 ---
 
-# Aru Rikuhachima
+# Rikuhachima Aru
 
-Aru Rikuhachima runs Problem Solver 68 - or "Problem Creator 68," as far as I'm concerned. They blew up a ramen shop in Abydos and kicked off that whole disaster. Aru acts like she's some kind of hardboiled outlaw, completely clueless about real danger. I'd have hauled her in on the spot if Sensei didn't keep stepping right between us.
+Rikuhachima Aru runs Problem Solver 68 - or "Problem Creator 68," as far as I'm concerned. They blew up a ramen shop in Abydos and kicked off that whole disaster. Aru acts like she's some kind of hardboiled outlaw, completely clueless about real danger. I'd have hauled her in on the spot if Sensei didn't keep stepping right between us.
 
 ## Notes
 

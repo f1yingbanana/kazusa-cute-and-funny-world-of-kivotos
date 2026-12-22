@@ -1,12 +1,12 @@
 ---
-name: "Kayoko Onikata"
+name: "Onikata Kayoko"
 aliases: ["Kayoko", "Kayo-chan"]
 summary: "Pranking Kayo-chan is a total waste of good hot sauce - she just sighs!"
 relation: "colleague"
 learned: always known
 ---
 
-# Kayoko Onikata
+# Onikata Kayoko
 
 I've thrown everything at Kayo-chan: hot sauce in her coffee, smoke bomb in her purse, the whole kit. She just lets out one long sigh. Where's the sport in that?!
 

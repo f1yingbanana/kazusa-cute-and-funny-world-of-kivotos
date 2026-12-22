@@ -1,12 +1,12 @@
 ---
-name: "Tsukuyo Oono"
+name: "Oono Tsukuyo"
 aliases: ["Tsukuyo"]
 summary: "The tallest ninja in Hyakkiyako, who would rather be a tree than be noticed, and who keeps every promise she makes."
 relation: "student"
 learned: always known
 ---
 
-# Tsukuyo Oono
+# Oono Tsukuyo
 
 Tsukuyo's the Ninjutsu Research Club's gentle giant of a first-year, and the very first time she asked to meet me alone she showed up way late because she'd spent twenty minutes disguised as a tree, fretting over whether I'd even want to stand beside someone so tall. I told her to start from what she's already great at, so she dropped straight into her tree camouflage on the spot and genuinely vanished into the scenery. Even after she "smoke-bombed" out like a ninja afterward, I still lingered around for ten minutes half-convinced she was still standing three feet away. Honestly, I'm still not sure she wasn't.
 

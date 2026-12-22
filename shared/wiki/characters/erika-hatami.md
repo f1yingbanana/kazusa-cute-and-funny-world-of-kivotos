@@ -1,6 +1,7 @@
 ---
-name: Erika Hatami
-aliases: [Hatami Erika, エリカ, 旗見エリカ]
+name: Hatami Erika
+short_name: Erika
+aliases: [Erika Hatami, エリカ, 旗見エリカ]
 summary: A friendly, cool-looking Gehenna second-year in leopard print who runs around with the Sparkle Club.
 home: room_erika
 in:
@@ -8,7 +9,7 @@ in:
   gehenna_school: knows
 ---
 
-# Erika Hatami
+# Hatami Erika
 
 Erika is a second-year at [[gehenna_school]] and, alongside her best friend
 [[kirara-yozakura|Kirara]], the quieter half of the [[sparkle_club]]. At a

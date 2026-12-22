@@ -1,12 +1,12 @@
 ---
-name: "Serika Kuromi"
+name: "Kuromi Serika"
 aliases: ["Serika"]
 summary: "Serika fights beside me. Loud. Good in a fight."
 relation: "clubmate"
 learned: always known
 ---
 
-# Serika Kuromi
+# Kuromi Serika
 
 Serika's fast, hot-tempered, and reliable when it counts. She grumbles about
 my bank plans, though she'll come around eventually.

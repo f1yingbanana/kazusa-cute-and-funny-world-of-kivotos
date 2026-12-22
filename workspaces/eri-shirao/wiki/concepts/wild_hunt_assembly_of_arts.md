@@ -6,7 +6,7 @@ learned: always known
 
 # Wild Hunt Assembly of Arts
 
-They hand down dorm assignments with zero appeal and judge artistic merit across campus - frankly, they terrify me! They're the ones who stuck Rena into Room 404, and even the Prefectural Council answers straight to them. Their President, Manami Uruwashi, actually saved us the night of the lights with one phone call and apparently has been keeping an eye on our room for ages.
+They hand down dorm assignments with zero appeal and judge artistic merit across campus - frankly, they terrify me! They're the ones who stuck Rena into Room 404, and even the Prefectural Council answers straight to them. Their President, Uruwashi Manami, actually saved us the night of the lights with one phone call and apparently has been keeping an eye on our room for ages.
 
 ## Notes
 

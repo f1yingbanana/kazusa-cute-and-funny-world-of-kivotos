@@ -4,7 +4,7 @@ summary: "A bank-robbing gang in swimsuits and masks - Tea Party intel tied Hifu
 learned: always known
 ---
 
-A notorious gang that robbed a bank in swimsuits and ski masks under a boss named "Faust." Before the treaty went sideways, Tea Party intelligence flagged Hifumi Ajitani sneaking through the Black Market with links to masked crooks, so both Nagi-chan and I seriously wondered if sweet, ordinary Hifumi was secretly a crime lord!
+A notorious gang that robbed a bank in swimsuits and ski masks under a boss named "Faust." Before the treaty went sideways, Tea Party intelligence flagged Ajitani Hifumi sneaking through the Black Market with links to masked crooks, so both Nagi-chan and I seriously wondered if sweet, ordinary Hifumi was secretly a crime lord!
 
 ## Notes
 

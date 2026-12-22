@@ -1,12 +1,12 @@
 ---
-name: "Serina Sumi"
+name: "Sumi Serina"
 aliases: ["Serina"]
 summary: "A splendid Knight - though she keeps watching my methods with worry I really don't understand."
 relation: "fellow Knight"
 learned: always known
 ---
 
-# Serina Sumi
+# Sumi Serina
 
 Serina is an extraordinary Knight. She looks up to me, even though I've caught her eyeing how I handle rescues with quiet concern - and honestly I don't see why, since every single wall I've broken stood between me and someone in danger!
 

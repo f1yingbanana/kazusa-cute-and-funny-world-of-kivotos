@@ -18,7 +18,7 @@ her place. She was a strategist, an inventor and a politician, and she left
 her inventions and schemes all over Kivotos. Whenever one of them turns up, it
 has brought catastrophe.
 
-Makoto and [[hina-sorasaki|Hina Sorasaki]], who agree on little else, have
+Makoto and [[hina-sorasaki|Sorasaki Hina]], who agree on little else, have
 long tracked down what she left and destroyed it, and Makoto wants no piece
 of it left standing. The best-known case is Abydos's. She talked an earlier
 Abydos student council, and the Saint Nephthys Group that built the
@@ -48,7 +48,7 @@ talking of war and conquest, and the [[pandemonium_society|Pandemonium
 Society]] and the [[prefect_team|Prefect Team]] joined forces to prepare for
 it.
 
-[[satsuki-kyougoku|Satsuki Kyougoku]], Director of the
+[[satsuki-kyougoku|Kyougoku Satsuki]], Director of the
 [[gehenna_intelligence_committee|Intelligence Committee]], was the only
 third-year it did not take, and she recognised it for what it was. She
 suggested that a jamming frequency could break it, and the underclassmen who

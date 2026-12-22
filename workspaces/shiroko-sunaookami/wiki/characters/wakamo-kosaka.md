@@ -1,12 +1,12 @@
 ---
-name: "Wakamo Kosaka"
+name: "Kosaka Wakamo"
 aliases: ["Wakamo", "the fox"]
 summary: "Nn. The fox from Hyakkiyako. Too close to Sensei."
 relation: "rival"
 learned: always known
 ---
 
-# Wakamo Kosaka
+# Kosaka Wakamo
 
 Wakamo. She clings to [[sensei]] and calls them "Darling." Didn't like her
 the first time I saw her, and still don't - if she comes near Abydos, I'll be

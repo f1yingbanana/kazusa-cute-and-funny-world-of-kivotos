@@ -1,12 +1,12 @@
 ---
-name: "Yukari Kadenokouji"
+name: "Kadenokouji Yukari"
 aliases: ["Yukari", "Yukari-san"]
 summary: "The Hyakkaryouran's earnest first-year miko at our revived Lantern Festival - I walked her right up to the stage!"
 relation: "festival guest"
 learned: always known
 ---
 
-# Yukari Kadenokouji
+# Kadenokouji Yukari
 
 Ahead of the first Lantern Festival, our department helped dress Yukari-san in her ceremonial miko robes, and I proudly ushered her toward the stage calling her the symbol of Hyakkiyako's hope! Then the attack hit out of nowhere, knocking us all out cold until I woke up buried in repair requisitions.
 

@@ -1,12 +1,12 @@
 ---
-name: Kisaki Ryuuge
+name: Ryuuge Kisaki
 aliases: [Madam, Madam Kisaki, the president]
 summary: Genryumon's president, whom I revere above all others, whom I denounced from the stage out of loyalty, and who answered my plea for punishment with a duel.
 relation: revered president
 learned: always known
 ---
 
-# Kisaki Ryuuge
+# Ryuuge Kisaki
 
 Madam Kisaki possesses sharp wisdom and the natural bearing of a true sovereign.
 She never sought the presidency; it fell onto her shoulders in her second year

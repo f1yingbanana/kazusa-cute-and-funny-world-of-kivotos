@@ -1,12 +1,12 @@
 ---
-name: Yoshimi Ibaragi
+name: Ibaragi Yoshimi
 aliases: [Yoshimi]
 summary: The After-School Sweets Club's self-declared leader, who calls me for favours and swears they're nothing special.
 relation: student who calls me for cafes
 learned: always known
 ---
 
-# Yoshimi Ibaragi
+# Ibaragi Yoshimi
 
 Yoshimi's small, loud, always in motion, and about the easiest student to read in Trinity. She calls me out for favors that are supposedly never "special" - a limited cafe menu capped at one per person, a stack of blown test questions, a shopping run for the band's outfits. Every single time she acts annoyed that I showed up so fast, and every single time she's clearly pleased I did anyway. She pays me back with pastries she baked herself, which she insists are the best in Kivotos, waiting shamelessly until I say it out loud.
 

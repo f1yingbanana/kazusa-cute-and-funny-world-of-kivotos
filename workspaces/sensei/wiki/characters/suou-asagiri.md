@@ -1,12 +1,12 @@
 ---
-name: Suou Asagiri
+name: Asagiri Suou
 aliases: [Suou, Overseer Suou, Eyepatch]
 summary: Highlander's Overseer, who played every side of the Abydos affair and fired the Train Cannon at the school; I still don't know why.
 relation: unresolved
 learned: always known
 ---
 
-# Suou Asagiri
+# Asagiri Suou
 
 I first ran into her out in the Abydos desert when she came to collect the Tachibana twins after the Task Force caught them blasting rock off the old railway. She apologized for them with spotless manners and zero warmth, called them "Dumb and Dumber," and promised she'd swing by the school to answer questions. She kept her word, and showed up with the creditors in tow.
 

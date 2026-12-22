@@ -87,7 +87,7 @@ and beyond. The school's teams include a track and field team training for
 the inter-high and a minor-league baseball club, whose stadium on the
 district's outskirts is known for its scorching "hell" hot dogs. At the
 [[halo_festival|Halo Festival]] Millennium hosted, Gehenna won on
-[[junko-akashi|Junko Akashi]]'s relay.
+[[junko-akashi|Akashi Junko]]'s relay.
 
 ## Gehenna and its neighbours
 

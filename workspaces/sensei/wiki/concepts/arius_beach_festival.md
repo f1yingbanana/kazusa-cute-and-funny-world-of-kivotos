@@ -35,7 +35,7 @@ each of them asked for and it was actually working.
   shoulders while the three covered Saori from hiding, leaving Saori baffled
   when she won and got carried off.
 - 2026-11-01 (seen it, sure): At dusk Saori took out three ambush teams in the
-  woods on my signal without a sound, then held off [[akemi-kurihama|Akemi Kurihama]]
+  woods on my signal without a sound, then held off [[akemi-kurihama|Kurihama Akemi]]
   and her cannon alone until the other three stepped out and we brought her
   down together.
 - 2026-11-01 (told by saori-joumae, sure): She tells me contracts are sacred

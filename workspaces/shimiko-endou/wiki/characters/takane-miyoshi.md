@@ -1,5 +1,5 @@
 ---
-name: "Takane Miyoshi"
+name: "Miyoshi Takane"
 aliases: ["Takane", "the Princess"]
 summary:
   "The Publishing girl who played Princess without wanting to, and defended the book better than anyone."
@@ -7,7 +7,7 @@ relation: "Publishing Department member"
 learned: always known
 ---
 
-# Takane Miyoshi
+# Miyoshi Takane
 
 Takane-san's the one fans dubbed "the Princess," even though she's nothing of
 the sort - just an ordinary student who hated the flashy fiction and still

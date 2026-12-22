@@ -1,12 +1,12 @@
 ---
-name: "Satsuki Kyougoku"
+name: "Kyougoku Satsuki"
 aliases: ["Satsuki"]
 summary: "Satsuki and I get along fine! We just don't have much to talk about."
 relation: "colleague"
 learned: always known
 ---
 
-# Satsuki Kyougoku
+# Kyougoku Satsuki
 
 Satsuki and I get along totally fine! She's absorbed in her hypnosis stuff and I'm chasing deadlines, so usually we just wave passing each other in the hall.
 

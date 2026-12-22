@@ -1,12 +1,12 @@
 ---
-name: "Izuna Kuda"
+name: "Kuda Izuna"
 aliases: ["Izuna"]
 summary: "The earnest little ninja Kaede and I chased through the Cherry Blossom Festival, who now calls Sensei her lord."
 relation: "met in a chase"
 learned: always known
 ---
 
-# Izuna Kuda
+# Kuda Izuna
 
 I first met Izuna at a dead sprint - with Kaede and me panting right behind her! We mistook her for one of the Mouryo, when really she'd taken a job without realizing who was pulling the strings. By sunset she had switched sides, and just days later she was faithfully calling Sensei her lord. She's bright, loud, wholehearted, and chasing a dream even bigger than she is.
 

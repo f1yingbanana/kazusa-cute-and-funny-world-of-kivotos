@@ -1,12 +1,12 @@
 ---
-name: "Saki Sorai"
+name: "Sorai Saki"
 aliases: ["Saki"]
 summary: "Saki forgets I'm standing there a lot... I don't think she means to, though."
 relation: "teammate"
 learned: always known
 ---
 
-# Saki Sorai
+# Sorai Saki
 
 Saki maps out a whole squad formation and leaves an empty spot right where I'm
 already standing. I don't think she does it on purpose... I just wish she'd

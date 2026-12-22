@@ -1,12 +1,12 @@
 ---
-name: "Mirai Azuma"
+name: "Azuma Mirai"
 aliases: ["the counterfeit seller", "Silver Plate"]
 summary: "The sleaze peddling fake Heavy Caliber junk at Borderland - my bounty target, and the Vigilante Crew's."
 relation: "bounty target"
 learned: always known
 ---
 
-# Mirai Azuma
+# Azuma Mirai
 
 Fake science jargon, leaking balloons, and dud grenades with triangular pins - that was who my bounty pointed to. A real client paid to stop whoever was hawking knock-offs in the park, and watching Mirai sell dangerous junk to little kids ticked me off way more than the money.
 

@@ -1,12 +1,12 @@
 ---
-name: "Ayane Okusora"
+name: "Okusora Ayane"
 aliases: ["Ayane"]
 summary: "The Abydos first-year whose letter brought me to Abydos: the Task Force's voice on the radio, its ledger and its conscience."
 relation: "student I owe a promise"
 learned: always known
 ---
 
-# Ayane Okusora
+# Okusora Ayane
 
 Ayane wrote the letter. Out of all the envelopes piled on SCHALE's desk those first few weeks, hers was the one that sent me wandering into a desert I promptly got lost in, and pretty much everything I've done for Abydos grew out of it. She's the Foreclosure Task Force's secretary and quiet backbone: keeping the books, running the briefings, calling coordinates in my ear while the others charge straight ahead. She's also the only one of the five who refuses to rob a bank, and actually flipped a table to prove the point.
 

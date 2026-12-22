@@ -1,12 +1,12 @@
 ---
-name: Kanae Miyauchi
+name: Miyauchi Kanae
 aliases: [Kanae]
 summary: Genryumon's public relations manager and "strategist", who lives in a tiny office and collects idioms she can't quite use.
 relation: student
 learned: always known
 ---
 
-# Kanae Miyauchi
+# Miyauchi Kanae
 
 I'd been visiting Shanhaijing for a long while before I ever met Kanae, which
 says plenty about how rarely she steps out of her office. Kisaki introduced

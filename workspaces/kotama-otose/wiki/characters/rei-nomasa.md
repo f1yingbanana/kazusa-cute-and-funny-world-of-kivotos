@@ -1,12 +1,12 @@
 ---
-name: "Rei Nomasa"
+name: "Nomasa Rei"
 aliases: ["Rei-san", "Rei"]
 summary: "Gym Training Department - crossed paths with us in the woods one winter morning."
 relation: "met in the woods"
 learned: always known
 ---
 
-# Rei Nomasa
+# Nomasa Rei
 
 Rei-san trains alongside Sumire-san. We ran into them out in the woods on
 Chihiro-san's camping trip - she was jogging effortlessly while I could barely

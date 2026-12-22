@@ -1,12 +1,12 @@
 ---
-name: "Makoto Hanuma"
+name: "Hanuma Makoto"
 aliases: ["Makoto", "the Chairman"]
 summary: "Gehenna's Pandemonium Society chairman - cackles 'kekeke' and dropped a whole tank into our snowfield ambush!"
 relation: "heard of, then rescued by"
 learned: always known
 ---
 
-# Makoto Hanuma
+# Hanuma Makoto
 
 The chairman of Gehenna's Pandemonium Society - the one Ibuki ran home bragging to that ninjas are real! I only saw her up close out in the Great Snowfield when guardians had us pinned down and a blimp literally dropped her Toramaru tank straight onto the battlefield. She announced she'd come to rescue Ibuki's favorite ninjas just to make up for eating Ibuki's pudding - which still doesn't explain how on earth she knew about our top-secret mission!
 

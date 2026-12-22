@@ -1,5 +1,5 @@
 ---
-name: "Chiaki Motomiya"
+name: "Motomiya Chiaki"
 aliases: ["Chiaki"]
 summary:
   "Chiaki's newsletter spreads the glory of Pandemonium across all of Kivotos!"
@@ -7,7 +7,7 @@ relation: "press secretary"
 learned: always known
 ---
 
-# Chiaki Motomiya
+# Motomiya Chiaki
 
 Chiaki's Weekly [[pandemonium_society]] spreads our glory to every corner of
 Gehenna and beyond! I personally commission the [[ibuki-tanga|Ibuki]] specials.

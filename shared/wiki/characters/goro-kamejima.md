@@ -1,6 +1,7 @@
 ---
-name: Goro Kamejima
-aliases: []
+name: Kamejima Goro
+short_name: Goro
+aliases: [Goro Kamejima]
 summary: The boss of the Kurokame Gang, who ran the Daikichiden New Year festival as a front and was arrested when his own boasts went on air.
 in:
   kurokame_gang: close
@@ -9,9 +10,9 @@ known:
   prefect_team: knows
 ---
 
-# Goro Kamejima
+# Kamejima Goro
 
-Goro Kamejima was the event manager of the New Year festival at the
+Kamejima Goro was the event manager of the New Year festival at the
 [[daikichiden_shrine|Daikichiden Shrine]] and, behind it, the boss of the
 [[kurokame_gang|Kurokame Gang]], which called itself the ruler of Kivotos's
 underworld. On [[kronos_school|Kronos]] television he was all laughter and

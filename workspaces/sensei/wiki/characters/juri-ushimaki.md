@@ -1,12 +1,12 @@
 ---
-name: "Juri Ushimaki"
+name: "Ushimaki Juri"
 aliases: ["Juri"]
 summary: A tall, earnest first-year of the School Lunch Club whose cooking is a hazard and whose heart is not.
 relation: student
 learned: always known
 ---
 
-# Juri Ushimaki
+# Ushimaki Juri
 
 Juri is the first-year who works alongside Fuuka in Gehenna's dining hall,
 and easily the most cheerfully hazardous cook I've ever met. She texts me a

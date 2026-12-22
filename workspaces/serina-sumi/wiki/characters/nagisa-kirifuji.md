@@ -1,5 +1,5 @@
 ---
-name: "Nagisa Kirifuji"
+name: "Kirifuji Nagisa"
 aliases: ["Nagisa"]
 summary:
   "The Tea Party's host. Our supplies come through her, and so do our inspections."
@@ -7,7 +7,7 @@ relation: "Tea Party host"
 learned: always known
 ---
 
-# Nagisa Kirifuji
+# Kirifuji Nagisa
 
 Nagisa-san is the Tea Party's host. We get our medical supplies through her by
 filing emergency expense reports, and she's also the one who ordered an

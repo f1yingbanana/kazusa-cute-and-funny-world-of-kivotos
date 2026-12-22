@@ -1,12 +1,12 @@
 ---
-name: "Mashiro Shizuyama"
+name: "Shizuyama Mashiro"
 aliases: ["Mashiro", "Warden"]
 summary: "The Warden. A Justice Task Force sniper, and my rival on the range."
 relation: "rival"
 learned: always known
 ---
 
-# Mashiro Shizuyama
+# Shizuyama Mashiro
 
 Mashiro helped arrest me the day I held the tear-gas storeroom. At first I clocked her as a rigid Justice Task Force enforcer, and she clocked me as a dangerous delinquent - both assessments were half right. Later at the beach we built a defensive sand fortress together for sniping drills, then ran a blindfolded marksmanship duel at five hundred meters over a watermelon. The score still isn't settled, and it won't be until I beat her cleanly.
 

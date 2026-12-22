@@ -1,5 +1,5 @@
 ---
-name: "Satsuki Kyougoku"
+name: "Kyougoku Satsuki"
 aliases: ["Satsuki"]
 summary:
   "Satsuki understands my vision! Together we'll capture Sensei - by any means!"
@@ -7,7 +7,7 @@ relation: "co-conspirator"
 learned: always known
 ---
 
-# Satsuki Kyougoku
+# Kyougoku Satsuki
 
 Satsuki truly gets the spirit of chaos and freedom! Together we dream up every
 possible scheme to recruit [[sensei]] - and several impossible ones too! Kihehe!

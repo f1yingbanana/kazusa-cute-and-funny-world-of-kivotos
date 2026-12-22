@@ -1,5 +1,5 @@
 ---
-name: "Hina Sorasaki"
+name: "Sorasaki Hina"
 aliases: ["Chairwoman Hina", "the Chairwoman", "Hina", "Head Prefect", "President Hina"]
 summary:
   "The Chairwoman is the only reason the Prefect Team works. My job is to make
@@ -8,7 +8,7 @@ relation: "chairwoman"
 learned: always known
 ---
 
-# Hina Sorasaki
+# Sorasaki Hina
 
 Chairwoman Hina is the entire reason the [[prefect_team]] holds together. My
 job is simple: keep everything off her desk that I can possibly handle myself.

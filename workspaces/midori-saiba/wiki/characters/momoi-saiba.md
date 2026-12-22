@@ -1,12 +1,12 @@
 ---
-name: "Momoi Saiba"
+name: "Saiba Momoi"
 aliases: ["Momoi", "Onee-chan", "Sis"]
 summary: "My twin. She leaps before she looks and drags me straight into the wreckage every single time."
 relation: "twin sister"
 learned: always known
 ---
 
-# Momoi Saiba
+# Saiba Momoi
 
 Momoi is loud, impulsive, and allergic to thinking ahead, which means I'm stuck doing the worrying for both of us. She's also the whole reason I joined the club in the first place - not that I'm ever telling her I'm glad she dragged me into it.
 

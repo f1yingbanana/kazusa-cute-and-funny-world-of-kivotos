@@ -1,12 +1,12 @@
 ---
-name: "Suiko Takanosu"
+name: "Takanosu Suiko"
 aliases: ["Suiko", "the Peeps"]
 summary: "Leader of the Peeps, three little kindergarteners who tried taking over the valley town."
 relation: "children I disciplined"
 learned: always known
 ---
 
-# Suiko Takanosu
+# Takanosu Suiko
 
 Suiko leads the Peep Syndicate alongside Nagomi and Youko. Out in the valley they were bullying the local merchants and even trashed a stall! Disguised as Shunling, I got initiated into their gang by chugging unsweetened yogurt and played along with their live-fire games, which is how I overheard their plan for a "fireworks show" and an order for firearms placed through some butler - giving us time to warn the merchants.
 

@@ -1,12 +1,12 @@
 ---
-name: Yume Kuchinashi
-aliases: [Kuchinashi Yume, President Yume]
+name: Kuchinashi Yume
+aliases: [Yume Kuchinashi, President Yume]
 summary: Abydos's previous president before Hoshino, dead two years - whose unpaid contract set the entire affair in motion.
 relation: a name on a contract
 learned: always known
 ---
 
-# Yume Kuchinashi
+# Kuchinashi Yume
 
 I never met her in person. To me she was first a signature on an old contract
 uncovered in Highlander's storeroom: President Kuchinashi Yume of the Abydos

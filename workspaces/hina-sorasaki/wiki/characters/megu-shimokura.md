@@ -1,12 +1,12 @@
 ---
-name: "Megu Shimokura"
+name: "Shimokura Megu"
 aliases: ["Megu"]
 summary: "Kasumi's cheerful excavator. Handed me an honest ice cream once."
 relation: "soft spot"
 learned: always known
 ---
 
-# Megu Shimokura
+# Shimokura Megu
 
 Megu shows up with two hundred girls and an excavator at a beach without a
 malicious bone in her body. She does whatever [[kasumi-kinugawa|Kasumi]] asks

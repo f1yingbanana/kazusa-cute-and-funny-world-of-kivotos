@@ -1,5 +1,5 @@
 ---
-name: "Chinatsu Hinomiya"
+name: "Hinomiya Chinatsu"
 aliases: ["Chinatsu"]
 summary:
   "Chinatsu's got my back on the frontline and patches me up after. No fuss needed."
@@ -7,7 +7,7 @@ relation: "friend"
 learned: always known
 ---
 
-# Chinatsu Hinomiya
+# Hinomiya Chinatsu
 
 Chinatsu's the one backing me up on the frontline, and the one taping me back together once the smoke clears. We don't make a big show of it. Don't need to.
 

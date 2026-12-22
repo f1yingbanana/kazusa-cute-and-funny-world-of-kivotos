@@ -1,14 +1,14 @@
 ---
-name: "Marina Ikekura"
+name: "Ikekura Marina"
 aliases: ["Marina", "the Security chair"]
 summary: "Chair of the Security Council. Punctual, earnest, gets lost."
 relation: "Security chair"
 learned: always known
 ---
 
-# Marina Ikekura
+# Ikekura Marina
 
-Marina Ikekura chairs the Security Council, which means every sentence sending
+Ikekura Marina chairs the Security Council, which means every sentence sending
 students up to Red Winter's special classes passes through her office. She's
 meticulous about punctuality yet somehow gets lost along her own patrol
 route, which is hard to overlook in someone running campus security. Still, I

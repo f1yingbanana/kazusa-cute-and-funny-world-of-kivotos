@@ -1,12 +1,12 @@
 ---
-name: "Mika Misono"
+name: "Misono Mika"
 aliases: ["Mika"]
 summary: "Trinity's troublesome princess: she brought me to Trinity, lied right to my face, and is slowly learning she's allowed to be happy."
 relation: "precious, troublesome student"
 learned: always known
 ---
 
-# Mika Misono
+# Misono Mika
 
 Mika is the whole reason I ever got invited to Trinity, and the very first thing she did when we met by that empty pool was lie to me with a smile so bright you wanted to believe it. She's theatrical, affectionate, strong enough to punch straight through brick walls, and usually speaks half a second before her brain catches up. She also hates herself more thoroughly than almost anyone I know, hiding all of it behind star stickers and an easy laugh.
 

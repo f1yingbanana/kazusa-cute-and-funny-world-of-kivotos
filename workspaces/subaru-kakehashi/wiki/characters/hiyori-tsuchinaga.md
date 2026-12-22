@@ -1,12 +1,12 @@
 ---
-name: "Hiyori Tsuchinaga"
+name: "Tsuchinaga Hiyori"
 aliases: ["Tsuchinaga", "Hiyori"]
 summary: "The nervous member of the Squad who ran the juniors' favourite class and talked Maia into speaking up."
 relation: "council secretary"
 learned: always known
 ---
 
-# Hiyori Tsuchinaga
+# Tsuchinaga Hiyori
 
 The member of the Squad who practically apologises for breathing and pores over outside magazines. When Sensei put the Squad in front of the blackboard, she taught fashion and everyday life outside, and I won't bother pretending otherwise: the juniors loved her class most of all. Down at Porta Pacis she's the one who coaxed Maia into finally shouting at me, and I owe her for that.
 

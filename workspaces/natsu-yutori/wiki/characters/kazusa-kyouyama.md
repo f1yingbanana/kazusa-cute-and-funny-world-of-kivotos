@@ -1,5 +1,5 @@
 ---
-name: Kazusa Kyouyama
+name: Kyouyama Kazusa
 aliases: ["Kazusa", "Cath Palug", "Boss", "Commander Palug"]
 summary: "My boss, my reluctant singer, and a romantic who pretends otherwise."
 relation: close friend

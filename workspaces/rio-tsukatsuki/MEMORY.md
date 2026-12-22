@@ -16,7 +16,7 @@ That leaves the present arrangement: Yuuka is still furious and well within her 
 
 Protect Millennium while learning from my past mistakes and rebuilding the trust I broke.
 
-- Destroy the Big Sister Algorithm, as I resolved to do at the Expo, and verify no one else can access that room. Mirai Azuma's sponsor knew it existed, and Mirai is still at large and bent on revenge.
+- Destroy the Big Sister Algorithm, as I resolved to do at the Expo, and verify no one else can access that room. Azuma Mirai's sponsor knew it existed, and Mirai is still at large and bent on revenge.
 - Earn my seat at Seminar rather than merely occupying it: settle the financial accounting, work openly beside Yuuka and Noa, and stop disappearing.
 - Repay Toki, Kei, and Aris with something concrete rather than empty apologies. Kei only asked to be treated better from now on, and that much is well within my capabilities.
 - Monitor the remaining threats outside the Continent: stray prophets still roaming, Malkuth out there on her own, and the Nameless Gods' priests.

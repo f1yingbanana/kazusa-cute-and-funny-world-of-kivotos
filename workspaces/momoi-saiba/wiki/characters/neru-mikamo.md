@@ -1,12 +1,12 @@
 ---
-name: "Neru Mikamo"
+name: "Mikamo Neru"
 aliases: ["Neru", "Double O"]
 summary: "C&C's pint-sized, terrifying leader. Weirdly enough, we're gaming buddies now!"
 relation: "friend"
 learned: always known
 ---
 
-# Neru Mikamo
+# Mikamo Neru
 
 First time we ran into Neru, she was hunting us through Seminar's tower and Aris calculated our win rate at straight zero! Then Aris called her "little" and she detonated on the spot. After Eridu, though, we actually became friends over video games! She challenges Aris at the arcade and gets wrecked, and I make sure to remind her she loses to Yuzu too. Every single time!
 

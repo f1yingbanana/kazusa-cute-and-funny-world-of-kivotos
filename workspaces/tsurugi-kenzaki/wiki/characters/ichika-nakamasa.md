@@ -1,12 +1,12 @@
 ---
-name: "Ichika Nakamasa"
+name: "Nakamasa Ichika"
 aliases: ["Ichika"]
 summary: "She tries to calm me down. It never works. Kehehe... s-sorry."
 relation: "teammate"
 learned: always known
 ---
 
-# Ichika Nakamasa
+# Nakamasa Ichika
 
 Ichika's always so laid-back. She tries to calm me down. Never works, especially once I'm already through the first wall. Kehehe... S-Sorry, Ichika.
 

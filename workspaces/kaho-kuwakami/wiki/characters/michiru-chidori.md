@@ -1,14 +1,14 @@
 ---
-name: "Michiru Chidori"
+name: "Chidori Michiru"
 aliases: ["Michiru", "Chidori-san"]
 summary: "My classmate in 3-A who stays up all night editing ninja videos and sleeps right through first period."
 relation: "classmate"
 learned: always known
 ---
 
-# Michiru Chidori
+# Chidori Michiru
 
-Michiru Chidori leads the [[ninjutsu_research_department]] and runs the Michiruchi channel, and she has fallen asleep at her desk during first period in Class 3-A far too often for me to ignore in good conscience, so I've lectured her about it more than once. What I haven't mentioned to her is that I've watched every single one of her videos, because a grassroots channel showcasing Hyakkiyako's ninja culture is genuinely valuable tourism promotion.
+Chidori Michiru leads the [[ninjutsu_research_department]] and runs the Michiruchi channel, and she has fallen asleep at her desk during first period in Class 3-A far too often for me to ignore in good conscience, so I've lectured her about it more than once. What I haven't mentioned to her is that I've watched every single one of her videos, because a grassroots channel showcasing Hyakkiyako's ninja culture is genuinely valuable tourism promotion.
 
 She's also the real deal when it counts, even in a school that doesn't recognize a ninja club on paper. On the red-sky day I briefed her team for the Great Snowfield mission, and I was quietly impressed by the nerve it took for them to head straight into the snow. At Whirlpool Movie Village, I had to step in, declare the show a failure, and remind them they were still an unofficial group; Michiru nearly threw in the towel until her juniors refused to let her quit. I still issued that eight-figure bill afterward because procedure is procedure, though I do hope she understands it wasn't personal.
 

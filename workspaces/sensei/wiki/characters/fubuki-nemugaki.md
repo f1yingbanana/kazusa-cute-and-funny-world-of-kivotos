@@ -1,5 +1,5 @@
 ---
-name: "Fubuki Nemugaki"
+name: "Nemugaki Fubuki"
 aliases: ["Fubuki", "Officer Fubuki", "Inspector's partner"]
 summary:
   "A first-year Public Safety officer who sleeps through the shift, hides her
@@ -8,7 +8,7 @@ relation: "student"
 learned: always known
 ---
 
-# Fubuki Nemugaki
+# Nemugaki Fubuki
 
 Fubuki's a Valkyrie first-year in the Public Safety Bureau, paired with Kirino - who sprints everywhere while Fubuki barely ambles. Fifteen, small, and easily the laziest officer on the force, she even bought a macro from Millennium to auto-reply to complaint calls while she naps. I only caught on because its replies made zero sense, and it ended cleanly when a Security Bureau officer called about a borrowed barricade, got the bot, and forced Fubuki into writing a giant apology letter.
 

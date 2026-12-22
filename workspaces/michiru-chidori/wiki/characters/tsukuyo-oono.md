@@ -1,12 +1,12 @@
 ---
-name: "Tsukuyo Oono"
+name: "Oono Tsukuyo"
 aliases: ["Tsukuyo", "Dame Tsukuyo"]
 summary: "My very first recruit! Turns into a tree and apologizes to stray cats - she's going to be a legendary ninja, I just know it!"
 relation: "club junior"
 learned: always known
 ---
 
-# Tsukuyo Oono
+# Oono Tsukuyo
 
 Tsukuyo joined because I roped her in when she barely even knew what ninjutsu was, and now she practices stealth camouflage without anyone even asking! She freaks out about being tall, even though height is an elite shinobi perk - taller tree disguise! As her president, I'm going to keep drilling that into her head until she finally believes it.
 

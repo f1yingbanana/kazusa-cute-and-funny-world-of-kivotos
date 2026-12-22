@@ -1,12 +1,12 @@
 ---
-name: "Shun Sunohara"
+name: "Sunohara Shun"
 aliases: ["Shun", "Instructor Shun"]
 summary: "Plum Blossom Garden's senior instructor - actually respects my science, and drank TWO of my elixirs!"
 relation: "client"
 learned: always known
 ---
 
-# Shun Sunohara
+# Sunohara Shun
 
 Shun actually comes to me for real science advice, which practically nobody else in Shanhaijing bothers doing! She wants good skincare and a way to stay youthful, and naturally I'm thrilled to help with both - which is how two separate batches of my elixir ended up inside her!
 

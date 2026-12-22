@@ -1,12 +1,12 @@
 ---
-name: "Akane Murokasa"
+name: "Murokasa Akane"
 aliases: ["Akane-san", "Akane"]
 summary: "She's in C&C. I handed Momoi-san her weight, and I'm still dreading the fallout."
 relation: "someone I wronged"
 learned: always known
 ---
 
-# Akane Murokasa
+# Murokasa Akane
 
 Akane-san is C&C's explosives specialist, and extremely sensitive about her
 weight. Which is a problem, because I pulled the number for Momoi-san and

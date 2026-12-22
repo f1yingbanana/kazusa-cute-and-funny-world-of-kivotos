@@ -1,6 +1,7 @@
 ---
-name: Koyuki Kurosaki
-aliases: [White Rabbit, Kurosaki Koyuki, 黒崎 コユキ, コユキ]
+name: Kurosaki Koyuki
+short_name: Koyuki
+aliases: [White Rabbit, Koyuki Kurosaki, 黒崎 コユキ, コユキ]
 home: millennium_self_reflection_room
 summary: Seminar's mischievous first-year codebreaker at Millennium, more often found in the self-reflection room than at her desk.
 in:
@@ -11,7 +12,7 @@ known:
   veritas: knows
 ---
 
-# Koyuki Kurosaki
+# Kurosaki Koyuki
 
 Koyuki is a first-year member of [[seminar]], [[millennium_school]]'s student council, and an instinctive codebreaker who cracks encryption by what she insists is pure guessing. She is also easily the most irresponsible student in Kivotos: her pranks, unauthorized spending sprees, and midnight jailbreaks land her in the [[millennium_self_reflection_room]] so often that she has decorated it into her bedroom. Small and loud, with pink twintails, sparkling magenta eyes, Seminar's oversized white overcoat, and a pink machine gun slung across her shoulder, she laughs "Nihahaha!" at the worst possible moments and refuses to admit she was ever wrong.
 

@@ -1,12 +1,12 @@
 ---
-name: "Tsubaki Kasuga"
+name: "Kasuga Tsubaki"
 aliases: ["Tsubaki"]
 summary: "Tsubaki naps in the sunny back row of class. Maybe she's listening to something quiet too."
 relation: "classmate"
 learned: always known
 ---
 
-# Tsubaki Kasuga
+# Kasuga Tsubaki
 
 Tsubaki sits in the sunny back row of class 2-A and sleeps right through the morning. She lives down the hall from me at Tsukimi-sou too. Once I lay down on the floor next to her cushion to see what she was listening to, and I drifted off to sleep myself. The haiku that came to me afterward turned out really nicely.
 

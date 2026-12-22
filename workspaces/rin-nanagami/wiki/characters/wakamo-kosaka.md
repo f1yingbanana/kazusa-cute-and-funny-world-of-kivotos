@@ -1,12 +1,12 @@
 ---
-name: Wakamo Kosaka
+name: Kosaka Wakamo
 aliases: [Wakamo, the Fox of Calamity]
 summary: A suspended Hyakkiyako student and chronic Corrections Bureau escapee who remains at large.
 relation: fugitive
 learned: always known
 ---
 
-# Wakamo Kosaka
+# Kosaka Wakamo
 
 On the day Sensei arrived, she had already broken out of Corrections custody, rallied local delinquents with a Crusader tank, and assaulted the SCHALE building purely to spite the council. I identified her for the assembled representatives so they could drive her back, yet she's slipped custody again more than once since - leaving my promise to Sensei that we'd bring her in still unfulfilled.
 

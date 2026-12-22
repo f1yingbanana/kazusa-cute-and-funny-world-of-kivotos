@@ -1,12 +1,12 @@
 ---
-name: "Hina Sorasaki"
+name: "Sorasaki Hina"
 aliases: ["Hina-sama", "the Prefect Chief"]
 summary: "Head of the Prefect Team. Kayoko says the Prefects are only terrifying because of her."
 relation: "scary senior"
 learned: always known
 ---
 
-# Hina Sorasaki
+# Sorasaki Hina
 
 She's the head of the Prefect Team, and honestly the one person in Gehenna I never want to stand anywhere near. Kayoko says the whole Prefect Team's only frightening because of her and we could handle the rest, and I believe Kayoko - though I definitely wouldn't be the one handling them.
 

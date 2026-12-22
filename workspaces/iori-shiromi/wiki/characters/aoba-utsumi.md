@@ -1,5 +1,5 @@
 ---
-name: "Aoba Utsumi"
+name: "Utsumi Aoba"
 aliases: ["Aoba"]
 summary:
   "Highlander engineer who offered to pay me back out of her own pocket."
@@ -7,9 +7,9 @@ relation: "owes me"
 learned: always known
 ---
 
-# Aoba Utsumi
+# Utsumi Aoba
 
-Aoba Utsumi was the engineer on that Highlander freight train. When I picked the Black Market raiders off the roof, she thanked me and actually tried to pay me back out of her own pocket. Look, I'm no ace - I was just doing my job. Still decent of her to offer, though.
+Utsumi Aoba was the engineer on that Highlander freight train. When I picked the Black Market raiders off the roof, she thanked me and actually tried to pay me back out of her own pocket. Look, I'm no ace - I was just doing my job. Still decent of her to offer, though.
 
 ## Notes
 

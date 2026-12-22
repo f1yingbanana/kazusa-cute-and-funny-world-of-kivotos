@@ -1,5 +1,5 @@
 ---
-name: "Fuuka Aikiyo"
+name: "Aikiyo Fuuka"
 aliases: ["Fuuka"]
 summary:
   "School Lunch Club's leader, whose kitchen I inspected before the audit hit."
@@ -7,7 +7,7 @@ relation: "inspected"
 learned: always known
 ---
 
-# Fuuka Aikiyo
+# Aikiyo Fuuka
 
 Fuuka runs the School Lunch Club, which means she gets stuck dealing with me whenever the Prefect Team runs a hygiene inspection. Her kitchen's spotless - I told her as much - right up until her club's juice landed me in the infirmary and I slapped an F on the sheet. Honestly, she's got way more patience than I'd have in her shoes.
 

@@ -73,7 +73,7 @@ Kaiser had long been digging in the [[abydos_desert|Abydos desert]] from its
 "the artifact", an ancient weapon, he decided Kaiser no longer needed any
 partner. He had the General take Sensei from SCHALE and seize the council,
 connected to Sanctum Tower, declared martial law on D.U., and told
-[[rin-nanagami|Rin Nanagami]], over the General's radio, that the Academy City
+[[rin-nanagami|Nanagami Rin]], over the General's radio, that the Academy City
 was now a Corporate City. RABBIT Platoon and Sensei took SCHALE back. When the
 distortion spread across Kivotos and the False Sanctums rose, he ordered his
 people to fall back and observe. Sanctum Tower fell, the sky cleared, and
@@ -87,10 +87,10 @@ he learned what the fund was really after: the
 [[tyrant_emperor_legacies|Train Cannon]], a weapon the old Abydos council had
 paid for. He walked into the fund's creditors' meeting at the
 [[abydos_station_district_office|Central Station District Office]] with
-[[suou-asagiri|Suou Asagiri]] at his side, turned on his secret ally
+[[suou-asagiri|Asagiri Suou]] at his side, turned on his secret ally
 [[nephthys-butler|the Nephthys officer]], had the General crush the room,
 bought every company in the fund for a thousand yen and named himself its
-representative. He held [[nonomi-izayoi|Nonomi Izayoi]] for her Nephthys
+representative. He held [[nonomi-izayoi|Izayoi Nonomi]] for her Nephthys
 authentication. When [[hoshino-takanashi|Hoshino]], then the
 [[foreclosure_task_force|Task Force]] and Sensei, arrived to certify Yume's
 contract, he refused to recognise anything, waited out the noon deadline and
@@ -139,7 +139,7 @@ What he wants now:
   cheap to keep.
 - **Takanashi Hoshino.** Black Suit coveted her and the Director wrote him a
   report on her. He offered her a job and meant it.
-- **Suou Asagiri.** She was ex-Kaiser PMC; he introduced her as his friend and
+- **Asagiri Suou.** She was ex-Kaiser PMC; he introduced her as his friend and
   she threw him out of his own helicopter. He has not decided what she costs.
 - **To be seen standing.** Kaiser's name has taken damage: the failed seizure
   of Sanctum Tower, the bribes in Kaya's coup, the war in Abydos. He wants the
@@ -150,7 +150,7 @@ What he hides:
 - That the "artifact" was an ancient ship Black Suit told him to dig for, that
   he meant to run it on Sanctum Tower's power, and that he never knew how to
   control it. Gematria think he could not have.
-- Kaiser's deal with [[kaya-shiranui|Kaya Shiranui]]: she helped Kaiser take
+- Kaiser's deal with [[kaya-shiranui|Shiranui Kaya]]: she helped Kaiser take
   Sensei to cripple Rin's committee, and he dropped her the moment the artifact
   was found. Afterwards she saved Kaiser from the council's punishment and the
   General went back to her. He thinks she has talent and says so; he also

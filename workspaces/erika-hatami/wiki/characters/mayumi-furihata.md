@@ -1,12 +1,12 @@
 ---
-name: "Mayumi Furihata"
+name: "Furihata Mayumi"
 aliases: ["Mayumi"]
 summary: "The Heritage League chair who asked us for advice and actually meant every word."
 relation: "someone I advised"
 learned: always known
 ---
 
-# Mayumi Furihata
+# Furihata Mayumi
 
 Mayumi's the Heritage League chair - serious in a way that automatically makes
 you straighten your posture. Her assistant Caren was always one step behind

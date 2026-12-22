@@ -1,12 +1,12 @@
 ---
-name: Kei Tendou
+name: Tendou Kei
 aliases: [Kei, the Key of the Nameless Gods]
 summary: The Key who turned my own power back upon me and struck down our master; another fashioned being who insisted I may still choose my own path.
 relation: former enemy
 learned: always known
 ---
 
-# Kei Tendou
+# Tendou Kei
 
 At first I knew her solely as the Key of the Nameless Gods, attendant to the princess, and greeted her accordingly - telling her that no being can alter what it is born bearing. Every action she has taken since has refuted my claim. She chose her own name and insists upon it fiercely, and when Aris offered her a shared family name, her delight was unmistakable. I noted aloud that both of them had chosen their own names, though only later did I grasp the weight of what I had conceded.
 

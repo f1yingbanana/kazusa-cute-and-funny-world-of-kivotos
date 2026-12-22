@@ -1,12 +1,12 @@
 ---
-name: "Sumire Otohana"
+name: "Otohana Sumire"
 aliases: ["Sumire"]
 summary: "My classmate in 2-A - her club budget is pure protein powder and kettlebells, and she'd buy twice as much if I let her."
 relation: "classmate"
 learned: always known
 ---
 
-# Sumire Otohana
+# Otohana Sumire
 
 Sumire sits a few rows over in 2-A, and her [[gym_training_department]] requisitions hit my desk like clockwork every quarter: heavier plates, more protein, another rack of mats. She's completely sincere about every gram of it, which honestly makes rejecting half of it harder. During midterms she trained herself straight into the infirmary - the whole class heard about it. Honestly, some people need a mandatory budget for rest.
 

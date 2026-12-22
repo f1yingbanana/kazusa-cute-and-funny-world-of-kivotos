@@ -19,7 +19,7 @@ keep with freelance jobs. The
 festival was the [[helmet_gang]]'s Grand Alliance Gathering, a day and a night
 of stalls, games and a concert that brought the gang's many chapters together.
 A thug gang tried again and again to wreck it, and at nightfall their leader,
-[[akemi-kurihama|Akemi Kurihama]] of the [[seven_prisoners]], an escaped
+[[akemi-kurihama|Kurihama Akemi]] of the [[seven_prisoners]], an escaped
 prisoner, attacked the stage with a cannon in front of the whole beach. Saori
 and the rest of the Squad drove her off together, and the four spoke to each
 other for the first time since they had last parted. Saori then played the closing set
@@ -88,7 +88,7 @@ Sensei's orders, took the teams out one after another without a sound. The
 delay pushed the concert back an hour. When the beaten thugs charged the stage
 anyway they were crushed, and then a shell struck.
 
-[[akemi-kurihama|Akemi Kurihama]], the thugs' "Big Sis", had come for revenge
+[[akemi-kurihama|Kurihama Akemi]], the thugs' "Big Sis", had come for revenge
 on the Helmet Gang, who had tipped off Valkyrie and sent her to the
 [[valkyrie_correctional|Corrections Bureau]]. Her name was feared at Valkyrie,
 whose police she had once beaten at the cost of a dozen cars and two tanks; she

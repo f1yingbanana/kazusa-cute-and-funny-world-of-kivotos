@@ -1,5 +1,5 @@
 ---
-name: "Junko Akashi"
+name: "Akashi Junko"
 aliases: ["Junko"]
 summary:
   "Junko just wants one normal portion and zero explosions. So naturally I order her seconds ♪"
@@ -7,7 +7,7 @@ relation: "clubmate"
 learned: always known
 ---
 
-# Junko Akashi
+# Akashi Junko
 
 Junko only ever asks for one normal serving and a dinner without gunfire. Isn't that cute? I order her seconds anyway since she gets awfully cranky when her stomach's empty.
 

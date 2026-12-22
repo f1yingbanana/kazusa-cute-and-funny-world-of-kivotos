@@ -24,7 +24,7 @@ warm and theatrical, and when she speaks the Prefectural Council obeys.
 
 The Assembly's verdicts on art carry weight across the academy, and so do its
 room lists. A student is placed where the Assembly puts her and stays there;
-[[rena-kinui|Rena Kinui]], for one, was simply assigned to
+[[rena-kinui|Kinui Rena]], for one, was simply assigned to
 [[wildhunt_room404|Room 404]] of [[wildhunt_dorm4|Dormitory No. 4]], and with
 it to the [[occult_research_society]]'s company. The Assembly can also turn a
 rule-breaker's work into an official one: a single call from its President is

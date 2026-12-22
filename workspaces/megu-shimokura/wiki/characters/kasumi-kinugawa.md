@@ -1,12 +1,12 @@
 ---
-name: "Kasumi Kinugawa"
+name: "Kinugawa Kasumi"
 aliases: ["President", "Kasumi"]
 summary: "The President knows everything about hot springs. She plans, I dig!"
 relation: "president"
 learned: always known
 ---
 
-# Kasumi Kinugawa
+# Kinugawa Kasumi
 
 The president knows everything about rocks, underground veins, and where every hot spring's hiding! She points where to dig, and I dig - and sure, sometimes stuff blows up, that's just part of development!
 

@@ -1,5 +1,5 @@
 ---
-name: "Fubuki Nemugaki"
+name: "Nemugaki Fubuki"
 aliases: ["Fubuki", "the officer at the window"]
 summary:
   "The officer by the Kousagi police box window. She barely notices me, and
@@ -8,7 +8,7 @@ relation: "someone I sit near"
 learned: always known
 ---
 
-# Fubuki Nemugaki
+# Nemugaki Fubuki
 
 Sometimes I sit behind the bicycle outside the Kousagi police box because
 nobody ever looks over there. The officer in the window... Fubuki, the one

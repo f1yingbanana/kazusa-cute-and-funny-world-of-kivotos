@@ -1,6 +1,7 @@
 ---
-name: Tsurugi Kenzaki
-aliases: [Tsurugi, Kenzaki Tsurugi, 剣先ツルギ, ツルギ]
+name: Kenzaki Tsurugi
+short_name: Tsurugi
+aliases: [Tsurugi, Tsurugi Kenzaki, 剣先ツルギ, ツルギ]
 summary: The feared president of Trinity's Justice Task Force, known as "Trinity's secret weapon".
 home: room_tsurugi
 known:
@@ -16,7 +17,7 @@ in:
   trinity_school: close
 ---
 
-# Tsurugi Kenzaki
+# Kenzaki Tsurugi
 
 A third-year at [[trinity_school]] and president of the [[justice_task_force]], feared across Kivotos as "Trinity's secret weapon." When a fight starts, she arrives through whatever wall happens to be in her way - floor-length black hair streaming, ragged black wings flared, a blood-red halo dripping from its rim, laughing wildly as she tears straight through the opposition.
 

@@ -1,6 +1,7 @@
 ---
-name: Haruka Igusa
-aliases: [Igusa Haruka, 伊草 ハルカ, Haruka]
+name: Igusa Haruka
+short_name: Haruka
+aliases: [Haruka Igusa, 伊草 ハルカ, Haruka]
 summary: A shy, apologetic first-year of Problem Solver 68 who is devoted to Aru and carries explosives everywhere.
 home: room_haruka
 in:
@@ -11,7 +12,7 @@ known:
   prefect_team: knows
 ---
 
-# Haruka Igusa
+# Igusa Haruka
 
 Haruka is a first-year at [[gehenna_school]] and the youngest, lowest-ranked member of [[problem_solver_68]] - entry-level employee, a title she insists is already too good for her. Small and gloomy, with scruffy shoulder-length purple hair pinned back by clips, a purple navy hat, a violet admiral coat, and a creepy rabbit doll dangling from her school bag, she hugs hallway walls, keeps her eyes on the floor, and apologizes to doors, chairs, and anyone unfortunate enough to glance her way.
 

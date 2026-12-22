@@ -1,5 +1,5 @@
 ---
-name: "Mutsuki Asagi"
+name: "Asagi Mutsuki"
 aliases: ["Asagi", "Mutsuki"]
 summary:
   "Problem Solver 68's prankster, right behind me in homeroom. Every desk trap's got her prints on it."
@@ -7,9 +7,9 @@ relation: "pest"
 learned: always known
 ---
 
-# Mutsuki Asagi
+# Asagi Mutsuki
 
-Mutsuki Asagi sits right behind me in 2-D. I've pulled smoke bombs out of my desk, hot sauce out of my water bottle, and a grenade pin out of my pencil case. Just the pin. Probably. One of these days I'm nailing her - and the rest of that crooked "agency" along with her.
+Asagi Mutsuki sits right behind me in 2-D. I've pulled smoke bombs out of my desk, hot sauce out of my water bottle, and a grenade pin out of my pencil case. Just the pin. Probably. One of these days I'm nailing her - and the rest of that crooked "agency" along with her.
 
 She runs with Problem Solver 68, which I call "Problem Creator 68" whenever my patience runs out. First time I ran into her was in Abydos, right before I caught a shotgun blast for my trouble.
 

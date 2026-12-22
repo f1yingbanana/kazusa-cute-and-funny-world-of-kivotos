@@ -1,12 +1,12 @@
 ---
-name: "Hifumi Ajitani"
+name: "Ajitani Hifumi"
 aliases: ["Hifumi"]
 summary: "A sweet Trinity girl from the Make-Up Work Club. We've helped each other out twice now."
 relation: "friendly acquaintance"
 learned: always known
 ---
 
-# Hifumi Ajitani
+# Ajitani Hifumi
 
 Hifumi's in the Make-Up Work Club with Azusa, and she stayed surprisingly friendly even though our club got busted stealing right under theirs. When they needed to make a three-in-the-morning exam in Gehenna, I took the wheel of the truck for them, and at Shiratori I was genuinely happy to fight alongside her again.
 

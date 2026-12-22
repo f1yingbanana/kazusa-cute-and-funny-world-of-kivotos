@@ -1,12 +1,12 @@
 ---
-name: "Mika Misono"
+name: "Misono Mika"
 aliases: ["Mika", "the pink princess"]
 summary: "The Trinity girl with the private beach. I knocked her down and she cleaned up after us."
 relation: "beach host"
 learned: always known
 ---
 
-# Mika Misono
+# Misono Mika
 
 Mika ran the whole Trinity beach trip! When she burst into the shower room I knocked her flying too - total accident! - and in the end she cleaned up after us and locked up all my building gear.
 

@@ -1,12 +1,12 @@
 ---
-name: Momoka Yuraki
+name: Yuraki Momoka
 aliases: [Momoka]
 summary: Transportation Office; looks half-asleep, moves fast when it counts, and runs on potato chips and pastries.
 relation: officer
 learned: always known
 ---
 
-# Momoka Yuraki
+# Yuraki Momoka
 
 Momoka makes a fine art out of looking completely idle, then quietly reroutes every train schedule before the rest of us have finished reading the memo. She cleared a freight snarl at Kanesaki Port just so her Saturday stayed free for a new potato chip flavor, and honestly, with results like that I've no complaints.
 

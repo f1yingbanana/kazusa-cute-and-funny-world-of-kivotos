@@ -1,5 +1,5 @@
 ---
-name: "Ako Amau"
+name: "Amau Ako"
 aliases: ["Ako"]
 summary:
   "Ako would haul the entire Prefect Team on her back if I let her - which is why I keep telling her to go home."
@@ -7,7 +7,7 @@ relation: "deputy"
 learned: always known
 ---
 
-# Ako Amau
+# Amau Ako
 
 Ako buries herself in more paperwork than one student ought to touch and still
 finds spare hours to fret over me. Overprotective, stubborn, and completely

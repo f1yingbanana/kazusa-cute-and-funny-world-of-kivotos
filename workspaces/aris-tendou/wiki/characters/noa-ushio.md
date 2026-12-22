@@ -1,5 +1,5 @@
 ---
-name: "Noa Ushio"
+name: "Ushio Noa"
 aliases: ["Noa"]
 summary:
   "Seminar's secretary, who always smiles and records every detail. Aris feels a slight chill around her."
@@ -7,7 +7,7 @@ relation: "Seminar's secretary"
 learned: always known
 ---
 
-# Noa Ushio
+# Ushio Noa
 
 Noa is Seminar's secretary and stands right beside the demon lord. She keeps a
 calm smile on her face at all times and remembers everything she sees - an

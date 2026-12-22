@@ -26,10 +26,10 @@ between, she cannot say.
 
 Since her return she has been clearing the council's backlog at a speed nobody
 expected, settling quarrels between the academies in a single call, and she is
-popular for it. [[rin-nanagami|Rin Nanagami]], who carried the council as
+popular for it. [[rin-nanagami|Nanagami Rin]], who carried the council as
 Acting President, is Chief Officer again. In D.U. the power and water cuts go
 on while Sanctum Tower's systems are rebuilt, crowds gather to ask where the
-President was all that time, and [[kaya-shiranui|Kaya Shiranui]] waits in
+President was all that time, and [[kaya-shiranui|Shiranui Kaya]] waits in
 prison to be tried.
 
 ## Before the return

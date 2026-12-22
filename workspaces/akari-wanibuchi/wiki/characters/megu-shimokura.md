@@ -1,5 +1,5 @@
 ---
-name: "Megu Shimokura"
+name: "Shimokura Megu"
 aliases: ["Megu"]
 summary:
   "My neighbor on the third floor and in 3-A. She loves a big explosion almost as much as I do ♪"
@@ -7,7 +7,7 @@ relation: "neighbor"
 learned: always known
 ---
 
-# Megu Shimokura
+# Shimokura Megu
 
 Megu lives right down the hall and sits a few rows over in 3-A. She attacks the dining hall trays like she means it and isn't shy with high explosives either, so we get along effortlessly ♪ One of these days I'm asking if her hot springs come with an all-you-can-eat buffet.
 

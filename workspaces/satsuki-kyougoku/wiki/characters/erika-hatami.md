@@ -1,12 +1,12 @@
 ---
-name: "Erika Hatami"
+name: "Hatami Erika"
 aliases: ["Erika"]
 summary: "Sparkle Club - laughs straight at my coin, then follows my lead anyway."
 relation: "audience"
 learned: always known
 ---
 
-# Erika Hatami
+# Hatami Erika
 
 Erika from the Sparkle Club laughed straight in my face when my coin failed - not that I mind, honestly. Her club photographs absolutely everything, which made them the ideal crew to bring along into the broadcasting room.
 

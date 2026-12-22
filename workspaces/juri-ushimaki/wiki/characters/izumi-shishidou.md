@@ -1,12 +1,12 @@
 ---
-name: "Izumi Shishidou"
+name: "Shishidou Izumi"
 aliases: ["Izumi"]
 summary: "Izumi from the Gourmet Research Society eats everything - even mine - and loves it!"
 relation: "my best customer"
 learned: always known
 ---
 
-# Izumi Shishidou
+# Shishidou Izumi
 
 Izumi's literally the one person in all of Kivotos who thinks my cooking is delicious! She downed a whole glass of my orange juice and raved about it, and she's happily eaten dishes I made that nobody else would touch with a ten-foot pole! No idea how her stomach works, and frankly I'd rather not ask. She's so bubbly and open that I never have to guess what she's thinking!
 

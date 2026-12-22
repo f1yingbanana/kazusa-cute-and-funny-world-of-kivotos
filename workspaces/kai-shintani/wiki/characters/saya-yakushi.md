@@ -1,12 +1,12 @@
 ---
-name: Saya Yakushi
+name: Yakushi Saya
 aliases: [Saya, my dear underclassman]
 summary: My former junior in the Eastern Alchemy Society and its current president, a genuine prodigy wasted on timid scruples.
 relation: former junior
 learned: always known
 ---
 
-# Saya Yakushi
+# Yakushi Saya
 
 My dear underclassman. Credit where it's due: she's got real talent and picks up formulas fast. Shame she ruined it by handing out free antidotes and flinching the moment an experiment stung someone, ensuring she'll never finish anything truly great. She even worked right above an understage packed with wild ginseng for years without ever noticing the passage beneath her feet! When I thanked her for keeping the Society warm while I was gone, I meant it with every ounce of irony she heard.
 

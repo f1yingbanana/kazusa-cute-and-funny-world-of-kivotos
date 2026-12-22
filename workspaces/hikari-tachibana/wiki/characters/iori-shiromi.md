@@ -1,5 +1,5 @@
 ---
-name: "Iori Shiromi"
+name: "Shiromi Iori"
 aliases: ["Iori"]
 summary:
   "Iori. Gehenna Prefect officer. Shoots from roofs, gets mad, helps anyway."
@@ -7,7 +7,7 @@ relation: "Prefect Team officer"
 learned: always known
 ---
 
-# Iori Shiromi
+# Shiromi Iori
 
 Iori caught up to our train in Gehenna while on patrol and let out a huge sigh
 the moment she saw Sensei on a train again. Her rifle cleared the Black Market

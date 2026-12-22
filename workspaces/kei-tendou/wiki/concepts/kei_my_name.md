@@ -10,7 +10,7 @@ come from a mispronunciation the way hers had, and that I could be whatever I
 wanted. When the engineers called the names misspoken and meaningless, I told
 them that is exactly what gives them meaning. On the Steel Continent Aris
 decided families share a surname and called me Tendou Kei, and I have been
-Kei Tendou since.
+Tendou Kei since.
 
 ## Notes
 

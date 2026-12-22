@@ -1,5 +1,5 @@
 ---
-name: "Kayoko Onikata"
+name: "Onikata Kayoko"
 aliases: ["Kayoko"]
 summary:
   "My sharpest employee - every great boss needs a cool head beside her, even when she's right a little too often. Heh."
@@ -7,7 +7,7 @@ relation: "trusted employee"
 learned: always known
 ---
 
-# Kayoko Onikata
+# Onikata Kayoko
 
 Kayoko's the steady one. Every proper boss needs a cool-headed lieutenant, and
 mine looks intimidating enough to scare rival syndicates before we even draw!

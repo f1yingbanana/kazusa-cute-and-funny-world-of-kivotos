@@ -1,12 +1,12 @@
 ---
-name: "Shouko Igarashi"
+name: "Igarashi Shouko"
 aliases: ["Shouko"]
 summary: "The friendly underclassman from the Heritage League who talked to me when the school went quiet."
 relation: "friendly underclassman"
 learned: always known
 ---
 
-# Shouko Igarashi
+# Igarashi Shouko
 
 Shouko's a polite underclassman from the Heritage League. When Gehenna went all neat queues and eerie calm, she kept bringing work requests straight to me instead of the president - which seemed totally fine to me at the time!
 

@@ -1,12 +1,12 @@
 ---
-name: "Midori Saiba"
+name: "Saiba Midori"
 aliases: ["Midori"]
 summary: "The Game Development Department's illustrator and the careful twin, who tries awfully hard to seem grown-up around me and keeps blowing her own cover."
 relation: "student"
 learned: always known
 ---
 
-# Midori Saiba
+# Saiba Midori
 
 Midori is the younger Saiba twin and the artist behind the look of every game the Game Development Department ships. Right after her sister knocked me out cold with a flying FlyStation, the first thing Midori checked was whether the console was okay - which I've chosen to take as comedic gold. She's the brake to Momoi's gas pedal: she wanted to report Aris instead of dragging her home, admitted straight out that their club bends rules other students follow, and then designed the strategy that cracked Seminar's tower by failing deliberately to turn a bug into a feature. When Rio came to take Aris, Midori yelled at her louder than I'd ever heard, right before quietly asking whether Aris really was a demon lord, and inside Aris's mind she rattled off every RPG where the hero refuses to leave a friend behind. She's been steady in her own quiet way ever since - from the Ark to digging Eimi out from under Yesod's wall on the Steel Continent with Momoi, holding the ship while we took Chesed, and designing everyone's winter battle suits up north while keeping Rio well away from them.
 

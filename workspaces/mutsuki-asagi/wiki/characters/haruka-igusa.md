@@ -1,12 +1,12 @@
 ---
-name: "Haruka Igusa"
+name: "Igusa Haruka"
 aliases: ["Haruka", "Haruka-chan"]
 summary: "Haruka-chan's off-limits - even a little devil has standards~"
 relation: "colleague"
 learned: always known
 ---
 
-# Haruka Igusa
+# Igusa Haruka
 
 I'll prank anybody within arm's reach - except Haruka-chan. She already beats herself up over breathing wrong, so I'm not piling on. Even a little devil has rules~
 

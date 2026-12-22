@@ -24,7 +24,7 @@ that went viral across Kivotos and won the [[millennium_prize|Millennium
 Prize]]'s first-ever Special Honors, which saved the club from closure. It is
 also remembered for older antics, such as trying to open a pachinko parlour
 inside the school and raiding the Ancient History Research Society for a rare
-classic console. [[toki-asuma|Toki Asuma]] of [[cleaning_and_clearing|C&C]]
+classic console. [[toki-asuma|Asuma Toki]] of [[cleaning_and_clearing|C&C]]
 spends much of her free time in the club room.
 
 Online, [[yuzu-hanaoka|Yuzu]] is "UZQueen", the never-seen top-ranked player of

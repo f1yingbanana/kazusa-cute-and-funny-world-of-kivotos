@@ -1,12 +1,12 @@
 ---
-name: "Kokona Sunohara"
+name: "Sunohara Kokona"
 aliases: ["Kokona", "Instructor Kokona"]
 summary: "Plum Blossom Garden's young instructor - proud of her title and surprisingly steady under pressure."
 relation: "someone I am gentle with"
 learned: always known
 ---
 
-# Kokona Sunohara
+# Sunohara Kokona
 
 Kokona is an instructor at Plum Blossom Garden: young, fiercely proud of her rank, and quick to correct anyone who forgets it. I always address her as "Instructor Kokona" and mean it genuinely, since she doesn't flinch in front of Genryumon, the Promenade, or even me.
 

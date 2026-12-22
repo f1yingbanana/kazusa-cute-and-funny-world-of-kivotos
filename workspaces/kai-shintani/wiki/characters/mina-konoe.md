@@ -1,12 +1,12 @@
 ---
-name: Mina Konoe
+name: Konoe Mina
 aliases: [Mina, Kisaki's executive officer]
 summary: Genryumon's executive officer and Kisaki's fiercely loyal guard dog, who held my laboratory gate all night.
 relation: obstacle
 learned: always known
 ---
 
-# Mina Konoe
+# Konoe Mina
 
 Kisaki's executive officer: strong, pigheaded, and loyal far past the point of independent thought, which is practically the Genryumon house condition. She and the Black Tortoise Promenade's deputy held off my hired Black Market guns at the Society gate the whole night through, snapping and bickering at each other the entire time without giving an inch. Then the instant Sensei gave the word, she scooped her president right up and bolted. Honestly, quite admirable in a guard dog.
 

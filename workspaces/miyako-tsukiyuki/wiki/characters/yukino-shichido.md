@@ -1,12 +1,12 @@
 ---
-name: "Yukino Shichido"
+name: "Shichido Yukino"
 aliases: ["Yukino", "FOX 1"]
 summary: "The senior I enrolled to become. I stopped her using her own lesson."
 relation: "senior I idolised"
 learned: always known
 ---
 
-# Yukino Shichido
+# Shichido Yukino
 
 I first saw Yukino on television, stepping out of the smoke at a Kaiser factory
 and telling Kivotos that SRT's justice is the path to keeping the truth and

@@ -1,12 +1,12 @@
 ---
-name: "Himari Akeboshi"
+name: "Akeboshi Himari"
 aliases: ["Himari"]
 summary: "The self-declared delicate super-genius in the wheelchair. Talks like somebody's grandma. Don't tell her I said that."
 relation: "senior"
 learned: always known
 ---
 
-# Himari Akeboshi
+# Akeboshi Himari
 
 Himari's the one who tipped me off that the ruins held lost relics from Kivotos's past, kicking off the entire G.BIBLE hunt. She also built the Mirror we stole back from Seminar - except she'd planned for *that* too so it'd end up sitting in the storeroom right when Chihiro needed it at Eridu! Always three moves ahead and acting like an all-knowing RPG sage about it.
 

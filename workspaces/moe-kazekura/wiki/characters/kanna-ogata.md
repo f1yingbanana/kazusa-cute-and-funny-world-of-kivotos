@@ -1,12 +1,12 @@
 ---
-name: "Kanna Ogata"
+name: "Ogata Kanna"
 aliases: ["Kanna", "the Feral Hound"]
 summary: "The Valkyrie director who scaled storm drains to bust us and then actually read the proof."
 relation: "enemy"
 learned: always known
 ---
 
-# Kanna Ogata
+# Ogata Kanna
 
 Kanna hunted us across the park with a whole squadron, pulled back once to
 pay off a debt to Sensei, and then gave us till month's end to clear out. On

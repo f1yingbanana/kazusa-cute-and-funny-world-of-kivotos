@@ -1,12 +1,12 @@
 ---
-name: "Miyo Sakurai"
+name: "Sakurai Miyo"
 aliases: ["Miyo"]
 summary: "A quiet Literature girl who asked me about lapis lazuli - and turns out to be Kanoe's midnight smuggler."
 relation: "schoolmate"
 learned: always known
 ---
 
-# Miyo Sakurai
+# Sakurai Miyo
 
 Miyo's a quiet, proper Literature girl at our school who collects vintage typewriters. First ran into her at the library when she asked about lapis lazuli, then bumped into her again at night on campus trading coded passphrases with Kanoe. Same Miyo!
 

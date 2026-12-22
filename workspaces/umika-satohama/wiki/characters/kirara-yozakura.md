@@ -1,12 +1,12 @@
 ---
-name: "Kirara Yozakura"
+name: "Yozakura Kirara"
 aliases: ["Kirara"]
 summary: "A sparkling friend from Gehenna's Sparkle Club - the first outsider to declare us friends and swap phone numbers with me!"
 relation: "new friend"
 learned: always known
 ---
 
-# Kirara Yozakura
+# Yozakura Kirara
 
 Kirara and Erika arrived on Gehenna's field trip and somehow kept showing up right when I needed a hand! Kirara warmly declared our whole guide crew her friends at the crafts workshop, swapped numbers with us up at the Observatory, and snuck out past curfew to cheer me up during night patrol - and when the fireworks blaze broke out, she and Erika sprinted right back bringing Gehenna's help!
 

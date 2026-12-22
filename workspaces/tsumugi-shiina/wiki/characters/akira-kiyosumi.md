@@ -1,5 +1,5 @@
 ---
-name: "Akira Kiyosumi"
+name: "Kiyosumi Akira"
 aliases: ["the Benevolent Thief"]
 summary:
   "The legendary phantom thief who sends riddles - and, completely separately, Miria, the Council's softest officer."
@@ -7,7 +7,7 @@ relation: "a legend"
 learned: always known
 ---
 
-# Akira Kiyosumi
+# Kiyosumi Akira
 
 Everyone around Wild Hunt knows the legend of the Benevolent Thief, who leaves a riddle on a calling card before every heist. Even Kanoe says not even the Thief has ever slipped inside the Assembly President's museum.
 

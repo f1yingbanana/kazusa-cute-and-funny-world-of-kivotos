@@ -1,12 +1,12 @@
 ---
-name: "Nagisa Kirifuji"
+name: "Kirifuji Nagisa"
 aliases: ["Nagisa", "your majesty"]
 summary: "Trinity's host, who apologized over a fancy feast I wasn't even sure was safe to eat."
 relation: "a lady of Trinity"
 learned: always known
 ---
 
-# Nagisa Kirifuji
+# Kirifuji Nagisa
 
 Nagisa rented out a whole cruise ship just so five fugitives could sit down to dinner with her, and brewed the tea herself. I panicked and called her "my lady" and "your majesty," and she didn't even blink. She apologized for Trinity while Atsuko apologized for Arius, and meanwhile I stuffed myself and asked for a doggy bag to take home. Misaki was sure it was a trap. Weirdly enough I didn't think it was a trap, and since I think literally everything is a trap, that has to mean something. We drank real warm tea that night, which hit hard when a cup of warm water used to be the top trainee prize in Arius.
 

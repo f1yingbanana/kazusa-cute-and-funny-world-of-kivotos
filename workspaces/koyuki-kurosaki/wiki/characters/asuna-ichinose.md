@@ -1,12 +1,12 @@
 ---
-name: "Asuna Ichinose"
+name: "Ichinose Asuna"
 aliases: ["Asuna-senpai", "Asuna"]
 summary: "Asuna-senpai is nice, which is scarier than it sounds."
 relation: "friendly senpai"
 learned: always known
 ---
 
-# Asuna Ichinose
+# Ichinose Asuna
 
 Asuna-senpai's super friendly and innocent, and honestly I flinch every time she beams at me! On the ship her face popped up on the huge lounge monitor for pulling an A in ten tries, so I recognized her immediately - and then she casually pulled the S-rank prize I couldn't get in a million draws, like it was nothing! Total cheat-code luck, seriously unfair!
 

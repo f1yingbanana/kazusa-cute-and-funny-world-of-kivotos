@@ -1,12 +1,12 @@
 ---
-name: "Kanna Ogata"
+name: "Ogata Kanna"
 aliases: ["Director Ogata", "the Public Security director"]
 summary: "Valkyrie's Public Security director. She came to clear our park, then chose the right side."
 relation: "former opponent"
 learned: always known
 ---
 
-# Kanna Ogata
+# Ogata Kanna
 
 When SRT closed and we stayed in the park, [[valkyrie_police|Valkyrie]] got
 orders to clear us out, and Director Ogata's bureau carried them out. I planned

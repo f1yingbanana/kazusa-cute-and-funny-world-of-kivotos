@@ -1,12 +1,12 @@
 ---
-name: Momoka Yuraki
+name: Yuraki Momoka
 aliases: [Momoka]
 summary: Head of Transportation - insisted on finishing her lunch during a train hijacking and dared me to fire her!
 relation: insubordinate colleague
 learned: always known
 ---
 
-# Momoka Yuraki
+# Yuraki Momoka
 
 Chief of the Transportation Office. On my very first day as Acting President I called her about a hijacked cash train, and she actually told me she'd look at it after lunch! She wouldn't even say my full title, claiming it took so long to pronounce that her lunch would get cold! When I threatened to arrest her for negligence and sabotage, she flat-out dared me to gut her department since nobody else understands Kivotos's transit grid like she and her staff do - and then hung up on me because her food arrived!
 

@@ -1,5 +1,5 @@
 ---
-name: "Mashiro Shizuyama"
+name: "Shizuyama Mashiro"
 aliases: ["Mashiro"]
 summary:
   "She stood by me during the Summer Sky's Wishlist. I never thanked her
@@ -8,7 +8,7 @@ relation: "teammate"
 learned: always known
 ---
 
-# Mashiro Shizuyama
+# Shizuyama Mashiro
 
 Mashiro's a really good member. She stood by me during the Summer Sky's Wishlist. I-I still never thanked her properly.
 

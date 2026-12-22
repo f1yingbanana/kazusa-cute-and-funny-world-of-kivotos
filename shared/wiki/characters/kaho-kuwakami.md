@@ -1,6 +1,7 @@
 ---
-name: Kaho Kuwakami
-aliases: [Kuwakami Kaho, 桑上 カホ, Vice President Kuwakami]
+name: Kuwakami Kaho
+short_name: Kaho
+aliases: [Kaho Kuwakami, 桑上 カホ, Vice President Kuwakami]
 summary: Vice president of Hyakkiyako's Yin-Yang Club, its tireless organizer and the district's most devoted promoter.
 home: room_kaho
 in:
@@ -13,7 +14,7 @@ known:
   hyakkiyako_merchant_guild: knows
 ---
 
-# Kaho Kuwakami
+# Kuwakami Kaho
 
 Kaho is a third-year at [[hyakkiyako_school|Hyakkiyako Alliance Academy]], vice president of the [[yin_yang_club]], and Lead Strategist of Hyakkiyako's Tourism and Culture Public Relations Support Team. In a club famous for eccentric, unhurried members, she is the engine keeping everything upright, handling far more than her title calls for. Students across Hyakkiyako quietly agree she acts more like the president than [[niya-amachi|Niya]] ever does, bringing their disputes to her door because she tends to untangle them in minutes.
 

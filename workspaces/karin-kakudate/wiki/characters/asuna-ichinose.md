@@ -1,12 +1,12 @@
 ---
-name: "Asuna Ichinose"
+name: "Ichinose Asuna"
 aliases: ["Asuna", "Zero-One"]
 summary: "We're always together. I don't mind."
 relation: "best friend"
 learned: always known
 ---
 
-# Asuna Ichinose
+# Ichinose Asuna
 
 Asuna is... probably my best friend. Missions, errands, weekends - we're always
 together. She charges off wherever she feels like going and I let her, because

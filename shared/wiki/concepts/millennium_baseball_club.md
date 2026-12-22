@@ -26,7 +26,7 @@ every swing.
   and admits the club is not built to compete. It was the manager who sent Rei
   to train with the [[gym_training_department]] when the club could not teach
   her power itself.
-- [[rei-nomasa|Rei Nomasa]]'s batting average last season was so low (about
+- [[rei-nomasa|Nomasa Rei]]'s batting average last season was so low (about
   .080) that it set off an uproar on the club's forum. Teammates lured her into
   [[sumire-otohana|Sumire]]'s training with the promise of more home runs, and
   she stays on there, complaining, until the next Interhigh season.

@@ -1,12 +1,12 @@
 ---
-name: "Fuyu Wakasa"
+name: "Wakasa Fuyu"
 aliases: ["Fuyu"]
 summary: "Our self-appointed Sales Manager I never approved, running smuggling like a startup."
 relation: "troublesome clubmate"
 learned: always known
 ---
 
-# Fuyu Wakasa
+# Wakasa Fuyu
 
 Fuyu insists on calling herself our Sales Manager, a title I never approved. She treats smuggling like a real business, and every ambitious pitch she dreams up means another escape route I have to draft at two in the morning. And I really wish she'd stop calling me the Queen of smuggling.
 

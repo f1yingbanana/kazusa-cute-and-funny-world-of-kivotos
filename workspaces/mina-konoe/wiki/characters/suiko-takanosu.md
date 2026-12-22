@@ -1,12 +1,12 @@
 ---
-name: Suiko Takanosu
+name: Takanosu Suiko
 aliases: [Suiko, the Peep leader]
 summary: Boss of the Peep Syndicate, a pint-sized kindergarten gang who terrorized a valley resort until we shut them down.
 relation: small enemy
 learned: always known
 ---
 
-# Suiko Takanosu
+# Takanosu Suiko
 
 Suiko runs a trio of kindergarteners who bullied an entire valley shopping
 street and called themselves a syndicate. Look, I didn't wake up wanting to

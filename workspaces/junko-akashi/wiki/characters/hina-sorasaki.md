@@ -1,12 +1,12 @@
 ---
-name: "Hina Sorasaki"
+name: "Sorasaki Hina"
 aliases: ["Hina", "the Head Prefect"]
 summary: "The Head Prefect. We run from her, and she always catches us anyway."
 relation: "the one who catches us"
 learned: always known
 ---
 
-# Hina Sorasaki
+# Sorasaki Hina
 
 Hina's the one who tracks us down every single time. Blow up a dining hall, hide truffles in underwear, sneak out past curfew - there she is at the end of the road with her Prefects! Sat in her holding cells plenty with the others. Worst part isn't when she looks angry; it's when she just looks dead tired.
 

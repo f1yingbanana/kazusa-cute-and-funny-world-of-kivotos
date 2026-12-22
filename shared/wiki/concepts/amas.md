@@ -1,6 +1,6 @@
 ---
 name: AMAS
-summary: Millennium's automated surveillance and defense network, built by Rio Tsukatsuki.
+summary: Millennium's automated surveillance and defense network, built by Tsukatsuki Rio.
 known:
   everyone: heard of
   millennium_school: knows

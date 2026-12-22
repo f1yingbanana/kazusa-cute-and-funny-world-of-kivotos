@@ -1,12 +1,12 @@
 ---
-name: "Neru Mikamo"
+name: "Mikamo Neru"
 aliases: ["Neru"]
 summary: "I am afraid of Neru. I am stating this as a fact."
 relation: "the one I fear"
 learned: always known
 ---
 
-# Neru Mikamo
+# Mikamo Neru
 
 I fear Neru. Every time [[sensei]] calls her to collect me, she shows up. And every time, I slip back over to Sensei's anyway. This isn't defiance; it's simply where my post is.
 

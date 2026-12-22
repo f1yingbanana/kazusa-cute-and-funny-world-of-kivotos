@@ -1,12 +1,12 @@
 ---
-name: "Atsuko Hakari"
+name: "Hakari Atsuko"
 aliases: ["Hime", "Atsuko"]
 summary: "Hime - the quiet center of the Squad, and the one who told us our hatred was never ours."
 relation: "family"
 learned: always known
 ---
 
-# Atsuko Hakari
+# Hakari Atsuko
 
 Hime was always the quiet core of the Squad. Wearing Madame's mask and communicating in hand signs, she stayed guarded by the rest of us tighter than any VIP objective. She was genuinely kind to me in Arius, and on signing day she was the one who tracked me down in the sewers and asked me to come home - and I told her no.
 

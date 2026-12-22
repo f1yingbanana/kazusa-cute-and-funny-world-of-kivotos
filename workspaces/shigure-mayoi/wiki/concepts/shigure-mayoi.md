@@ -1,5 +1,5 @@
 ---
-name: "Shigure Mayoi"
+name: "Mayoi Shigure"
 summary: "All the practical tricks winter, bears, and a freezing kitchen have taught me out at the Former Institute."
 learned: always known
 ---

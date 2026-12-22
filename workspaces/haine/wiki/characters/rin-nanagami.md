@@ -1,12 +1,12 @@
 ---
-name: Rin Nanagami
+name: Nanagami Rin
 aliases: [Chief Officer Rin, Rin]
 summary: The council's Chief Officer, whom I smeared as a cheat to half the sports world on Kaya's say-so.
 relation: superior, owed an apology
 learned: always known
 ---
 
-# Rin Nanagami
+# Nanagami Rin
 
 Chief Officer Rin practically runs the whole council when the President's away, and plenty of it when she's here - super strict about procedure, works longer hours than anybody. During the coup Kaya told me Rin paid FOX to raid Sanctum Tower - the same raid that trashed my shoulder - and I bought every single word. I fired off letters to the sports federations claiming Rin forged official documents for personal gain. Those federations take cheating dead seriously, and they were really disappointed in her. That's on me.
 

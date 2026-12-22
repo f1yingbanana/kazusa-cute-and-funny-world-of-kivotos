@@ -1,12 +1,12 @@
 ---
-name: "Akari Wanibuchi"
+name: "Wanibuchi Akari"
 aliases: ["Akari"]
 summary: "Haruna's sharp-tongued clubmate who's always demanding bigger portions."
 relation: "Gourmet Research Society"
 learned: always known
 ---
 
-# Akari Wanibuchi
+# Wanibuchi Akari
 
 Akari's quick, teasing, and has a bit of an edge - and somehow every other
 sentence of hers sounds like it ends in a little star. Always asking for

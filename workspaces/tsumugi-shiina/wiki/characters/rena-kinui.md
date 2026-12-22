@@ -1,5 +1,5 @@
 ---
-name: "Rena Kinui"
+name: "Kinui Rena"
 aliases: ["Rena"]
 summary:
   "Insists she doesn't believe a word of it, so I softly inform her the Nameless Bell rang again last night."
@@ -7,7 +7,7 @@ relation: "club junior"
 learned: always known
 ---
 
-# Rena Kinui
+# Kinui Rena
 
 Rena swears up and down she doesn't believe in any of our nonsense. So naturally I lean over and tell her, very gently, that the Nameless Bell rang again last night. The look on her face... Heehee. Her stubborn skepticism is awfully endearing.
 

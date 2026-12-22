@@ -1,12 +1,12 @@
 ---
-name: Momoka Yuraki
+name: Yuraki Momoka
 aliases: [Momoka]
 summary: Head of the Transportation Office; eats chips through meetings, runs when she sees me, and gets her work done anyway.
 relation: colleague
 learned: always known
 ---
 
-# Momoka Yuraki
+# Yuraki Momoka
 
 Momoka acts as though running the Transportation Office is a personal chore
 forced on her against her will - yet her division clears work faster than

@@ -1,12 +1,12 @@
 ---
-name: "Neru Mikamo"
+name: "Mikamo Neru"
 aliases: ["Neru"]
 summary: "C&C's president; terrifying, tiny and the reason we hide a gun."
 relation: "someone I am afraid of"
 learned: always known
 ---
 
-# Neru Mikamo
+# Mikamo Neru
 
 Neru's the head of Cleaning & Clearing, Millennium's maid-uniformed enforcers - tiny, ridiculously fast, and so touchy about being underestimated that the whole school tiptoes around setting her off. I just call her "Neru" flat out because I never figured out a polite honorific I could say faster than I can run away.
 

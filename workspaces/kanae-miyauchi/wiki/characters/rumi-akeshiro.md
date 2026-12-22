@@ -1,12 +1,12 @@
 ---
-name: Rumi Akeshiro
+name: Akeshiro Rumi
 aliases: [President Rumi, Rumi]
 summary: President of the Black Tortoise Promenade, my daily caterer, and the silver-tongued schemer who roped me into her valley plot!
 relation: friendly rival
 learned: always known
 ---
 
-# Rumi Akeshiro
+# Akeshiro Rumi
 
 For two people sitting on opposite sides of Shanhaijing's oldest feud, President
 Rumi and I get along wonderfully! Her kitchen keeps me fed, and I generously

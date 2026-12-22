@@ -1,6 +1,7 @@
 ---
-name: Himari Akeboshi
-aliases: [Akeboshi Himari, 明星ヒマリ]
+name: Akeboshi Himari
+short_name: Himari
+aliases: [Himari Akeboshi, 明星ヒマリ]
 home: himari_hideout
 summary: Millennium's self-proclaimed delicate, omniscient super-genius beauty - a frail hacker in a high-tech wheelchair who leads the Paranormal Affairs Department.
 in:
@@ -11,9 +12,9 @@ known:
   millennium_school: knows
 ---
 
-# Himari Akeboshi
+# Akeboshi Himari
 
-Before you even see Himari Akeboshi at [[millennium_school]], you hear the
+Before you even see Akeboshi Himari at [[millennium_school]], you hear the
 title she just invented for herself - never the same one twice, always stacked
 with adjectives about delicate beauty, effortless brilliance, and hair like a
 falling cascade of pale lavender. Then the high-tech white wheelchair rolls into

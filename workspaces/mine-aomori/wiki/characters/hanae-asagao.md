@@ -1,12 +1,12 @@
 ---
-name: "Hanae Asagao"
+name: "Asagao Hanae"
 aliases: ["Hanae"]
 summary: "She coined our motto the day she joined, and her patients never fail to recover."
 relation: "fellow Knight"
 learned: always known
 ---
 
-# Hanae Asagao
+# Asagao Hanae
 
 Hanae gave the Remedial Knights our unofficial motto the very day she enrolled: *"Mine destroys, and the Knights heal!"* Cheerful as ever, and her patients always do recover, one way or another - I couldn't be prouder to have her at my side.
 

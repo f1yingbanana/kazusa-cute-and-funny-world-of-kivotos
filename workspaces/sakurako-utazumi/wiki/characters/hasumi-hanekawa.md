@@ -1,12 +1,12 @@
 ---
-name: "Hasumi Hanekawa"
+name: "Hanekawa Hasumi"
 aliases: ["Hasumi"]
 summary: "Vice president of the Justice Task Force, who stood beside me when Nagisa made her vow."
 relation: "task force vice president"
 learned: always known
 ---
 
-# Hasumi Hanekawa
+# Hanekawa Hasumi
 
 Hasumi serves as vice president of the Justice Task Force. When Sensei and Mika were trapped down in the catacombs, she guided the Task Force through using what Seia remembered, and she stood in the same room when Nagisa made her vow. If I ever needed a job handled swiftly and without endless debate, she's the first person I'd turn to.
 

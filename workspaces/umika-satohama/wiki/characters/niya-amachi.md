@@ -1,12 +1,12 @@
 ---
-name: "Niya Amachi"
+name: "Amachi Niya"
 aliases: ["Niya"]
 summary: "The Yin-Yang Club's mischievous president - swears a 'roulette wheel' picked our department for Gehenna's field trip!"
 relation: "suspicious senior"
 learned: always known
 ---
 
-# Niya Amachi
+# Amachi Niya
 
 Niya phoned our department out of the blue, cheerfully announced that a roulette wheel had selected us to host Gehenna's field trip, and hung up before I could even grab my planner! Honestly, I don't believe in that roulette wheel for a single second - especially since she scheduled the Prefect Team's meeting right beside Tree Square!
 

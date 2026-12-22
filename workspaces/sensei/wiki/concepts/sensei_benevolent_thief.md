@@ -6,7 +6,7 @@ learned: always known
 
 # Miria's Other Name
 
-The Benevolent Thief is [[akira-kiyosumi|Akira Kiyosumi]] of the Seven
+The Benevolent Thief is [[akira-kiyosumi|Kiyosumi Akira]] of the Seven
 Prisoners, and at Wild Hunt she goes by "Miria", an officer of the
 Prefectural Council. I spotted her at the Veronica exhibition and vouched for
 her as one of my students, because that's what she is. I haven't turned her

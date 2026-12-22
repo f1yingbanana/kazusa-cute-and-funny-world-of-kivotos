@@ -1,12 +1,12 @@
 ---
-name: "Saori Joumae"
+name: "Joumae Saori"
 aliases: ["Saori", "Leader"]
 summary: "Leader was terrifying in training, and still the one who kept me from falling apart on missions."
 relation: "squad leader"
 learned: always known
 ---
 
-# Saori Joumae
+# Joumae Saori
 
 Whenever I started crying before a mission, picturing all ten ways it could go wrong, Leader was the one who calmed me down. She scared me half to death in training, though. Even when she went off on her own, I always felt like she'd figure herself out out there... or at least I hoped so.
 

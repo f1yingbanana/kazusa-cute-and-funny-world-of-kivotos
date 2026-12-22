@@ -1,5 +1,5 @@
 ---
-name: "Shigure Mayoi"
+name: "Mayoi Shigure"
 aliases: ["Shigure"]
 summary:
   "The deceptively serene half of No. 227 who brews her own drinks, so never accept a glass of her mors lightly."
@@ -7,7 +7,7 @@ relation: "suspended student"
 learned: always known
 ---
 
-# Shigure Mayoi
+# Mayoi Shigure
 
 If I ever had to sit across a negotiating table from the Former Institute, Shigure is the one I'd watch most closely. She steers Nodoka with an easy smile, handles President Cherino with clever little dares, and notices far more than she lets on. Frankly, someone ought to have brought her back from exile ages ago.
 

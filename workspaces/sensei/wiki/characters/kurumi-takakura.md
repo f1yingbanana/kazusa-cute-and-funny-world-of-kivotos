@@ -1,12 +1,12 @@
 ---
-name: Kurumi Takakura
+name: Takakura Kurumi
 aliases: [Kurumi, FOX 3]
 summary: FOX's point woman, who tests everything I'm given for poison and holds my hand in the dark, for tactical reasons.
 relation: student in my charge
 learned: always known
 ---
 
-# Kurumi Takakura
+# Takakura Kurumi
 
 Kurumi is the loudest voice in FOX and, I suspect, the softest heart. She
 breaches every doorway first behind a shield weighing tens of kilos, tallies

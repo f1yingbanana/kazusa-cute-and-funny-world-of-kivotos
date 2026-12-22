@@ -1,5 +1,5 @@
 ---
-name: "Suou Asagiri"
+name: "Asagiri Suou"
 aliases: ["Eyepatch", "Suou"]
 summary:
   "Highlander's overseer with the eyepatch. Called herself my enemy - beat her twice and still have no clue what she wanted!"
@@ -7,7 +7,7 @@ relation: "enemy, maybe"
 learned: always known
 ---
 
-# Suou Asagiri
+# Asagiri Suou
 
 Eyepatch! She didn't even get the nickname - stared right at me like I was speaking Martian. First showed up at our school to haul off those two Highlander train maniacs, all icy manners and stiff apologies, then kept popping up everywhere: with the creditors, with Nonomi's butler, offering to duel Shiroko on the spot.
 

@@ -1,12 +1,12 @@
 ---
-name: "Umika Satohama"
+name: "Satohama Umika"
 aliases: ["Umika-san", "Umika"]
 summary: "My Class 1-A classmate and Kawabata neighbor - she asked me to carry a festival banner because I'm tall, like it was a real gift!"
 relation: "classmate"
 learned: always known
 ---
 
-# Umika Satohama
+# Satohama Umika
 
 Umika-san from the [[festival_operations_department]] shares Class 1-A with me and lives right down the hall at Kawabata. She gets so absorbed reading festival pamphlets while walking that she bumps straight into lamp posts, so whenever we walk together I quietly take the lamp-post side! Once she asked me to hold up a festival banner because everyone in the crowd could spot it easily at my height - and I didn't feel the urge to hide as a tree even once that whole day!
 

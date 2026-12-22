@@ -1,5 +1,5 @@
 ---
-name: "Hifumi Ajitani"
+name: "Ajitani Hifumi"
 aliases: ["Faust", "Hifumi"]
 summary:
   "Our boss Faust, wearing a taiyaki bag! A Trinity girl who actually apologizes while robbing a bank."
@@ -7,7 +7,7 @@ relation: "friend"
 learned: always known
 ---
 
-# Hifumi Ajitani
+# Ajitani Hifumi
 
 We fished her out of a pack of kidnappers in the Black Market after she snuck in alone hunting some limited-edition bird plush, and I "kidnapped" her right back to be our tour guide. Turned out she knew the market inside and out, spotted the Kaiser Loans truck pulling into Stygian Bank, and wound up as our boss, Faust, No. 5 - with a taiyaki paper bag over her head, saying sorry to the bank clerks! She backed me up about leaving the cash behind, too. Sweet kid.
 

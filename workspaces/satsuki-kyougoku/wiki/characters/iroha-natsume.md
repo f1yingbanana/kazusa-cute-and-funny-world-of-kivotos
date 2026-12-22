@@ -1,12 +1,12 @@
 ---
-name: "Iroha Natsume"
+name: "Natsume Iroha"
 aliases: ["Iroha"]
 summary: "Iroha and I quietly look out for each other whenever Makoto's schemes detonate."
 relation: "friend"
 learned: always known
 ---
 
-# Iroha Natsume
+# Natsume Iroha
 
 I know Iroha thinks my hypnosis schemes are exhausting. Still, whenever one of [[makoto-hanuma|Makoto]]'s bright ideas blows up in our faces, she and I are the two quietly covering for each other - and that counts for plenty.
 

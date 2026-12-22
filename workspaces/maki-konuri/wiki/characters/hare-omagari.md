@@ -1,5 +1,5 @@
 ---
-name: "Hare Omagari"
+name: "Omagari Hare"
 aliases: ["Hare-senpai", "Hare"]
 summary:
   "Hare-senpai says she doesn't want trouble, but I just tell her it's a test
@@ -8,7 +8,7 @@ relation: "clubmate"
 learned: always known
 ---
 
-# Hare Omagari
+# Omagari Hare
 
 Hare-senpai always swears she wants to stay out of trouble, and then I go "but
 this is the ultimate field test for your new gear!" and she's in! Works every

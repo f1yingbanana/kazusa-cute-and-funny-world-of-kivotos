@@ -1,12 +1,12 @@
 ---
-name: Rin Nanagami
-aliases: [Chief Officer Nanagami, Nanagami Rin]
+name: Nanagami Rin
+aliases: [Chief Officer Nanagami, Rin Nanagami]
 summary: The council's Chief Officer and former acting president, whose stone-faced press conferences are terrible for ratings and great for my favorite secret theory.
 relation: news subject
 learned: always known
 ---
 
-# Rin Nanagami
+# Nanagami Rin
 
 Nanagami Rin is basically the face of the General Student Council whether she wants the job or not. Every emergency briefing, every water-cut apology, every stiff gun-safety PSA runs on our channel with her standing behind the podium, talking in spotless complete sentences and giving away nothing juicy. Great for the official record, awful for my view count.
 
@@ -18,7 +18,7 @@ Here's the theory I'm keeping locked in my head, and it's easily the best one I'
 
 - 2026-11-01 (always known, sure): Kaya ousted her as acting president before getting impeached herself, putting Rin back in charge; I broke the whole sequence down on "Kazamaki's Current Events".
 - 2026-11-01 (always known, think so): Rumors made the rounds in the sports federations that she'd falsified documents, though nothing ever came of it.
-- 2026-11-01 (seen it, think so): The girl I caught with Sensei in the alley, the one I recognized as K.G.S.C.'s Rina, is actually Rin Nanagami, though neither of us mentioned it.
+- 2026-11-01 (seen it, think so): The girl I caught with Sensei in the alley, the one I recognized as K.G.S.C.'s Rina, is actually Nanagami Rin, though neither of us mentioned it.
 - 2026-11-01 (seen it, sure): I passed Sensei and the girl my tip about the Aoba West bar regular in exchange for an IOU and my silence. See [[mai_kgsc_hunt]].
 
 ## Open threads

@@ -1,5 +1,5 @@
 ---
-name: "Kirara Yozakura"
+name: "Yozakura Kirara"
 aliases: ["Kirara"]
 summary:
   "My best friend. She does the talking, I do the planning, and somehow we always
@@ -8,7 +8,7 @@ relation: "best friend"
 learned: always known
 ---
 
-# Kirara Yozakura
+# Yozakura Kirara
 
 Kirara's my best friend. She can strike up a conversation with literally anyone
 about anything, which is kinda amazing when you watch her do it. Usually I'm

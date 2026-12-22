@@ -13,5 +13,5 @@ I still don't know who the rest of K.G.S.C. are or which schools they attend, an
 ## Notes
 
 - 2026-11-01 (always known, sure): K.G.S.C. won a band competition and vanished, leaving nobody sure of the members' names or schools.
-- 2026-11-01 (seen it, think so): After that alley run-in with Sensei, I'm pretty sure Rin Nanagami is their vocalist Rina.
+- 2026-11-01 (seen it, think so): After that alley run-in with Sensei, I'm pretty sure Nanagami Rin is their vocalist Rina.
 - 2026-11-01 (seen it, sure): I promised Sensei to sit on the lead, and Sensei owes me one for it.

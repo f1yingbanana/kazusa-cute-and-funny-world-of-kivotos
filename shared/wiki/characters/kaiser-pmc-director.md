@@ -60,7 +60,7 @@ trespassers on private property, and with one phone call had their credit
 rating cut to the minimum: the interest rose 3,000 per cent and he demanded a
 300-million-yen deposit within the week. His advice was that they drop out
 and transfer, since the debt "was never theirs". Days later, when
-[[hoshino-takanashi|Hoshino Takanashi]] signed away her place at school, he
+[[hoshino-takanashi|Takanashi Hoshino]] signed away her place at school, he
 declared Abydos finished, shelled the town under an eviction order and
 announced that Kaiser would take over the school as "Kaiser Training
 Academy".

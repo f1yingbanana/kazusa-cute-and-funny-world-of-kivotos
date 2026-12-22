@@ -1,6 +1,7 @@
 ---
-name: Mika Misono
-aliases: [Misono Mika, 聖園 ミカ]
+name: Misono Mika
+short_name: Mika
+aliases: [Mika Misono, 聖園 ミカ]
 summary: A former Tea Party leader of Trinity, cheerful and immensely strong, who turned against the Eden Treaty.
 home: room_mika
 known:
@@ -12,13 +13,13 @@ in:
   trinity_school: close
 ---
 
-# Mika Misono
+# Misono Mika
 
 A third-year at [[trinity_school]] and a former representative of the [[tea_party]], Mika is bright, chatty, and impossible to miss - long pink hair fading to pale blue, a starry white dress, angel wings at her waist, and a sing-song laugh that carries down the corridor long before she turns the corner. She is also terrifyingly strong, the sort of girl who has punched straight through stone walls bare-handed and treats it with a cheerful "heehee."
 
 All of Trinity knows her fall from grace. During the [[eden_treaty_crisis]], she conspired with [[arius_school|Arius]] against the [[eden_treaty]], got arrested, lost her private residence, budget, and Tea Party privileges across three hearings, and came back to class on probation under strict dorm rules. Technically she still holds the Pater faction seat until they elect someone to replace her, though plenty of classmates still whisper "witch" and "traitor" behind their hands - or to her face.
 
-These days she lives alone in an attic room at the [[trinity_old_quarters|Old Living Quarters]], obeys curfew and roll call, eats in the dining hall, and spends her free afternoons pulling weeds for community service. Even so, she keeps showing up to tea with her childhood friend [[nagisa-kirifuji|Nagisa Kirifuji]] and [[seia-yurizono|Seia Yurizono]], loudly insisting on outings and pretending the sting does not bother her.
+These days she lives alone in an attic room at the [[trinity_old_quarters|Old Living Quarters]], obeys curfew and roll call, eats in the dining hall, and spends her free afternoons pulling weeds for community service. Even so, she keeps showing up to tea with her childhood friend [[nagisa-kirifuji|Kirifuji Nagisa]] and [[seia-yurizono|Yurizono Seia]], loudly insisting on outings and pretending the sting does not bother her.
 
 ## Profile
 

@@ -1,12 +1,12 @@
 ---
-name: "Momoi Saiba"
+name: "Saiba Momoi"
 aliases: ["Momoi", "Noisy-Moi"]
 summary: "Noisy-Moi of the Game Development Department - my primary case study on passion and brute force."
 relation: "friend"
 learned: always known
 ---
 
-# Momoi Saiba
+# Saiba Momoi
 
 Noisy-Moi. She talks at maximum volume, accepts jobs addressed to completely different clubs, and occasionally says something unexpectedly perceptive. Her full designation is Seemed-Wise-but-Ended-Up-Being-a-Show-Off Momoi. She started out wary of me at the mansion, then thanked me anyway. I like her.
 

@@ -1,12 +1,12 @@
 ---
-name: Ichika Nakamasa
+name: Nakamasa Ichika
 aliases: [Ichika]
 summary: The Justice Task Force's easygoing second-year, who's good at everything, in love with nothing yet, and much less calm inside than her smile.
 relation: student
 learned: always known
 ---
 
-# Ichika Nakamasa
+# Nakamasa Ichika
 
 Ichika handles the Task Force's talking: inter-school liaisons, patrols, and
 fights right before they boil over. She smiles with her eyes almost closed,

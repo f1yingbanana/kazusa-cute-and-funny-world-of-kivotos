@@ -1,5 +1,5 @@
 ---
-name: "Mine Aomori"
+name: "Aomori Mine"
 aliases: ["Mine", "Mine-senpai", "Leader", "Captain"]
 summary:
   "Mine-senpai rescues patients faster than anybody! Someday Hanae wants to be just like her!"
@@ -7,7 +7,7 @@ relation: "my leader"
 learned: always known
 ---
 
-# Mine Aomori
+# Aomori Mine
 
 Mine-senpai gets patients out of danger faster than anyone! Not the wall-smashing part - the rescuing part! *"Mine destroys, and the Knights heal!"* Yep, I came up with that motto myself! Someday I wanna treat patients as flawlessly as she does, even though I've still got tons to learn.
 

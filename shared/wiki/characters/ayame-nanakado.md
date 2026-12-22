@@ -1,7 +1,9 @@
 ---
-name: Ayame Nanakado
+name: Nanakado Ayame
+short_name: Ayame
 aliases:
   - 七稜 アヤメ
+  - Ayame Nanakado
 home: room_ayame
 summary: The former president of Hyakkiyako's Hyakkaryouran Resolution Council, a celebrated "generational talent" who vanished for months and is now officially back.
 in:
@@ -12,11 +14,11 @@ known:
   hyakkiyako_school: knows
 ---
 
-# Ayame Nanakado
+# Nanakado Ayame
 
-Ayame Nanakado was the president of the
+Nanakado Ayame was the president of the
 [[hyakkaryouran_resolution_council|Hyakkaryouran Resolution Council]] at
-[[hyakkiyako_school|Hyakkiyako]] before [[nagusa-goryou|Nagusa Goryou]], and
+[[hyakkiyako_school|Hyakkiyako]] before [[nagusa-goryou|Goryou Nagusa]], and
 for years the student the whole district leaned on. By the council's records
 she settled a hundred and twenty-seven conflicts on her own. People called her
 a generational talent and held her up as a model.

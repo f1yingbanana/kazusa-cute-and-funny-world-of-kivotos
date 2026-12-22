@@ -1,12 +1,12 @@
 ---
-name: Hanako Urawa
+name: Urawa Hanako
 aliases: [Hanako]
 summary: The Trinity girl on the Ark's bridge who dissects archives the way I dissect networks, and meddles with velvet gloves.
 relation: bridge colleague
 learned: always known
 ---
 
-# Hanako Urawa
+# Urawa Hanako
 
 Hanako strolled into our briefing carrying archives from three separate
 Trinity factions and voiced the exact quantum-superposition hypothesis for the

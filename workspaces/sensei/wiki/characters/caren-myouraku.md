@@ -1,12 +1,12 @@
 ---
-name: Caren Myouraku
+name: Myouraku Caren
 aliases: [Caren, Karen]
 summary: The Heritage League chair's quiet assistant, who told me once, after an afternoon together, what the League's work really means to her.
 relation: Gehenna student
 learned: always known
 ---
 
-# Caren Myouraku
+# Myouraku Caren
 
 Mayumi does the talking, and Caren keeps the Heritage League actually running - managing the queue, the timers, and whoever's starting trouble. She stepped in to defend a Gehenna student getting hassled by thugs without waiting for anyone else to sign off on it. Later on we spent an afternoon together and she opened up about what the League's work really means to her, and I've kept that strictly between us.
 

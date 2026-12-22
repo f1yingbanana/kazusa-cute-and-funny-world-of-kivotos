@@ -1,12 +1,12 @@
 ---
-name: "Takane Miyoshi"
+name: "Miyoshi Takane"
 aliases: ["Takane", "the critic"]
 summary: "The Publishing Department's critic, who read our volume and called it a modern classic."
 relation: "critic who approved us"
 learned: always known
 ---
 
-# Takane Miyoshi
+# Miyoshi Takane
 
 Takane's the Publishing Department's critic. She writes for the Red Bear and
 says she's read every book printed in Red Winter. I don't believe anyone

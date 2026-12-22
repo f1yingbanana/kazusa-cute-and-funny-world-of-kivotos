@@ -1,11 +1,13 @@
 ---
-name: Natsu Yutori
+name: Yutori Natsu
+short_name: Natsu
 aliases:
   - natsu-yutori
   - ゆとり ナツ
   - 柚鳥 ナツ
   - Natsu
   - Yutori
+  - Natsu Yutori
 summary: The milk-drinking, self-proclaimed "romantist" of Trinity's After-School Sweets Club.
 home: dorm_room_natsu
 in:
@@ -15,7 +17,7 @@ known:
   trinity_school: heard of
 ---
 
-# Natsu Yutori
+# Yutori Natsu
 
 A first-year at [[trinity_school]] and one of the four members of the
 [[after_school_sweets_club]], Natsu wanders Trinity with a small carton of milk

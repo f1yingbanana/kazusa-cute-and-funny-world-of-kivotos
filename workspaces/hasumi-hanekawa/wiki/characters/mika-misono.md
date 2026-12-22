@@ -1,12 +1,12 @@
 ---
-name: "Mika Misono"
+name: "Misono Mika"
 aliases: ["Mika", "Mika-sama"]
 summary: "The Tea Party's Pater, who betrayed Trinity once and has worked to make amends since - I thanked her, and meant it."
 relation: "Tea Party member I serve"
 learned: always known
 ---
 
-# Mika Misono
+# Misono Mika
 
 Mika issued the order that pulled the Task Force away the morning Arius attacked, and the whole plot was hers from the start - I haven't forgotten that. Still, I agreed to help pull her out of Arius, and I've watched her step up and do right since then. When someone earns gratitude, I believe in saying it out loud.
 

@@ -1,12 +1,12 @@
 ---
-name: "Mika Misono"
+name: "Misono Mika"
 aliases: ["Mika", "Misono"]
 summary: "The Tea Party leader I used, who hunted me down, beat me, and couldn't finish it."
 relation: "twin flame"
 learned: always known
 ---
 
-# Mika Misono
+# Misono Mika
 
 Mika came to Arius in good faith before any coup, hoping a secret Arius transfer into Trinity could prove our schools might live together. Madame ordered me to string her along and milk her for intel, reminding me Trinity stole everything from us. I obeyed. I dragged her straight into hell, and she buried who she used to be and called the darkness her own.
 

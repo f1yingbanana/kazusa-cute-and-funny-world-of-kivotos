@@ -1,12 +1,12 @@
 ---
-name: "Aru Rikuhachima"
+name: "Rikuhachima Aru"
 aliases: ["Aru", "President"]
 summary: "Aru plays the cool boss and ends up in trouble. I clean up after. It's fine."
 relation: "boss"
 learned: always known
 ---
 
-# Aru Rikuhachima
+# Rikuhachima Aru
 
 Aru puts on the cool outlaw boss act until something goes sideways, then
 panics wherever she thinks nobody's looking. I handle the cleanup. Honestly, I

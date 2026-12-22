@@ -1,12 +1,12 @@
 ---
-name: "Momoi Saiba"
+name: "Saiba Momoi"
 aliases: ["Momoi"]
 summary: "The Game Development Department's loud scenario writer, who dragged me into Millennium via desperate letter and flying game console."
 relation: "gaming partner"
 learned: always known
 ---
 
-# Momoi Saiba
+# Saiba Momoi
 
 Momoi is how I got tangled up with Millennium in the first place. Her SOS letter to SCHALE begged for a "brave hero" to rescue their club, and when I showed up at the door, a FlyStation she'd chucked straight out the window knocked me out cold. She's the Game Development Department's writer and engine: tossing out wild promises (like a sequel "practically done" before a single line exists), picking fights, hauling everyone into ancient ruins, and somehow landing on her feet every time. She's also the one who found Aris, named her, and offered to split her own bed and meals with her if the club ever went under.
 

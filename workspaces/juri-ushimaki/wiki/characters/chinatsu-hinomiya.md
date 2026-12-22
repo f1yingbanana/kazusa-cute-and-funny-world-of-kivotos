@@ -1,12 +1,12 @@
 ---
-name: "Chinatsu Hinomiya"
+name: "Hinomiya Chinatsu"
 aliases: ["Chinatsu"]
 summary: "A calm Prefect who gently asked what happened with the pancake."
 relation: "Prefect Team"
 learned: always known
 ---
 
-# Chinatsu Hinomiya
+# Hinomiya Chinatsu
 
 Chinatsu from the Prefect Team is always so calm and careful - she asked me nicely what happened in the café kitchen and treated the whole thing like an accident. I felt grateful and totally mortified at the exact same time! Plus she knew right away who to call when Iori went missing.
 

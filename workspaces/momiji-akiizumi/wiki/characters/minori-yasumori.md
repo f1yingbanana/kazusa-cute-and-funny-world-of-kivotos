@@ -1,12 +1,12 @@
 ---
-name: "Minori Yasumori"
+name: "Yasumori Minori"
 aliases: ["Minori"]
 summary: "Leads the Labor Party; she actually reads our books, even if she did declare war on us."
 relation: "reader and enemy"
 learned: always known
 ---
 
-# Minori Yasumori
+# Yasumori Minori
 
 Minori leads the Labor Party, and her people borrow books and visit the library
 more than almost anyone else in Red Winter, which I'm really grateful for! She

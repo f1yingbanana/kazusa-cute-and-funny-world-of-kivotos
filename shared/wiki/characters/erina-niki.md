@@ -1,6 +1,7 @@
 ---
-name: Erina Niki
-aliases: [Erina, エリナ, 二木 エリナ, Vice Representative]
+name: Niki Erina
+short_name: Erina
+aliases: [Erina Niki, Erina, エリナ, 二木 エリナ, Vice Representative]
 summary: "Chemist and vice representative of [[red_winter_special_class_183]], perpetual sniffle, always eyeing the road down the mountain."
 in:
   red_winter_special_class_183: close
@@ -8,9 +9,9 @@ in:
 home: room_erina
 ---
 
-# Erina Niki
+# Niki Erina
 
-Erina Niki is the chemist and vice representative of
+Niki Erina is the chemist and vice representative of
 [[red_winter_special_class_183|No. 183 Special Class]] at
 [[red_winter_school]], exiled up to remote
 [[red_winter_facility_183|Facility No. 183]] after an accident in her
@@ -45,7 +46,7 @@ never wastes a minute when she actually gets a pass off the mountain.
 Life at No. 183 keeps its three students cooped up until their disciplinary
 confinement is lifted, and the isolation wears on Erina constantly. She runs
 the class's chemistry work while class representative
-[[anna-niki|Anna Niki]] - a year older, same surname by pure coincidence, zero
+[[anna-niki|Niki Anna]] - a year older, same surname by pure coincidence, zero
 relation - handles the mechanical engineering.
 
 Most days Erina also takes over the [[red_winter_183_kitchen|mess kitchen]],

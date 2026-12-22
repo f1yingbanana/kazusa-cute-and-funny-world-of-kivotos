@@ -1,12 +1,12 @@
 ---
-name: "Sakurako Utazumi"
+name: "Utazumi Sakurako"
 aliases: ["Sakurako"]
 summary: "Head of the Sisterhood - the one who walked straight in and arrested me."
 relation: "the one who arrested me"
 learned: always known
 ---
 
-# Sakurako Utazumi
+# Utazumi Sakurako
 
 The Sisterhood used to stay strictly out of Tea Party politics, until Sakurako broke tradition, marched in from the cathedral side, and arrested me for plotting against my fellow hosts - super calm about the whole thing, too. Ever since, the Sisterhood sits right at the big table alongside the Tea Party and Remedial Knights. She also vouched for Azusa-chan and sent her sisters down into the catacombs to help pull me out.
 

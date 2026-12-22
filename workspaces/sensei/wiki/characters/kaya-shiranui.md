@@ -1,12 +1,12 @@
 ---
-name: Kaya Shiranui
+name: Shiranui Kaya
 aliases: [Kaya]
 summary: The former Chief of Defense who staged a coup, tried to buy SCHALE, and now sits alone in the Corrections Bureau awaiting trial.
 relation: former adversary
 learned: always known
 ---
 
-# Kaya Shiranui
+# Shiranui Kaya
 
 When I first met Kaya at Valkyrie she was all polish and sparkle - pouring
 tea, laughing lightly, walking me through how the council operates before

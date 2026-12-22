@@ -20,7 +20,7 @@ Since then I walk D.U. in sunglasses asking careful questions. Kirara and Erika 
 - 2026-11-01 (always known, sure): I unsealed the President's chest alone in her storage room by reading its motto aloud after a voiceprint check, finding the watch-like Staff of Shaqed inside and informing Sensei afterward.
 - 2026-11-01 (always known, sure): My photo of the two of us erased the President overnight, and when asked to describe her, the council officers couldn't even agree - Haine described Kaya's pink hair before guessing black.
 - 2026-11-01 (always known, sure): At the Triad Drink Bar, Orwell claimed nothing inside the rewritten story can disprove her unless we log contradictions on social media until they tip into a black swan; Sensei took Orwell's local instance into the Chest while ARONA and Plana rotate covering Sensei's work.
-- 2026-11-01 (always known, sure): Mai Kazamaki passed Sensei the tip about the bar regular (still unfound), leaving Sensei owing her a favor.
+- 2026-11-01 (always known, sure): Kazamaki Mai passed Sensei the tip about the bar regular (still unfound), leaving Sensei owing her a favor.
 - 2026-11-01 (always known, sure): I conduct my inquiries in sunglasses off the record, though Plana caught me tailing Sensei.
 - 2026-11-01 (always known, sure): I haven't yet linked the anonymous "To Rinny" photo envelope directly to this rewrite, since the four of us who examined it have no hard tie yet.
 

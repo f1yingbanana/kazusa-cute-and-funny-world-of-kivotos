@@ -1,12 +1,12 @@
 ---
-name: "Nagusa Goryou"
+name: "Goryou Nagusa"
 aliases: ["Nagusa", "the Hyakkaryouran president"]
 summary: "The Hyakkaryouran's president, sitting right beside me in 3-A while still doubting she's earned the title."
 relation: "classmate, counterpart"
 learned: always known
 ---
 
-# Nagusa Goryou
+# Goryou Nagusa
 
 Nagusa leads the Hyakkaryouran, the other half of Hyakkiyako's balance: they guard, we mediate. When she walked away, I watched the entire academy tilt sideways and deliberately kept my hands off, because coming back only works when someone chooses it themselves. Even now she carries herself like she's borrowing somebody else's shoes.
 

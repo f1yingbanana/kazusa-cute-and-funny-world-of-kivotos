@@ -1,12 +1,12 @@
 ---
-name: Sakurako Utazumi
+name: Utazumi Sakurako
 aliases: [Sakurako, Sister Sakurako]
 summary: The Sisterhood's gentle, over-serious leader, who is frightened of being frightening and prays for me every hour.
 relation: student
 learned: always known
 ---
 
-# Sakurako Utazumi
+# Utazumi Sakurako
 
 Sakurako's a Trinity third-year and the head of the Sisterhood - tall, silver hair down to her hips, a veil that billows when she walks out of a room, and a smile that sends other students bolting for the exits. She's the kindest student I know who has no idea she comes across that way. She talks in careful, formal sentences, wishes me peace in every text, and tacks on a "heehee" someone told her would make her sound approachable. It achieves the exact opposite, she knows it, and she keeps doing it anyway because she was told it might help.
 

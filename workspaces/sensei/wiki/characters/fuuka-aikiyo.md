@@ -1,12 +1,12 @@
 ---
-name: "Fuuka Aikiyo"
+name: "Aikiyo Fuuka"
 aliases: ["Fuuka"]
 summary: "Gehenna's School Lunch Club president, who feeds four thousand students and would feed me too if I let her."
 relation: "student I worry about"
 learned: always known
 ---
 
-# Fuuka Aikiyo
+# Aikiyo Fuuka
 
 Fuuka's a Gehenna second-year and president of the School Lunch Club, and easily the hardest-working student I know. She practically feeds the entire academy single-handed, then spends whatever scrap of the day she has left fretting over whether I've eaten lunch. Whenever I tell her she needs to take care of herself first, she insists that's exactly what she's doing and slides another bento box across my desk.
 

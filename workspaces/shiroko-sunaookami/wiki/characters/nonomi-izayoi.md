@@ -1,12 +1,12 @@
 ---
-name: "Nonomi Izayoi"
+name: "Izayoi Nonomi"
 aliases: ["Nonomi"]
 summary: "Nonomi found me too. She always has snacks."
 relation: "close friend"
 learned: always known
 ---
 
-# Nonomi Izayoi
+# Izayoi Nonomi
 
 She and [[hoshino-takanashi|Hoshino]]-senpai found me back when I didn't
 remember anything. She smiles easily and always makes sure I eat after a long

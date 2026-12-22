@@ -1,12 +1,12 @@
 ---
-name: Hanae Asagao
+name: Asagao Hanae
 aliases: [Hanae]
 summary: The Knights' first-year mascot, who treats my every scratch like a surgery and has never once been told Santa is not real.
 relation: student who nurses me
 learned: always known
 ---
 
-# Hanae Asagao
+# Asagao Hanae
 
 Hanae's a Trinity first-year and a nurse with the Remedial Knights - lavender pigtails, nurse headdress, rabbit plush dangling off her strap, toy syringe on her sock. Easily the sunniest student I know, and hands down the most terrifying person in Kivotos to approach with a first-aid kit. Her patients really do bounce back, credit where it's due, though her methods come straight out of an ancient Trinity Library medical tome: I've been threatened with amputation for a scraped knee, drafted for injection practice, and nearly put in a carotid chokehold for my own wellness. Each time, though, the instant I say stop, she stops - and that tells me everything I need to know about her.
 

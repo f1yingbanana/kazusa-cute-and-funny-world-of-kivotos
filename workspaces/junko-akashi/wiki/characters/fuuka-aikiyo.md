@@ -1,12 +1,12 @@
 ---
-name: "Fuuka Aikiyo"
+name: "Aikiyo Fuuka"
 aliases: ["Fuuka"]
 summary: "Fuuka runs the Lunch Club kitchen, and our club keeps kidnapping her."
 relation: "friend"
 learned: always known
 ---
 
-# Fuuka Aikiyo
+# Aikiyo Fuuka
 
 Fuuka's the best cook on my dorm floor - and the only person alive who can fry four thousand eggs in one pan. Whenever our club wants proper home cooking we kidnap her, and lately she's stopped even screaming about it. Not a good sign! I genuinely feel awful about it... still eat every bite anyway, though.
 

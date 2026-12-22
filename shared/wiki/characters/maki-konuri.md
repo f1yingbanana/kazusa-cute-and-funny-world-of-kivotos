@@ -1,6 +1,7 @@
 ---
-name: Maki Konuri
-aliases: [Maki, 小塗マキ, Konuri Maki]
+name: Konuri Maki
+short_name: Maki
+aliases: [Maki, 小塗マキ, Maki Konuri]
 home: room_maki
 summary: A red-haired Veritas hacker and graffiti artist at Millennium who can't leave a gray wall alone.
 in:
@@ -10,7 +11,7 @@ known:
   everyone: heard of
 ---
 
-# Maki Konuri
+# Konuri Maki
 
 Maki is a first-year at [[millennium_school]] and the youngest spark of
 [[veritas]] - the one who designed the club's emblem and wears it in bright pink

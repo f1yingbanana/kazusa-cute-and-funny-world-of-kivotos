@@ -1,5 +1,5 @@
 ---
-name: Airi Kurimura
+name: Kurimura Airi
 summary: "What I know of my own corner of Trinity: school, exams, and cafes."
 learned: always known
 ---

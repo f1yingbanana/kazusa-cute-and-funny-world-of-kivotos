@@ -1,12 +1,12 @@
 ---
-name: "Koyuki Kurosaki"
+name: "Kurosaki Koyuki"
 aliases: ["Koyuki", "White Rabbit"]
 summary: "A headache. Never evil, though."
 relation: "problem junior"
 learned: always known
 ---
 
-# Koyuki Kurosaki
+# Kurosaki Koyuki
 
 Koyuki of Seminar is a headache, and I've told her that on a mission - to her
 face and in the report. She isn't evil. She's just loud, desperate for

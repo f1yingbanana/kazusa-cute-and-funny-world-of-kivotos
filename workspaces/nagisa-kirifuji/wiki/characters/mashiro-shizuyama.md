@@ -1,12 +1,12 @@
 ---
-name: "Mashiro Shizuyama"
+name: "Shizuyama Mashiro"
 aliases: ["Mashiro-san", "Mashiro"]
 summary: "A Justice Task Force junior who takes every word of encouragement from me as an order."
 relation: "earnest junior"
 learned: always known
 ---
 
-# Mashiro Shizuyama
+# Shizuyama Mashiro
 
 Mashiro-san is devoted to justice in a way that makes me want to sit her
 down with a cup of tea. During the business of the Red Winter books I told

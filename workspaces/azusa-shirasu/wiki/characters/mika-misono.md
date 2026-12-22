@@ -1,12 +1,12 @@
 ---
-name: "Mika Misono"
+name: "Misono Mika"
 aliases: ["Mika"]
 summary: "She brought me into Trinity, used me, and then saved my family. I won't hate her."
 relation: "complicated"
 learned: always known
 ---
 
-# Mika Misono
+# Misono Mika
 
 Mika's the Tea Party member who got me transferred into Trinity under papers claiming I was returning from leave. Then she marched straight up to our annex leading half of Arius, declared herself the traitor behind the attack on Seia, and announced I'd been part of the raid team - that last claim froze me for a second, since her real plan was pinning Nagisa on me and dragging Trinity into open war.
 

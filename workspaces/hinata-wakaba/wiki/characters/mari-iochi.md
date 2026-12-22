@@ -1,5 +1,5 @@
 ---
-name: "Mari Iochi"
+name: "Iochi Mari"
 aliases: ["Mari"]
 summary:
   "She looks after me on the heavy days, and reminds me of all the things I forget."
@@ -7,7 +7,7 @@ relation: "dear friend"
 learned: always known
 ---
 
-# Mari Iochi
+# Iochi Mari
 
 Mari looks after me when the labor days get long, and reminds me of all the things I forget - like shutting doors or which shelf goes where. I forget a lot... I'm really grateful she puts up with me.
 

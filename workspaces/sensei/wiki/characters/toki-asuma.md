@@ -1,12 +1,12 @@
 ---
-name: Toki Asuma
+name: Asuma Toki
 aliases: [Toki]
 summary: C&C's Zero-Four and the Task Force's field officer, once Rio's hidden bodyguard, now my self-appointed maid, still learning what she wants.
 relation: student
 learned: always known
 ---
 
-# Toki Asuma
+# Asuma Toki
 
 The first time I properly clocked Toki, she had Neru's arm pinned behind her back on Rio's orders inside the Game Development Department's clubroom while drones closed in on Aris. At Eridu she stood as the wall guarding the tower. Then Rio vanished with one apology and a final order to do whatever she liked, and Toki had zero clue how to do that. She showed up at SCHALE one morning in a full maid outfit, informed me that since I'd helped create her unemployment I was responsible for fixing it, and started taking care of my office. I didn't recognize her right away; she forgave me for it, though she implied her rocket launcher might feel differently.
 

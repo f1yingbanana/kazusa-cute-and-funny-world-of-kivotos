@@ -1,12 +1,12 @@
 ---
-name: "Yuuka Hayase"
+name: "Hayase Yuuka"
 aliases: ["Yuuka"]
 summary: "Seminar's treasurer, who processed my enrollment and gave Aris and me a place at Millennium."
 relation: "senior at Seminar"
 learned: always known
 ---
 
-# Yuuka Hayase
+# Hayase Yuuka
 
 The club calls her the evil accountant of Millennium and Aris is afraid of
 her. I am not. She keeps budgets, demands results and hates waste, which are

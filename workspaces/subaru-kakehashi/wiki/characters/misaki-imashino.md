@@ -1,12 +1,12 @@
 ---
-name: "Misaki Imashino"
+name: "Imashino Misaki"
 aliases: ["Imashino"]
 summary: "She sits on the aqueduct steps while I play harmonica and never once tells me to knock it off."
 relation: "quiet neighbor"
 learned: always known
 ---
 
-# Misaki Imashino
+# Imashino Misaki
 
 Imashino from the Squad spends her afternoons sitting out on the old aqueduct steps, the exact spot where I practise harmonica. Neither of us says a word. She doesn't walk off when I start playing and she never tells me to quit, which I'd like to think counts for something.
 

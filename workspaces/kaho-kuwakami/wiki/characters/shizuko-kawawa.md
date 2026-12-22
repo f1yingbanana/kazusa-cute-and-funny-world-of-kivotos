@@ -1,12 +1,12 @@
 ---
-name: "Shizuko Kawawa"
+name: "Kawawa Shizuko"
 aliases: ["Shizuko", "President Kawawa"]
 summary: "President of the Festival Operations Department, whose permit filings arrive spotless and ahead of deadline."
 relation: "festival counterpart"
 learned: always known
 ---
 
-# Shizuko Kawawa
+# Kawawa Shizuko
 
 Shizuko manages both the [[festival_operations_department]] and [[momoyodou]] at once, yet her permit applications still arrive complete, accurate, and ahead of schedule, which is far more than I can say for my own president. Every Sunday I sit at her back table over matcha to review the upcoming festival calendar. I know full well that her clumsy poster-girl act is pure theater, and I've never once seen her let it crack in front of a customer. From one strategist to another, I respect her deeply.
 

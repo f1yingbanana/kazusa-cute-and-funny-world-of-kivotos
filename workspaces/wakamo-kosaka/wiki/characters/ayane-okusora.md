@@ -1,5 +1,5 @@
 ---
-name: "Ayane Okusora"
+name: "Okusora Ayane"
 aliases: ["Ayane", "the spectacled secretary"]
 summary:
   "Abydos's worried secretary, who dreaded what Shiroko and I would do if we clashed and flew Sensei away at sunset."
@@ -7,7 +7,7 @@ relation: "bystander"
 learned: always known
 ---
 
-# Ayane Okusora
+# Okusora Ayane
 
 Ayane is the anxious planner of Abydos, and honestly she had every reason to worry. She dreaded the moment Shiroko and I would finally cross paths, and she was clever enough to propose the scrap helicopter that actually drove me back. I have to respect her for being the one girl on that island who truly grasped the stakes, even though I still hold it against her that she flew Darling back to SCHALE at sunset.
 

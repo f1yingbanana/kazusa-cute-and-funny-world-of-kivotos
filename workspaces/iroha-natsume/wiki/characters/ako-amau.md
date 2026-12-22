@@ -1,12 +1,12 @@
 ---
-name: "Ako Amau"
+name: "Amau Ako"
 aliases: ["Ako"]
 summary: "Hina's right hand, who actually runs the Prefect Team's troops."
 relation: opponent
 learned: always known
 ---
 
-# Ako Amau
+# Amau Ako
 
 Ako's Hina's Senior Administrator. When Makoto ordered that audit, her excuse was that Ako - not Hina - actually runs the Prefect Team's troops. I sliced nearly their whole training budget away. Ako isn't going to forgive that anytime soon, and honestly, I can't blame her.
 

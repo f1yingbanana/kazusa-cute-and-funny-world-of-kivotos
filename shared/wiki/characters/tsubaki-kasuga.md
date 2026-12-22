@@ -1,6 +1,7 @@
 ---
-name: Tsubaki Kasuga
-aliases: [Tsubaki, the Sleeping Beauty, 春日ツバキ]
+name: Kasuga Tsubaki
+short_name: Tsubaki
+aliases: [Tsubaki Kasuga, Tsubaki, the Sleeping Beauty, 春日ツバキ]
 summary: The napping president of Hyakkiyako's Etiquette Training Society, known across Kivotos as the Sleeping Beauty.
 home: room_tsubaki
 in:
@@ -10,7 +11,7 @@ known:
   everyone: heard of
 ---
 
-# Tsubaki Kasuga
+# Kasuga Tsubaki
 
 Tsubaki is a second-year at [[hyakkiyako_school|Hyakkiyako Alliance Academy]] and president of the [[etiquette_training_society]], a club devoted to manners, discipline, and traditional conduct. Across Hyakkiyako and beyond, everyone knows her as the "Sleeping Beauty" - a girl who can nod off anywhere at any hour, cheerfully leaving the club's daily paperwork and schedules to [[mimori-mizuha|Mimori]]. Slow-spoken and perpetually half-asleep, she still carries a quiet reputation for being astonishingly strong.
 

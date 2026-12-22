@@ -1,12 +1,12 @@
 ---
-name: "Aris Tendou"
+name: "Tendou Aris"
 aliases: ["Aris"]
 summary: "A loud Millennium girl lugging a giant railgun - who casually repeated something Sensei said about me in front of everyone."
 relation: "comrade in arms"
 learned: always known
 ---
 
-# Aris Tendou
+# Tendou Aris
 
 I recognized her name from a Millennium incident file before we got grouped
 together during the Chroma crisis, so I kept half an eye on her. Then she

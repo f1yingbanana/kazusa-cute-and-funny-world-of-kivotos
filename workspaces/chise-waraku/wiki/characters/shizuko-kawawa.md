@@ -1,12 +1,12 @@
 ---
-name: "Shizuko Kawawa"
+name: "Kawawa Shizuko"
 aliases: ["Shizuko", "little raccoon"]
 summary: "Shizuko runs the festivals and watches the money. She makes a raccoon face when she's mad, and I followed her anyway."
 relation: "festival person"
 learned: always known
 ---
 
-# Shizuko Kawawa
+# Kawawa Shizuko
 
 Shizuko is president of the Festival Operations Department, and she really does look like a raccoon. I told her that the day Sensei first visited, and she didn't seem happy about it. The way I talk always confuses her and makes her shout. On the Momoyodou trip, President Niya told me to come back, though I stayed with Shizuko instead because she was marching off into the islands and someone needed to walk alongside her. She and Mimori lost the card tournament final aboard the Golden Fleece, so I stepped in and won it for her team. She was convinced fast money was the shortest road, even though it turned out not to be.
 

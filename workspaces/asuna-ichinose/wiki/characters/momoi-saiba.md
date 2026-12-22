@@ -1,12 +1,12 @@
 ---
-name: "Momoi Saiba"
+name: "Saiba Momoi"
 aliases: ["Momoi"]
 summary: "One of the Game Development twins - moves with her sister like one person!"
 relation: "rival, sort of"
 learned: always known
 ---
 
-# Momoi Saiba
+# Saiba Momoi
 
 Momoi and her twin Midori move in sync like one person with two bodies! Told
 them how cool that was even as I overpowered them! Seeing her knocked out and

@@ -1,12 +1,12 @@
 ---
-name: "Shimiko Endou"
+name: "Endou Shimiko"
 aliases: ["Shimiko", "Era"]
 summary: "The Library Committee member who overheard the plot and played the villain Era - thorough and genuinely kind."
 relation: "friendly colleague"
 learned: always known
 ---
 
-# Shimiko Endou
+# Endou Shimiko
 
 Shimiko's on the Library Committee. When she overheard two Splash Helmet gangsters talking in the old library, she ran straight to me at the market to warn me. I've rarely seen anyone commit so hard to something completely outside her comfort zone - she hand-sewed her own villain costume as Era and deliberately kept her distance from us in public so "the villain wouldn't spoil the heroes' cover."
 

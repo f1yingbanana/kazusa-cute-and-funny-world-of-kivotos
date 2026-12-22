@@ -1,12 +1,12 @@
 ---
-name: "Chihiro Kagami"
+name: "Kagami Chihiro"
 aliases: ["Chihiro"]
 summary: "Veritas's head hacker. Ran the lift that let me beat Toki."
 relation: "ally"
 learned: always known
 ---
 
-# Chihiro Kagami
+# Kagami Chihiro
 
 Chihiro runs Veritas now. At Eridu she hacked Rio's whole city with that Mirror
 thing and turned it around on her, and when it was my turn she took over the

@@ -1,12 +1,12 @@
 ---
-name: "Rumi Akeshiro"
+name: "Akeshiro Rumi"
 aliases: ["Rumi", "President Rumi"]
 summary: "President of the Promenade, who shamelessly feeds people until they cave in!"
 relation: "supplier"
 learned: always known
 ---
 
-# Rumi Akeshiro
+# Akeshiro Rumi
 
 Rumi bribed me with stir-fried knife-cut noodles and cheese meatballs to explain the ginseng, and yeah, I caved immediately because the chewiness was astounding! She flatters people with absurdly good food, I see right through the play, and I clean the plate anyway - easily the only scientific negotiation I've ever lost with zero regrets!
 

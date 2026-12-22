@@ -1,12 +1,12 @@
 ---
-name: "Iori Shiromi"
+name: "Shiromi Iori"
 aliases: ["Iori"]
 summary: "The Prefect who inspects my kitchen down to the last corner - and takes it dead seriously."
 relation: "inspector"
 learned: always known
 ---
 
-# Iori Shiromi
+# Shiromi Iori
 
 Iori's strict and fair, and when she runs a kitchen inspection she checks
 corners nobody else even thinks to look at. I appreciate that - rules are rules,

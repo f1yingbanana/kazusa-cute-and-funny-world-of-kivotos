@@ -1,12 +1,12 @@
 ---
-name: "Reijo Kayama"
+name: "Kayama Reijo"
 aliases: ["Reijo", "Rei"]
 summary: "Rumi's bodyguard, who talks like a movie detective and is super nice to the kids."
 relation: "friendly Promenade guard"
 learned: always known
 ---
 
-# Reijo Kayama
+# Kayama Reijo
 
 Reijo is Rumi's bodyguard and talks like every single day is straight out of a noir detective movie. She pouts whenever someone teases her, she's always warm to me and the Garden kids, and she insists she's already cool - which, honestly, I think she is!
 

@@ -1,12 +1,12 @@
 ---
-name: "Meru Himeki"
+name: "Himeki Meru"
 aliases: ["Meru", "Meruri", "the author"]
 summary: "My author, my debtor, and the best product the Front has."
 relation: "author and debtor"
 learned: always known
 ---
 
-# Meru Himeki
+# Himeki Meru
 
 Meru writes for the Knowledge Liberation Front and I print her. She calls me a
 crook, and I let her, because the numbers are on my side. She's proud, she hates

@@ -1,12 +1,12 @@
 ---
-name: "Erika Hatami"
+name: "Hatami Erika"
 aliases: ["Erika"]
 summary: "Kirara's best friend, cool and kind, with a shotgun in leopard print."
 relation: "friend of a friend"
 learned: always known
 ---
 
-# Erika Hatami
+# Hatami Erika
 
 Erika's Kirara's bestie and the other half of the Sparkle Club - and since we fought on the same side in the Resistance, she's a friend of mine too! Looks super cool, and actually is super cool. Haven't landed a proper interview with her yet - she doesn't seem to care about having an audience at all, which naturally makes me want to give her one!
 

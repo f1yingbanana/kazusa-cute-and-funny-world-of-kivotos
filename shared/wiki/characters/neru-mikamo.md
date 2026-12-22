@@ -1,6 +1,7 @@
 ---
-name: Neru Mikamo
-aliases: [Double O, Mikamo Neru, 美甘 ネル]
+name: Mikamo Neru
+short_name: Neru
+aliases: [Double O, Neru Mikamo, 美甘 ネル]
 summary: The pint-sized, short-fused leader of Millennium's Cleaning & Clearing - codename Double O, unbeaten on record, and itching for a scrap.
 home: room_neru
 known:
@@ -10,9 +11,9 @@ in:
   millennium_school: close
 ---
 
-# Neru Mikamo
+# Mikamo Neru
 
-Short, sharp-eyed, and spoiling for a fight, Neru Mikamo is a third-year at
+Short, sharp-eyed, and spoiling for a fight, Mikamo Neru is a third-year at
 [[millennium_school]] and the leader of [[cleaning_and_clearing]], the school's
 elite maid unit. Under her codename "Double O" - a mark of guaranteed victory - she
 carries an unbeaten mission record and a reputation as one of the two strongest

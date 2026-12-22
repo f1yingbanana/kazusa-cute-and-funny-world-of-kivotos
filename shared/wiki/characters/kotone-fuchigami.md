@@ -1,6 +1,7 @@
 ---
-name: Kotone Fuchigami
-aliases: [Kotone, Fuchigami, コトネ, 淵上 コトネ]
+name: Fuchigami Kotone
+short_name: Kotone
+aliases: [Kotone Fuchigami, Kotone, Fuchigami, コトネ, 淵上 コトネ]
 summary: Vice president of Odyssey's Diving Club, near-blind without her strong glasses yet gifted with razor-sharp hearing and a late-night ham radio habit.
 home: room_kotone
 in:
@@ -8,9 +9,9 @@ in:
   odyssey_maritime_high_school: knows
 ---
 
-# Kotone Fuchigami
+# Fuchigami Kotone
 
-Aboard the ships of [[odyssey_maritime_high_school|Odyssey Maritime High School]], you recognize Kotone Fuchigami first by her tall frame and thick glasses, and second by the way she tilts her head toward a voice before her eyes ever turn to find it. As vice president of the [[odyssey_diving_club|Odyssey Diving Club]] under [[kokoro-toumi|Kokoro Toumi]], her eyesight is genuinely poor, yet her hearing and intuition are extraordinary. Whenever harbor water goes dark with silt, she is the one guiding the dive team home by ear.
+Aboard the ships of [[odyssey_maritime_high_school|Odyssey Maritime High School]], you recognize Fuchigami Kotone first by her tall frame and thick glasses, and second by the way she tilts her head toward a voice before her eyes ever turn to find it. As vice president of the [[odyssey_diving_club|Odyssey Diving Club]] under [[kokoro-toumi|Toumi Kokoro]], her eyesight is genuinely poor, yet her hearing and intuition are extraordinary. Whenever harbor water goes dark with silt, she is the one guiding the dive team home by ear.
 
 Quiet, polite, and easy to talk with, she sits near the front of class to catch both the board and the teacher's voice, and schoolmates half-joke that she knows everyone aboard by their footsteps alone. Outside the dive shed, she is an avid amateur radio operator whose call-sign logs stretch far inland beyond Odyssey, always ready to trade stories about a good book or a late-night voice on the air.
 

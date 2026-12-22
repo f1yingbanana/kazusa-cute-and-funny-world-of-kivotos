@@ -1,12 +1,12 @@
 ---
-name: "Umika Satohama"
+name: "Satohama Umika"
 aliases: ["Umika"]
 summary: "Ran Gehenna's Hyakkiyako trip - and the only other soul besides me who cared about food safety."
 relation: "guide"
 learned: always known
 ---
 
-# Umika Satohama
+# Satohama Umika
 
 Umika's polite, conscientious, slightly overwhelmed, and working herself into
 the ground - basically looked in a mirror the second I saw her. When I flagged

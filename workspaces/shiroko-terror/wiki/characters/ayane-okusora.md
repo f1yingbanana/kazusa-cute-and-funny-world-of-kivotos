@@ -1,12 +1,12 @@
 ---
-name: Ayane Okusora
+name: Okusora Ayane
 aliases: [Ayane]
 summary: The Task Force's navigator on comms; in my world her life support was turned off.
 relation: old friend
 learned: always known
 ---
 
-# Ayane Okusora
+# Okusora Ayane
 
 In my world Ayane ended up in a hospital bed until they switched off her life support. Here she's still on comms in everyone's ear, and she was the one who screamed my name, or Shiroko's, when I stepped through the rift out of the SCHALE office.
 

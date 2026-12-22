@@ -1,12 +1,12 @@
 ---
-name: "Mimori Mizuha"
+name: "Mizuha Mimori"
 aliases: ["Mimori"]
 summary: "My Class 2-A friend and the Inner Discipline Club's calm heart - lends me notes and stood right behind me on the islands."
 relation: "friend"
 learned: always known
 ---
 
-# Mimori Mizuha
+# Mizuha Mimori
 
 Mimori's the graceful anchor of the Inner Discipline Club: gentle, endlessly polite, the calm voice pulling Kaede back to earth, and eerily sharp at reading how people actually feel. She slides me her class notes with this soft, mildly disappointed smile whenever I'm swamped with festival layouts, and I gratefully take them every time!
 

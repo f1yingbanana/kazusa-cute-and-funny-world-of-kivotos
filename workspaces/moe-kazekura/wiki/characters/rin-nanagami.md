@@ -1,12 +1,12 @@
 ---
-name: "Rin Nanagami"
+name: "Nanagami Rin"
 aliases: ["Rin", "the acting president"]
 summary: "The acting president who shut SRT down and sent Sensei after us, before her own council locked her up."
 relation: "administrator"
 learned: always known
 ---
 
-# Rin Nanagami
+# Nanagami Rin
 
 Rin signed the order shutting SRT down, took our gear, and sicced Sensei on
 us at the park. Even knowing she was boxed in by council politics doesn't mean

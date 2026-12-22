@@ -1,12 +1,12 @@
 ---
-name: Nanami Gonokami
+name: Gonokami Nanami
 aliases: ["the Dragon Queen", "the Tide Dragon"]
 summary: "Odyssey's legendary pirate captain, the Dragon Queen, said to read the sea better than any ship's instrument."
 relation: "Odyssey legend"
 learned: always known
 ---
 
-# Nanami Gonokami
+# Gonokami Nanami
 
 Everyone aboard Odyssey has a story about her, and I've listened to most of them across the mess deck. She's our school's most infamous alumna, a captain who commanded a whole fleet and one of the Seven Prisoners now loose somewhere out there. I probably think of her more gently than the police do: to me she sounds like a sailor who read weather by ear and sky. Sometimes I catch myself listening for her on the airwaves the way other sailors scan the horizon, even though I've never heard a trace and don't really expect to.
 

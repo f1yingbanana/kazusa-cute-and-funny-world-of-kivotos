@@ -23,7 +23,7 @@ Around [[usagi_park|Kousagi Park]], everyone also knows him as the feuding neigh
 - **Kind:** Robot
 - **Role:** Leader of the Pursuers of Non-Possessive Happiness
 - **Base:** The Pursuers' Sanctuary in Kousagi Town; old corners of Kousagi Station
-- **Weapons:** The Pursuers carry surprisingly modern firearms. Kaiser Security confiscated his own weapons on arrest; during the Kousagi Station fight he used a pistol and live ammunition lent by Miyako Tsukiyuki
+- **Weapons:** The Pursuers carry surprisingly modern firearms. Kaiser Security confiscated his own weapons on arrest; during the Kousagi Station fight he used a pistol and live ammunition lent by Tsukiyuki Miyako
 - **Manner:** Pompous, theatrical, thin-skinned, instantly resilient; a walking sermon looking for both an audience and a free meal
 
 ## Sermon, Scam & Scramble
@@ -35,7 +35,7 @@ In a real firefight he's far less fierce than his speeches. His followers drift 
 ## Bentos, Rabbits & the Coup
 
 - **Sanctuary & RABBIT Platoon:** When RABBIT Platoon moved into Kousagi Park and stripped the neighbourhood of discarded bentos, scrap wood, and tarps, Descartes had his Pursuers drug and kidnap [[sensei|Sensei]] - assuming Sensei was their commander - and phoned in a ransom demand for every yakiniku bento in town. The rabbits hung up on him twice, only sprinted over when Sensei dangled a nonexistent wagyu bento, and routed his followers while his decorations burned. When Valkyrie's Public Peace Bureau later raided the sanctuary to clear Kousagi Town for Kaiser Construction, Descartes swallowed his pride and begged RABBIT for help; once the redevelopment collapsed and the Pursuers retook their building, he marched to the park to repay his debt with deep-fried chicken bones, sparking another brawl ([[srt_closure_crisis]]).
-- **Kaya's Coup & Kousagi Station:** Under [[kaya-shiranui|Kaya Shiranui]]'s regime, Kaiser Security arrested Descartes on the street for idleness and forced him into a guard uniform at an employment facility. Posted at Kousagi Station with a blank-firing pistol, he learned from Miyako and Sensei that Kaiser planned to blow up the station, immediately turned coat, rallied the Pursuers for a diversionary charge, got beaten back, and fought on inside beside Valkyrie's Public Safety Bureau. Afterward he went on [[mai-kazamaki|Mai Kazamaki]]'s Kronos broadcast as a current-affairs expert, dismissed Kaya's final rant as loser talk, insisted the students arrested beside her weren't SRT, and got cut off mid-recruitment pitch ([[kaya_coup]]).
+- **Kaya's Coup & Kousagi Station:** Under [[kaya-shiranui|Shiranui Kaya]]'s regime, Kaiser Security arrested Descartes on the street for idleness and forced him into a guard uniform at an employment facility. Posted at Kousagi Station with a blank-firing pistol, he learned from Miyako and Sensei that Kaiser planned to blow up the station, immediately turned coat, rallied the Pursuers for a diversionary charge, got beaten back, and fought on inside beside Valkyrie's Public Safety Bureau. Afterward he went on [[mai-kazamaki|Kazamaki Mai]]'s Kronos broadcast as a current-affairs expert, dismissed Kaya's final rant as loser talk, insisted the students arrested beside her weren't SRT, and got cut off mid-recruitment pitch ([[kaya_coup]]).
 
 ## Inside Descartes's Head
 

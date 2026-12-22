@@ -1,12 +1,12 @@
 ---
-name: "Yukari Kadenokouji"
+name: "Kadenokouji Yukari"
 aliases: ["Yukari"]
 summary: "The Hyakkaryouran's youngest member, who came straight to me to file her declaration of intent properly."
 relation: "Hyakkaryouran junior"
 learned: always known
 ---
 
-# Yukari Kadenokouji
+# Kadenokouji Yukari
 
 Yukari came to me directly to submit her declaration of intent for the succession contest, and I processed every line by the book. Coming from the Kadenokouji family, she clearly values proper procedure. Through Kikyou she later learned that our club had quietly sent agents north on the red-sky day, and Niya confirmed it directly to her.
 

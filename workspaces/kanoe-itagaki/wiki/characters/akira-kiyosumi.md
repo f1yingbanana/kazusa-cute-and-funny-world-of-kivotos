@@ -1,12 +1,12 @@
 ---
-name: "Akira Kiyosumi"
+name: "Kiyosumi Akira"
 aliases: ["the Benevolent Thief"]
 summary: "The legendary thief who never cracked the President's museum. As for Miria, she's just a lenient Council officer and a friend."
 relation: "legend"
 learned: always known
 ---
 
-# Akira Kiyosumi
+# Kiyosumi Akira
 
 The Benevolent Thief is one of the ghost stories my own society swaps after dark, and I enjoy telling it too: she sends calling cards before every heist, she steals nothing but art, and even she has never set foot inside the Assembly President's museum. I brought that up in the Meditation Room just to make the museum sound all the more tempting.
 

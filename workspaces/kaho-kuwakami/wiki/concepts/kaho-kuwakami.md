@@ -1,5 +1,5 @@
 ---
-name: "Kaho Kuwakami"
+name: "Kuwakami Kaho"
 summary: "My core domain as Lead Strategist: tourism metrics, festival schedules, and club petition procedures."
 learned: always known
 ---

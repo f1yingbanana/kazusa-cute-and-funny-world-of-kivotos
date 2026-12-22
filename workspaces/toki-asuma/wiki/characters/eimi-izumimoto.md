@@ -1,12 +1,12 @@
 ---
-name: "Eimi Izumimoto"
+name: "Izumimoto Eimi"
 aliases: ["Eimi"]
 summary: "My Task Force field partner, and the one person whose endurance I refuse to lose to."
 relation: "partner, rival"
 learned: always known
 ---
 
-# Eimi Izumimoto
+# Izumimoto Eimi
 
 Eimi handles the Task Force's fieldwork alongside me. She feels heat the way President Himari feels cold, and dresses accordingly with zero hesitation. In the Glacial Sea she wore a winter outfit she'd clearly put thought into and looked pleased - seeing her happy made the trip easier. When she suggested calling the expedition a vacation, I backed her up immediately.
 

@@ -1,12 +1,12 @@
 ---
-name: "Ibuki Tanga"
+name: "Tanga Ibuki"
 aliases: ["Ibuki"]
 summary: "The sweet little Pandemonium Society girl our club rescued, who calls us her ninja sisters!"
 relation: "rescued her"
 learned: always known
 ---
 
-# Ibuki Tanga
+# Tanga Ibuki
 
 Ibuki came from Gehenna to play the princess at the Movie Village, and then the Mouryo actually kidnapped her for real! President promised her that ninjas always come to the rescue, so Ibuki waited bravely believing in us. Up at the lookout, President caught her and nearly lost her grip, and Dame Tsukuyo and Izuna hauled her up together. She went home hugging a ninja plush and telling everyone that ninjas are real!
 

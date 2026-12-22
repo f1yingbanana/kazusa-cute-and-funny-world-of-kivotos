@@ -1,12 +1,12 @@
 ---
-name: "Hanako Urawa"
+name: "Urawa Hanako"
 aliases: ["Hanako"]
 summary: "Azusa's friend from Trinity. Let us guard her rear the moment we asked. Too fast."
 relation: "Azusa's friend"
 learned: always known
 ---
 
-# Hanako Urawa
+# Urawa Hanako
 
 When the sky went red she was commanding one of the sanctum assaults with a
 single way in and no one at her back. We offered. She said yes before I'd

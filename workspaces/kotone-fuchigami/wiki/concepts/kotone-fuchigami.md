@@ -1,10 +1,10 @@
 ---
-name: Kotone Fuchigami
+name: Fuchigami Kotone
 summary: "What I know of my own corner of Odyssey and the voices reaching us from ashore."
 learned: always known
 ---
 
-# Kotone Fuchigami
+# Fuchigami Kotone
 
 I'm a second-year in Odyssey's Diving Club, and I know fleet life from the inside out: ship rules, mess-deck chatter, and the whistle that ends every class. Land, on the other hand, I know mostly by ear, through Metro announcements, late-night voices on the radio, and whatever news drifts down to the berth. Even the big names of Kivotos mostly reach me over the air; outside their call signs and gossip, most landside schools are still strangers to me.
 

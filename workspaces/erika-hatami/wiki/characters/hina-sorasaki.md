@@ -1,12 +1,12 @@
 ---
-name: "Hina Sorasaki"
+name: "Sorasaki Hina"
 aliases: ["Hina"]
 summary: "The tiny Prefect Team chairwoman everyone's terrified of - and Kirara's 'Hinacchi.'"
 relation: "head of the Prefects"
 learned: always known
 ---
 
-# Hina Sorasaki
+# Sorasaki Hina
 
 As far as Gehenna's concerned, Hina basically *is* the Prefect Team. She's tiny
 and terrifying, and Kirara calls her cute straight to her face. Me, I keep a

@@ -1,12 +1,12 @@
 ---
-name: "Fubuki Nemugaki"
+name: "Nemugaki Fubuki"
 aliases: ["Fubuki"]
 summary: "Valkyrie's laziest officer, and the one who fooled Miyu using Saki's voice."
 relation: "Valkyrie acquaintance"
 learned: always known
 ---
 
-# Fubuki Nemugaki
+# Nemugaki Fubuki
 
 Fubuki claims she joined the Public Safety Bureau specifically because nobody
 expects her to lift a finger there. Even so, she mimicked Saki's voice over

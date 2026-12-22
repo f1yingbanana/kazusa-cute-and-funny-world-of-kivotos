@@ -1,12 +1,12 @@
 ---
-name: "Toki Asuma"
+name: "Asuma Toki"
 aliases: ["Toki"]
 summary: "Rio's former maid, who once kidnapped Aris and me and now calls me kind to my face."
 relation: "teammate"
 learned: always known
 ---
 
-# Toki Asuma
+# Asuma Toki
 
 The very first thing Toki said to me when I booted up on that monitor was that she had once abducted Aris and me - delivered deadpan, as if that passed for a normal greeting. She served as Rio's bodyguard at Eridu before transferring to C&C and unofficially attaching herself to us, and now she claims a corner of the Game Development club room sofa as though she holds a lease on it.
 

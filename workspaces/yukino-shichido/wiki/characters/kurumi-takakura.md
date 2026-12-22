@@ -1,12 +1,12 @@
 ---
-name: Kurumi Takakura
+name: Takakura Kurumi
 aliases: [Kurumi, FOX 3]
 summary: FOX 3, our point woman behind the shield - blunt, adaptable, and loyal beyond reason.
 relation: squadmate, friend
 learned: always known
 ---
 
-# Kurumi Takakura
+# Takakura Kurumi
 
 Kurumi goes through every doorway first. She's quick to flare up, faster to adapt under pressure, and stubbornly rejects ghosts - which made the kunekune hunt rough on her, yet she still sprinted across a roof to slap Otogi out of its trance before any of us grasped what was happening.
 

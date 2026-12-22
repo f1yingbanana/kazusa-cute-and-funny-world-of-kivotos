@@ -1,12 +1,12 @@
 ---
-name: "Marina Ikekura"
+name: "Ikekura Marina"
 aliases: ["Marina"]
 summary: "Secretariat officer who loves threatening us with the Self-Reflection Room."
 relation: "Secretariat, opponent"
 learned: always known
 ---
 
-# Marina Ikekura
+# Ikekura Marina
 
 Secretariat Office, and Tomoe's partner out in the snowfields. She threatened
 to toss us into the Self-Reflection Room with the tone of somebody who knows

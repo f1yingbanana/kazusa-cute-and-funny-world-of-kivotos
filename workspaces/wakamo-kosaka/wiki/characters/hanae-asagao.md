@@ -1,5 +1,5 @@
 ---
-name: "Hanae Asagao"
+name: "Asagao Hanae"
 aliases: ["Hanae", "the cheerful nurse"]
 summary:
   "The youngest of the three Remedial Knights at the gate, who started the free-chocolate custom and overheard my Valentine's secret."
@@ -7,7 +7,7 @@ relation: "witness"
 learned: always known
 ---
 
-# Hanae Asagao
+# Asagao Hanae
 
 Hanae is the youngest of the three Remedial Knights, bright and breezy, and she's the one who came up with handing out free chocolate to lonely citizens on Valentine's Day, which is genuinely sweet for a holiday I was actively about to turn upside down. She heard my confession of purpose right there at the gate too, and looked so delighted by it that I actually blushed behind my mask.
 

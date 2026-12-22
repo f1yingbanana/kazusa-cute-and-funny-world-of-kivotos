@@ -1,12 +1,12 @@
 ---
-name: "Momoi Saiba"
+name: "Saiba Momoi"
 aliases: ["Momoi"]
 summary: "Game Development's loud scenario writer - the one who grabbed my emergency gadget without even asking what it did."
 relation: "Game Development"
 learned: always known
 ---
 
-# Momoi Saiba
+# Saiba Momoi
 
 Momoi spent more than two days knocked out in a frenzy, woke up swinging, shouted Rio down twice, and popped my emergency gadget to cover their retreat without once asking for a spec sheet. I built that piece without a name on purpose - it isn't in any manual, and it's the only reason their squad got out cleanly. Sure, she's loud and a little flashy. She's also stubborn enough to brute-force a dying plan until it runs, and in my book that's half of being a meister.
 

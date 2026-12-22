@@ -55,7 +55,7 @@ What every student here has heard of lately: the Game Development
 Department's comeback with a prize-winning game; a night of fighting in
 Seminar's tower, which Seminar ruled a "sanctioned club accident", and a fight
 that wrecked a hallway of an old club building; the President,
-[[rio-tsukatsuki|Rio Tsukatsuki]], resigning and vanishing, leaving Seminar to
+[[rio-tsukatsuki|Tsukatsuki Rio]], resigning and vanishing, leaving Seminar to
 its treasurer and secretary, and later coming back to the post; the
 [[halo_festival|Kivotos Halo Festival]], which Millennium hosted, nearly
 lost when the General Student Council's President disappeared, and at whose

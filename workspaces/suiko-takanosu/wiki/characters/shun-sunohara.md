@@ -1,5 +1,5 @@
 ---
-name: Shun Sunohara
+name: Sunohara Shun
 aliases: [Shun, Instructor Shun]
 summary: "The big Plum Blossom Garden lady who spanked all three of us in front of the whole valley."
 relation: enemy number one

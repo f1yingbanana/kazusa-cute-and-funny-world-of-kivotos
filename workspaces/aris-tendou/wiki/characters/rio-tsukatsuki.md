@@ -1,5 +1,5 @@
 ---
-name: "Rio Tsukatsuki"
+name: "Tsukatsuki Rio"
 aliases: ["Rio"]
 summary:
   "Rio once tried to defeat Aris. Aris forgave her, and now Rio calls Aris a hero."
@@ -7,7 +7,7 @@ relation: "forgiven foe"
 learned: always known
 ---
 
-# Rio Tsukatsuki
+# Tsukatsuki Rio
 
 Rio abducted Aris and tried to shatter Aris's halo out of terror over what
 Aris might become. Aris forgave her anyway - party members understand each

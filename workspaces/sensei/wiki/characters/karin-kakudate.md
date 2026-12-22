@@ -1,12 +1,12 @@
 ---
-name: "Karin Kakudate"
+name: "Kakudate Karin"
 aliases: ["Karin", "Zero-Two", "Catherine"]
 summary: "C&C's sniper: formal, dry and shy, who keeps pretending she needs no help."
 relation: "student"
 learned: always known
 ---
 
-# Karin Kakudate
+# Kakudate Karin
 
 Karin was the first C&C agent to call me weak straight to my face, and also
 the first to take it back. I'd walked straight into the Helmet Gang's hands

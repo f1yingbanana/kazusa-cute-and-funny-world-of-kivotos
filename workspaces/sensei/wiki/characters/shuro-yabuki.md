@@ -1,12 +1,12 @@
 ---
-name: Shuro Yabuki
+name: Yabuki Shuro
 aliases: [Shuro, dear Shuro]
 summary: The bard of Nature's Beauty, who attacked two of Hyakkiyako's festivals; a child I could not leave to her own side's spirits.
 relation: adversary, a kid I worry about
 learned: always known
 ---
 
-# Shuro Yabuki
+# Yabuki Shuro
 
 The first time I ran into her in the Lantern Festival crowd, she was just a small kid quoting ghost stories who asked if I liked cats, recited the missing last line of the letter, and told me I had to stick around until the final page. Her voice rang a faint bell I couldn't quite place at the time. Turned out she'd orchestrated the whole mess: the rumors driving Yukari, Renge, and Kikyou apart, the letter luring me to Hyakkiyako, the Mouryo, the spirits, the broadcast, the Faceless Katashiro. Up on stage her ghosts pinned me down while she threw the ugliest truths she knew in Nagusa's face. When I told her the lies she felt so smug about exposing are ordinary and people are bigger than their worst secrets, she couldn't stand hearing it.
 

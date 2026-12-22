@@ -1,12 +1,12 @@
 ---
-name: "Mai Kazamaki"
+name: "Kazamaki Mai"
 aliases: ["Mai", "the Kronos reporter"]
 summary: "Shinon's partner at Kronos, on the helicopter with her when the train went out live."
 relation: "reporter I blame"
 learned: always known
 ---
 
-# Mai Kazamaki
+# Kazamaki Mai
 
 Mai was riding shotgun in that helicopter with [[shinon-kawaru|Shinon]],
 yelling "breaking news" into a live mic while half the gangs in town shot at

@@ -1,12 +1,12 @@
 ---
-name: "Azusa Shirasu"
+name: "Shirasu Azusa"
 aliases: ["Azusa"]
 summary: "A transfer from Arius whom the Sisterhood vouched for - and who trusted us with everything she knew about the catacombs."
 relation: "student I vouched for"
 learned: always known
 ---
 
-# Azusa Shirasu
+# Shirasu Azusa
 
 Azusa came to Trinity from Arius and enrolled here because the Sisterhood vouched for her papers, with my signature on them. She's in the Make-Up Work Club now. All I ever wanted was for her to be safe and have a real home here, and I'd like to think both are finally within reach.
 

@@ -1,12 +1,12 @@
 ---
-name: "Himari Akeboshi"
+name: "Akeboshi Himari"
 aliases: ["Himari"]
 summary: "Veritas's former president, who apparently had her own Mirror confiscated on purpose."
 relation: "Veritas, former president"
 learned: always known
 ---
 
-# Himari Akeboshi
+# Akeboshi Himari
 
 I only have half the blueprint on this one. Himari deliberately let Seminar confiscate the Mirror so it would sit safely in contraband storage until the day somebody needed it - which is the only reason we got to pull it out for Eridu. Who else was in on that arrangement, or what her endgame was, I still don't know. Nowadays she barely sets foot outside the Super Phenomenon Task Force's hidden room, which tells me plenty on its own.
 

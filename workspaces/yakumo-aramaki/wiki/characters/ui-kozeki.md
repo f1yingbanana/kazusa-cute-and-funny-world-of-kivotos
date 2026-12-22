@@ -1,12 +1,12 @@
 ---
-name: "Ui Kozeki"
+name: "Kozeki Ui"
 aliases: ["Ui"]
 summary: "Keeper of the Old Library, who held me at three metres."
 relation: "Library Committee"
 learned: always known
 ---
 
-# Ui Kozeki
+# Kozeki Ui
 
 Ui keeps the Old Library, calls the books her children, and let us stay at
 three metres. She saw nothing wrong with the book, which was the most welcome

@@ -1,12 +1,12 @@
 ---
-name: "Nodoka Amami"
+name: "Amami Nodoka"
 aliases: ["Nodoka", "the one in Special Class"]
 summary: "Nodoka... The name rings a bell. Special Class? Then she earned it!"
 relation: "suspended student"
 learned: always known
 ---
 
-# Nodoka Amami
+# Amami Nodoka
 
 Nodoka... Nodoka... That name rings a bell! Special Class, right? Then I must've had an amazing reason - I always do! Something about spying, if I remember right.
 

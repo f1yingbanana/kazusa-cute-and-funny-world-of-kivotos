@@ -1,12 +1,12 @@
 ---
-name: Utaha Shiraishi
+name: Shiraishi Utaha
 aliases: [Utaha]
 summary: President of the Engineering Department - builds rockets disguised as speakers and introduced me to exquisite enka.
 relation: fellow club president
 learned: always known
 ---
 
-# Utaha Shiraishi
+# Shiraishi Utaha
 
 Utaha leads the Engineering Department, slaps absurdly innocent names onto
 heavy ordnance, and once blew half a year's budget on a `"remote speaker"`

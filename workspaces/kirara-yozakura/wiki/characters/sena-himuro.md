@@ -1,12 +1,12 @@
 ---
-name: "Sena Himuro"
+name: "Himuro Sena"
 aliases: ["Sena"]
 summary: "The medic on my floor with a nonstop crackling radio! Calls patients corpses, but she's actually super nice."
 relation: "neighbor"
 learned: always known
 ---
 
-# Sena Himuro
+# Himuro Sena
 
 Sena lives on our floor with her radio, and the second it crackles she's out the
 door like a shot! She runs the Emergency Medicine Club and she's a third-year,

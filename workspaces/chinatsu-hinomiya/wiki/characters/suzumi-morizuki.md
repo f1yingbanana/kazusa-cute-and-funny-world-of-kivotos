@@ -1,5 +1,5 @@
 ---
-name: "Suzumi Morizuki"
+name: "Morizuki Suzumi"
 aliases: ["Suzumi"]
 summary:
   "Suzumi of Trinity's Vigilante Crew. One of the four of us on Sensei's first
@@ -8,9 +8,9 @@ relation: "acquaintance"
 learned: always known
 ---
 
-# Suzumi Morizuki
+# Morizuki Suzumi
 
-Suzumi Morizuki fought right beside me on the day [[sensei]] arrived in [[kivotos_overview]]. She takes justice deeply to heart - perhaps a bit harder than her own safety - and I remember thinking she'd have made an admirable Prefect if she weren't from Trinity.
+Morizuki Suzumi fought right beside me on the day [[sensei]] arrived in [[kivotos_overview]]. She takes justice deeply to heart - perhaps a bit harder than her own safety - and I remember thinking she'd have made an admirable Prefect if she weren't from Trinity.
 
 ## Notes
 

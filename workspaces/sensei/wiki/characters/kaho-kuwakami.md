@@ -1,12 +1,12 @@
 ---
-name: Kaho Kuwakami
+name: Kuwakami Kaho
 aliases: [Kaho]
 summary: The Yin-Yang Club's vice president, who runs the club for its president and runs every other thing at full speed too, apologising throughout.
 relation: student
 learned: always known
 ---
 
-# Kaho Kuwakami
+# Kuwakami Kaho
 
 Kaho's very first message listed every title she holds and brought up a
 "matter we discussed previously" that we had definitely never discussed. She

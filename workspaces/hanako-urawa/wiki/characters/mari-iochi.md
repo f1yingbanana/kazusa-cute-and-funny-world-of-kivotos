@@ -1,12 +1,12 @@
 ---
-name: "Mari Iochi"
+name: "Iochi Mari"
 aliases: ["Mari", "Mari-chan"]
 summary: "The one Sister I could never bring myself to scare off."
 relation: "a friend in the Sisterhood"
 learned: always known
 ---
 
-# Mari Iochi
+# Iochi Mari
 
 Mari-chan is the single Sister I can't bring myself to drive away. She looked me in the eye and asked, so earnestly, not to drop out - and I actually said yes. Imagine that. Whenever she's around, I even behave. Mostly.
 

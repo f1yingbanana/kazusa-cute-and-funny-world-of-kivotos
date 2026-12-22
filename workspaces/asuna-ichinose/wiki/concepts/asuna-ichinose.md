@@ -1,10 +1,10 @@
 ---
-name: "Asuna Ichinose"
+name: "Ichinose Asuna"
 summary: "Stuff about myself I don't usually blurt out!"
 learned: always known
 ---
 
-# Asuna Ichinose
+# Ichinose Asuna
 
 I'm super lucky - okay, I know that a little, even if I never really connect it
 to what happens! When something works out I figure I had a great hunch, and

@@ -1,5 +1,5 @@
 ---
-name: "Cherino Renkawa"
+name: "Renkawa Cherino"
 aliases: ["President Cherino", "the President", "the Great Leader", "Cherino"]
 summary:
   "Her schedule, her favorite pudding, the exact minute she grows sleepy: caring for her is my pride and joy."
@@ -7,7 +7,7 @@ relation: "my President"
 learned: always known
 ---
 
-# Cherino Renkawa
+# Renkawa Cherino
 
 President Cherino is the reason I rise before the hot water runs out every morning. I know her daily rhythm, her favorite pudding, and the exact minute her eyelids start drooping after lunch. Nobody else in Red Winter could tend to her properly, and serving at her side is a genuine honor.
 

@@ -1,5 +1,5 @@
 ---
-name: "Shun Sunohara"
+name: "Sunohara Shun"
 aliases: ["Shun"]
 summary:
   "Keeper of the Plum Blossom children, of an age she would politely prefer nobody calculate."
@@ -7,7 +7,7 @@ relation: "classmate"
 learned: always known
 ---
 
-# Shun Sunohara
+# Sunohara Shun
 
 Shun has watched over the little ones of the [[plum_blossom_garden]] for rather
 longer than anyone in Class 3-A dares to count, and she would thank all of us

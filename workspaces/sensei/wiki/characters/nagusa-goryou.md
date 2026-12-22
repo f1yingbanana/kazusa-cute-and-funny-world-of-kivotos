@@ -1,12 +1,12 @@
 ---
-name: Nagusa Goryou
+name: Goryou Nagusa
 aliases: [Nagusa, chicken skewer girl]
 summary: Hyakkaryouran's president, who calls herself a mysterious beauty with a deadpan face and stood crying on a burning stage because losing her friends scared her worse than being exposed.
 relation: student
 learned: always known
 ---
 
-# Nagusa Goryou
+# Goryou Nagusa
 
 When I first met Nagusa properly, she was casually munching yakitori in the middle of a Mouryo ambush while claiming she was just an ordinary, slightly mystical, fairly cute student whose haori was pure cosplay. Calling her "chicken skewer girl" earned me a grudge she hasn't fully dropped yet, even though she's gone through plenty of skewers sitting next to me since.
 

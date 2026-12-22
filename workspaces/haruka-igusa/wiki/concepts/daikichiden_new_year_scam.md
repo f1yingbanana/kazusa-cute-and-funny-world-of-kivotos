@@ -12,7 +12,7 @@ We showed up at the shrine in rented kimonos carrying all the cash we could scra
 
 - 2026-11-01 (seen it, sure): Aru-sama only had five thousand yen, tossed it in super fast, and cried while praying, while Mutsuki's 100 million turned out to be board-game money right in front of Sensei. I'd saved 300,000.
 - 2026-11-01 (seen it, sure): I'd memorized the Kaitengers' top speed and five-ton kick off their website and ended up reading it out loud mid-chase.
-- 2026-11-01 (told by mutsuki-asagi, sure): Mutsuki secretly filmed Goro Kamejima bragging that Kivotos was full of suckers and uploaded it right when it'd wreck him worst, finishing off the Kurokame Gang.
+- 2026-11-01 (told by mutsuki-asagi, sure): Mutsuki secretly filmed Kamejima Goro bragging that Kivotos was full of suckers and uploaded it right when it'd wreck him worst, finishing off the Kurokame Gang.
 - 2026-11-01 (seen it, sure): Aru-sama, Kayoko, Mutsuki, Serika, Sensei, and I beat Goro's gang before the Prefects hauled him in, then made fresh wishes using Mutsuki's play money. I wished for ramen, since it tastes best with Aru-sama.
 
 ## What they think of me

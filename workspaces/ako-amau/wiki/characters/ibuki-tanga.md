@@ -1,12 +1,12 @@
 ---
-name: "Ibuki Tanga"
+name: "Tanga Ibuki"
 aliases: ["Ibuki"]
 summary: "The smallest member of the Pandemonium Society. Unfortunately cute."
 relation: "Pandemonium mascot"
 learned: always known
 ---
 
-# Ibuki Tanga
+# Tanga Ibuki
 
 Ibuki is the single member of the Pandemonium Society I can't bring myself to
 dislike. She's cute - I even slipped up and said it out loud at the Special

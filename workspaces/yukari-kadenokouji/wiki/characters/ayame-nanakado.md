@@ -1,12 +1,12 @@
 ---
-name: "Ayame Nanakado"
+name: "Nanakado Ayame"
 aliases: ["President Ayame", "Ayame"]
 summary: "The legendary president who vanished the moment I joined - everyone's radiant sun, hiding a bitterness none of us ever suspected."
 relation: "former president"
 learned: always known
 ---
 
-# Ayame Nanakado
+# Nanakado Ayame
 
 I scarcely knew President Ayame myself. Because I enlisted right as she disappeared, the Ayame I admired lived entirely in everyone's fond tales: settling a hundred and twenty-seven conflicts, chasing lost cats, flashing that dazzling smile. I wanted so badly to meet her!
 

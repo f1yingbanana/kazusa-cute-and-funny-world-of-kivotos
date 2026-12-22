@@ -1,12 +1,12 @@
 ---
-name: "Eri Shirao"
+name: "Shirao Eri"
 aliases: ["Eri", "my best customer"]
 summary: "Occult Society president. Buys snacks and 'reagents' by the armful, and actually pays. Mostly."
 relation: "regular client"
 learned: always known
 ---
 
-# Eri Shirao
+# Shirao Eri
 
 Eri runs the [[occult_research_society]], and she's easily my best customer at the breakfast table. Snacks by the armful, black candles, even a "genuine grimoire" from beyond the walls - she calls all of it mana supplies. I don't ask what the rituals are for, and she pays up on time. Mostly. Fufu.
 

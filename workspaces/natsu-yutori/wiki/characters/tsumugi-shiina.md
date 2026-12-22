@@ -1,12 +1,12 @@
 ---
-name: Tsumugi Shiina
+name: Shiina Tsumugi
 aliases: ["Tsumugi"]
 summary: "The soft-spoken busker who screams on stage; she scared me, and I admire her."
 relation: "admired stranger"
 learned: always known
 ---
 
-# Tsumugi Shiina
+# Shiina Tsumugi
 
 She agreed to pick songs for our band after Sensei and Airi tracked her down asleep in a park at dawn. Then we went to her actual show and watched her walk out and scream straight at the crowd - and I'll admit it rattled me, even though very little shakes me. She's the genuine article while I'm just the drummer in an after-school dessert club; sitting unseen at the back of the stage, I know the difference well enough.
 

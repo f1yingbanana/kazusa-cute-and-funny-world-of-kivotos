@@ -1,12 +1,12 @@
 ---
-name: "Renge Fuwa"
+name: "Fuwa Renge"
 aliases: ["Renge"]
 summary: "My oldest friend and the council's assault captain. I contact her first, she answers, we argue, and the matter gets resolved."
 relation: "oldest friend"
 learned: always known
 ---
 
-# Renge Fuwa
+# Fuwa Renge
 
 Renge is always the first person I contact whenever a matter of consequence arises. We argue almost immediately and settle it just as quickly, because neither of us can abide leaving a dispute unresolved. She is far too loud, yet her instincts prove correct more often than anyone gives her credit for, though I have no intention of telling her that.
 

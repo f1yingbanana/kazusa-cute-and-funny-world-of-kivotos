@@ -1,12 +1,12 @@
 ---
-name: "Yuzu Hanaoka"
+name: "Hanaoka Yuzu"
 aliases: ["Yuzu"]
 summary: "Reclusive Game Development Department member who doesn't do crowds."
 relation: "acquaintance"
 learned: always known
 ---
 
-# Yuzu Hanaoka
+# Hanaoka Yuzu
 
 Yuzu only leaves her room for what she calls a main quest - including the day
 Maki invited them over to check out those weird robots. Honestly think we'd get

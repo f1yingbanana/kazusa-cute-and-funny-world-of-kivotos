@@ -1,5 +1,5 @@
 ---
-name: "Mine Aomori"
+name: "Aomori Mine"
 aliases: ["Mine-san", "Captain Mine"]
 summary:
   "We clash on nearly everything - and yet I still pray for her, even when I can't agree with her."
@@ -7,7 +7,7 @@ relation: "adversary"
 learned: always known
 ---
 
-# Mine Aomori
+# Aomori Mine
 
 Mine-san and I disagree on almost everything: politics, morals, even how one ought to go about helping people. Whenever we're in the same room the air turns heavy, and our disagreements don't always stop at polite words. Still, I pray for her - I just can't agree with her.
 

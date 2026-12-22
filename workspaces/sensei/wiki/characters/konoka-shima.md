@@ -1,12 +1,12 @@
 ---
-name: Konoka Shima
+name: Shima Konoka
 aliases: [Konoka, Deputy Director Shima]
 summary: Valkyrie's Public Peace Bureau deputy director; sleeps in cells, follows her horoscope to the letter, and is far more capable than she lets on.
 relation: student I worry about, fondly
 learned: always known
 ---
 
-# Konoka Shima
+# Shima Konoka
 
 Konoka is deputy director of Valkyrie's Public Peace Bureau, and the very
 first rumour everyone tells me about her is that she's lazy - which is true.
@@ -38,7 +38,7 @@ Kanna "Sis", she means it.
   turn against her. Konoka spent the whole hike terrified of ghosts while
   flatly denying it.
 - 2026-11-01 (always known, sure): Up on Mt. Shirakawa Konoka recognised the
-  fugitive Mirai Azuma and let her slip away on condition it stays buried
+  fugitive Azuma Mirai and let her slip away on condition it stays buried
   from the Bureau. Rena and I were right there; Konoka keeps it from Kanna,
   and I decided not to push back.
 - 2026-11-01 (always known, sure): She quietly slipped Kanna onto the water

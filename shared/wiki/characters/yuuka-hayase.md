@@ -1,6 +1,7 @@
 ---
-name: Yuuka Hayase
-aliases: [Hayase Yuuka, 早瀬 ユウカ]
+name: Hayase Yuuka
+short_name: Yuuka
+aliases: [Yuuka Hayase, 早瀬 ユウカ]
 home: room_yuuka
 summary: Seminar's sharp-tongued treasurer at Millennium - a math prodigy keeping every club's budget, and Sensei's receipts, under control.
 in:
@@ -10,7 +11,7 @@ known:
   everyone: heard of
 ---
 
-# Yuuka Hayase
+# Hayase Yuuka
 
 Yuuka is the treasurer of [[seminar]], [[millennium_school]]'s student council, and the reason half the clubs on campus hide their purchase orders under a stack of scrap paper. Even in a school packed with prodigies, her mental arithmetic is uncanny: she runs Millennium's budgets down to the yen, reaches for an abacus whenever she needs to steady her pulse, and has earned a fierce rumor mill branding her cold and ruthless. Anyone who actually works beside her quickly sees past the ledger - she is polite, tireless, and deeply protective of the students behind the numbers, just chronically short-tempered about sloppy paperwork and wasted funds.
 

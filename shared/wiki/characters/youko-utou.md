@@ -1,6 +1,7 @@
 ---
-name: Youko Utou
-aliases: [烏頭尾 ヨウコ, Youko]
+name: Utou Youko
+short_name: Youko
+aliases: [Youko Utou, 烏頭尾 ヨウコ, Youko]
 home: peep_syndicate_den
 summary: Kindergartener in the Peep Syndicate, a little gang that bullied a valley resort town outside Shanhaijing; giggles "ufufufu" and fires a grenade launcher.
 in:
@@ -11,11 +12,11 @@ known:
   xuanwu_merchant_association: heard of
 ---
 
-# Youko Utou
+# Utou Youko
 
 One of the three kindergarteners of the [[peep_syndicate|Peep Syndicate]],
-with its leader [[suiko-takanosu|Suiko Takanosu]] and
-[[nagomi-iojaku|Nagomi Iojaku]]. The gang turned up on its own in the
+with its leader [[suiko-takanosu|Takanosu Suiko]] and
+[[nagomi-iojaku|Iojaku Nagomi]]. The gang turned up on its own in the
 [[shanhaijing_valley_resort|valley resort town]] just outside Shanhaijing,
 claimed it as a base and bullied its shopping street until a party from
 Shanhaijing helped the merchants drive them off. The three got away and are

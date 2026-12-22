@@ -1,5 +1,5 @@
 ---
-name: "Hina Sorasaki"
+name: "Sorasaki Hina"
 aliases: ["Hina", "Chairwoman Hina"]
 summary:
   "Hina's one of the few people who understands what feeding four thousand
@@ -8,7 +8,7 @@ relation: "someone who understands"
 learned: always known
 ---
 
-# Hina Sorasaki
+# Sorasaki Hina
 
 Hina carries way more on her shoulders than I do, and she still checks in to
 ask how the cafeteria's holding up. I respect her hugely - though I really wish

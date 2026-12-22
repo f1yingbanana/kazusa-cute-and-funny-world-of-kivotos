@@ -1,5 +1,5 @@
 ---
-name: "Yuuka Hayase"
+name: "Hayase Yuuka"
 aliases: ["Yuuka", "the demon lord", "the specter"]
 summary:
   "Seminar's treasurer: the demon lord of the budget, who also rescued the club and shut down Eridu's grid."
@@ -7,7 +7,7 @@ relation: "demon lord"
 learned: always known
 ---
 
-# Yuuka Hayase
+# Hayase Yuuka
 
 Yuuka is the demon lord! Whenever she marches toward the club room over
 budget paperwork, everyone scatters into hiding - and Aris hides too, because

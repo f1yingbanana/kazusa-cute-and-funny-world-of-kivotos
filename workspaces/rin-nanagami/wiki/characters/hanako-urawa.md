@@ -1,12 +1,12 @@
 ---
-name: Hanako Urawa
+name: Urawa Hanako
 aliases: [Hanako]
 summary: A sharp Trinity student who stood watch on my bridge and still owes me the ending of a fable.
 relation: crewmate
 learned: always known
 ---
 
-# Hanako Urawa
+# Urawa Hanako
 
 She answered Sensei's call at SCHALE, brought clear intelligence on Shiroko, and kept using my formal title until I told her to just call me Rin since my post was suspended. Aboard the ship she began a fable about a king who triggered the exact downfall his prophecy foretold by fighting against it, and despite my asking, she still hasn't told me how the story ends.
 

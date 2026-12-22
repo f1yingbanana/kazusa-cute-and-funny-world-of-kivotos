@@ -58,7 +58,7 @@ the queues are part of the journey.
 [[highlander_railroad_academy|Highlander]] belongs to no district. Its
 [[highlander_control_center|Central Control Center]] dispatches trains, its
 Supervisory Office oversees the network under its overseer
-[[suou-asagiri|Suou Asagiri]], and its freight engineers keep the goods trains
+[[suou-asagiri|Asagiri Suou]], and its freight engineers keep the goods trains
 moving. Freight matters as much as passengers: a single derailment can leave
 D.U.'s markets short for days. Highlander trains leave on an automatic
 departure system, with an override switch in every cab, and on a bad day a
@@ -77,7 +77,7 @@ for SCHALE), the Shiratori Line (D.U. Central –
 the outer arc (Shiratori – Kousagi). [[sensei|Sensei]] commutes on it with a
 monthly pass.
 
-The Transportation Office is headed by [[momoka-yuraki|Momoka Yuraki]], and it
+The Transportation Office is headed by [[momoka-yuraki|Yuraki Momoka]], and it
 also adjusts train schedules across the city when the council needs it. Its
 puppy mascot Shuppo won the office's character contest because a MomoFriends
 character was thought unfit for official papers; students mostly ignore him.

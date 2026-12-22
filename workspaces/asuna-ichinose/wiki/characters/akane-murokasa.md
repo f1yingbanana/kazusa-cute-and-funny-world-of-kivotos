@@ -1,12 +1,12 @@
 ---
-name: "Akane Murokasa"
+name: "Murokasa Akane"
 aliases: ["Akane", "Zero-Three"]
 summary: "Akane brews the best tea and never even blinks when I wander off mid-job!"
 relation: "teammate"
 learned: always known
 ---
 
-# Akane Murokasa
+# Murokasa Akane
 
 I wander off on missions all the time, and Akane just smiles right through it!
 Tea with her in the prep room after class is honestly the best part of the

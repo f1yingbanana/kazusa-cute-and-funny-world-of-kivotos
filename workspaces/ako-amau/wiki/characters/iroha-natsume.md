@@ -1,12 +1,12 @@
 ---
-name: "Iroha Natsume"
+name: "Natsume Iroha"
 aliases: ["Iroha", "the Pandemonium auditor"]
 summary: "Makoto's lazy, clever deputy, who cut our training budget to nothing."
 relation: "adversary"
 learned: always known
 ---
 
-# Iroha Natsume
+# Natsume Iroha
 
 Iroha strolled in with Ibuki to audit us the moment Makoto rejected our
 training budget. She docked us for not pinning the Pandemonium periodical to

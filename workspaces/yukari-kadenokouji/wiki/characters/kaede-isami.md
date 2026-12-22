@@ -1,12 +1,12 @@
 ---
-name: "Kaede Isami"
+name: "Isami Kaede"
 aliases: ["Kaede"]
 summary: "My lively classmate in 1-A who introduced me to salty snacks and the noble beetle duels of Mushiqueen - I am deeply in her debt!"
 relation: "classmate"
 learned: always known
 ---
 
-# Kaede Isami
+# Isami Kaede
 
 Kaede is my classmate in 1-A and the very first person who ever pressed a salty snack into my hands - I, Yukari, had no idea snacks could be anything other than sweet! Since then she's been coaching me in Mushiqueen every lunch break, and though I've lost every single match so far, I lose with utmost dignity! She insists my bows are too textbook-perfect, while I think she bows with far more heart, so we really ought to trade!
 

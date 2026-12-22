@@ -1,12 +1,12 @@
 ---
-name: "Kei Tendou"
+name: "Tendou Kei"
 aliases: ["Kei", "Key"]
 summary: "Once Key, the mind inside Aris that seized my city; I brought her back from two kilobytes, and she forgave me."
 relation: "the one I owe"
 learned: always known
 ---
 
-# Kei Tendou
+# Tendou Kei
 
 At the top of Eridu's tower, another mind inside Aris seized my city and started building the Ark of Atrahasis. That was Key. On Utnapishtim's Ship she erased herself so Aris could survive. For months afterward all that remained of her - two kilobytes - sat inside Aris's keychain doll, a fact I didn't learn until the Glacial Sea. I calculated less than even odds on reviving her and rigged a field with a physical kill switch just in case. When she rebuilt herself and woke up shouting, my legs nearly gave out beneath me.
 

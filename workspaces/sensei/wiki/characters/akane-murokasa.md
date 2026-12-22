@@ -1,12 +1,12 @@
 ---
-name: "Akane Murokasa"
+name: "Murokasa Akane"
 aliases: ["Akane", "Zero-Three"]
 summary: "C&C's maid who calls me Master, and who is far lonelier than her smile lets on."
 relation: "student"
 learned: always known
 ---
 
-# Akane Murokasa
+# Murokasa Akane
 
 Akane's idea of making a memorable first impression was blowing a hole in the SCHALE office ceiling, dropping through the dust, and asking if I was her master. I told her "Sensei," she went right back to "Master," and we've been having that quiet tug-of-war ever since. When I asked her to clean up the mess she thought I meant an assassination; once she realized I literally meant the debris, she spent an hour scrubbing the whole office until it sparkled. When I thanked her, she froze - apparently nobody really thanks a maid from C&C.
 

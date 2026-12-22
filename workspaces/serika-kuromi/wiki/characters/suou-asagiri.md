@@ -1,12 +1,12 @@
 ---
-name: "Suou Asagiri"
+name: "Asagiri Suou"
 aliases: ["Suou", "Eyepatch"]
 summary: "Highlander's overseer from the Train Cannon mess. Played every side, threw a CEO out of a helicopter."
 relation: "enemy, maybe"
 learned: always known
 ---
 
-# Suou Asagiri
+# Asagiri Suou
 
 She showed up all polite apologizing for the Highlander twins, then challenged
 Shiroko-senpai to a fight like she was shaking hands. After that she knocked

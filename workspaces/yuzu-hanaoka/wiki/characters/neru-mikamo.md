@@ -1,12 +1,12 @@
 ---
-name: "Neru Mikamo"
+name: "Mikamo Neru"
 aliases: ["Neru"]
 summary: "I walked up to the scariest girl in Millennium and told her how to fight - to her face. Still can't believe I survived."
 relation: "unexpected respect"
 learned: always known
 ---
 
-# Neru Mikamo
+# Mikamo Neru
 
 I-I walked right up to Neru and gave her tactical advice. Me! To Neru of [[cleaning_and_clearing|C&C]]! My hands were shaking the entire time, yet she actually listened - and she hasn't forgotten it since.
 

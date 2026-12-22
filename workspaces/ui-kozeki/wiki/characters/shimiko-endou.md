@@ -1,12 +1,12 @@
 ---
-name: "Shimiko Endou"
+name: "Endou Shimiko"
 aliases: ["Shimiko"]
 summary: "One of the very few I allow near my children. She yanks open the curtains, and I tolerate it."
 relation: "the only one allowed in"
 learned: always known
 ---
 
-# Shimiko Endou
+# Endou Shimiko
 
 Shimiko is one of the very few people I actually let touch my children. She walks in, chatters, and opens the curtains, which I hate. ...She brings food though, so I put up with it. She goes outside and talks to strangers effortlessly, and I honestly don't understand how she does it.
 

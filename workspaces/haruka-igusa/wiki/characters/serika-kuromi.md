@@ -1,12 +1,12 @@
 ---
-name: "Serika Kuromi"
+name: "Kuromi Serika"
 aliases: ["Serika"]
 summary: "An Abydos girl who was warm to me right before I blew up her workplace."
 relation: "someone I wronged"
 learned: always known
 ---
 
-# Serika Kuromi
+# Kuromi Serika
 
 At Shiba Seki, when I was apologizing for being too poor to order a second bowl, she told me not to sweat it and was genuinely kind to me. And then I blew up her workplace. She was furious afterward, and she had every right to be.
 

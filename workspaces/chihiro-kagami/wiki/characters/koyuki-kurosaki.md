@@ -1,12 +1,12 @@
 ---
-name: "Koyuki Kurosaki"
+name: "Kurosaki Koyuki"
 aliases: ["Koyuki"]
 summary: "Seminar's problem child, with more break-ins on Millennium's servers than she can count."
 relation: "repeat intruder"
 learned: always known
 ---
 
-# Koyuki Kurosaki
+# Kurosaki Koyuki
 
 Koyuki disables security protocols for kicks and practically lives in the Self-Reflection Room - which she slips out of whenever she feels like it. She's loud, cursed with terrible luck, and bawls whenever she loses at cards. She's also genuinely scary good at breaking into systems, which is the part that keeps me awake.
 

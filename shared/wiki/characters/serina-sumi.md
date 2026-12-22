@@ -1,6 +1,7 @@
 ---
-name: Serina Sumi
-aliases: [Serina, Serina-senpai, 鷲見 セリナ, セリナ]
+name: Sumi Serina
+short_name: Serina
+aliases: [Serina Sumi, Serina, Serina-senpai, 鷲見 セリナ, セリナ]
 summary: A gentle, motherly nurse of Trinity's Knights Hospitaller who seems to appear wherever someone is hurt.
 home: room_serina
 in:
@@ -8,7 +9,7 @@ in:
   trinity_school: knows
 ---
 
-# Serina Sumi
+# Sumi Serina
 
 A second-year at [[trinity_school]] and a nurse of the [[knights_hospitaller]] -
 the Remedial Knights, the Order of the Relief - Serina is the one person

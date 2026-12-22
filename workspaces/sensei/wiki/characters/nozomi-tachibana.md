@@ -1,12 +1,12 @@
 ---
-name: "Nozomi Tachibana"
+name: "Tachibana Nozomi"
 aliases: ["Nozomi", "Nozo"]
 summary: "A loud, quick-witted Highlander first-year who drives trains like she's daring the tracks to catch up, and is way sharper than her clowning lets on."
 relation: student
 learned: always known
 ---
 
-# Nozomi Tachibana
+# Tachibana Nozomi
 
 Nozomi is a first-year officer in Highlander's Central Control Center, the younger Tachibana twin, and roughly 147 centimeters of pigtails, uniform cap, and cackling energy. She bursts into rooms shouting "Pahyahya!" and calls me "noob," which is somehow her version of affection even if she'd fight you before admitting it. She handles trains the way normal kids sprint to catch a bus, though the longer I watch her on the job, the clearer it gets that the goofy act is mostly armor covering real skill with surveys, schedules, and logistics.
 

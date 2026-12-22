@@ -1,12 +1,12 @@
 ---
-name: "Nagisa Kirifuji"
+name: "Kirifuji Nagisa"
 aliases: ["Nagisa"]
 summary: "Host of Trinity's Tea Party. Opened our book and screamed."
 relation: "Trinity Tea Party"
 learned: always known
 ---
 
-# Nagisa Kirifuji
+# Kirifuji Nagisa
 
 Nagisa opened a copy at the Tea Party Terrace and screamed. After that she
 looked into me as a source of trouble. She's the Tea Party's host, careful about

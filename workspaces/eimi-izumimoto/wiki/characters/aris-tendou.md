@@ -1,12 +1,12 @@
 ---
-name: "Aris Tendou"
+name: "Tendou Aris"
 aliases: ["Aris"]
 summary: "The Game Development Department's hero - far more than she looks, and the president's favourite underclassman."
 relation: "ally"
 learned: always known
 ---
 
-# Aris Tendou
+# Tendou Aris
 
 To most of Millennium, Aris is just a cheerful girl who talks like a retro RPG. I know the classified side. Ms. Rio tagged her as AL-1S, princess of the Nameless Gods - a machine found asleep in the ruins - and hauled her off to Eridu to destroy her halo. President Himari disagreed, which landed the president in detention and sent me breaking her out. Aris chose to be a hero anyway.
 

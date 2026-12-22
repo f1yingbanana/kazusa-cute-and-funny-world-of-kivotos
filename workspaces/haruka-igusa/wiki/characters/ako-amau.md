@@ -1,12 +1,12 @@
 ---
-name: "Ako Amau"
+name: "Amau Ako"
 aliases: ["Ako"]
 summary: "A scary Prefect officer who brought way too many soldiers to Abydos."
 relation: "enemy"
 learned: always known
 ---
 
-# Ako Amau
+# Amau Ako
 
 She's the Prefect officer who marched a whole battalion out to Abydos to arrest four girls and some students, and kept shelling the Task Force when they wouldn't hand us over. Kayoko figured out it wasn't really about us at all, though I was behind her cordon at the time so I missed most of the talking. All I knew was that she was blocking the way and she'd hurt Kayoko.
 

@@ -1,12 +1,12 @@
 ---
-name: "Hanako Urawa"
+name: "Urawa Hanako"
 aliases: ["Hanako-san", "Hanako"]
 summary: "She found my hiding place before Arius did, and told me exactly what she thought of me."
 relation: "a student I wronged"
 learned: always known
 ---
 
-# Hanako Urawa
+# Urawa Hanako
 
 Hanako-san was one of my four suspects: a student whose grades had fallen
 from the top of the year for no reason anyone could give. I was right that

@@ -1,12 +1,12 @@
 ---
-name: Ichika Nakamasa
+name: Nakamasa Ichika
 aliases: [Ichika, Ichika-san]
 summary: A Justice Task Force member who played down the club's night in the cells.
 relation: acquaintance
 learned: always known
 ---
 
-# Ichika Nakamasa
+# Nakamasa Ichika
 
 Ichika-san from the Justice Task Force was the one on duty at the cells that night, and she promised Sensei she'd keep her report light. I'm really grateful - and honestly a little nervous too, since the Task Force chased us during the ice cream brawl and I'm not sure if she remembers my face.
 

@@ -1,12 +1,12 @@
 ---
-name: "Makoto Hanuma"
+name: "Hanuma Makoto"
 aliases: ["Makoto", "the Pandemonium Society chairwoman"]
 summary: "The loud Pandemonium Society chairwoman whose name I couldn't even keep straight until the crisis."
 relation: "school council chairwoman"
 learned: always known
 ---
 
-# Makoto Hanuma
+# Hanuma Makoto
 
 Makoto's all big speeches and bigger schemes. For the longest time she was just
 a voice over the PA and a face on a statue to me - honestly, if someone asked me

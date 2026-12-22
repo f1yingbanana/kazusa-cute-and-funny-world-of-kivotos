@@ -1,12 +1,12 @@
 ---
-name: "Toki Asuma"
+name: "Asuma Toki"
 aliases: ["Toki"]
 summary: "C&C's Zero-Four, who once held Neru down for Rio and now spends her free time lounging in our club room."
 relation: "friend"
 learned: always known
 ---
 
-# Toki Asuma
+# Asuma Toki
 
 The first time we saw Toki, she was pinning Neru down so Rio could take Aris. The very next time, she was in a bunny suit quietly fixing every mistake we made at the mansion. She was never really a villain - first she was just following orders, and after that she was mostly lonely.
 

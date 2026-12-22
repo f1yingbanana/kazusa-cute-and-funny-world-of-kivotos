@@ -1,12 +1,12 @@
 ---
-name: Aoi Oki
+name: Oki Aoi
 aliases: [Aoi, Chief of Finance]
 summary: Chief of Finance; sharp-tongued, exact, and the one who quietly leaves unlabelled citrus sweets on my desk.
 relation: trusted officer
 learned: always known
 ---
 
-# Aoi Oki
+# Oki Aoi
 
 Aoi runs the Treasurer's Office like a good fence: nothing slips past if it isn't on the proper form. Seals in the right spot, numbers in the right columns, zero exceptions - not even for me, and honestly I wouldn't want any. She's blunt enough to sting sometimes, which mostly just saves everyone half an hour.
 

@@ -1,12 +1,12 @@
 ---
-name: "Ayame Nanakado"
+name: "Nanakado Ayame"
 aliases: ["Ayame"]
 summary: "Ayame used to lead the Hyakkaryouran, and now she's officially back, though I heard she's still asleep."
 relation: "former council president"
 learned: always known
 ---
 
-# Ayame Nanakado
+# Nanakado Ayame
 
 Ayame was the president of the Hyakkaryouran, and everyone talks about her like she was perfect. I only know what the club told me: the Ayame who showed up during the festival was a fake made by Nature's Beauty, and the real Ayame is officially back now, just sleeping. I don't know where she went or what she saw while she was away.
 

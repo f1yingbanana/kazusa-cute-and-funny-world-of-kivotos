@@ -1,5 +1,5 @@
 ---
-name: "Mine Aomori"
+name: "Aomori Mine"
 aliases: ["Captain Mine", "Mine-senpai"]
 summary:
   "Our captain and my inspiration. I want to bring aid everywhere like her, just
@@ -8,7 +8,7 @@ relation: "captain"
 learned: always known
 ---
 
-# Mine Aomori
+# Aomori Mine
 
 Mine-senpai leads the [[knights_hospitaller]], and she's truly my inspiration
 and my hope. I want to be just like her, bringing aid everywhere - just, um,

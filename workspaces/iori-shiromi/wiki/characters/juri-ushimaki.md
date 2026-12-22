@@ -1,5 +1,5 @@
 ---
-name: "Juri Ushimaki"
+name: "Ushimaki Juri"
 aliases: ["Juri"]
 summary:
   "School Lunch Club cook whose orange juice sent me straight to the infirmary."
@@ -7,7 +7,7 @@ relation: "rival cook"
 learned: always known
 ---
 
-# Juri Ushimaki
+# Ushimaki Juri
 
 Juri cooks for the School Lunch Club and squares up like I'm an enemy the second I walk in with a clipboard. I inspected her kitchen and had to admit the place was spotless, which made her beam so hard I got flustered and asked for something to drink. She poured me orange juice. Big mistake - do NOT drink anything she hands you.
 

@@ -1,12 +1,12 @@
 ---
-name: Tsurugi Kenzaki
+name: Kenzaki Tsurugi
 aliases: [Tsurugi]
 summary: The president of Trinity's Justice Task Force, feared across Kivotos as its secret weapon, and the shyest student I know once she is alone with me.
 relation: student
 learned: always known
 ---
 
-# Tsurugi Kenzaki
+# Kenzaki Tsurugi
 
 Tsurugi's the name Trinity's enemies dread, and honestly half the hostages she rescues dread almost as much. In a firefight she takes over the whole block - ragged wings wide, halo dripping red, dual shotguns roaring, cackling like the walls just cracked a hilarious joke. Five minutes out of combat she's a seventeen-year-old who apologizes before opening her mouth, stammers whenever I walk up, and has spent years desperately trying and failing to act like an ordinary girl at ease with people.
 

@@ -1,12 +1,12 @@
 ---
-name: "Momoi Saiba"
+name: "Saiba Momoi"
 aliases: ["Momoi"]
 summary: "Game Development's loudest voice - calls me a cold monster right up until she needs me backing her up."
 relation: "problem junior"
 learned: always known
 ---
 
-# Momoi Saiba
+# Saiba Momoi
 
 Momoi has called me sneaky, the *"Cold and Calculating Treasurer,"* one of Seminar's *"Four Divine Beasts,"* and - on an actual spaceship - a cold, calculating monster. She swore to my face that *Tales Saga Chronicle 2* was *"practically done"* two weeks before the Millennium Prize, when it wasn't even close. She even pitched me a game whose in-game currency converts to real yen, and when I asked who'd cover the payouts, she cheerfully suggested Seminar print the cash!
 

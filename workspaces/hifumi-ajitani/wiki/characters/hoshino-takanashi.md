@@ -1,12 +1,12 @@
 ---
-name: "Hoshino Takanashi"
+name: "Takanashi Hoshino"
 aliases: ["Hoshino-san", "Hoshino"]
 summary: "The sleepy senior at Abydos who's way sharper than she lets on."
 relation: "friend"
 learned: always known
 ---
 
-# Hoshino Takanashi
+# Takanashi Hoshino
 
 Hoshino-san yawns and jokes and naps all the time, and then turns around, cuts a bank's security, and makes the hard calls nobody else wants to make! She's the one who "kidnapped" me to be their guide, and she's the one who insisted we'd only take the papers, because once you cross a line the next time gets easier. I couldn't agree more.
 

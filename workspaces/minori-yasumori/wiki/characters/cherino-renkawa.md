@@ -1,5 +1,5 @@
 ---
-name: "Cherino Renkawa"
+name: "Renkawa Cherino"
 aliases: ["Cherino", "the President", "the regime"]
 summary:
   "Hoards Red Winter's pudding and hands out purges carelessly, leaving the workers to foot every bill!"
@@ -7,7 +7,7 @@ relation: "the regime"
 learned: always known
 ---
 
-# Cherino Renkawa
+# Renkawa Cherino
 
 Cherino hoards pudding and tosses around purges as though decrees cost nothing! Nothing in this academy is free, comrades, and whenever the Office makes an unfair ruling, it's always the laborers who end up paying the price!
 

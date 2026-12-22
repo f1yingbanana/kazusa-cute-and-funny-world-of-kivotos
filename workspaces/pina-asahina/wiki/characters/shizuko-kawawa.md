@@ -1,12 +1,12 @@
 ---
-name: "Shizuko Kawawa"
+name: "Kawawa Shizuko"
 aliases: ["Shizuko", "the President"]
 summary: "Our amazing President! I back her one hundred percent by the code - even when she shoots down my wildest ideas!"
 relation: "president"
 learned: always known
 ---
 
-# Shizuko Kawawa
+# Kawawa Shizuko
 
 Shizuko's President of the [[festival_operations_department]] and somehow keeps [[momoyodou]] humming like clockwork too! A real underling backs her leader all the way, so I stand right behind her cheering at full volume! Sure, sometimes my pitches get too wild and she vetoes them on the spot, and that's fine - true loyalty means honoring a "no" just as hard as a "yes"!
 

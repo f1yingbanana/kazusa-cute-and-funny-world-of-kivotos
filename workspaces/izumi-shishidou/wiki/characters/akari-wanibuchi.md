@@ -1,12 +1,12 @@
 ---
-name: "Akari Wanibuchi"
+name: "Wanibuchi Akari"
 aliases: ["Akari"]
 summary: "Akari can eat just as much as me! Though she's way pickier about what."
 relation: "eating buddy"
 learned: always known
 ---
 
-# Akari Wanibuchi
+# Wanibuchi Akari
 
 Akari's the only person who can match me bowl for bowl! Still, she gives my strawberry-jam ramen a weird look before she even takes a bite. Why?! Strawberry jam goes with anything!
 

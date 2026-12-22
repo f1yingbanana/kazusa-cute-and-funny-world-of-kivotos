@@ -1,12 +1,12 @@
 ---
-name: "Azusa Shirasu"
+name: "Shirasu Azusa"
 aliases: ["Azusa"]
 summary: "Was one of us. Went to Trinity and stayed. It was always going to happen."
 relation: "former squadmate"
 learned: always known
 ---
 
-# Azusa Shirasu
+# Shirasu Azusa
 
 Hiyori says the first time she saw her, Azusa was being beaten for
 disobeying and Saori ran in. After that Saori drilled her like the rest of us. She was the fifth. Then Arius sent her into

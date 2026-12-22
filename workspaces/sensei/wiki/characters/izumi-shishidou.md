@@ -1,12 +1,12 @@
 ---
-name: "Izumi Shishidou"
+name: "Shishidou Izumi"
 aliases: ["Izumi"]
 summary: "Gourmet Research Society's fearless taster, who feeds me things I can't name and I eat them anyway."
 relation: "student, dining companion"
 learned: always known
 ---
 
-# Izumi Shishidou
+# Shishidou Izumi
 
 Izumi is a second-year at Gehenna and part of the Gourmet Research Society:
 bubbly, impulsive, and completely free of malice. She'll eat anything, and she

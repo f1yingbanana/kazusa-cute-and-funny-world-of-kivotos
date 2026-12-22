@@ -1,5 +1,5 @@
 ---
-name: "Hoshino Takanashi"
+name: "Takanashi Hoshino"
 aliases: ["Hoshino"]
 summary:
   "Hoshino. Abydos third-year, now their president. The one everyone chased into the Valley."
@@ -7,7 +7,7 @@ relation: "Task Force leader"
 learned: always known
 ---
 
-# Hoshino Takanashi
+# Takanashi Hoshino
 
 Hoshino's the one the Task Force chased all the way into the Valley after she
 went off alone. We drove them there. Didn't know her before, just knew she was

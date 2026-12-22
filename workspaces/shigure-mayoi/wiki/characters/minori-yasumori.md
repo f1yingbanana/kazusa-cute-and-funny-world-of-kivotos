@@ -1,12 +1,12 @@
 ---
-name: "Minori Yasumori"
+name: "Yasumori Minori"
 aliases: ["Minori", "the Labor Party"]
 summary: "Leader of the Labor Party, who drafted our petition, got tipsy on my mors, and vowed to sabotage a tank."
 relation: "ally on a good day"
 learned: always known
 ---
 
-# Minori Yasumori
+# Yasumori Minori
 
 Minori practically breathes union slogans, and you have to admit she delivers them well. Since she firmly believes every structure in Red Winter belongs to Labor Party hands, Gehenna throwing up a resort without asking really bruised her pride. Nodoka won her over by hiring the crew with our entire savings, and I smoothed things out even further with a cold glass of mors and a well-timed compliment. She also came all the way out to the Former Institute to draft our suspension petition with red ink across the envelope so Cherino wouldn't dare ignore it. Honestly I'm pretty fond of her; a warm drink and a pat on the shoulder go a very long way with Minori.
 

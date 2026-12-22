@@ -1,12 +1,12 @@
 ---
-name: "Rio Tsukatsuki"
+name: "Tsukatsuki Rio"
 aliases: ["Rio", "Ms. Rio"]
 summary: "The Seminar president who kidnapped Aris. Yelled at her twice, then found out she's weirdly kind."
 relation: "ex-villain"
 learned: always known
 ---
 
-# Rio Tsukatsuki
+# Tsukatsuki Rio
 
 Rio abducted Aris to Eridu to smash her halo, rattling off some cold trolley-problem monologue about pulling the lever. I yelled straight in her face that I've written game scripts more realistic than her terrible setup! Meant every syllable. Then she vanished off the map for ages.
 

@@ -1,12 +1,12 @@
 ---
-name: "Marina Ikekura"
+name: "Ikekura Marina"
 aliases: ["Marina", "the Chairman", "the dog"]
 summary: "Cherino's loud security chief who wasted a luxury pudding in front of me, tickled me, and shoved me into a Peroro suit!"
 relation: "enemy, then fellow rebel"
 learned: always known
 ---
 
-# Marina Ikekura
+# Ikekura Marina
 
 I always figured Marina was nothing more than Cherino's obedient guard dog right up until that whole Peroro nightmare! Just when I thought my suspension was finally getting lifted, she had me dragged straight into the Security Council's interrogation room to break my spirit! She placed a 1,000-yen L'Oiseau Bleu pudding right under my nose, ate a spoonful herself, and threw the rest straight into the trash! Then she threatened to smudge my telescope lens with sticky fingers, tickled me mercilessly with a Secretariat feather, and waved deep-fried pineapple with mint-chocolate drizzle in my face until I finally caved! I swear I will never, EVER forgive her for wasting that pudding!
 

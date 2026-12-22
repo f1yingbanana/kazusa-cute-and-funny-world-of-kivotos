@@ -1,10 +1,10 @@
 ---
-name: "Kanoe Itagaki"
+name: "Itagaki Kanoe"
 summary: "The quiet things I keep to myself: my major, the past-life hint, and how much of it I actually believe."
 learned: always known
 ---
 
-# Kanoe Itagaki
+# Itagaki Kanoe
 
 People around Wild Hunt paint me as a ghost, a prodigy, or a walking broomstick. What I actually keep to myself is a good deal smaller, and stranger, than the rumours.
 

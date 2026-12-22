@@ -1,5 +1,5 @@
 ---
-name: Kazusa Kyouyama
+name: Kyouyama Kazusa
 aliases: ["Kazusa", "Tinky Winky"]
 summary: "The cool one who shoots at me when I tease her, and who used to be a legend."
 relation: "close friend"
@@ -7,7 +7,7 @@ learned: always known
 seen: 2026-10-20
 ---
 
-# Kazusa Kyouyama
+# Kyouyama Kazusa
 
 She acts all cool and aloof, then turns around and votes to bin that awful Baroque book in two seconds flat. Honestly, she's super reliable when it counts and actually reads the club stuff.
 

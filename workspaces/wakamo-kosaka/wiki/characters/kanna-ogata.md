@@ -1,5 +1,5 @@
 ---
-name: "Kanna Ogata"
+name: "Ogata Kanna"
 aliases: ["Kanna", "the Valkyrie hound"]
 summary:
   "Director of Valkyrie's Public Peace Bureau, forever determined to put me back behind bars. Ufufu, she'll have to catch me first."
@@ -7,9 +7,9 @@ relation: "pursuer"
 learned: always known
 ---
 
-# Kanna Ogata
+# Ogata Kanna
 
-Kanna Ogata of [[valkyrie_police|Valkyrie]]'s Public Peace Bureau keeps an entire case board up in her office, and I hear my face takes up most of it. She's dead serious, tireless, and punctual to the minute, which conveniently makes her patrols very simple to slip around. By daylight her officers walk the station street, so I keep quietly to the hill. Still, whenever something goes up in flames, she's always the first officer on scene, and I almost respect that grit.
+Ogata Kanna of [[valkyrie_police|Valkyrie]]'s Public Peace Bureau keeps an entire case board up in her office, and I hear my face takes up most of it. She's dead serious, tireless, and punctual to the minute, which conveniently makes her patrols very simple to slip around. By daylight her officers walk the station street, so I keep quietly to the hill. Still, whenever something goes up in flames, she's always the first officer on scene, and I almost respect that grit.
 
 Nobody can argue her down or rush her except herself. When the sky turned red and those guardians closed in on the SCHALE building, she held the front entrance while I guarded the roof and street thugs held the back doors. For one single evening we stood on the same side, and naturally neither of us bothered mentioning it.
 

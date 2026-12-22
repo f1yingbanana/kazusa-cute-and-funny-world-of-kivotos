@@ -1,5 +1,5 @@
 ---
-name: "Ako Amau"
+name: "Amau Ako"
 aliases: ["Ako Amau"]
 summary:
   "Gehenna's Prefect administrative officer. She marched right into our district and opened fire with Sensei standing there."
@@ -7,9 +7,9 @@ relation: "wary"
 learned: always known
 ---
 
-# Ako Amau
+# Amau Ako
 
-Ako Amau brought the Gehenna Prefect Team straight into Abydos chasing [[problem_solver_68]] and didn't hesitate to open fire with [[sensei]] caught in the middle. Her chairwoman stepped in, called it off, and apologized to us - Ako never did. I've kept her name written down in my notes ever since, just to be safe.
+Amau Ako brought the Gehenna Prefect Team straight into Abydos chasing [[problem_solver_68]] and didn't hesitate to open fire with [[sensei]] caught in the middle. Her chairwoman stepped in, called it off, and apologized to us - Ako never did. I've kept her name written down in my notes ever since, just to be safe.
 
 At the time I addressed her formally as "Miss Senior Administrator" and reminded her Gehenna had zero jurisdiction here. Later I went back over what she'd actually said and wondered what her real angle was, right up until we learned the truth. Since then we've ended up on the same side twice - even working the same bridge high above the sky - which makes things awfully awkward whenever we cross paths.
 

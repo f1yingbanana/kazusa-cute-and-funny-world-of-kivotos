@@ -1,12 +1,12 @@
 ---
-name: "Chise Waraku"
+name: "Waraku Chise"
 aliases: ["Chise"]
 summary: "The Yin-Yang Club's dreamy haiku poet, whose gentle song pushed back Hitotsume."
 relation: "acquaintance"
 learned: always known
 ---
 
-# Chise Waraku
+# Waraku Chise
 
 Chise speaks in haiku and brief, unhurried phrases, and she has far more courage than her gentle manner suggests. At the Lantern Festival she calmly bonked Niya out of her panic and stood her ground in the plaza; during the Waraku Festival she sang steadily while Hitotsume's eyes blanketed Hyakkiyako, drawing crowds whose warmth made the eyes recede. The stall at Market Alley told me cotton candy is her favorite festival treat.
 

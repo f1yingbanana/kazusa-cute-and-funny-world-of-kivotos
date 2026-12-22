@@ -1,12 +1,12 @@
 ---
-name: "Ayane Okusora"
+name: "Okusora Ayane"
 aliases: ["Okusora", "Ayane"]
 summary: "Abydos's operator. She told me Gehenna had no jurisdiction there, and she was right."
 relation: "old acquaintance"
 learned: always known
 ---
 
-# Ayane Okusora
+# Okusora Ayane
 
 Back in Abydos, she was the calm voice on comms refusing to hand over Problem
 Solver and reminding me Gehenna had zero jurisdiction there. Annoyingly, she

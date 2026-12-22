@@ -1,12 +1,12 @@
 ---
-name: "Sakurako Utazumi"
+name: "Utazumi Sakurako"
 aliases: ["Sakurako-san", "Sakurako"]
 summary: "Head of the Sisterhood, which no longer stays out of Trinity politics."
 relation: "a power I share with"
 learned: always known
 ---
 
-# Sakurako Utazumi
+# Utazumi Sakurako
 
 For as long as I can remember the [[sisterhood]] stayed out of politics. Since
 the treaty it does not, and Sakurako-san is the reason; the Tea Party now

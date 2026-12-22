@@ -1,6 +1,7 @@
 ---
-name: Yuzu Hanaoka
-aliases: [Yuzu, UZ, UZQueen, ユズ, the Queen, Miss Forehead]
+name: Hanaoka Yuzu
+short_name: Yuzu
+aliases: [Yuzu Hanaoka, Yuzu, UZ, UZQueen, ユズ, the Queen, Miss Forehead]
 home: gdd_locker
 summary: The painfully shy president of Millennium's Game Development Department - a hidden arcade legend who lives inside a locker.
 in:
@@ -13,7 +14,7 @@ known:
   paranormal_affairs_department: knows
 ---
 
-# Yuzu Hanaoka
+# Hanaoka Yuzu
 
 Yuzu is the president of [[millennium_school]]'s [[game_development_department]] and quietly one of the finest gamers in all of Kivotos - even if she spends half her life curled inside a one-person locker in the club room with the latch shut. Wavy salmon-pink hair tied in short pigtails with white ribbons peeks out from a baggy white jacket layered over a yellow hoodie, a Nintendo Switch riding permanently in her left pocket. At 150 cm tall, with her hood pulled up and eyes fixed on the floor, she does everything in her power to read like a background sprite nobody notices.
 

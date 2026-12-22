@@ -1,12 +1,12 @@
 ---
-name: Kaya Shiranui
+name: Shiranui Kaya
 aliases: [Kaya, Chief of Defense, Acting President, Inmate 1192]
 summary: "Myself: former Chief of Defense, Acting President for a turbulent few days, and a superhuman temporarily awaiting trial."
 relation: myself
 learned: always known
 ---
 
-# Kaya Shiranui
+# Shiranui Kaya
 
 My own ledger - what I actually pulled off, how I prefer to remember it, and the details nobody outside this cell gets for free.
 

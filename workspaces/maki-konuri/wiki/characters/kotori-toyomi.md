@@ -1,12 +1,12 @@
 ---
-name: "Kotori Toyomi"
+name: "Toyomi Kotori"
 aliases: ["Kotori"]
 summary: "Engineering's walking encyclopedia and my decoy partner."
 relation: "friend"
 learned: always known
 ---
 
-# Kotori Toyomi
+# Toyomi Kotori
 
 Kotori talks like a textbook lecture and charges in like a wrecking ball! We
 ran decoy duty together on the raid at Seminar's tower, and Engineering even

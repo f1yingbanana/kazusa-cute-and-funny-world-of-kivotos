@@ -1,6 +1,7 @@
 ---
-name: Natsuki Asakusa
-aliases: [浅草 ナツキ]
+name: Asakusa Natsuki
+short_name: Natsuki
+aliases: [Natsuki Asakusa, 浅草 ナツキ]
 home: room_natsuki
 summary: A rickshaw puller of Hyakkiyako's Rickshaw Club, friendly and heat-hardened, who offers cheap rides to anyone who looks tired of walking.
 in:
@@ -11,9 +12,9 @@ known:
   fox_platoon: heard of
 ---
 
-# Natsuki Asakusa
+# Asakusa Natsuki
 
-Natsuki Asakusa is a student of [[hyakkiyako_school|Hyakkiyako]] and a
+Asakusa Natsuki is a student of [[hyakkiyako_school|Hyakkiyako]] and a
 rickshaw puller of the [[hyakkiyako_rickshaw_club|Rickshaw Club]]. She is
 found between the shafts of her rickshaw, out on the old streets around
 [[hyakkiyako_castle_square|Castle Square]] and the festival roads, and lately

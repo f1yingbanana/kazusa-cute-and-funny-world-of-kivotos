@@ -1,5 +1,5 @@
 ---
-name: "Sumire Otohana"
+name: "Otohana Sumire"
 summary: "How my club runs, how Millennium checks the numbers, and how I pay for gear."
 learned: always known
 ---

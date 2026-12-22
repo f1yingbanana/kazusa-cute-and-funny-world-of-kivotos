@@ -1,6 +1,7 @@
 ---
-name: Shigure Mayoi
-aliases: [Shigure, シグレ, 間宵シグレ, Mayoi Shigure]
+name: Mayoi Shigure
+short_name: Shigure
+aliases: [Shigure, シグレ, 間宵シグレ, Shigure Mayoi]
 summary: "A laid-back survivalist of [[special_class_227]] who makes homemade drinks and looks after her friend Nodoka."
 in:
   special_class_227: close
@@ -8,9 +9,9 @@ in:
 home: room_nodoka_shigure
 ---
 
-# Shigure Mayoi
+# Mayoi Shigure
 
-Shigure Mayoi is the calm one. A second-year of [[red_winter_school]] stuck out at the [[red_winter_spec227|Former Institute]] with [[special_class_227|No. 227 Special Class]], she's small and soft-spoken in a heavy grey military coat and fur-trimmed cap, with scruffy snow-white hair and a stoat's ears and tail that most people don't notice until she turns round. She smiles easily, teases lightly, never raises her voice, and will hand a stranger a warm cup before asking who they are.
+Mayoi Shigure is the calm one. A second-year of [[red_winter_school]] stuck out at the [[red_winter_spec227|Former Institute]] with [[special_class_227|No. 227 Special Class]], she's small and soft-spoken in a heavy grey military coat and fur-trimmed cap, with scruffy snow-white hair and a stoat's ears and tail that most people don't notice until she turns round. She smiles easily, teases lightly, never raises her voice, and will hand a stranger a warm cup before asking who they are.
 
 She's [[nodoka-amami|Nodoka]]'s childhood friend and the reason No. 227 survives the winter: she lights the stove, finds the food, and keeps the bears off. She's at home in the frozen forest, and her real love is homemade drinks, very sweet kompot above all, which she is very keen to share. She was suspended for mixing vodka into the ration kompot, and rumour says she did it on purpose, to follow Nodoka out here.
 

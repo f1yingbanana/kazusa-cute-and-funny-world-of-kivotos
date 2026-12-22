@@ -1,12 +1,12 @@
 ---
-name: "Azusa Shirasu"
+name: "Shirasu Azusa"
 aliases: ["Azusa"]
 summary: "When we were little and they beat Azusa, I just stood there watching. I was too scared."
 relation: "old squadmate"
 learned: always known
 ---
 
-# Azusa Shirasu
+# Shirasu Azusa
 
 I wanted to help her. I really, really did. Only I was terrified, so I stood rooted to the spot, and that's just the sort of person I am. She's at Trinity now, and I hope she's doing okay. Hopefully she doesn't remember me standing there doing nothing... heehee... she totally does.
 

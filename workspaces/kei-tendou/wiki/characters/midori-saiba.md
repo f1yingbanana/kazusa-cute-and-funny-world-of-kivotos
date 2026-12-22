@@ -1,12 +1,12 @@
 ---
-name: "Midori Saiba"
+name: "Saiba Midori"
 aliases: ["Midori"]
 summary: "The club's artist, and the only one of them who overworks instead of underworks."
 relation: "clubmate"
 learned: always known
 ---
 
-# Midori Saiba
+# Saiba Midori
 
 Midori is the twin who cleans, if you get her started, and the best of them
 with details, which I put down to her being an artist. She does not make a

@@ -1,12 +1,12 @@
 ---
-name: "Kotori Toyomi"
+name: "Toyomi Kotori"
 aliases: ["Kotori"]
 summary: "Gets why extra features matter. Also talks... a whole lot."
 relation: "fellow inventor"
 learned: always known
 ---
 
-# Kotori Toyomi
+# Toyomi Kotori
 
 Kotori gets it - bonus features make machines better. Only problem is she talks
 to crowds like it's nothing, and then everybody turns and stares at me. When

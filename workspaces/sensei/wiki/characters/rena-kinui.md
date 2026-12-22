@@ -1,12 +1,12 @@
 ---
-name: Rena Kinui
-aliases: [Rena, Kinui Rena, Gurumin]
+name: Kinui Rena
+aliases: [Rena, Rena Kinui, Gurumin]
 summary: A first-year fashion design student at Wild Hunt and the youngest member of the Occult Research Society; sharp-tongued, secretly softhearted, and never without her ribbons.
 relation: student I look out for, and tease
 learned: always known
 ---
 
-# Rena Kinui
+# Kinui Rena
 
 Rena is the sole voice of reason in the Occult Research Society, which at Wild Hunt is practically an occupational hazard. She's tiny, wears twin tails tied with two oversized black ribbons and a scatter of smaller ones, and lets out a sharp "Shyaah!" whenever I manage to startle her. She insists she doesn't believe in ghosts at all, yet grabs my hand tight the second the lights go out.
 
@@ -27,7 +27,7 @@ She bottles everything up, snaps loudly, and then immediately sneaks in somethin
 - 2026-11-01 (always known, sure): When I brought her a crepe I'd made myself, she admitted it tasted good and immediately yelled at me for fishing for praise.
 - 2026-11-01 (always known, sure): After telling me how she started tying ribbons for childhood friends, she clipped one straight onto me, and I'm still wearing it.
 - 2026-11-01 (always known, sure): Up on Mt. Shirakawa she was noisy, terrified, and great company, though Konoka tracking down her address from her social posts genuinely rattled her in a way Konoka never even noticed.
-- 2026-11-01 (always known, sure): She, Konoka, and I all witnessed Konoka quietly letting Mirai Azuma walk free, and neither Rena nor I has breathed a word about it since.
+- 2026-11-01 (always known, sure): She, Konoka, and I all witnessed Konoka quietly letting Azuma Mirai walk free, and neither Rena nor I has breathed a word about it since.
 - 2026-11-01 (always known, sure): When I offered to ask the Assembly President for an official museum pass instead of letting them break in, Rena clearly hoped the answer would come back no.
 - 2026-11-01 (told by kanoe-itagaki, doubt it): Kanoe claimed Rena used to be her cat and that she and I knew each other in a past life - something I definitely don't buy, while Rena treats it as prime teasing material.
 

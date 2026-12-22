@@ -1,6 +1,7 @@
 ---
-name: Miyako Tsukiyuki
-aliases: [月雪 ミヤコ, RABBIT 1]
+name: Tsukiyuki Miyako
+short_name: Miyako
+aliases: [Miyako Tsukiyuki, 月雪 ミヤコ, RABBIT 1]
 summary: RABBIT Platoon's stoic first-year leader, camping in Kousagi Park until SRT reopens.
 home: room_miyako
 in:
@@ -11,7 +12,7 @@ known:
   general_student_council: heard of
 ---
 
-# Miyako Tsukiyuki
+# Tsukiyuki Miyako
 
 Miyako leads [[rabbit_platoon]], the four first-years of the closed
 [[srt_training_facility]] who have lived in tents in [[usagi_park]] since

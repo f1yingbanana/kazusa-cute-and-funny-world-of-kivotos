@@ -1,6 +1,6 @@
 ---
 place_id: room_kanna
-name: "Kanna Ogata's Room"
+name: "Ogata Kanna's Room"
 summary: "Home: my own room, where I live and sleep."
 learned: always known
 ---

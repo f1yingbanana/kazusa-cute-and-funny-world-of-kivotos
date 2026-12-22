@@ -1,12 +1,12 @@
 ---
-name: "Hasumi Hanekawa"
+name: "Hanekawa Hasumi"
 aliases: ["Hasumi", "Hanekawa", "the Justice Task Force vice president"]
 summary: "Trinity's Justice Task Force vice president, my opposite number on the Halo Festival committee."
 relation: "Trinity counterpart"
 learned: always known
 ---
 
-# Hasumi Hanekawa
+# Hanekawa Hasumi
 
 She represented the Tea Party on the Halo Festival Executive Committee and
 greeted Gehenna with the cheapest convenience-store tea in the building. I

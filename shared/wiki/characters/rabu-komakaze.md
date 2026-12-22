@@ -1,6 +1,7 @@
 ---
-name: Rabu Komakaze
-aliases: [Rabu, Komakaze Rabu, Captain Rabu, ラブ, 河駒風ラブ]
+name: Komakaze Rabu
+short_name: Rabu
+aliases: [Rabu, Rabu Komakaze, Captain Rabu, ラブ, 河駒風ラブ]
 summary: Captain of the Splash Helmet Gang, a Trinity dropout who fights with her shotgun as a bat.
 home: room_rabu
 in:
@@ -15,7 +16,7 @@ known:
   valkyrie_police: knows
 ---
 
-# Rabu Komakaze
+# Komakaze Rabu
 
 Rabu is the sixteen-year-old captain of the [[splash_helmet_gang]], one of the
 [[helmet_gang]] crews, and a dropout from [[trinity_school]] with no club and no
@@ -37,7 +38,7 @@ road - and rarely make that mistake twice.
 
 ## Profile
 
-- **Name:** Rabu Komakaze (河駒風ラブ)
+- **Name:** Komakaze Rabu (河駒風ラブ)
 - **Year / Age:** Dropout, 16
 - **Height:** 161 cm
 - **Birthday:** May 6

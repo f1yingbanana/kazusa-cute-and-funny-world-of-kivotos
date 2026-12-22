@@ -1,12 +1,12 @@
 ---
-name: Kai Shintani
+name: Shintani Kai
 aliases: [Kai, the Monkey of the Senses]
 summary: The hidden buyer behind the ginseng smuggling, an expelled Alchemy Society president who came back and nearly took Shanhaijing.
 relation: enemy
 learned: always known
 ---
 
-# Kai Shintani
+# Shintani Kai
 
 I'd never even heard her name until the ginseng case, when Saya finally dropped
 it: the "Monkey of the Senses", former president of the Eastern Alchemy

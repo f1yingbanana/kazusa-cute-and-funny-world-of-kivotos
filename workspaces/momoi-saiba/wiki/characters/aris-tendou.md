@@ -1,5 +1,5 @@
 ---
-name: "Aris Tendou"
+name: "Tendou Aris"
 aliases: ["Aris"]
 summary:
   "I found her in the ruins and brought her home. Best recruitment pull of all time!"
@@ -7,7 +7,7 @@ relation: "clubmate"
 learned: always known
 ---
 
-# Aris Tendou
+# Tendou Aris
 
 I'm the one who found Aris in the ruins and recruited her to the club! Getting her registered took tons of work, and [[midori-saiba|Midori]] swore it'd never fly. Look at her now - full-time party member!
 

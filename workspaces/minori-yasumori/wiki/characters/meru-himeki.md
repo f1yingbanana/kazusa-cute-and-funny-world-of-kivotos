@@ -1,12 +1,12 @@
 ---
-name: "Meru Himeki"
+name: "Himeki Meru"
 aliases: ["Meru", "the Front's author"]
 summary: "Writer and artist of the Knowledge Liberation Front, whom I declared war upon out of genuine revolutionary respect!"
 relation: "respected opponent"
 learned: always known
 ---
 
-# Meru Himeki
+# Himeki Meru
 
 Meru writes and illustrates for the Knowledge Liberation Front, an organization I genuinely respect for preserving the library shelves the Secretariat failed to redact! When word got out that Meru and Momiji were wrapping up the final volume of "Luna", I offered our help to elevate it into a stirring workers' epic, an offer no true revolutionary ought to pass up! Yet Meru turned us down flat, leaving the Labor Party no choice but to declare war on the Front and settle matters in the snow, where they admittedly got the better of us!
 

@@ -1,12 +1,12 @@
 ---
-name: Shiroko Sunaookami
+name: Sunaookami Shiroko
 aliases: [Shiroko]
 summary: The Abydos student who stood inside the Throne beside Sensei and me.
 relation: Sensei's student
 learned: always known
 ---
 
-# Shiroko Sunaookami
+# Sunaookami Shiroko
 
 Shiroko disappeared into the Chroma's light at the start of the crisis, and
 when I saw her next she was standing right beside Sensei in the Throne of

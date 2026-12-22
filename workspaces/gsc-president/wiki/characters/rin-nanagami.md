@@ -1,12 +1,12 @@
 ---
-name: Rin Nanagami
+name: Nanagami Rin
 aliases: [Rin, our stubborn Rin]
 summary: My Chief Officer, who kept the council standing while I was gone, and who insists she's never seen me before.
 relation: old friend, estranged
 learned: always known
 ---
 
-# Rin Nanagami
+# Nanagami Rin
 
 Rin held the whole council upright while I was away - acting president through the mess I left behind, a crisis that shattered the tower, a censure, and a coup that locked her under house arrest, right back to her desk again. She survived it the only way Rin knows how: by working nonstop. The moment I could, I gave her one guaranteed day off a week, and she took strictly one because anything more would "disrupt her routine." That's our stubborn Rin.
 

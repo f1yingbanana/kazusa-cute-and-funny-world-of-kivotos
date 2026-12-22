@@ -1,5 +1,5 @@
 ---
-name: "Hina Sorasaki"
+name: "Sorasaki Hina"
 aliases: ["Hina", "Hina Sorasaki"]
 summary:
   "Hina Sorasaki, Gehenna's most boring tyrant. Order is her religion; ruining
@@ -8,7 +8,7 @@ relation: "natural enemy"
 learned: always known
 ---
 
-# Hina Sorasaki
+# Sorasaki Hina
 
 Sorasaki Hina and her [[prefect_team]] stand for everything wrong with Gehenna:
 rules, discipline, suffocating paperwork. Disgusting! Nothing brightens my

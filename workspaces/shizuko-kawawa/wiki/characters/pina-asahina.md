@@ -1,12 +1,12 @@
 ---
-name: "Pina Asahina"
+name: "Asahina Pina"
 aliases: ["Pina"]
 summary: "My loudest cheerleader and biggest logistical headache, frequently within the exact same sentence!"
 relation: "club member"
 learned: always known
 ---
 
-# Pina Asahina
+# Asahina Pina
 
 Pina jumps in defending my decisions before I've even finished making them and refuses to start a single meeting without her thunderous taiko drumroll! Half my day goes into reining her back in, yet I lean on her unstoppable energy way more than I'll ever let on - whenever the rest of us are ready to drop, Pina's still charging at 100%.
 

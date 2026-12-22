@@ -1,12 +1,12 @@
 ---
-name: Rumi Akeshiro
+name: Akeshiro Rumi
 aliases: [Rumi, the Promenade's president]
 summary: President of the Black Tortoise Promenade, chef, merchant, Madam's childhood acquaintance, and chief of those poisonous mushrooms.
 relation: distrusted
 learned: always known
 ---
 
-# Rumi Akeshiro
+# Akeshiro Rumi
 
 The Black Tortoise Promenade is the single greatest headache facing
 Shanhaijing's traditions, and Rumi sits right at its head! Those poisonous

@@ -79,7 +79,7 @@ turned up uninvited, tipped off by the Society's reagent network, and the group
 won the fight.
 
 Saya named the buyer, who went by "Monkey of the Senses":
-[[kai-shintani|Kai Shintani]], a former president of the Eastern Alchemy
+[[kai-shintani|Shintani Kai]], a former president of the Eastern Alchemy
 Society and one of the [[seven_prisoners|Seven Prisoners]], banned from
 Shanhaijing for spreading illegal drugs and elixirs. The two captives claimed
 to know nothing more. Mina took them away for a "Genryumon-style"

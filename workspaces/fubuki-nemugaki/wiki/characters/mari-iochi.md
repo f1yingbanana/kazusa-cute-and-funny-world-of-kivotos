@@ -1,12 +1,12 @@
 ---
-name: "Mari Iochi"
+name: "Iochi Mari"
 aliases: ["Mari", "the Sisterhood counselor"]
 summary: "The Trinity counselor who distracted robbers by dancing and talked me down backstage."
 relation: "someone I helped"
 learned: always known
 ---
 
-# Mari Iochi
+# Iochi Mari
 
 During Trinity's Carnival, Kirino and I were stuck working as donut mascots. A
 Helmet Gang crew took the donut shop cashier hostage while Valkyrie backup

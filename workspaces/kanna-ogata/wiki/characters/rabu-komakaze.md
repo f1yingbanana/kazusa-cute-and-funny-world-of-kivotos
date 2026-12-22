@@ -1,12 +1,12 @@
 ---
-name: "Rabu Komakaze"
+name: "Komakaze Rabu"
 aliases: ["Rabu", "the Splash Helmet captain"]
 summary: "Captain of a Splash Helmet Gang crew. I wrongly accused her at the water park and owed her an apology."
 relation: "known delinquent"
 learned: always known
 ---
 
-# Rabu Komakaze
+# Komakaze Rabu
 
 I already knew her record as a Helmet Gang captain, so when I caught sight of her helmet in the water park's food court and she bolted, I assumed she was behind the rogue robot alligator and let Kirino tackle her. Turns out her gang could never afford a machine like that and had spent days scrubbing pools just to earn one summer afternoon there. She was telling the truth, so I apologized on the spot. When the alligator went after the kids, her crew pitched in and helped us bomb it down. She acts on gut instinct and has zero trust in the police, and I can't claim I gave her much reason to feel otherwise.
 

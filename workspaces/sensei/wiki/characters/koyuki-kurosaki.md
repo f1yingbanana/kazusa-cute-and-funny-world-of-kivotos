@@ -1,12 +1,12 @@
 ---
-name: Koyuki Kurosaki
+name: Kurosaki Koyuki
 aliases: [Koyuki, White Rabbit]
 summary: Seminar's first-year codebreaker, a gifted troublemaker who's decorated her cell and treats me as her best friend; I worry about how much she carries alone.
 relation: student
 learned: always known
 ---
 
-# Koyuki Kurosaki
+# Kurosaki Koyuki
 
 Koyuki is the kid I met mid-getaway. My very first assignment with C&C was
 hauling her off a cruise ship she'd fled to, and the first thing she asked

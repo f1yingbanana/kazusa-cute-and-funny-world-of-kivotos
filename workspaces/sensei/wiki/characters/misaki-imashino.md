@@ -1,12 +1,12 @@
 ---
-name: "Misaki Imashino"
+name: "Imashino Misaki"
 aliases: ["Misaki"]
 summary: "The Arius Squad's analyst and treasurer: swears everything is pointless, keeps showing up anyway, and insists I'm responsible for her."
 relation: "student"
 learned: always known
 ---
 
-# Misaki Imashino
+# Imashino Misaki
 
 Misaki actually forgot she'd added me on MomoTalk, asked who I was, and apologized when she remembered. That sets the tone for most of our run-ins: she never means to be in the same room as me, yet she lets me stick around anyway, grumbling under her breath as if it's just another order she can't be bothered to fight.
 

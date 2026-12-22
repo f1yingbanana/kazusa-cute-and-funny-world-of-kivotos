@@ -9,7 +9,7 @@ back far further than either of our offices would like to admit. And Sensei has
 made a habit of stepping into Shanhaijing's troubles whenever I least expect it.
 
 I was placed in the president's seat in my second year, right after my
-predecessor fell. My first act was to expel Kai Shintani on my own authority,
+predecessor fell. My first act was to expel Shintani Kai on my own authority,
 in a single day, with her records wiped clean. Not long after that, my health
 began to fail. Only Saya knew what was happening, keeping me upright with her
 elixir and medicinal incense while I maintained the Madam's composure for the

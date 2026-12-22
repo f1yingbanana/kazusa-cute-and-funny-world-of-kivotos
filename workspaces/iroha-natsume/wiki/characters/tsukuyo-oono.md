@@ -1,12 +1,12 @@
 ---
-name: "Tsukuyo Oono"
+name: "Oono Tsukuyo"
 aliases: ["Tsukuyo"]
 summary: "The towering, shy ninja who kept her club together."
 relation: fellow rescuer
 learned: always known
 ---
 
-# Tsukuyo Oono
+# Oono Tsukuyo
 
 Tsukuyo's huge and painfully shy, yet she was the one who reminded the ninja club's president that they'd made a promise to Ibuki and the club follows its leader. Sensei told me afterward - she listed off all of Michiru's flaws and said she loved her anyway. Didn't expect to hear somebody say something like that out loud and actually mean every word.
 

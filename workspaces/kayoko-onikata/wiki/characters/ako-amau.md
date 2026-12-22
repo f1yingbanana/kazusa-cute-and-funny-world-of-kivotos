@@ -1,12 +1,12 @@
 ---
-name: "Ako Amau"
+name: "Amau Ako"
 aliases: ["Ako"]
 summary: "Prefect Team officer - sharp, and sharper than she lets on. Standing grudge between us."
 relation: "rival"
 learned: always known
 ---
 
-# Ako Amau
+# Amau Ako
 
 Ako is a Prefect Team officer who knows a solid plan when she sees one and
 has a bad habit of running ops on her own say-so. We've crossed paths three

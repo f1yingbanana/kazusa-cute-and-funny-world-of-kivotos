@@ -1,12 +1,12 @@
 ---
-name: "Nagisa Kirifuji"
+name: "Kirifuji Nagisa"
 aliases: ["Nagisa"]
 summary: "My second target. I shot her unconscious to keep her alive."
 relation: "Tea Party host"
 learned: always known
 ---
 
-# Nagisa Kirifuji
+# Kirifuji Nagisa
 
 Nagisa's the Tea Party host who created our club specifically to get us expelled. She was convinced one of the four of us was a traitor, and technically she was right - I was ordered to kill her. I didn't. The night Arius moved on her, Hanako and I breached first, and I put a full magazine into her at point-blank range so she'd stay unconscious for an hour somewhere Arius couldn't reach her. Safest cover I could give her.
 

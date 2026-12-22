@@ -1,5 +1,5 @@
 ---
-name: Mimori Mizuha
+name: Mizuha Mimori
 aliases:
   - Mimori
 summary: The Inner Discipline patrol's polite one; was with them when we jumped the haori girl.
@@ -7,7 +7,7 @@ relation: patrol
 learned: always known
 ---
 
-# Mimori Mizuha
+# Mizuha Mimori
 
 The polite, proper-lady one in the Inner Discipline patrol. She was out on
 the festival road with Kaede and Tsubaki the day we ambushed 'em, and

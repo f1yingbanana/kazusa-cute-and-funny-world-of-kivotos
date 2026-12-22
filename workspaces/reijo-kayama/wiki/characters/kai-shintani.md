@@ -1,12 +1,12 @@
 ---
-name: "Kai Shintani"
+name: "Shintani Kai"
 aliases: ["Kai", "Monkey of the Senses"]
 summary: "The ginseng buyer - a brilliant brewer who leaves ruin wherever she steps."
 relation: "enemy"
 learned: always known
 ---
 
-# Kai Shintani
+# Shintani Kai
 
 Kai is the Monkey of the Senses: former president of the Eastern Alchemy Society, one of the Seven Prisoners, and the buyer behind the ten-thousand-year ginseng affair. Saya spoke her name right in front of me on the night of our trap, and third-years across Shanhaijing still lower their voices when she comes up.
 

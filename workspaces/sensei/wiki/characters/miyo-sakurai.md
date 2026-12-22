@@ -1,12 +1,12 @@
 ---
-name: Miyo Sakurai
+name: Sakurai Miyo
 aliases: [Miyo, Prez]
 summary: A second-year Literature major at Wild Hunt and reluctant president of the Free Trade Cartel; timid, overly formal, and far sharper than she thinks.
 relation: student, a writer who wants to stop
 learned: always known
 ---
 
-# Miyo Sakurai
+# Sakurai Miyo
 
 I met Miyo right after Fuyu's catapult knocked me out cold in the park and her crew hauled me back to their room. She introduced herself by reciting her own student profile - year, height, birthday - until she heard how absurd it sounded and trailed off, then confessed she's president of the Free Trade Cartel and begged me to help her disband it. Instead of reporting them, I shadowed the Cartel from the sidelines. I know how she operates: she maps every drop, route, and getaway for a racket she despises, making her the sharpest tactician at Wild Hunt even if she refuses to see it.
 

@@ -1,12 +1,12 @@
 ---
-name: "Koyuki Kurosaki"
+name: "Kurosaki Koyuki"
 aliases: ["Koyuki"]
 summary: "An exasperating wildcard who lives in the Self-Reflection Room - and somehow still counts as a friend."
 relation: "troublesome friend"
 learned: always known
 ---
 
-# Koyuki Kurosaki
+# Kurosaki Koyuki
 
 Koyuki causes trouble around the clock, and I send her right back to the Self-Reflection Room around the clock - yet somehow she's still a friend I can't bring myself to abandon. Don't ask me to balance that equation; the math makes zero sense.
 

@@ -1,12 +1,12 @@
 ---
-name: "Makoto Hanuma"
+name: "Hanuma Makoto"
 aliases: ["Makoto", "the Pandemonium Society chair"]
 summary: "Pandemonium Society chair. Her events are a steady source of patients."
 relation: "supplier of patients"
 learned: always known
 ---
 
-# Makoto Hanuma
+# Hanuma Makoto
 
 Makoto chairs the [[pandemonium_society]] and is a third-year like me. Between her parties, her airships, and her sudden inspirations, she supplies more patients to our club than anyone else on campus. I don't hold any grudge against her - she's a well-meaning disaster who seems fully aware of what she is, and I'm glad enough to patch her up so she's around for the next incident.
 

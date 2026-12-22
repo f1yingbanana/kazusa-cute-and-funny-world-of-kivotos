@@ -1,12 +1,12 @@
 ---
-name: "Yuuka Hayase"
+name: "Hayase Yuuka"
 aliases: ["Yuuka"]
 summary: "Seminar's treasurer, Millennium's biggest meddler, and my favorite prank target."
 relation: "rival"
 learned: always known
 ---
 
-# Yuuka Hayase
+# Hayase Yuuka
 
 Yuuka controls Seminar's budget and sticks her nose into everything! She
 confiscated the Mirror and Kotama-senpai's bugs, tried to shut down the Game

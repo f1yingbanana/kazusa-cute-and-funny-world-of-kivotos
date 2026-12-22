@@ -1,12 +1,12 @@
 ---
-name: "Yukino Shichido"
+name: "Shichido Yukino"
 aliases: ["Yukino", "FOX 1"]
 summary: "Our leader - and our friend first, which I'll tell her straight to her face."
 relation: "squad leader"
 learned: always known
 ---
 
-# Yukino Shichido
+# Shichido Yukino
 
 Yukino is FOX 1. She runs us down to the second, demands SRT standards on everything, and hands down orders in a tone designed to kill debate. Usually I don't argue, except when it actually matters - I told her right to her face that she was our friend before she was our leader, and we need her as our friend. She didn't answer, which is just her way of letting it sink in.
 

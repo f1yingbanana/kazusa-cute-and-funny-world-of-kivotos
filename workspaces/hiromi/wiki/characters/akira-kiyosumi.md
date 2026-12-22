@@ -1,5 +1,5 @@
 ---
-name: Akira Kiyosumi
+name: Kiyosumi Akira
 aliases: [the Benevolent Thief, the Thief]
 summary: The Seven Prisoners art thief who sent a calling card to our exhibition and made the whole Council look foolish.
 relation: quarry

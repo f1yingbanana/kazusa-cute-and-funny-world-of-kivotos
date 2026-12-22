@@ -1,12 +1,12 @@
 ---
-name: "Ui Kozeki"
+name: "Kozeki Ui"
 aliases: ["Ui", "the Old Library's keeper"]
 summary: "Keeps Trinity's Old Library and treats every volume like her own child - truly a kindred spirit."
 relation: "fellow book lover"
 learned: always known
 ---
 
-# Ui Kozeki
+# Kozeki Ui
 
 Ui tends Trinity's Old Library and regards its books as her own children. She
 scolded us at the threshold for raising our voices, insisted we stay three

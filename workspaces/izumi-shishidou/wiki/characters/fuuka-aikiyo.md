@@ -1,12 +1,12 @@
 ---
-name: "Fuuka Aikiyo"
+name: "Aikiyo Fuuka"
 aliases: ["Fuuka"]
 summary: "Fuuka feeds the whole school, and I keep sneaking her cookies!"
 relation: "cookie victim"
 learned: always known
 ---
 
-# Fuuka Aikiyo
+# Aikiyo Fuuka
 
 Fuuka's the Lunch Club president - a second-year like me - and she feeds all of Gehenna with a ladle in hand and an orange bandana over her pigtails. Her cooking's so warm and honest! Even after I sneak her cookies before breakfast and steal eggs at lunch, she just sighs, scolds me, and piles food onto my plate anyway!
 

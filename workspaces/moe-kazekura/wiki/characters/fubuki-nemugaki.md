@@ -1,12 +1,12 @@
 ---
-name: "Fubuki Nemugaki"
+name: "Nemugaki Fubuki"
 aliases: ["Fubuki"]
 summary: "Valkyrie's Public Safety girl who tricked Miyu over the radio."
 relation: "adversary"
 learned: always known
 ---
 
-# Fubuki Nemugaki
+# Nemugaki Fubuki
 
 Fubuki faked Saki's voice on the radio well enough to trick our countersign
 right out of Miyu - honestly, credit where it's due, that was slick. Then

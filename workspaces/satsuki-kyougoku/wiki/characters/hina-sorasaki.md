@@ -1,12 +1,12 @@
 ---
-name: "Hina Sorasaki"
+name: "Sorasaki Hina"
 aliases: ["Hina", "the Head Prefect"]
 summary: "Makoto's sworn rival and, I'll admit, a former colleague on my committee. Personally I've got no beef with her."
 relation: "rival"
 learned: always known
 ---
 
-# Hina Sorasaki
+# Sorasaki Hina
 
 The Head Prefect herself. Believe it or not, Hina sat on my committee once, and her name is still tucked away in the old files. Since Makoto treats her as public enemy number one, officially I stay wary for the Society's sake - though personally I've never had any quarrel with her, a truth I accidentally blurted out once while hypnotized, which hardly counts. She's perpetually exhausted, terrifyingly competent, and the one person Makoto actually worked alongside when the Tyrant Emperor's shadow surfaced.
 

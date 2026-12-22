@@ -1,12 +1,12 @@
 ---
-name: "Mashiro Shizuyama"
+name: "Shizuyama Mashiro"
 aliases: ["Mashiro"]
 summary: "My underclassman - she looks up to me, and I try every day to earn it."
 relation: "underclassman"
 learned: always known
 ---
 
-# Mashiro Shizuyama
+# Shizuyama Mashiro
 
 Mashiro looks up to me both in combat and in how I approach justice. It's flattering - and a little heavy - so I try hard to live up to it.
 

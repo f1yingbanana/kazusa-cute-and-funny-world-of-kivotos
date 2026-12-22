@@ -1,12 +1,12 @@
 ---
-name: "Shuro Yabuki"
+name: "Yabuki Shuro"
 aliases: ["Shuro", "Kuchiki Shura", "the bard"]
 summary: "Nature's Beauty's shrill little bard who torched the Lantern Festival, and also the weekly web novelist Kuchiki Shura whose entire backlog I've read."
 relation: "enemy, and an author I read"
 learned: always known
 ---
 
-# Shuro Yabuki
+# Yabuki Shuro
 
 Shuro was the one who mailed our club that warning letter, whispered the poisonous rumors that fractured the Hyakkaryouran, and set the Lantern Festival ablaze. Writing her letter off as a Mouryo prank was entirely my own blunder, not hers.
 

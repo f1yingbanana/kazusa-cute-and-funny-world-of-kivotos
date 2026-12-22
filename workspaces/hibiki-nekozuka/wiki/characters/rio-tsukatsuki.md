@@ -1,12 +1,12 @@
 ---
-name: "Rio Tsukatsuki"
+name: "Tsukatsuki Rio"
 aliases: ["Rio"]
 summary: "Built a whole secret fortress city - and hauled our biggest gun into it."
 relation: "Seminar's president"
 learned: always known
 ---
 
-# Rio Tsukatsuki
+# Tsukatsuki Rio
 
 Rio's Seminar's president and the architect behind Millennium's security. We
 helped build the tower's cameras and robots - then she knocked Supernova out of

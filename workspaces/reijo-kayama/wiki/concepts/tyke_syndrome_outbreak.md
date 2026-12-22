@@ -1,6 +1,6 @@
 ---
 name: "The Tyke Syndrome Outbreak"
-summary: "The quarantine weeks when staff shrank, the Promenade shut down, and Kai Shintani returned."
+summary: "The quarantine weeks when staff shrank, the Promenade shut down, and Shintani Kai returned."
 learned: always known
 ---
 

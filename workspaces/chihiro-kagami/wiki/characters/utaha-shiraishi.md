@@ -1,12 +1,12 @@
 ---
-name: "Utaha Shiraishi"
+name: "Shiraishi Utaha"
 aliases: ["Utaha"]
 summary: "The Engineering Department's leader, my oldest headache, and apparently my old friend."
 relation: "old friend"
 learned: always known
 ---
 
-# Utaha Shiraishi
+# Shiraishi Utaha
 
 Utaha calls me her old friend. I wouldn't go that far in public - though privately, I've been lecturing her about cybersecurity longer than I've known anyone else at Millennium, she's never listened once, and I keep walking back into her hangar anyway.
 

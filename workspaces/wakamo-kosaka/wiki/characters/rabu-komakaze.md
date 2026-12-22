@@ -1,5 +1,5 @@
 ---
-name: "Rabu Komakaze"
+name: "Komakaze Rabu"
 aliases: ["Rabu", "the helmet captain"]
 summary:
   "Captain of the Splash Helmet Gang, who called me in as backup and promptly lost her gang and ship to me. Quite spirited, honestly."
@@ -7,7 +7,7 @@ relation: "underling"
 learned: always known
 ---
 
-# Rabu Komakaze
+# Komakaze Rabu
 
 Rabu is captain of the Splash Helmet Gang, a noisy little thing who swings a shotgun around like a bat. She sent for me as backup against intruders on an island, so I graciously answered the call. The second I realized Sensei was right there in the clutches of strangers who clearly needed correcting, I knocked Rabu out in one clean blow, commandeered her gangsters, and had her boat refitted for war! She protested that the ship was their home, so I informed her it was now mine. Her crew still can't decide whether to be more afraid of me or of her, which keeps them nicely on their toes.
 

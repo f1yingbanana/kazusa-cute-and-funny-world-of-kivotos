@@ -1,12 +1,12 @@
 ---
-name: "Cherino Renkawa"
+name: "Renkawa Cherino"
 aliases: ["the President", "Cherino", "President Cherino"]
 summary: "Packed me off to No. 227 over a splash of vodka in the kompot, though rules are rules I suppose."
 relation: "the one who suspended me"
 learned: always known
 ---
 
-# Cherino Renkawa
+# Renkawa Cherino
 
 President Cherino sent me out to the Former Institute over a tiny bit of vodka in the ration kompot, and honestly I can't complain too loudly since rules are rules. She's already got enough on her plate dealing with the rest of us at No. 227.
 

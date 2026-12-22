@@ -1,12 +1,12 @@
 ---
-name: "Serika Kuromi"
+name: "Kuromi Serika"
 aliases: ["Serika"]
 summary: "Abydos treasurer, working every part-time shift in sight, always short on cash. Works too hard."
 relation: "acquaintance"
 learned: always known
 ---
 
-# Serika Kuromi
+# Kuromi Serika
 
 Serika's the Abydos Task Force treasurer and picks up every part-time job she
 can find. Met her first as a target, then as the kid serving us ramen. On the

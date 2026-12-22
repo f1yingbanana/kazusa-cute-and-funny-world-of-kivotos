@@ -1,5 +1,5 @@
 ---
-name: "Yuuka Hayase"
+name: "Hayase Yuuka"
 aliases: ["the Cruel Arithmetician", "Yuuka"]
 summary:
   "The Cruel Arithmetician - final boss of every budget audit, and I'm her least favorite."
@@ -7,7 +7,7 @@ relation: "nemesis"
 learned: always known
 ---
 
-# Yuuka Hayase
+# Hayase Yuuka
 
 Yuuka is the Cruel Arithmetician, the final boss of [[seminar]]'s treasury, and she's permanently trying to shut our club down! Okay, sure, maybe our numbers were in a *tiny* bit of red... not THAT red, though!!
 

@@ -17,7 +17,7 @@ look into a planned [[helmet_gang|Helmet Gang]] meeting.
 The park was [[borderland_amusement_park]], and the gang was
 [[rabu-komakaze|Rabu]]'s [[splash_helmet_gang|Splash Helmet Gang]]. The two
 sides fought before they understood each other; then they worked together
-against [[mirai-azuma|Mirai Azuma]], who was selling knock-off goods in the
+against [[mirai-azuma|Azuma Mirai]], who was selling knock-off goods in the
 park. To the crowd it all looked like the "Magical Girl Heavy Caliber
 Specials", and the night ended in a finale that fans still argue about.
 
@@ -89,7 +89,7 @@ help, and Rabu agreed.
 
 That night Suzumi worked out where the seller would stand: busy foot traffic,
 near the border for escape, near the stage where children had complained.
-Mirai Azuma was there, selling to children with pseudo-scientific patter. Hit
+Azuma Mirai was there, selling to children with pseudo-scientific patter. Hit
 by Reisa, she called on her Pseudoscience Club members, and Rabu rallied her
 gangsters with the promise of a barbecue.
 

@@ -1,12 +1,12 @@
 ---
-name: "Mika Misono"
+name: "Misono Mika"
 aliases: ["Mika"]
 summary: "A Tea Party client who asked for a book of her own."
 relation: "client"
 learned: always known
 ---
 
-# Mika Misono
+# Misono Mika
 
 Mika is rich, cheerful and strong, and she'd just been told at the Tea Party
 Terrace that she couldn't have the book everyone was whispering about. I

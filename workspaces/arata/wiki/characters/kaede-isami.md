@@ -1,5 +1,5 @@
 ---
-name: Kaede Isami
+name: Isami Kaede
 aliases:
   - Kaede
 summary: The little Inner Discipline girl who patrols the festival streets and laughed that I hadn't done my homework.
@@ -7,7 +7,7 @@ relation: patrol
 learned: always known
 ---
 
-# Kaede Isami
+# Isami Kaede
 
 One of the Inner Discipline patrol kids. She and her club blocked the
 festival road when we jumped 'em before the Lantern Festival, and back on

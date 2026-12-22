@@ -1,12 +1,12 @@
 ---
-name: "Hare Omagari"
+name: "Omagari Hare"
 aliases: ["Hare"]
 summary: "Hare from Veritas, who explained why mint tastes like soap to me!"
 relation: "scientist"
 learned: always known
 ---
 
-# Hare Omagari
+# Omagari Hare
 
 Hare's the Millennium engineer at Veritas who finally explained why mint tastes like soap to some people! We all took her test - Haruna and I have the gene, and Akari and Junko don't! I love mint anyway, though, so I asked if that meant I could eat shampoo. Junko yelled no!
 

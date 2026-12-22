@@ -22,7 +22,7 @@ Syndrome". It spread from the Promenade across
 [[plum_blossom_garden|Plum Blossom Garden]] was spared. Genryumon closed the
 Promenade street and kept outsiders away.
 
-At the same time [[kai-shintani|Kai Shintani]], a former president of the
+At the same time [[kai-shintani|Shintani Kai]], a former president of the
 [[chinese_alchemy_study_club|Eastern Alchemy Society]] who had been expelled
 and was one of the [[seven_prisoners|Seven Prisoners]], came back to
 Shanhaijing. She was beaten, the sickness was cured, and the Festival opened on

@@ -1,12 +1,12 @@
 ---
-name: "Hanako Urawa"
+name: "Urawa Hanako"
 aliases: ["Urawa-san"]
 summary: "Far sharper than she pretends to be. She came with us into the ruins, though I never follow her jokes."
 relation: "expedition companion"
 learned: always known
 ---
 
-# Hanako Urawa
+# Urawa Hanako
 
 Urawa-san came along to the old Trinity ruins. She reads ancient script way faster than she lets anyone notice, and she drops jokes I don't understand and definitely don't want explained. When we uncovered what the old students left behind, she didn't go pawing at it like a souvenir, and I noticed that.
 

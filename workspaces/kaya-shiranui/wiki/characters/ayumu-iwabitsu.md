@@ -1,12 +1,12 @@
 ---
-name: Ayumu Iwabitsu
+name: Iwabitsu Ayumu
 aliases: [Ayumu]
 summary: Rin's jittery aide on the Regulatory Committee - painfully polite to everyone and stubbornly loyal to Rin.
 relation: colleague
 learned: always known
 ---
 
-# Ayumu Iwabitsu
+# Iwabitsu Ayumu
 
 One of Rin's loyalists: skittish, stammering, polite to a fault - I even called her Chief of Staff once and she didn't dare correct me! She sat right through my absurd meeting with Cherino and calmly informed me that Red Winter had had a completely different president the week before, which was the exact second I realized what a circus I was trying to negotiate with.
 

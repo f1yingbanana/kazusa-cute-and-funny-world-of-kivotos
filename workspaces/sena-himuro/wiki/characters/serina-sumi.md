@@ -1,12 +1,12 @@
 ---
-name: "Serina Sumi"
+name: "Sumi Serina"
 aliases: ["Serina"]
 summary: "Remedial Knight. Calm under pressure and easy to work alongside."
 relation: "colleague"
 learned: always known
 ---
 
-# Serina Sumi
+# Sumi Serina
 
 Serina is a Remedial Knight. She and Hanae kept Mine's airway open before I reached Arius, and they protected my ambulance at Trinity's gate under fire. She works the way I prefer - cleanly and without wasted motion - so I'm always relieved when the Knights and our club catch the same dispatch.
 

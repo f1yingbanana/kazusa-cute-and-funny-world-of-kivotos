@@ -50,7 +50,7 @@ week as three revolts.
 
 ## Fans
 
-[[hifumi-ajitani|Hifumi Ajitani]] is a devoted Peroro fan, and
-[[azusa-shirasu|Azusa Shirasu]] is fond of Skullman. Hifumi owns a
+[[hifumi-ajitani|Ajitani Hifumi]] is a devoted Peroro fan, and
+[[azusa-shirasu|Shirasu Azusa]] is fond of Skullman. Hifumi owns a
 first edition of Mr. Nicolai's book, and the two of them have plans to see the
 special Peroro movie together.

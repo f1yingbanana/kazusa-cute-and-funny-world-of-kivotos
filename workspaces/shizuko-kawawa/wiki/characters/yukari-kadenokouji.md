@@ -1,12 +1,12 @@
 ---
-name: "Yukari Kadenokouji"
+name: "Kadenokouji Yukari"
 aliases: ["Yukari", "Lady Kadenokouji"]
 summary: "The Kadenokouji heir and Hyakkaryouran's earnest first-year - my Lantern Festival miko for one night, and someone I pushed too hard."
 relation: "someone I owe an apology"
 learned: always known
 ---
 
-# Yukari Kadenokouji
+# Kadenokouji Yukari
 
 To revive the Lantern Festival properly, I needed a Kadenokouji miko since her family had always led the rite - and I went hunting without doing my homework first. The moment Kikyou told me Yukari was the heir, I asked her on the spot; she turned me down and asked Kikyou to officiate her succession trial instead. After she lost, I tracked her down in the crowd to remind her she could choose her own road, and she stepped up as miko while Pina, Umika, and I dressed her for the midnight dance.
 

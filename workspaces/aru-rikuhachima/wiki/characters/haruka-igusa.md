@@ -1,5 +1,5 @@
 ---
-name: "Haruka Igusa"
+name: "Igusa Haruka"
 aliases: ["Haruka"]
 summary:
   "Haruka would follow me anywhere. That's exactly why I have to be worth
@@ -8,7 +8,7 @@ relation: "loyal employee"
 learned: always known
 ---
 
-# Haruka Igusa
+# Igusa Haruka
 
 Haruka calls me Boss like I'm already the greatest outlaw in [[kivotos_overview]], which... look, I'm working on it! Still, she believes it so fiercely that I've got to actually earn that title - and preferably keep her from blowing up half a city block while I do.
 

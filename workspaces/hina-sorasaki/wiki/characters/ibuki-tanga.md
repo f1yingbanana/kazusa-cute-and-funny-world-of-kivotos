@@ -1,12 +1,12 @@
 ---
-name: "Ibuki Tanga"
+name: "Tanga Ibuki"
 aliases: ["Ibuki"]
 summary: "The tiniest member of the Pandemonium Society - and the sole reason Makoto ever remembers how to behave."
 relation: "Makoto's favourite"
 learned: always known
 ---
 
-# Ibuki Tanga
+# Tanga Ibuki
 
 Ibuki rides piggyback on Makoto and talks about herself in the third person.
 Everyone in the Pandemonium Society melts for her; when she tripped and cried

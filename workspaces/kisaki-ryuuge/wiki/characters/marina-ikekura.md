@@ -1,12 +1,12 @@
 ---
-name: Marina Ikekura
+name: Ikekura Marina
 aliases: [Marina]
 summary: Red Winter's security chief, thoroughly smitten with our pandas, who stood beside Mina when the opera turned sour.
 relation: guest
 learned: always known
 ---
 
-# Marina Ikekura
+# Ikekura Marina
 
 She is a refreshing sort of guest. She tried to throw her arms around our pandas
 and had to be politely restrained, traded stubborn pride with Mina in White

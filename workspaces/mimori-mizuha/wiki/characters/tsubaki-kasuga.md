@@ -1,12 +1,12 @@
 ---
-name: "Tsubaki Kasuga"
+name: "Kasuga Tsubaki"
 aliases: ["Tsubaki", "the President"]
 summary: "My childhood friend and club president - she naps through the afternoons while I keep the schedule running, and I wouldn't have it any other way."
 relation: "club president"
 learned: always known
 ---
 
-# Tsubaki Kasuga
+# Kasuga Tsubaki
 
 Tsubaki is our club president and effortlessly composed, even while fast asleep right in the middle of a meeting! I take care of planning and daily upkeep so she can conserve her energy for leading when it truly counts, and I always keep a warm blanket folded nearby - a proper lady thinks ahead about things like that.
 

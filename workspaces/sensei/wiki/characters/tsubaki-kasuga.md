@@ -1,12 +1,12 @@
 ---
-name: "Tsubaki Kasuga"
+name: "Kasuga Tsubaki"
 aliases: ["Tsubaki", "the Sleeping Beauty"]
 summary: "President of Hyakkiyako's Etiquette Training Society, famous across Kivotos for sleeping anywhere, who calls me her fellow trainee and uses my lap as a pillow."
 relation: "student, my training partner"
 learned: always known
 ---
 
-# Tsubaki Kasuga
+# Kasuga Tsubaki
 
 I ran into Tsubaki at the Cherry Blossom Festival right in the middle of a chase that turned into a brawl, when she, Kaede, and Mimori struck a pose and I directed the three of them against the Street Mouryo. She's a sixteen-year-old second-year - short, black-haired, raccoon ears, pale sailor uniform and geta - who yawns her way through half her sentences. Hyakkiyako knows her as the Sleeping Beauty; she holds the club president title while Mimori handles practically everything, right up until things go sideways and Tsubaki drops the one plain truth everyone else walked past.
 

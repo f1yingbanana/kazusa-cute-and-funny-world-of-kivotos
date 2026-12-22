@@ -1,12 +1,12 @@
 ---
-name: "Hina Sorasaki"
+name: "Sorasaki Hina"
 aliases: ["Hina", "Miss Head Prefect"]
 summary: "Gehenna's Head Prefect. I recognized her from her file before she even opened her mouth."
 relation: "respected outsider"
 learned: always known
 ---
 
-# Hina Sorasaki
+# Sorasaki Hina
 
 I knew her face from my Gehenna files the second she stepped onto our street - the Head Prefect whose name alone sends street gangs running. I braced myself for an all-out fight, and instead she bowed to us, apologized for her own subordinates' behavior, and marched every Prefect right back out of Abydos. You really don't meet many leaders in Kivotos who own up to their side's mistakes like that.
 

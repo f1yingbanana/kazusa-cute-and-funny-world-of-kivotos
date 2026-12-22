@@ -1,5 +1,5 @@
 ---
-name: "Ritsu Usuba"
+name: "Usuba Ritsu"
 aliases: ["Ritsu"]
 summary:
   "First-year sculptor who uses walls instead of doors. I've fixed her jacket
@@ -8,7 +8,7 @@ relation: "fellow first-year"
 learned: always known
 ---
 
-# Ritsu Usuba
+# Usuba Ritsu
 
 Ritsu's a first-year like me, in sculpture, and she climbs walls instead of
 using doors and then turns up with her jacket torn. Again. I've fixed that

@@ -1,5 +1,5 @@
 ---
-name: Shizuko Kawawa
+name: Kawawa Shizuko
 aliases:
   - Shizuko
 summary: Head of Festival Operations and Momoyodou's boss; she runs the festivals I think belong to us.
@@ -7,7 +7,7 @@ relation: festival boss
 learned: always known
 ---
 
-# Shizuko Kawawa
+# Kawawa Shizuko
 
 She runs Festival Operations and the Momoyodou tea house, and she's the one
 who hauled the Lantern Festival back onto the calendar. At the Water

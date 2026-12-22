@@ -1,12 +1,12 @@
 ---
-name: "Sakurako Utazumi"
+name: "Utazumi Sakurako"
 aliases: ["Sakurako", "Sakurako-san"]
 summary: "Head of the Sisterhood, my pact partner, and the easiest dignitary in Trinity to make blush in public."
 relation: "deal partner"
 learned: always known
 ---
 
-# Sakurako Utazumi
+# Utazumi Sakurako
 
 For an entire year Sakurako-san tried pulling me into the Sisterhood while I made sure she regretted asking. Then Arius attacked, I needed her Sisters, and I took her standing offer. Her condition was that I assist the Sisterhood when called - and Sensei stepped in to guarantee I always have the right to refuse. Surprisingly, I don't mind working with her. She's composed, sharp, keeps secrets even from herself, and genuinely believes the Sisterhood never plays tricks. Best of all, she turns a glorious shade of crimson when teased, and I suspect she's resigned herself to putting up with me.
 

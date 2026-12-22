@@ -22,7 +22,7 @@ the time.
 ## Used once
 
 During the [[tyke_syndrome_outbreak|Tyke Syndrome outbreak]], when
-[[kai-shintani|Kai Shintani]] held the Eastern Alchemy Society, the
+[[kai-shintani|Shintani Kai]] held the Eastern Alchemy Society, the
 Promenade's president brought the Genryumon president and her officers here to
 hide and recover. Loyal Genryumon members came to the door in disguise, and
 from here the president set out to take Shanhaijing back.

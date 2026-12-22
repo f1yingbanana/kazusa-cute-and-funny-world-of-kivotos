@@ -33,7 +33,7 @@ it.
 - Four angels appeared on the campus after four blasts, while Trinity's
   [[knights_hospitaller|Remedial Knights]] were in Arius disguised as an
   anonymous volunteer club. The Knights shielded the students, and their
-  captain, [[mine-aomori|Mine Aomori]], was struck down and lay unconscious
+  captain, [[mine-aomori|Aomori Mine]], was struck down and lay unconscious
   in Trinity until the crisis was over.
 - Two more came after the fifth and sixth blasts at
   [[arius_porta_pasis|Porta Pacis]], and attacked Arius's own guards there.
@@ -41,8 +41,8 @@ it.
   scripture says of a third of the sun, moon and stars going dark, and a
   third angel swallowed the other two.
 - The crisis ended at Porta Pacis, where [[sensei]], the [[arius_squad]] and
-  [[maia-tachigi|Maia Tachigi]] had gone to bring back
-  [[subaru-kakehashi|Subaru Kakehashi]]. Seven trumpets never sounded
+  [[maia-tachigi|Tachigi Maia]] had gone to bring back
+  [[subaru-kakehashi|Kakehashi Subaru]]. Seven trumpets never sounded
   together. That same day the Remedial Knights and Gehenna's
   [[emergency_medicine_club|Emergency Medicine Club]] came in and carried the
   injured to the Knights' [[trinity_remedial_clinic|main building]], and

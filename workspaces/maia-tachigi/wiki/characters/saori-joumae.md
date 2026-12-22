@@ -1,5 +1,5 @@
 ---
-name: Saori Joumae
+name: Joumae Saori
 aliases:
   - Saori
 summary: The Squad's leader and our old drill instructor, now Arius's vice president who double-checks every single contract.
@@ -7,7 +7,7 @@ relation: senior
 learned: always known
 ---
 
-# Saori Joumae
+# Joumae Saori
 
 Saori used to be our drill instructor when I was little, and some of us still flinch from old memories whenever she raises her voice. Subaru says the two of them always clashed. When Saori taught us social contract theory, though, she kicked off with a furious rant about how you'll never get paid without a proper contract, and I thought about my five wasted days on that construction site and nearly burst into tears because she was completely right and nobody had ever warned me.
 

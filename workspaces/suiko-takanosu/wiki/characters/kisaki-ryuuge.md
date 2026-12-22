@@ -1,5 +1,5 @@
 ---
-name: Kisaki Ryuuge
+name: Ryuuge Kisaki
 aliases: [the Madam, Madam Kisaki]
 summary: "Shanhaijing's Madam who runs the whole school and snuck into our valley dressed like a tourist."
 relation: enemy, hostage once

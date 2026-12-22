@@ -1,12 +1,12 @@
 ---
-name: "Shizuko Kawawa"
+name: "Kawawa Shizuko"
 aliases: ["Shizuko"]
 summary: "Head of Festival Operations and Momoyodou, who revived the Lantern Festival and knows precisely how to lure Kikyou with free dango."
 relation: "acquaintance"
 learned: always known
 ---
 
-# Shizuko Kawawa
+# Kawawa Shizuko
 
 Shizuko revived the Lantern Festival after twenty years and kept Hyakkiyako's celebrations alive straight through two separate attacks. She thanks our council warmly, tempts Kikyou with free tastings until Kikyou relents, and emceed the Water Festival with a microphone she somehow "forgot" to switch off during advertisements. Renge jokes that she's a terrifying businesswoman who squeezes wallets dry, yet festivals are the heartbeat of this district, so I'm firmly in her corner.
 

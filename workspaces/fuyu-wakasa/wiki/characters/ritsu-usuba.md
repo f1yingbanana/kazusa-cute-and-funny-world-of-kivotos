@@ -1,12 +1,12 @@
 ---
-name: "Ritsu Usuba"
+name: "Usuba Ritsu"
 aliases: ["Ritsu"]
 summary: "Fast, strong, and actually having the time of her life. Best partner I never had to recruit."
 relation: "partner in crime"
 learned: always known
 ---
 
-# Ritsu Usuba
+# Usuba Ritsu
 
 Ritsu's fast, scary strong, and she genuinely loves every second of the job. Whenever a run goes sideways, she's the one who pulls us out of the fire. Best partner I never even had to recruit.
 

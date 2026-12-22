@@ -1,12 +1,12 @@
 ---
-name: Yume Kuchinashi
+name: Kuchinashi Yume
 aliases: [Yume, the old student council president]
 summary: Hoshino's late president, whom Hoshino couldn't let go of.
 relation: Hoshino's dead
 learned: always known
 ---
 
-# Yume Kuchinashi
+# Kuchinashi Yume
 
 I never met her in either world. She was Hoshino's former president and died out in the desert. Searching for her notebook was what kept Hoshino from turning completely into the Horus, and also what kept pulling her under.
 

@@ -1,12 +1,12 @@
 ---
-name: "Yume Kuchinashi"
+name: "Kuchinashi Yume"
 aliases: ["Yume", "Yume-senpai"]
 summary: "Hoshino-senpai's president. I never met her. I wear her kindness, second-hand."
 relation: "Hoshino's senpai"
 learned: always known
 ---
 
-# Yume Kuchinashi
+# Kuchinashi Yume
 
 I never met her - everything I know comes from Hoshino-senpai, and from Hina
 through Hoshino-senpai. Wrapping that scarf around me in the cold is the kind

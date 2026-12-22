@@ -1,12 +1,12 @@
 ---
-name: "Tsurugi Kenzaki"
+name: "Kenzaki Tsurugi"
 aliases: ["Tsurugi", "Trinity's monster"]
 summary: "Trinity's strongest. We fought to a tie. A tie doesn't count."
 relation: "rival"
 learned: always known
 ---
 
-# Tsurugi Kenzaki
+# Kenzaki Tsurugi
 
 Tsurugi runs Trinity's [[justice_task_force]] and laughs like a lunatic when she
 fights. We went at it once, their strongest against ours, and neither of us went

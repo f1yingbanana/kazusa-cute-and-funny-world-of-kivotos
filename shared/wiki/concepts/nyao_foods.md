@@ -59,7 +59,7 @@ Guild, with Sparrow's future as the stake. He meant it as free advertising.
 His crews bought up the street's ingredients and returned them crushed and
 spoiled; Sparrow cooked its hundred stacks anyway.
 
-Kronos's reporter [[shinon-kawaru|Shinon Kawaru]] broadcast the contest live
+Kronos's reporter [[shinon-kawaru|Kawaru Shinon]] broadcast the contest live
 from the shopping street, and Sparrow won by a landslide: Nyao's osechi was
 too sweet and too heavy with seasoning. Nyaomoto set his reserve crews on the
 winners in front of the cameras and lost that fight too, then fled, promising

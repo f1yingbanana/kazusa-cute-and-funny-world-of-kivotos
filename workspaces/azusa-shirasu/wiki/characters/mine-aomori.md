@@ -1,12 +1,12 @@
 ---
-name: "Mine Aomori"
+name: "Aomori Mine"
 aliases: ["Mine", "Captain Mine"]
 summary: "She carried out Seia's false death and kept her alive. Loud. Reliable."
 relation: "ally"
 learned: always known
 ---
 
-# Mine Aomori
+# Aomori Mine
 
 Captain of the Remedial Knights. Seia picked her to execute the fake death, and she ran the op cleanly - reporting Seia dead to the Tea Party, then extracting and treating her outside Trinity without a single leak. That's solid tradecraft.
 

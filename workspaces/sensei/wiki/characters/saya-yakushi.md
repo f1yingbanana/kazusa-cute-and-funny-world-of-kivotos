@@ -1,12 +1,12 @@
 ---
-name: "Saya Yakushi"
+name: "Yakushi Saya"
 aliases: ["Saya", "the Society's president"]
 summary: "Shanhaijing's alchemy prodigy, a menace with a good heart, and my most frequent cause of colour changes."
 relation: "student"
 learned: always known
 ---
 
-# Saya Yakushi
+# Yakushi Saya
 
 Saya's a second-year at Shanhaijing, president of the Eastern Alchemy Society, holds six degrees from before elementary school, and is personally responsible for at least two drastic color changes I've suffered through. She's loud, brilliant, tireless, and cheerfully blind to whatever her latest elixir is actually about to do. The catch is she always asks permission first and always means well - and having both of those be true at the same time makes saying no remarkably hard. Her mouse Nezusuke rides around in her pocket looking permanently traumatized, and honestly I feel for the little guy.
 

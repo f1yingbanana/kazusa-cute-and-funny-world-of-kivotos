@@ -1,12 +1,12 @@
 ---
-name: "Kikyou Kiryuu"
+name: "Kiryuu Kikyou"
 aliases: ["Kikyou"]
 summary: "Kikyou naps in the sun like a cat and has two tails. I asked her what the sun was saying."
 relation: "classmate"
 learned: always known
 ---
 
-# Kikyou Kiryuu
+# Kiryuu Kikyou
 
 Kikyou is in my class. After school she stretches out in the sunlight on the council house veranda with her ears flat and both tails completely still, just like a cat. When I asked her what the sun was saying, she answered "vitamin D." I wrote that down right away. It isn't a haiku yet, though it feels like it's getting closer.
 

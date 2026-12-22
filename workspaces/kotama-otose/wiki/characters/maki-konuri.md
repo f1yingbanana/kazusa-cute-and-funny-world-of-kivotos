@@ -1,5 +1,5 @@
 ---
-name: "Maki Konuri"
+name: "Konuri Maki"
 aliases: ["Maki-san", "Maki"]
 summary:
   "Maki-san thinks up the schemes. I make sure we can hear every second of the fallout."
@@ -7,7 +7,7 @@ relation: "partner in mischief"
 learned: always known
 ---
 
-# Maki Konuri
+# Konuri Maki
 
 Maki-san always starts it. I just... assist. Quite enthusiastically, actually.
 It beats sitting alone in my room staring at a receiver - not that I dislike

@@ -1,5 +1,5 @@
 ---
-name: "Anna Niki"
+name: "Niki Anna"
 aliases: ["Anna", "the medal girl at 183"]
 summary:
   "Up on the ridge at Facility No. 183 building a tank out of scrap, with a shiny medal that catches the sun!"
@@ -7,7 +7,7 @@ relation: "someone I watch"
 learned: always known
 ---
 
-# Anna Niki
+# Niki Anna
 
 Whenever the morning air is clear, I can point my telescope right up at the ridge where [[red_winter_facility_183]] sits, and even peek inside their garage when the big door's rolled up! There's a girl up there with a bright medal pinned to her coat who spends hours piecing a tank together out of scrap metal. Anna, their representative! She looks genuinely awesome when she's totally absorbed in her work, and since the Office dumped both of our groups out in the middle of nowhere, we're basically neighbors!
 

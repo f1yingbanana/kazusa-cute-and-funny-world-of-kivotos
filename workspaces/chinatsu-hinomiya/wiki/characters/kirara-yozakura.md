@@ -1,5 +1,5 @@
 ---
-name: "Kirara Yozakura"
+name: "Yozakura Kirara"
 aliases: ["Kirara"]
 summary:
   "Kirara of the Sparkle Club, cheerful, and one of the Resistance."
@@ -7,7 +7,7 @@ relation: "comrade"
 learned: always known
 ---
 
-# Kirara Yozakura
+# Yozakura Kirara
 
 Kirara started the Sparkle Club and can strike up a conversation with practically anyone. During the Resistance she proved genuinely resourceful and far braver than her casual demeanor suggests - she'd probably be lovely company if I ever had spare afternoons.
 

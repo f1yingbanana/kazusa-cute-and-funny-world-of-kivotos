@@ -1,12 +1,12 @@
 ---
-name: "Sena Himuro"
+name: "Himuro Sena"
 aliases: ["Sena", "Himuro"]
 summary: "Gehenna's Emergency Medicine Club president. Blunt, very good, and watching my health."
 relation: "student I look after"
 learned: always known
 ---
 
-# Sena Himuro
+# Himuro Sena
 
 Sena's a Gehenna third-year and president of the Emergency Medicine Club. She drives her own ambulance, casually calls injured students "corpses" before correcting herself, and fires warning shots at anyone lying a little too still. She's also probably the bluntest student I know - she'll state exactly what she's feeling in the flat tone of a casualty report, then immediately apologize for speaking out of turn.
 

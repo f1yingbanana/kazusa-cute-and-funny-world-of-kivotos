@@ -1,6 +1,7 @@
 ---
-name: Ritsu Usuba
-aliases: [Ritsu, Usuba Ritsu, 薄葉 リツ, リツ]
+name: Usuba Ritsu
+short_name: Ritsu
+aliases: [Ritsu, Ritsu Usuba, 薄葉 リツ, リツ]
 summary: A small, cheerful, astonishingly strong first-year sculptor at Wild Hunt.
 home: wildhunt_room402
 in:
@@ -10,7 +11,7 @@ known:
   wild_hunt_academy: knows
 ---
 
-# Ritsu Usuba
+# Usuba Ritsu
 
 Ritsu is a first-year sculptor at [[wild_hunt_academy|Wild Hunt]]: tiny, sunny, and absurdly strong and fast. At 140 cm with short light-blonde hair, big bright blue eyes, and an open grin, she's usually the smallest person in any room, wearing a blue-and-gray varsity jacket patched with yellow stars over her uniform, yellow snap bracelets on both wrists, and her submachine gun slung within easy reach.
 

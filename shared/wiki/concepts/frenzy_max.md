@@ -11,7 +11,7 @@ known:
 
 Frenzy MAX is a caffeinated energy drink sold across Kivotos, a staple for
 students working through the night. At [[millennium_school]] its best-known
-fan is the engineer [[hare-omagari|Hare Omagari]] of [[veritas]], who is rarely
+fan is the engineer [[hare-omagari|Omagari Hare]] of [[veritas]], who is rarely
 seen without a can, especially while working late.
 
 ## Hare's habit

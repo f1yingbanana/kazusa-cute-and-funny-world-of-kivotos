@@ -12,7 +12,7 @@ On the third day, when I exploded about what a disaster the trip was, Konoka hug
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): The pale figure in Tsubasa's photo that she insisted was a Grey turned out to be Mirai Azuma, former president of the Pseudoscience Club, who hiked up out of worry for Tsubasa and got stranded all week after the bridge was cut; the masked thugs spotted her too. (See [[mirai-azuma]].)
+- 2026-11-01 (seen it, sure): The pale figure in Tsubasa's photo that she insisted was a Grey turned out to be Azuma Mirai, former president of the Pseudoscience Club, who hiked up out of worry for Tsubasa and got stranded all week after the bridge was cut; the masked thugs spotted her too. (See [[mirai-azuma]].)
 - 2026-11-01 (seen it, sure): Konoka realized Mirai is wanted and chose to let her walk on condition it stay strictly off Valkyrie's books - Sensei and I were right there, and Kanna and the rest of the Bureau have no clue.
 - 2026-11-01 (told by mirai-azuma, sure): Mirai swore the woman pressed against the second-floor window wasn't her and that she saw the same figure vanish; nobody ever explained her, the stone doll, the first bus, or the phone booth voice. (See [[rena_window_woman]].)
 - 2026-11-01 (overheard konoka-shima, think so): I overheard Konoka mutter that she suspects the figure prowling the lodge at night was Mitsui Kyoko of the Seven Prisoners, though I didn't catch why and nothing ever confirmed it.

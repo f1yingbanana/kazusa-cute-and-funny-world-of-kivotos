@@ -1,12 +1,12 @@
 ---
-name: "Iori Shiromi"
+name: "Shiromi Iori"
 aliases: ["Iori"]
 summary: "Iori charges headfirst into fire, and I make sure she's still standing at the end."
 relation: "teammate"
 learned: always known
 ---
 
-# Iori Shiromi
+# Shiromi Iori
 
 Iori charges straight ahead without checking her blind spots, and I make sure she walks away from it in one piece. We rarely say much in front of others, though I know we both trust the other to watch our backs.
 

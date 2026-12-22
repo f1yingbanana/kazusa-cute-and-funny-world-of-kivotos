@@ -1,12 +1,12 @@
 ---
-name: "Iori Shiromi"
+name: "Shiromi Iori"
 aliases: ["Iori", "Prefect Iori"]
 summary: "Gehenna's fastest prefect, loud and quick to threaten, and a lot kinder than she lets on."
 relation: "student I tease"
 learned: always known
 ---
 
-# Iori Shiromi
+# Shiromi Iori
 
 Iori is a second-year at Gehenna and the Prefect Team's field captain: twin
 tails, a crosshair halo, a rifle called Crack Shot, and a devil's tail that

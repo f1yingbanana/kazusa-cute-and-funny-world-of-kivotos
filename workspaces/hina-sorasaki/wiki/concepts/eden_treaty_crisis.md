@@ -36,5 +36,5 @@ Trinity and Abydos in the final fight.
   shot. Only debt still open is Makoto's singed hair.
 - 2026-11-01 (always known, sure): Before the signing, Sensei confided
   everything about Trinity's traitor; I kept it strictly to myself.
-- 2026-11-01 (always known, sure): Hiyori Tsuchinaga led the Arius squad
+- 2026-11-01 (always known, sure): Tsuchinaga Hiyori led the Arius squad
   sent to stall me, and Makoto had tried to stop me attending at all.

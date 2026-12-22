@@ -1,12 +1,12 @@
 ---
-name: "Junko Akashi"
+name: "Akashi Junko"
 aliases: ["Junko"]
 summary: "Junko is the sensible voice in the room, which makes her indispensable on every outing."
 relation: "clubmate"
 learned: always known
 ---
 
-# Junko Akashi
+# Akashi Junko
 
 Junko is easily the most level-headed member of the Society - and therefore completely irreplaceable. Every grand expedition needs someone standing at the door saying, *"This is a terrible idea."* I drag her along regardless, and she always ends up eating in the end.
 

@@ -1,5 +1,5 @@
 ---
-name: Kokona Sunohara
+name: Sunohara Kokona
 aliases: [Kokona]
 summary: "A bossy, prissy girl our size from the Shanhaijing bunch who calls herself a lady and turned down the Peeps."
 relation: wanted her, now an enemy

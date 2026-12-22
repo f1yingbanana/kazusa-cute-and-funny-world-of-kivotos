@@ -1,5 +1,5 @@
 ---
-name: Erina Niki's Room
+name: Niki Erina's Room
 summary: "A messy room down the hall: a chem bench that doubles as a stove, heaps of salvaged fashion magazines, tissue boxes, resin snowflakes on the sill; never tidy."
 parent: red_winter_facility_183
 place_id: room_erina
@@ -9,7 +9,7 @@ map:
   y: 1.1982
 ---
 
-# Erina Niki's Room
+# Niki Erina's Room
 
 [[erina-niki|Erina]]'s room at [[red_winter_facility_183|Facility No. 183]],
 never tidy: a chemistry bench that doubles as a cooking stove, piles of fashion

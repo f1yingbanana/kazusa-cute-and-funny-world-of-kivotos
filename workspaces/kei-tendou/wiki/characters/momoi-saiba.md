@@ -1,5 +1,5 @@
 ---
-name: "Momoi Saiba"
+name: "Saiba Momoi"
 aliases: ["Momoi"]
 summary:
   "Lazy, chaotic, inefficient. Aris is happy around her, so she is tolerated."
@@ -7,7 +7,7 @@ relation: "friend, regrettably"
 learned: always known
 ---
 
-# Momoi Saiba
+# Saiba Momoi
 
 Momoi's work ethic is a disaster and her gaming habits are worse, and I remind her daily. Still, she is a variable that reliably makes [[aris-tendou|Aris]] happy - and fine, she is my friend, though nobody is ever to repeat that to her face.
 

@@ -1,12 +1,12 @@
 ---
-name: "Tsubaki Kasuga"
+name: "Kasuga Tsubaki"
 aliases: ["Tsubaki", "Sleeping Beauty"]
 summary: "The Inner Discipline Club's drowsy president, who literally dreams the future and calls Boss before we even ask!"
 relation: "ally"
 learned: always known
 ---
 
-# Tsubaki Kasuga
+# Kasuga Tsubaki
 
 Tsubaki leads the club where I recruit our finest battlers, and walking around half-asleep 24/7 makes her the most mysterious badass I know! When Umika and I hurried over needing help for Gehenna's field trip, she drifted out of nowhere, announced she'd dreamed the whole crisis and already phoned Boss, and promptly nodded off right in front of us! Easily one of the coolest entrances I've ever seen - I've decided never to ask how it works. Don't let the naps fool you either: at the Movie Village she locked down the second gate so tight nobody could slip past while her eyes were open!
 

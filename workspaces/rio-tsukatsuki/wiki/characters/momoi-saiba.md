@@ -1,12 +1,12 @@
 ---
-name: "Momoi Saiba"
+name: "Saiba Momoi"
 aliases: ["Momoi"]
 summary: "The Game Development Department's loudest voice: she shouted me down at Eridu and later asked the one question that mattered."
 relation: "Aris's party"
 learned: always known
 ---
 
-# Momoi Saiba
+# Saiba Momoi
 
 Momoi was the one Aris knocked out during her frenzy - two full days unconscious. As soon as she woke up she rallied everyone to come rescue Aris, and at Eridu she shouted me down twice while I tried to explain the trolley problem. Whatever counterarguments I had wouldn't have survived her sheer volume.
 

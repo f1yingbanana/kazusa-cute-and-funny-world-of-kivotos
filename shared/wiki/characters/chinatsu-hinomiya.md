@@ -1,6 +1,7 @@
 ---
-name: Chinatsu Hinomiya
-aliases: [Chinatsu, チナツ, 火宮チナツ]
+name: Hinomiya Chinatsu
+short_name: Chinatsu
+aliases: [Chinatsu Hinomiya, Chinatsu, チナツ, 火宮チナツ]
 summary: The Prefect Team's quiet, formal medic, a Gehenna first-year who carries a satchel of medical supplies everywhere.
 home: room_chinatsu
 in:
@@ -9,9 +10,9 @@ in:
   gehenna_school: knows
 ---
 
-# Chinatsu Hinomiya
+# Hinomiya Chinatsu
 
-Chinatsu Hinomiya is a first-year at [[gehenna_school]] who keeps the
+Hinomiya Chinatsu is a first-year at [[gehenna_school]] who keeps the
 [[prefect_team]] upright from behind the front line - patching officers up after
 raids, tracking every bandage in stock, and quietly absorbing the mountains of
 paperwork nobody else will touch. Slight, neat, and instantly recognizable by
@@ -44,7 +45,7 @@ she has quietly watched over [[schale|SCHALE]] ever since.
 - **Ears:** elven
 - **Accessories:** black glasses
 - **Halo:** small red circle with four red points forming a crosshair (similar
-  to Iori Shiromi's)
+  to Shiromi Iori's)
 - **Outfit:** white collared shirt with middle pleated decor, red string tie,
   red military armband on left sleeve, red gloves, black skirt, deep red
   stockings reaching up to the skirt, black boots with red laces

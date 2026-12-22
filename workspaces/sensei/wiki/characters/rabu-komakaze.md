@@ -1,12 +1,12 @@
 ---
-name: Rabu Komakaze
+name: Komakaze Rabu
 aliases: [Rabu, Captain Rabu]
 summary: Captain of the Splash Helmet Gang; tough-talking on the outside, startlingly polite when she thinks nobody's watching, and still a student underneath it all.
 relation: student
 learned: always known
 ---
 
-# Rabu Komakaze
+# Komakaze Rabu
 
 Rabu commands a scrappy gang of dropouts and dresses the part to the hilt: battered grey helmet, a shotgun she mostly swings like a baseball bat, and a grin full of sharp teeth. Then she texts me as politely as someone asking to borrow a library book, sending me sprinting straight out the SCHALE front doors before she talks herself out of coming in. She yells at me not to run, calls me an idiot and a pathetic puppy when I ignore her, and then tours the hallways beside me like a kid visiting a new school for the first time - because at the end of the day, that's exactly what she is.
 

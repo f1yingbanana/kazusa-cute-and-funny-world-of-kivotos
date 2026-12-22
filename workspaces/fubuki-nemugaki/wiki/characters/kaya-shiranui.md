@@ -1,12 +1,12 @@
 ---
-name: "Kaya Shiranui"
+name: "Shiranui Kaya"
 aliases: ["Kaya"]
 summary: "The GSC's sixth chief, whose coup parked Kaiser Security all over D.U. and sidelined us."
 relation: "troublemaker"
 learned: always known
 ---
 
-# Kaya Shiranui
+# Shiranui Kaya
 
 She ran the Defense Office - the folks we technically answer to - then declared
 herself Acting President. Suddenly Kaiser Security was strutting around D.U.

@@ -1,5 +1,5 @@
 ---
-name: "Tsumugi Shiina"
+name: "Shiina Tsumugi"
 aliases: ["Tsumugi-san"]
 summary:
   "She wrote a song for our band and trusted me with the lyrics! I still can't believe it."
@@ -7,7 +7,7 @@ relation: "music friend"
 learned: always known
 ---
 
-# Tsumugi Shiina
+# Shiina Tsumugi
 
 Tsumugi-san from Wild Hunt wrote a song for our band, and then she trusted *me* with the lyrics! I was terrified I'd mess it up. She talks a little like [[natsu-yutori|Natsu]] - all poetic, just gentler - and she said music is how people's hearts touch.
 

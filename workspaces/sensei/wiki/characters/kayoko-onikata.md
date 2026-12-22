@@ -1,12 +1,12 @@
 ---
-name: "Kayoko Onikata"
+name: "Onikata Kayoko"
 aliases: ["Kayoko"]
 summary: "Problem Solver 68's section chief: the one who looks like a delinquent and is the most reasonable person in the agency."
 relation: "student"
 learned: always known
 ---
 
-# Kayoko Onikata
+# Onikata Kayoko
 
 I first ran into Kayoko in Abydos on the opposite side of a contract: the dry,
 level voice in Aru's crew asking why the agency was paying rent on a leased

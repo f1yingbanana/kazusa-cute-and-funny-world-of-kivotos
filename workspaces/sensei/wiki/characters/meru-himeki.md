@@ -1,12 +1,12 @@
 ---
-name: Meru Himeki
+name: Himeki Meru
 aliases: [Meru, Meruri]
 summary: The Knowledge Liberation Front's resident artist, who sketches everyone around her and is quietly terrified of her pen running dry.
 relation: student at Red Winter, my willing model
 learned: always known
 ---
 
-# Meru Himeki
+# Himeki Meru
 
 Meru is a Red Winter student, the Knowledge Liberation Front's illustrator, and the doujin author who publishes under "Meruri." She's tiny, loud, and permanently in motion with a drawing tablet tucked under her arm. Half the time she'll yell at me to freeze mid-sentence so she can sketch me, narrate the whole scene out loud as it takes shape, and then scold me for twitching. When I dodge, she just chases me down anyway.
 

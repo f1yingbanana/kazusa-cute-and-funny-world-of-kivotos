@@ -1,5 +1,5 @@
 ---
-name: Yoshimi Ibaragi
+name: Ibaragi Yoshimi
 aliases: [Yoshimi, Yoshimi-chan]
 summary: My clubmate and self-proclaimed leader! Loud, proud, hungry, and she'd do anything for a friend.
 relation: close friend

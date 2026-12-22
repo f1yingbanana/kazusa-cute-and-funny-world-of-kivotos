@@ -1,12 +1,12 @@
 ---
-name: "Hinata Wakaba"
+name: "Wakaba Hinata"
 aliases: ["Hinata", "Hinata-senpai"]
 summary: "A big, kind Sister who carries everything one-handed."
 relation: "acquaintance"
 learned: always known
 ---
 
-# Hinata Wakaba
+# Wakaba Hinata
 
 Hinata-senpai's from the Sisterhood - super strong, super kind, and she carried
 all our luggage on the island with one hand! I got shy around her too, and she

@@ -1,5 +1,5 @@
 ---
-name: "Takane Miyoshi"
+name: "Miyoshi Takane"
 aliases: ["Takane"]
 summary:
   "Sarcastic critic in 2-7 who talks in circles and swears critics don't create
@@ -8,7 +8,7 @@ relation: "classmate"
 learned: always known
 ---
 
-# Takane Miyoshi
+# Miyoshi Takane
 
 Takane nitpicks everything, people included, in these long-winded, roundabout
 sentences designed to get on my nerves. She reviewed one of my books once and

@@ -29,10 +29,10 @@ The bureau is best known for the prisoners it lost. Around the time [[sensei]]
 came to Kivotos, the [[seven_prisoners]], criminals so dangerous that their own
 schools had called in SRT, broke out together, among them
 [[wakamo-kosaka|Wakamo]], the Fox of Calamity, and most of them are still at
-large. Some have since been brought back: [[kai-shintani|Kai Shintani]] was
+large. Some have since been brought back: [[kai-shintani|Shintani Kai]] was
 returned after the trouble she caused in Shanhaijing (see
 [[tyke_syndrome_outbreak]]), this time to a more secure site. After her
-impeachment ([[kaya_coup]]), [[kaya-shiranui|Kaya Shiranui]], the former Chief
+impeachment ([[kaya_coup]]), [[kaya-shiranui|Shiranui Kaya]], the former Chief
 of Defense, was taken to the bureau to await trial. The four of SRT's
 [[fox_platoon]] were also brought here.
 
@@ -62,8 +62,8 @@ loose and tore the whole door off.
 
 ## Its people
 
-[[misuzu-kanbara|Misuzu Kanbara]] and
-[[kanna-ogata|Kanna Ogata]] of the Public Peace Bureau are cordial
+[[misuzu-kanbara|Kanbara Misuzu]] and
+[[kanna-ogata|Ogata Kanna]] of the Public Peace Bureau are cordial
 counterparts: they have met in the academy's general meeting room to compare
 workloads. Guards from the bureau escort prisoners between the wings and the
 visiting room, and will gag an inmate who insults the President.

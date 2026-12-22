@@ -1,5 +1,5 @@
 ---
-name: "Hina Sorasaki"
+name: "Sorasaki Hina"
 aliases: ["Chairwoman Hina", "Hina"]
 summary:
   "Hina's the strongest, sharpest person in Gehenna. And her glare could stop a tank."
@@ -7,7 +7,7 @@ relation: "chairwoman"
 learned: always known
 ---
 
-# Hina Sorasaki
+# Sorasaki Hina
 
 Chairwoman Hina is Gehenna's greatest asset, and I'm not exaggerating. She's stronger than I am and sharper than the rest of us put together. When she locks eyes with me after I've screwed up, though... I'd honestly rather take a grenade.
 

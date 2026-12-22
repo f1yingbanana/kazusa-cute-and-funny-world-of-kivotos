@@ -1,12 +1,12 @@
 ---
-name: Mai Kazamaki
+name: Kazamaki Mai
 aliases: [Mai]
 summary: Kronos's main anchor, who turns up wherever I am with a camera, and to whom I owe a favour.
 relation: reporter, owed
 learned: always known
 ---
 
-# Mai Kazamaki
+# Kazamaki Mai
 
 Mai is the bright, breathless voice of the Kronos Channel, and in my
 experience her camera's always rolling before you even spot the van. She

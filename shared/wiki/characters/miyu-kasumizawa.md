@@ -1,6 +1,7 @@
 ---
-name: Miyu Kasumizawa
-aliases: [Miyu, RABBIT 4, 霞沢ミユ]
+name: Kasumizawa Miyu
+short_name: Miyu
+aliases: [Miyu Kasumizawa, Miyu, RABBIT 4, 霞沢ミユ]
 summary: RABBIT Platoon's timid sniper with a near-zero presence and a perfect marksmanship record.
 home: room_miyu
 in:
@@ -11,7 +12,7 @@ known:
   valkyrie_police: heard of
 ---
 
-# Miyu Kasumizawa
+# Kasumizawa Miyu
 
 Miyu is the sniper of [[rabbit_platoon]], living in tents in [[usagi_park]]
 with her squad since [[srt_training_facility]] shut down. Off duty she is shy,

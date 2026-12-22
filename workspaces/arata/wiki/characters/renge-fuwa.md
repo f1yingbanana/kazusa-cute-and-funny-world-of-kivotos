@@ -1,5 +1,5 @@
 ---
-name: Renge Fuwa
+name: Fuwa Renge
 aliases:
   - Renge
   - the Fuwa girl
@@ -8,7 +8,7 @@ relation: enemy
 learned: always known
 ---
 
-# Renge Fuwa
+# Fuwa Renge
 
 We had the new haori kid and some patrol girls boxed in on the festival road,
 and then Renge bursts in hollerin' her own name and two seconds later we're

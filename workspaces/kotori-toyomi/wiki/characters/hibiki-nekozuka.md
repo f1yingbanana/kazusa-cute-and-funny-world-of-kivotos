@@ -1,5 +1,5 @@
 ---
-name: "Hibiki Nekozuka"
+name: "Nekozuka Hibiki"
 aliases: ["Hibiki"]
 summary:
   "Hibiki loves unnecessary functions as much as I do! She does drift off when I
@@ -8,7 +8,7 @@ relation: "fellow inventor"
 learned: always known
 ---
 
-# Hibiki Nekozuka
+# Nekozuka Hibiki
 
 Hibiki-chan gets that every single machine is better with one more completely unnecessary feature nobody asked for! We could talk about that forever - well, *I* could, anyway. She tends to zone out halfway through, though she always tunes back in eventually.
 

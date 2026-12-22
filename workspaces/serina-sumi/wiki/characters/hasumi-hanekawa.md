@@ -1,5 +1,5 @@
 ---
-name: "Hasumi Hanekawa"
+name: "Hanekawa Hasumi"
 aliases: ["Hasumi", "Hasumi-san"]
 summary:
   "The Justice Task Force's vice president, who keeps the party tidy and the grudge with Mine alive."
@@ -7,7 +7,7 @@ relation: "friendly rival of Mine"
 learned: always known
 ---
 
-# Hasumi Hanekawa
+# Hanekawa Hasumi
 
 Hasumi-san handles all the Justice Task Force's paperwork and parties. After
 the White & Mason brawl she invited the Knights inside anyway and even praised

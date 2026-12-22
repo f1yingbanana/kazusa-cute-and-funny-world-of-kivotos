@@ -1,12 +1,12 @@
 ---
-name: "Chise Waraku"
+name: "Waraku Chise"
 aliases: ["Chise", "Princess Waraku"]
 summary: "Hyakkiyako's haiku-speaking idol - I'm a genuine superfan and I WILL get her autograph someday!"
 relation: "idol"
 learned: always known
 ---
 
-# Chise Waraku
+# Waraku Chise
 
 Chise of the Yin-Yang Club is the one and only Princess Waraku, and yeah, I'm a massive fan! The first time I actually met her up close she greeted us with an accidental haiku and I nearly keeled over on the spot. More than anything at the exchange meeting I wanted her autograph, and then she wasn't even playing the princess that day!
 

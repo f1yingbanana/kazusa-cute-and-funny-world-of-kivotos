@@ -1,12 +1,12 @@
 ---
-name: "Mine Aomori"
+name: "Aomori Mine"
 aliases: ["Mine"]
 summary: "The Remedial Knights' captain, who stepped in front of a blow meant for me."
 relation: "owed"
 learned: always known
 ---
 
-# Mine Aomori
+# Aomori Mine
 
 I first met the Remedial Knights at the fourth sanctum during the red-sky days. Later, when they slipped into Arius disguised as an anonymous community service club, Mine clearly enjoyed being called plain "Mine." Then the angels appeared, and she threw herself in front of a strike meant for me, stood back up to declare the Remedial Knights would protect everyone, and collapsed. I worried for her, though she made a full recovery and immediately put every patient in her ward to work studying for the practice exams.
 

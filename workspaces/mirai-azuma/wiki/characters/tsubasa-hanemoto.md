@@ -1,12 +1,12 @@
 ---
-name: Tsubasa Hanemoto
+name: Hanemoto Tsubasa
 aliases: [Tsubasa, dear Tsubasa, little Tsubasa, Director Tsubasa]
 summary: My junior and the last loyal member of the Pseudoscience Club, who still believes in me completely.
 relation: my junior
 learned: always known
 ---
 
-# Tsubasa Hanemoto
+# Hanemoto Tsubasa
 
 Dear Tsubasa is the only one who stuck around. Don't take this the wrong way, she's... unique - a total true believer in aliens, UFOs, and the Law of Attraction, surprisingly sharp at math, prone to fainting when pressure spikes, and she barely socializes at all. She runs a tiny stream called the Mo Paranormal Research Institute and pokes around abandoned buildings for a handful of viewers. She even went hunting for the Tsuchinoko hoping it'd save our club.
 

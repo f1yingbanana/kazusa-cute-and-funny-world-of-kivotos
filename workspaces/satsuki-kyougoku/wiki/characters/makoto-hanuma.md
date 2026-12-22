@@ -1,5 +1,5 @@
 ---
-name: "Makoto Hanuma"
+name: "Hanuma Makoto"
 aliases: ["Makoto", "the Chairwoman"]
 summary:
   "Makoto dreams it up; I make it happen. Fufu, that's what a right hand is for."
@@ -7,7 +7,7 @@ relation: "chairwoman"
 learned: always known
 ---
 
-# Makoto Hanuma
+# Hanuma Makoto
 
 Makoto dreams up the grand plans, and I'm the right hand who makes them happen. She's loud and a bit silly, sure, yet she gets that nobody should have to put up with things they hate - and that's freedom, isn't it?
 

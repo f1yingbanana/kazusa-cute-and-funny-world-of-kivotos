@@ -1,5 +1,5 @@
 ---
-name: "Neru Mikamo"
+name: "Mikamo Neru"
 aliases: ["Neru", "Leader", "President", "Pres", "little president"]
 summary:
   "President smashes right through the front door and I just follow my feet - we
@@ -8,7 +8,7 @@ relation: "leader"
 learned: always known
 ---
 
-# Neru Mikamo
+# Mikamo Neru
 
 Neru runs missions her way - super loud and smashy - and I run them mine, which
 is... wherever my feet feel like walking! Haha! Still works out every single

@@ -1,12 +1,12 @@
 ---
-name: "Nagisa Kirifuji"
+name: "Kirifuji Nagisa"
 aliases: ["Nagisa", "Nagi"]
 summary: "A prophet's counsel is only as reliable as the listener. Nagisa listened, perhaps too earnestly."
 relation: "fellow host"
 learned: always known
 ---
 
-# Nagisa Kirifuji
+# Kirifuji Nagisa
 
 I trust Nagisa's judgment, and she has always heeded what I foresaw. A prophet's counsel depends entirely on who receives it, and Nagisa listened rather too faithfully.
 

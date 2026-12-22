@@ -1,12 +1,12 @@
 ---
-name: "Toki Asuma"
+name: "Asuma Toki"
 aliases: ["Toki"]
 summary: "A quiet C&C member who ended up spending her free time in our club room."
 relation: "friend of the club"
 learned: always known
 ---
 
-# Toki Asuma
+# Asuma Toki
 
 Toki used to be Rio's bodyguard, and after Rio vanished she joined C&C. She's quiet, polite, and super precise, and calls me "Yuzu the Timid" without meaning anything mean by it. She spends a lot of her downtime hanging out in our club room and honestly I don't mind at all - she's calm company, which nobody else in C&C really is.
 

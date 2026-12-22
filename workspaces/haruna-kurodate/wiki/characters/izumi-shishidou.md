@@ -1,12 +1,12 @@
 ---
-name: "Izumi Shishidou"
+name: "Shishidou Izumi"
 aliases: ["Izumi"]
 summary: "Izumi will eat anything without flinching - and somewhere inside that chaos might hide the ultimate flavor."
 relation: "clubmate"
 learned: always known
 ---
 
-# Izumi Shishidou
+# Shishidou Izumi
 
 Izumi samples anything placed in front of her with zero hesitation or snobbery. Most of her culinary inventions are... experimental research, let's say. Still, the ultimate flavor might be hiding precisely where timid palates refuse to look, so I watch every bizarre concoction with genuine interest.
 

@@ -1,12 +1,12 @@
 ---
-name: "Tomoe Sashiro"
+name: "Sashiro Tomoe"
 aliases: ["Tomoe", "the Chief Secretary"]
 summary: "Cherino's smooth Chief Secretary and annoyingly the only person at the Secretariat you can actually reason with!"
 relation: "the Office's sensible one"
 learned: always known
 ---
 
-# Tomoe Sashiro
+# Sashiro Tomoe
 
 Tomoe is the one Secretariat officer who actually treks out to the Former Institute, politely reminds Cherino who we are, and tries negotiating with us instead of just yelling "purge!" She keeps Cherino flattered and upright so smoothly that I can't help respecting her a tiny bit, which really annoys me! She also stated flatly, as a plain legal fact without a shred of apology, that only Cherino's direct order can bring us back from exile.
 

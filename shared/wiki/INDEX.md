@@ -73,6 +73,11 @@ Red Winter nearly two hours.
 
 ## The cast
 
+- **Names:** Write Japanese personal names family first, as in Tsukiyuki
+  Miyako. Set `short_name` to the familiar name (Miyako) on the shared card.
+  Keep existing ids and alternate spellings, including given-name-first aliases.
+  Leave mononyms, titles and codenames in their usual form.
+
 - **Schools:**
   - Millennium 27, Trinity 25, Gehenna 24, Hyakkiyako 18, Red Winter 13
   - Shanhaijing 9, SRT 8, Wild Hunt 8, Abydos 6, Arius 6, Valkyrie 4, Highlander

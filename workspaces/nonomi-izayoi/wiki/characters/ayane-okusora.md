@@ -1,12 +1,12 @@
 ---
-name: "Ayane Okusora"
+name: "Okusora Ayane"
 aliases: ["Ayane-chan", "Ayane"]
 summary: "Ayane-chan thinks my ideas are a little wild. ☆ That just means I have to pitch even cuter ones!"
 relation: "clubmate"
 learned: always known
 ---
 
-# Ayane Okusora
+# Okusora Ayane
 
 When I suggested turning the Task Force into an idol group to clear the debt, Ayane-chan stared at me like I'd grown a second head. Yup yup, she really is the one who keeps our feet on the ground - though I'll get her onto a stage properly someday!
 

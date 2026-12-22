@@ -1,12 +1,12 @@
 ---
-name: Noa Ushio
+name: Ushio Noa
 aliases: [Noa]
 summary: Seminar's secretary - a smiling archivist who remembers everything, knows more than she lets on, and says even less.
 relation: Seminar's secretary
 learned: always known
 ---
 
-# Noa Ushio
+# Ushio Noa
 
 Noa records every syllable and keeps her real opinions neatly tucked behind a
 serene smile. She and Yuuka traced Seminar's missing funds straight to Eridu

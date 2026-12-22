@@ -1,12 +1,12 @@
 ---
-name: "Aris Tendou"
+name: "Tendou Aris"
 aliases: ["Aris"]
 summary: "The girl we found in the ruins, who turned out to be way more than a normal transfer student."
 relation: "friend"
 learned: always known
 ---
 
-# Aris Tendou
+# Tendou Aris
 
 Aris is a Game Development Department student, a total hero, and easily the
 sweetest person I know who carries a giant railgun around! Veritas helped slip

@@ -1,12 +1,12 @@
 ---
-name: "Makoto Hanuma"
+name: "Hanuma Makoto"
 aliases: ["Makoto", "the Great Makoto", "Chairman Makoto"]
 summary: "Chairman of the Pandemonium Society, who keeps offering me half of Kivotos and keeps tripping over her own schemes."
 relation: "self-declared partner"
 learned: always known
 ---
 
-# Makoto Hanuma
+# Hanuma Makoto
 
 Makoto is the chairman of the [[pandemonium_society]], a third-year at [[gehenna_school]], and probably the loudest person I know who still turns out to be decent when it actually matters. She tried to recruit me the very first time we met, complete with a welcoming ceremony she'd already canceled and a pose she'd practiced until she coughed. I turned her down, and she's treated that refusal as an ongoing personal challenge ever since.
 

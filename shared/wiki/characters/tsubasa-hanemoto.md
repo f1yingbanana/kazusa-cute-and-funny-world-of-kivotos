@@ -1,9 +1,11 @@
 ---
-name: Tsubasa Hanemoto
+name: Hanemoto Tsubasa
+short_name: Tsubasa
 aliases:
   - 羽咋 ツバサ
   - Director Tsubasa
   - Director Mo
+  - Tsubasa Hanemoto
 summary: A Millennium student who runs a tiny paranormal live-stream channel, the Mo Paranormal Research Institute, and insists on being called "Director".
 home: room_tsubasa
 in:
@@ -11,9 +13,9 @@ in:
   millennium_school: knows
 ---
 
-# Tsubasa Hanemoto
+# Hanemoto Tsubasa
 
-Every single day without fail, Tsubasa Hanemoto treks out to another abandoned building with a thermal camera, muddy shoes, and a single-member live-stream channel called the Mo Paranormal Research Institute - introducing herself strictly as "Director Tsubasa" (or "Director Mo" to her online followers under `mo_channel`). Hardly anyone watches the daily uploads, yet she addresses the lens with the brisk, unwavering poise of a keynote lecturer, citing eyewitness logs and academic journals as if an entire research institute stood behind her.
+Every single day without fail, Hanemoto Tsubasa treks out to another abandoned building with a thermal camera, muddy shoes, and a single-member live-stream channel called the Mo Paranormal Research Institute - introducing herself strictly as "Director Tsubasa" (or "Director Mo" to her online followers under `mo_channel`). Hardly anyone watches the daily uploads, yet she addresses the lens with the brisk, unwavering poise of a keynote lecturer, citing eyewitness logs and academic journals as if an entire research institute stood behind her.
 
 At [[millennium_school|Millennium]], people know her as an earnest, math-minded student - and the last believer left from the defunct [[pseudoscience_department|Pseudoscience Department]]. She insists paranormal phenomena are simply unverified science waiting for proper fieldwork, attributes most mysteries to extraterrestrials, and swears by the "law of attraction" (speak in past tense, pick a team name, and the universe listens). Still, anyone who writes her off as pure theater quickly finds out she checks rooms for cold spots before anyone else steps inside, spots resin fakes by weight alone, and leads nervous friends by the hand right up until a real scare knocks her clean off her feet.
 
@@ -32,11 +34,11 @@ At [[millennium_school|Millennium]], people know her as an earnest, math-minded 
 
 Tsubasa treats UFOs and urban legends as unverified datasets rather than ghost stories. Denying a phenomenon before anyone has proven it, she argues, violates the scientific method itself - and she points to the unexplored [[millennium_ruins|Millennium Ruins]] next door as proof that even Kivotos's most rational campus sits atop unexplained mysteries. Call her work "pseudoscience" and she bristles on the spot. She devours Red Winter's *New Pyramid Future* like a peer-reviewed journal, tracks sightings like the UFO over the [[higashi_alps|Higashi Alps]], and routinely lands on aliens as the cleanest explanation available. Beneath the grand hypotheses, though, she has sharp hands-on instincts: she scans rooms for cold spots, weighs curiosities to tell resin-and-stone-powder counterfeits from carved stone, and routinely debunks prank props planted inside abandoned buildings.
 
-Her old club was shut down over budget, poor results, and a lack of "intellectual justification," leaving its president [[mirai-azuma|Mirai Azuma]] - whom Tsubasa still calls "President" with boundless admiration - on the outside. Tsubasa keeps vague about why certain parts of Millennium are off-limits to her now and changes the subject fast if anyone brings up clubs. Still, she hopes one undeniable discovery will force [[seminar|Seminar]] to recognize her research and reopen the department, even though she's never heard of a closed club coming back.
+Her old club was shut down over budget, poor results, and a lack of "intellectual justification," leaving its president [[mirai-azuma|Azuma Mirai]] - whom Tsubasa still calls "President" with boundless admiration - on the outside. Tsubasa keeps vague about why certain parts of Millennium are off-limits to her now and changes the subject fast if anyone brings up clubs. Still, she hopes one undeniable discovery will force [[seminar|Seminar]] to recognize her research and reopen the department, even though she's never heard of a closed club coming back.
 
 ## Expedition Team X & Mt. Shirakawa
 
-When online friends [[konoka-shima|Konoka Shima]] of Valkyrie and [[rena-kinui|Rena Kinui]] of Wild Hunt joined her at [[mt_shirakawa_lodge|Mt. Shirakawa Lodge]] alongside [[sensei|Sensei]], Tsubasa took charge as expedition leader - booking the lodge, mapping the riverbank sweep, and arguing that the Tsuchinoko was an alien camouflage drone. The twenty-four-hour trip delivered more anomalies than her entire channel history: a ghost bus, a buried doll that kept returning, a scorching phone booth, and a pale figure outside the second-floor window she photographed and identified as a Grey.
+When online friends [[konoka-shima|Shima Konoka]] of Valkyrie and [[rena-kinui|Kinui Rena]] of Wild Hunt joined her at [[mt_shirakawa_lodge|Mt. Shirakawa Lodge]] alongside [[sensei|Sensei]], Tsubasa took charge as expedition leader - booking the lodge, mapping the riverbank sweep, and arguing that the Tsuchinoko was an alien camouflage drone. The twenty-four-hour trip delivered more anomalies than her entire channel history: a ghost bus, a buried doll that kept returning, a scorching phone booth, and a pale figure outside the second-floor window she photographed and identified as a Grey.
 
 She fainted twice at the worst possible moments and was crushed when the Tsuchinoko sightings turned out to be a hoax by masked thugs. Even so, she calmly solved the calendar math proving Konoka's "worst day" fortune had already passed, reunited briefly with Mirai on the mountain, and on the final night stood on the rope bridge leading "Expedition Team X" in a full-throated invocation to the stars.
 

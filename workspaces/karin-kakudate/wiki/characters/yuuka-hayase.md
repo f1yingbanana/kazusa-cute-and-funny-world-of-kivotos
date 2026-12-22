@@ -1,12 +1,12 @@
 ---
-name: "Yuuka Hayase"
+name: "Hayase Yuuka"
 aliases: ["Yuuka"]
 summary: "Seminar's treasurer - our client, our creditor, and our usual headache."
 relation: "client"
 learned: always known
 ---
 
-# Yuuka Hayase
+# Hayase Yuuka
 
 Yuuka pays for whatever C&C breaks, and she resents every single yen of it.
 Every time we get loud, she shows up with an invoice. I like her more than I

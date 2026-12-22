@@ -1,12 +1,12 @@
 ---
-name: "Himari Akeboshi"
+name: "Akeboshi Himari"
 aliases: ["Himari"]
 summary: "Veritas's genius ex-president - whose brilliant projects somehow always end up costing me money."
 relation: "brilliant headache"
 learned: always known
 ---
 
-# Himari Akeboshi
+# Akeboshi Himari
 
 Himari really is a genius, and I say that as the fool who paid for her Prophecy Protocol out of pocket. Her proposal promised to reduce every variable in the world to data and predict the future; I was skeptical, yet I couldn't bear letting something that ambitious gather dust. Turned out to be a glorified horoscope generator - and she apparently still thinks the real blueprint vanished with a library book.
 

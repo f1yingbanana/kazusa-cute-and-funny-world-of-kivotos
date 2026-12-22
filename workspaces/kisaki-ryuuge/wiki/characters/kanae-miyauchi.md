@@ -1,12 +1,12 @@
 ---
-name: Kanae Miyauchi
+name: Miyauchi Kanae
 aliases: [Kanae]
 summary: Genryumon's public relations manager, keeper of the office's inner workings, and an earnest collector of idioms she rarely lands right.
 relation: officer
 learned: always known
 ---
 
-# Kanae Miyauchi
+# Miyauchi Kanae
 
 Mina guards the outer door, while Kanae keeps everything inside the office in
 order. Every report and petition that reaches my desk has already passed through

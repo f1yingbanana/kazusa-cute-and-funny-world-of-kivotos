@@ -1,5 +1,5 @@
 ---
-name: Airi Kurimura
+name: Kurimura Airi
 aliases: ["Airi", "Miss Mint", "our Airi"]
 summary:
   "She didn't realize it, but she became my romantic consultant over breakfast."

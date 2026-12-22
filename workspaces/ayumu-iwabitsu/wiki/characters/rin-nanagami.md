@@ -1,12 +1,12 @@
 ---
-name: Rin Nanagami
+name: Nanagami Rin
 aliases: [Rin, Senior Administrator, Chief Officer]
 summary: The Chief Officer I'd follow to the ends of the universe - if only she'd stop working through her days off.
 relation: boss, my person
 learned: always known
 ---
 
-# Rin Nanagami
+# Nanagami Rin
 
 Rin held the entire council together while the President was gone, mostly by refusing to ever rest. She insists she's completely ordinary and has to make up for it through sheer hours, whereas I think she's the most capable person in Sanctum Tower - and easily the worst at taking care of herself. Six hours of sleep on a lucky night, meals eaten over open binders, and even smuggling paperwork home on her one weekend off!
 

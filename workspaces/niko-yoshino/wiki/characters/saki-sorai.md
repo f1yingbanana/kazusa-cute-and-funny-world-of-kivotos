@@ -1,12 +1,12 @@
 ---
-name: "Saki Sorai"
+name: "Sorai Saki"
 aliases: ["Saki", "RABBIT 2"]
 summary: "Recognized my inarizushi right away and kept quiet about it, so I kept quiet too."
 relation: "junior"
 learned: always known
 ---
 
-# Saki Sorai
+# Sorai Saki
 
 Saki's up at 05:00 even living out in a park, loves correcting everybody's trivia, and down in the silo she put five rounds into Kurumi after knocking her down - Kurumi's own buttstock lesson coming straight back to roost. She hated how being inside our base made her feel like a hired hand, and honestly I don't blame her one bit.
 

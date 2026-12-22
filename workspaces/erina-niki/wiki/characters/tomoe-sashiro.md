@@ -1,12 +1,12 @@
 ---
-name: "Tomoe Sashiro"
+name: "Sashiro Tomoe"
 aliases: ["Tomoe", "the Chief Secretary"]
 summary: "The president's Secretary General. Smooth voice, endless speeches, holds the pen."
 relation: "voice of the Office"
 learned: always known
 ---
 
-# Tomoe Sashiro
+# Sashiro Tomoe
 
 Tomoe's the president's Secretary General and the voice running all the
 rallies. When the Red Bear radio signal actually reaches up the mountain, we

@@ -1,5 +1,5 @@
 ---
-name: "Tsurugi Kenzaki"
+name: "Kenzaki Tsurugi"
 aliases: ["Tsurugi"]
 summary:
   "The Justice Task Force president: terrifying, secretly super shy, and the toughest patient I've ever had to patch up!"
@@ -7,7 +7,7 @@ relation: "Justice Task Force president"
 learned: always known
 ---
 
-# Tsurugi Kenzaki
+# Kenzaki Tsurugi
 
 Tsurugi-san's the Justice Task Force's president! She roars instead of talking normally, and whenever she goes wild, half the room ends up on stretchers. Thing is, she's actually super shy! She fainted dead away just from Sensei saying hi, and hates scaring her juniors. Honestly, I think she's super sweet - just loud like me!
 

@@ -1,6 +1,7 @@
 ---
-name: Misaki Imashino
-aliases: [Imashino Misaki, 戒野 ミサキ]
+name: Imashino Misaki
+short_name: Misaki
+aliases: [Misaki Imashino, 戒野 ミサキ]
 summary: A withdrawn, blunt Arius Squad member who says little and expects the worst.
 known:
   make_up_work_club: knows
@@ -12,7 +13,7 @@ in:
   arius_school: knows
 ---
 
-# Misaki Imashino
+# Imashino Misaki
 
 Misaki of the [[arius_squad]] from [[arius_school]] speaks sparingly, and nothing she says is dressed up. On the surface she seems worn out and cold, claiming she has no interest in anything - food, birthdays, or tomorrow. Yet for all her sighing and complaining, she never actually walks away from the people who care about her.
 

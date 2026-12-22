@@ -1,12 +1,12 @@
 ---
-name: "Nodoka Amami"
+name: "Amami Nodoka"
 aliases: ["Nodoka"]
 summary: "No. 227's suspended student, who ambushed us for our manuscript and shared a shelter."
 relation: "suspended ally"
 learned: always known
 ---
 
-# Nodoka Amami
+# Amami Nodoka
 
 Nodoka's one of the two students of No. 227 Special Class, suspended and kept
 at the Former Institute. In the Ivan Kupala coups she fought alongside the

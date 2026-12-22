@@ -1,5 +1,5 @@
 ---
-name: "Junko Akashi"
+name: "Akashi Junko"
 aliases: ["Junko"]
 summary:
   "Junko from my class and dorm floor! She knows every great food spot in Kivotos!"
@@ -7,7 +7,7 @@ relation: "classmate"
 learned: always known
 ---
 
-# Junko Akashi
+# Akashi Junko
 
 Junko's in 1-B with me and lives right down the hall! She's always hungry and knows every great shop in town, so I keep offering her my practice dishes to taste - except she always has somewhere urgent to be! Such a busy schedule!
 

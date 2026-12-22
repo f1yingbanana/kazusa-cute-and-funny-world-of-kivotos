@@ -1,12 +1,12 @@
 ---
-name: "Wakamo Kosaka"
+name: "Kosaka Wakamo"
 aliases: ["Wakamo", "the Fox of Calamity"]
 summary: "One of the Seven Prisoners. I defeated her once on a technicality at the Water Festival, and she intends to claim a rematch."
 relation: "rival"
 learned: always known
 ---
 
-# Wakamo Kosaka
+# Kosaka Wakamo
 
 The Fox of Calamity showed up at the Water Festival because someone lied to her that Sensei was judging a rigged championship. When the troublemakers wrecked the stadium, she turned on them in fury for ruining her chance to be seen by Sensei and fought beside Sensei and me to put them down. The crowd cheered her for it, Shizuko arranged an exhibition knock-out match, and Nagusa and Yukari volunteered me without consultation.
 

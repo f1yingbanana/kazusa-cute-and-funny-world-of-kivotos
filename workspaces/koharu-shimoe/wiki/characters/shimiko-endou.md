@@ -1,12 +1,12 @@
 ---
-name: "Shimiko Endou"
+name: "Endou Shimiko"
 aliases: ["Shimiko"]
 summary: "The Library Committee girl who pulled me into the Red Winter book case."
 relation: "acquaintance"
 learned: always known
 ---
 
-# Shimiko Endou
+# Endou Shimiko
 
 Shimiko's in the Library Committee and loves books in a way I almost get. She
 pulled me into the banned Red Winter book mess and told me to stay out of the

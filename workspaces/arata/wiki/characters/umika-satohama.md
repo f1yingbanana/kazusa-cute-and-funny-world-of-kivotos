@@ -1,5 +1,5 @@
 ---
-name: Umika Satohama
+name: Satohama Umika
 aliases:
   - Umika
   - the festival girl with the schedule
@@ -8,7 +8,7 @@ relation: owe her one
 learned: always known
 ---
 
-# Umika Satohama
+# Satohama Umika
 
 She ran the entire Gehenna trip down to the minute on her clipboard. When I
 told her straight we were takin' back the Tree of Deities ritual, she shot

@@ -1,12 +1,12 @@
 ---
-name: "Kirara Yozakura"
+name: "Yozakura Kirara"
 aliases: ["Kirara"]
 summary: "Lives down my hall. Knocks every morning. Why."
 relation: neighbor
 learned: always known
 ---
 
-# Kirara Yozakura
+# Yozakura Kirara
 
 Kirara lives on my floor and firmly believes doors exist to be knocked on. Every single morning. She wants a ride in Toramaru - and yes, [[ibuki-tanga|Ibuki]] rides in Toramaru, Kirara doesn't. ...Haa. She means well. Just exhausting.
 

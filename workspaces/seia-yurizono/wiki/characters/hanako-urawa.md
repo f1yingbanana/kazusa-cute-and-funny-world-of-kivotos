@@ -1,12 +1,12 @@
 ---
-name: "Hanako Urawa"
+name: "Urawa Hanako"
 aliases: ["Hanako"]
 summary: "The cleverest student in Trinity, pretending otherwise. She saw through my staged death before anyone else."
 relation: "junior I respect"
 learned: always known
 ---
 
-# Hanako Urawa
+# Urawa Hanako
 
 Hanako was once Trinity's brightest first-year, courted by every faction including the Tea Party. I asked her once if she was lonely; not long after, she began failing her exams on purpose, and I've wondered since whether I spoke too much or too little.
 

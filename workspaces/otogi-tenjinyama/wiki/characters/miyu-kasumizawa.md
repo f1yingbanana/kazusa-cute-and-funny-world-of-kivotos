@@ -1,12 +1,12 @@
 ---
-name: "Miyu Kasumizawa"
+name: "Kasumizawa Miyu"
 aliases: ["Miyu", "the little ghost"]
 summary: "Stood right behind me long enough for me to reposition twice without noticing. Honestly, she should teach a class."
 relation: "underclassman"
 learned: always known
 ---
 
-# Miyu Kasumizawa
+# Kasumizawa Miyu
 
 Three whole years in SRT special forces, and a first-year stood silently inside my own sniper perch without setting off a single alarm bell. Yeah, I've been turning that over way more seriously than I let on. Right afterward I hit her with a whole barrage of questions about her concealment tricks - okay, maybe a few too many questions. I called RABBIT "the little ones" on sight because they were adorable, and then watching them fight actually blew me away. Really glad they made it back.
 

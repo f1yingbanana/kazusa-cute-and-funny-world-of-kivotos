@@ -1,12 +1,12 @@
 ---
-name: "Hasumi Hanekawa"
+name: "Hanekawa Hasumi"
 aliases: ["Hasumi"]
 summary: "Hasumi leads Trinity's Justice Task Force and really, really hates Gehenna."
 relation: "Trinity enforcer"
 learned: always known
 ---
 
-# Hasumi Hanekawa
+# Hanekawa Hasumi
 
 Hasumi's the super-polite one in Trinity's Justice Task Force! At the Halo Festival, Haruna offered her grilled corn and casually mentioned she never gains weight, and Hasumi shouted she'd never forgive Gehenna! Then at the beach she and Ichika were ready to throw down with us over the barbecue until Mika stopped them. She was hopping mad about it and didn't hide it one bit!
 

@@ -1,12 +1,12 @@
 ---
-name: Moe Kazekura
+name: Kazekura Moe
 aliases: [Moe]
 summary: "The Bento Disposal Specialist who played along right away and asks for expiring milk."
 relation: regular
 learned: always known
 ---
 
-# Moe Kazekura
+# Kazekura Moe
 
 Back when I was freaking out that I'd mixed them up with the wrong people, Moe jumped straight in, declared they were indeed the Bento Disposal Specialists at my service, and asked if I had any old milk or drinks too! She claimed their scary glares were just from working so hard. She's loud, funny, and honestly a little alarming... Pretty sure she's the one who saved the soda I gave them for a special occasion.
 

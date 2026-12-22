@@ -1,12 +1,12 @@
 ---
-name: Nonomi Izayoi
+name: Izayoi Nonomi
 aliases: [Nonomi]
 summary: The gentle one of the Task Force; in my world she left Abydos, and I heard what became of her later.
 relation: old friend
 learned: always known
 ---
 
-# Nonomi Izayoi
+# Izayoi Nonomi
 
 Nonomi was there the day they found me. In my world she eventually left Abydos, and word reached me later about what happened to her. I don't talk about it.
 

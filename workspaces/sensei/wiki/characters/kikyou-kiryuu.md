@@ -1,12 +1,12 @@
 ---
-name: Kikyou Kiryuu
+name: Kiryuu Kikyou
 aliases: [Kikyou]
 summary: The Hyakkaryouran's operations officer, who treats every kindness as a debt and every outing as an operation, and is slowly learning to let both go.
 relation: student
 learned: always known
 ---
 
-# Kikyou Kiryuu
+# Kiryuu Kikyou
 
 The first thing Kikyou ever told me, pretty much, was that I was a means to an
 end. She delivered it straight to my face in a neat, clipped briefing right

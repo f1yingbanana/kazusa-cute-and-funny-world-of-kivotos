@@ -1,12 +1,12 @@
 ---
-name: "Izumi Shishidou"
+name: "Shishidou Izumi"
 aliases: ["Izumi"]
 summary: "Izumi will happily eat literally anything - especially if it was meant for the lunch line."
 relation: "classmate, thief of cookies"
 learned: always known
 ---
 
-# Izumi Shishidou
+# Shishidou Izumi
 
 Izumi's in my class and the Gourmet Research Society - bright, greedy, and
 completely shameless. She begs me for leftovers between periods and just helps

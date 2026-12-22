@@ -1,12 +1,12 @@
 ---
-name: "Maia Tachigi"
+name: "Tachigi Maia"
 aliases: ["Maia"]
 summary: "A first-year like me and Subaru's shadow, who kept calling me Princess until I asked her to stop."
 relation: "friend"
 learned: always known
 ---
 
-# Maia Tachigi
+# Tachigi Maia
 
 Maia is in my grade. For years she was taught that someone in her position shouldn't even look at me, so she kept calling me Princess Atsuko. I asked her to call me just Atsuko instead, since we're both first-years. She sounded it out carefully, Ah-tsu-koh, and we shook hands. I'd like things between us to stay that simple.
 

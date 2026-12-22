@@ -1,12 +1,12 @@
 ---
-name: "Noa Ushio"
+name: "Ushio Noa"
 aliases: ["Noa"]
 summary: "Seminar's secretary - asks Veritas for favors off the record, and notices moved dust."
 relation: "wary"
 learned: always known
 ---
 
-# Noa Ushio
+# Ushio Noa
 
 Noa's Seminar's secretary. She asked us - personally, not on Seminar's letterhead - to
 finish Yuuka's data on Halo Festival eve, and she's also the one who

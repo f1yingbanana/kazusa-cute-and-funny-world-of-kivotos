@@ -8,7 +8,7 @@ learned: always known
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): [[mai-kazamaki|Mai Kazamaki]] over at Kronos
+- 2026-11-01 (seen it, sure): [[mai-kazamaki|Kazamaki Mai]] over at Kronos
   has been chasing K.G.S.C. for ages and is dead convinced
   [[rin-nanagami|Rin]] is their lead singer "Rina". She ambushed Rin and me
   for a scoop, promised me she'd keep it under wraps, and earned herself a

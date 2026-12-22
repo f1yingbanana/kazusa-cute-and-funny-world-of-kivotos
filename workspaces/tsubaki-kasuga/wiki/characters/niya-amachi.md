@@ -1,12 +1,12 @@
 ---
-name: "Niya Amachi"
+name: "Amachi Niya"
 aliases: ["Niya"]
 summary: "President of the Yin-Yang Club - loud whenever I'm trying to sleep and quiet when I'm awake, though I respect her grit."
 relation: "Yin-Yang president"
 learned: always known
 ---
 
-# Niya Amachi
+# Amachi Niya
 
 Niya leads the Yin-Yang Club and somehow manages to narrate half of Hyakkiyako's drama from overhead. During the Movie Village exchange, her blimp commentary praised the ninja club while cheekily teasing them as an ordinary social club. Later I heard that when the Lantern Festival caught fire, she panicked and blamed herself for a moment before handing command cleanly to Kaho and walking straight into the fight herself - and honestly, I like her for that.
 

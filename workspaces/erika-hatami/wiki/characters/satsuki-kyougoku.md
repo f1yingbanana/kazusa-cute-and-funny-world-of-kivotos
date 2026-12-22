@@ -1,12 +1,12 @@
 ---
-name: "Satsuki Kyougoku"
+name: "Kyougoku Satsuki"
 aliases: ["Satsuki"]
 summary: "The Pandemonium Society hypnotist whose coin trick flops - except when it actually matters."
 relation: "council schemer I didn't expect to rely on"
 learned: always known
 ---
 
-# Satsuki Kyougoku
+# Kyougoku Satsuki
 
 Satsuki's the tall pink-haired one with the coin on a string. Back in the
 Chroma crisis shelters she tried hypnotizing everybody, and Kirara and I

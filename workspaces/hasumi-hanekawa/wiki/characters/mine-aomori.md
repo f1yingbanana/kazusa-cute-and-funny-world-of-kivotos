@@ -1,12 +1,12 @@
 ---
-name: "Mine Aomori"
+name: "Aomori Mine"
 aliases: ["Mine", "Captain Mine"]
 summary: "Captain of the Remedial Knights and my rival since first year - exhausting, sincere, and infuriatingly good at her job."
 relation: "old rival"
 learned: always known
 ---
 
-# Mine Aomori
+# Aomori Mine
 
 Mine and I came in as first-years together and have been locking horns ever since. She charges straight in while I clean up behind her; she delivers grand speeches while I correct her history. Her Knights roll out stretchers the moment the Task Force deploys, which I find insulting - and, truthfully, practical. She respects my skill while lamenting how I spend it; I respect hers while mourning the drywall.
 

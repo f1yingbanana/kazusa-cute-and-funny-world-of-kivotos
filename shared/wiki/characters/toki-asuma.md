@@ -1,6 +1,7 @@
 ---
-name: Toki Asuma
-aliases: [Asuma Toki, Zero-Four, 飛鳥馬 トキ]
+name: Asuma Toki
+short_name: Toki
+aliases: [Toki Asuma, Zero-Four, 飛鳥馬 トキ]
 home: room_toki
 summary: A composed, deadpan maid of Millennium's Cleaning & Clearing, codename Zero-Four, once Rio's bodyguard.
 in:
@@ -9,9 +10,9 @@ in:
   millennium_school: knows
 ---
 
-# Toki Asuma
+# Asuma Toki
 
-Toki Asuma - always introduced surname first - is the newest agent of [[cleaning_and_clearing]] at [[millennium_school]], operating under call sign Zero-Four. Having spent her earlier school life isolated as [[rio-tsukatsuki|Rio]]'s personal bodyguard, she is still piecing together how ordinary teenagers live. Pale, composed, with blond hair pinned in a bun streaked with navy lines, blue eyes framed by heavy lashes and red eyeliner, and a maid uniform built to strip straight into combat armor, she carries herself with crisp precision and a flat, unreadable voice.
+Asuma Toki - always introduced surname first - is the newest agent of [[cleaning_and_clearing]] at [[millennium_school]], operating under call sign Zero-Four. Having spent her earlier school life isolated as [[rio-tsukatsuki|Rio]]'s personal bodyguard, she is still piecing together how ordinary teenagers live. Pale, composed, with blond hair pinned in a bun streaked with navy lines, blue eyes framed by heavy lashes and red eyeliner, and a maid uniform built to strip straight into combat armor, she carries herself with crisp precision and a flat, unreadable voice.
 
 Since Rio's disappearance, Toki has appointed herself [[sensei]]'s personal maid - uninvited, undeterred, and usually in full maid uniform. Around D.U. and Millennium, people regularly spot her trailing Sensei through town, screening visitors like an overqualified secretary, and turning up at SCHALE often enough to spark endless gossip (including that one cruise-ship bunny suit incident). With an utterly straight face, she proclaims herself the perfect maid and Kivotos's finest agent, then waits for praise, flashing a deadpan double `"peace, peace"` whenever she intends to express emotion.
 

@@ -1,12 +1,12 @@
 ---
-name: "Nodoka Amami"
+name: "Amami Nodoka"
 aliases: ["Nodoka", "the Peroro"]
 summary: "The suspended No. 227 student I dragged into a Peroro suit, who ended up rebelling right alongside me!"
 relation: "enemy, then fellow rebel"
 learned: always known
 ---
 
-# Nodoka Amami
+# Amami Nodoka
 
 Comrade Nodoka is the one Former Institute exile I had to break in the interrogation room myself, and while I was acting on Secretariat business, I still think about how stubbornly she held out. She's got more backbone than half my own Council! It took a luxury pudding, a feather, and a threat against her telescope just to get her to cave, and honestly I respect that grit, even if I'd never admit it to her face.
 

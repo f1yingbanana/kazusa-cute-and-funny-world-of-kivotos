@@ -1,5 +1,5 @@
 ---
-name: "Makoto Hanuma"
+name: "Hanuma Makoto"
 aliases: ["Makoto", "the president"]
 summary:
   "Pandemonium's president - rich, vain, and easy to flatter. My favorite kind of
@@ -8,9 +8,9 @@ relation: "potential sponsor"
 learned: always known
 ---
 
-# Makoto Hanuma
+# Hanuma Makoto
 
-Makoto Hanuma sits on a student council budget with an ego the size of an
+Hanuma Makoto sits on a student council budget with an ego the size of an
 active volcano! Wahaha! Butter her up about her "grand vision" a little and
 I'm sure Pandemonium would bankroll a hot spring or two. Better yet, she hates
 the Prefects almost as much as I fear them. ...Dislike them. As much as I

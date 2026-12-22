@@ -1,12 +1,12 @@
 ---
-name: "Maki Konuri"
+name: "Konuri Maki"
 aliases: ["Maki"]
 summary: "A Veritas hacker and muralist whose cave painting accidentally set off half of Kivotos."
 relation: "acquaintance"
 learned: always known
 ---
 
-# Maki Konuri
+# Konuri Maki
 
 Maki looks half-asleep right up until a fight starts. Back during the Halo Festival eve, her armor-piercing rounds cracked the stolen bot when my shotgun barely scratched it. On the New Year trip we debated indoors versus outdoors half the night, and still ended up sharing the hike to the top together.
 

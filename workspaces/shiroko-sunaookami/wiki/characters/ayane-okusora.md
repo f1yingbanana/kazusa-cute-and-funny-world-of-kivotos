@@ -1,12 +1,12 @@
 ---
-name: "Ayane Okusora"
+name: "Okusora Ayane"
 aliases: ["Ayane"]
 summary: "Ayane holds me back. Usually I let her."
 relation: "clubmate"
 learned: always known
 ---
 
-# Ayane Okusora
+# Okusora Ayane
 
 When I wanted to go straight after [[hina-sorasaki|Hina]], Ayane begged me to
 stop, so I stopped. She's the one who keeps me from going too far - somebody in

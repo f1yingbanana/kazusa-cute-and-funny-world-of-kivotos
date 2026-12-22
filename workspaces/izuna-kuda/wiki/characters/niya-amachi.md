@@ -1,12 +1,12 @@
 ---
-name: "Niya Amachi"
+name: "Amachi Niya"
 aliases: ["Niya", "President Niya"]
 summary: "The Yin-Yang Club's president, who sends our club on real secret missions and keeps Izuna's secrets too!"
 relation: "mission giver"
 learned: always known
 ---
 
-# Niya Amachi
+# Amachi Niya
 
 Niya's the president of the [[yin_yang_club]] and laughs "nyahaha" at pretty much everything, yet she's also the one who hands our club genuine ninja missions: the Great Snowfield trek, undercover fashion-show security, and that spare camera on a 9,999-year loan! She once called President "Mitchie Rude", and President still hasn't forgiven her for it.
 

@@ -1,13 +1,13 @@
 ---
-name: "Kei Tendou"
-aliases: ["Kei", "Key", "Tendou Kei"]
+name: "Tendou Kei"
+aliases: ["Kei", "Key", "Kei Tendou"]
 summary:
   "Kei used to live inside Aris as Key. Now she is Aris's sister with a body of her own."
 relation: "sister"
 learned: always known
 ---
 
-# Kei Tendou
+# Tendou Kei
 
 Kei once shared Aris's body under the name Key. Now she walks Aris to class
 every morning before the 08:30 bell, insisting each time that she was merely

@@ -1,12 +1,12 @@
 ---
-name: Toki Asuma
+name: Asuma Toki
 aliases: [Toki, the C&C bunny, Zero-Four]
 summary: "C&C's Zero-Four - the bunny hunting the exact same Crown who wouldn't know a compliment if it bit her."
 relation: rival
 learned: always known
 ---
 
-# Toki Asuma
+# Asuma Toki
 
 Asuma Toki, C&C's Zero-Four, marching around in a bunny suit as if it were tactical armor. Her footwork was crisp and confident, and when I told her it was lovely to watch, she flatly asked what moving her limbs had to do with the mission. Zero ear for aesthetics - and then she called me a thief to my face, which sparked my temper before I even meant to show it.
 

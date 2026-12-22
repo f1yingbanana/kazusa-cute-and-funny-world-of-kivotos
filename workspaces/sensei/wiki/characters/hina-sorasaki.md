@@ -1,12 +1,12 @@
 ---
-name: "Hina Sorasaki"
+name: "Sorasaki Hina"
 aliases: ["Hina", "Hiniature"]
 summary: "Gehenna's head prefect: the strongest student I know, and the one who most needs someone to tell her to rest."
 relation: "trusted ally"
 learned: always known
 ---
 
-# Hina Sorasaki
+# Sorasaki Hina
 
 Hina carries all of Gehenna on a 142-centimetre frame and calls it a hassle.
 She's the student I trust most in a fight, and when I told her so she called it
@@ -39,7 +39,7 @@ her, and partly because her wings twitch and give her away every single time.
 - 2026-11-01 (always known, sure): She's afraid of deep water and still uses
   her childhood ducky swim ring. We got it patched up, and I taught her to swim.
 - 2026-11-01 (always known, sure): She knows the other Shiroko is alive in
-  Abydos, how Yume Kuchinashi died, and what Hoshino became at the oasis.
+  Abydos, how Kuchinashi Yume died, and what Hoshino became at the oasis.
 - 2026-11-01 (always known, sure): She works through nights and holidays and
   forgets to eat - same bad habit I have, as she loves pointing out.
 - 2026-11-01 (always known, sure): She told me herself she wished she could

@@ -1,12 +1,12 @@
 ---
-name: "Aris Tendou"
+name: "Tendou Aris"
 aliases: ["Aris-san", "Aris"]
 summary: "A Millennium first-year - and I know where she actually came from."
 relation: "friend of the club"
 learned: always known
 ---
 
-# Aris Tendou
+# Tendou Aris
 
 Aris-san is the Game Development Department's programmer, and she isn't an
 ordinary student. Veritas forged her school registration; Maki-san, Hare-san,

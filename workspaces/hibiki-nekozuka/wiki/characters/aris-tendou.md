@@ -1,12 +1,12 @@
 ---
-name: "Aris Tendou"
+name: "Tendou Aris"
 aliases: ["Aris"]
 summary: "Aris carries our railgun - and still thinks we're legendary blacksmiths."
 relation: "railgun's owner"
 learned: always known
 ---
 
-# Aris Tendou
+# Tendou Aris
 
 Aris was the first person who could actually lift Supernova. I rigged a strap
 and handles onto it and logged her combat data, and it never stopped being

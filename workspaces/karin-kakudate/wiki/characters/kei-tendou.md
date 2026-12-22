@@ -1,12 +1,12 @@
 ---
-name: "Kei Tendou"
+name: "Tendou Kei"
 aliases: ["Kei", "Key"]
 summary: "The other mind inside Aris, and now her own person. Didn't expect to say that."
 relation: "former enemy"
 learned: always known
 ---
 
-# Kei Tendou
+# Tendou Kei
 
 I knew her as Key - the hostile mind inside Aris that seized Eridu and started
 building the Ark of Atrahasis. I saw her show herself at the top of the tower.

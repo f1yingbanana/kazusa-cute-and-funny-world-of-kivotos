@@ -1,14 +1,14 @@
 ---
-name: "Kan Nyaomoto"
+name: "Nyaomoto Kan"
 aliases: ["Nyaomoto", "Chairman Nyao"]
 summary: "The president of Nyao Foods, whom we defeated fair and square at osechi."
 relation: "rival"
 learned: always known
 ---
 
-# Kan Nyaomoto
+# Nyaomoto Kan
 
-Kan Nyaomoto runs Nyao Foods and insists everyone call him *"Chairman Nyao."* He peddles cheap bulk fare masked under synthetic seasoning and calls it happiness for the masses - I told him straight out that it's plain deception. He challenged us to an osechi cook-off, and lost decisively before the Merchants Guild.
+Nyaomoto Kan runs Nyao Foods and insists everyone call him *"Chairman Nyao."* He peddles cheap bulk fare masked under synthetic seasoning and calls it happiness for the masses - I told him straight out that it's plain deception. He challenged us to an osechi cook-off, and lost decisively before the Merchants Guild.
 
 ## Notes
 

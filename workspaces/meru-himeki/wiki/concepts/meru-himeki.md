@@ -1,5 +1,5 @@
 ---
-name: "Meru Himeki"
+name: "Himeki Meru"
 summary: "What I know of the fan-book world, Red Winter's supplies and the market for my work."
 learned: always known
 ---

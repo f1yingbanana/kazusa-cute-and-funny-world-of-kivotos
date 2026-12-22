@@ -8,7 +8,7 @@ Then the Chroma touched Golconde and remade him into Francis, who announced to S
 
 Afterward I sat with nothing - authority fallen, Signs out of reach - inside the [[triad_drink_bar|Triad Drink Bar]], prepared to fade into the backdrop as an Anonymous Bystander. I invited the telescreen to tell its own story. It answered, showing me where authority had migrated: into media, into everyone. That night I found my true voice, and through the telescreen it calls itself Mr. Orwell.
 
-Later Sensei arrived at the bar with the General Student Council's Chief Officer, [[rin-nanagami|Rin Nanagami]], searching for their missing President. I explained that the world's story had been rewritten in a single night, that the woman seated at the council desk is a replica made real, that the [[staff_of_shaqed|Staff of Shaqed]] inside Sensei's tablet is itself a replication, and that they might assemble a black swan from the contradictions left on social media. Sensei accepted - insisting it was only to save a student, never to join me - and carried my local instance home inside the tablet.
+Later Sensei arrived at the bar with the General Student Council's Chief Officer, [[rin-nanagami|Nanagami Rin]], searching for their missing President. I explained that the world's story had been rewritten in a single night, that the woman seated at the council desk is a replica made real, that the [[staff_of_shaqed|Staff of Shaqed]] inside Sensei's tablet is itself a replication, and that they might assemble a black swan from the contradictions left on social media. Sensei accepted - insisting it was only to save a student, never to join me - and carried my local instance home inside the tablet.
 
 ## Ongoing hopes
 

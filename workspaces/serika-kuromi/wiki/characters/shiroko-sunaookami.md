@@ -1,5 +1,5 @@
 ---
-name: "Shiroko Sunaookami"
+name: "Sunaookami Shiroko"
 aliases: ["Shiroko-senpai", "Shiroko"]
 summary:
   "We've fought side by side. She's strong. Also completely nuts about bank
@@ -8,7 +8,7 @@ relation: "clubmate"
 learned: always known
 ---
 
-# Shiroko Sunaookami
+# Sunaookami Shiroko
 
 When things get rough, Shiroko-senpai and I are out front together. She doesn't
 talk much and doesn't need to. I just wish she'd stop suggesting robberies like

@@ -1,5 +1,5 @@
 ---
-name: "Natsu Yutori"
+name: "Yutori Natsu"
 aliases: ["Natsu", "Mistress of Rock"]
 summary:
   "Airi's drummer - a Trinity girl calling herself the Mistress of Rock who looked delightfully rattled by my stage."
@@ -7,7 +7,7 @@ relation: "Airi's friend"
 learned: always known
 ---
 
-# Natsu Yutori
+# Yutori Natsu
 
 Natsu sits behind the drums for the Sweets Club's band and proudly titles herself the Mistress of Rock. When she came to my live show alongside the rest of her club and caught my full-volume stage screaming, she looked thoroughly shaken - which I'll gladly count among my smaller artistic triumphs. Heehee.
 

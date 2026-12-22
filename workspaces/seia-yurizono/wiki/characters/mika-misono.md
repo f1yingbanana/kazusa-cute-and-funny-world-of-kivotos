@@ -1,12 +1,12 @@
 ---
-name: "Mika Misono"
+name: "Misono Mika"
 aliases: ["Mika"]
 summary: "Childish, impulsive, and endlessly mocking of how I talk. Still, I keep returning to her."
 relation: "fellow host"
 learned: always known
 ---
 
-# Mika Misono
+# Misono Mika
 
 Mika is childish and irresponsible, and she delights in mocking the way I speak. She provokes me far more often than is dignified for a Tea Party representative, though a troublesome riddle is always the sort you find yourself picking back up.
 

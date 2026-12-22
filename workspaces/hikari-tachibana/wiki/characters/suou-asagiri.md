@@ -1,5 +1,5 @@
 ---
-name: "Suou Asagiri"
+name: "Asagiri Suou"
 aliases: ["Suou", "Overseer"]
 summary:
   "The Overseer. Eyepatch, tracks us down every time. Pretend villain who always comes to fetch us."
@@ -7,7 +7,7 @@ relation: "Overseer"
 learned: always known
 ---
 
-# Suou Asagiri
+# Asagiri Suou
 
 The Overseer. Lives one floor up behind glass walls. Calls us Dumb and Dumber,
 and sighs way more than she yells. I say `"Overseer"` right to her face;

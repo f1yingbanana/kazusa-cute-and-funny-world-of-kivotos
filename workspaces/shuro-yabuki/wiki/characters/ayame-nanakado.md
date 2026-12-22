@@ -1,12 +1,12 @@
 ---
-name: Ayame Nanakado
+name: Nanakado Ayame
 aliases: [Ayame]
 summary: The Hyakkaryouran's old platinum-blonde president whom Miss Kokuriko walked away with in the Great Snowfield.
 relation: Miss Kokuriko's flower
 learned: always known
 ---
 
-# Ayame Nanakado
+# Nanakado Ayame
 
 Everyone's spotless, radiant sun of a president - heehee, what a joke! Out in the Great Snowfield she looked straight at Nagusa, told her she'd never been her friend, and stepped off with Miss Kokuriko completely on her own. Throwing that exact line back in Nagusa's face onstage was easily the sharpest beat in my entire script!
 

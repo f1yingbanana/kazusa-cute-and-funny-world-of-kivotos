@@ -1,6 +1,7 @@
 ---
-name: Ako Amau
-aliases: [Amau Ako, 天雨 アコ, "Hina's Pet"]
+name: Amau Ako
+short_name: Ako
+aliases: [Ako Amau, 天雨 アコ, "Hina's Pet"]
 summary: The sharp-tongued administrator of Gehenna's Prefect Team, fiercely devoted to its chair, Hina.
 home: room_ako
 in:
@@ -11,7 +12,7 @@ known:
   justice_task_force: heard of
 ---
 
-# Ako Amau
+# Amau Ako
 
 Ako is a third-year at [[gehenna_school]] who runs the paperwork engine of the
 [[prefect_team]]: reports, schedules, bounties, and the endless mountain of

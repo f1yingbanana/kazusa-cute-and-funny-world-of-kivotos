@@ -38,7 +38,7 @@ Central Officers hand out the runs and brief the officers before them. The
 CCC's favourite way of working on a line is to build fast and leave the paperwork for later,
 permits optional, which is a large part of why the
 [[highlander_supervisors|Supervisors]] exist: the Overseer,
-[[suou-asagiri|Suou Asagiri]], keeps the CCC in check for the academy's board,
+[[suou-asagiri|Asagiri Suou]], keeps the CCC in check for the academy's board,
 and is the only person the twins actually answer to. A timid, rules-minded
 clerk usually tags along with the twins on outside jobs and runs for the
 Overseer when they get out of hand.
@@ -70,7 +70,7 @@ northbound arterial line.
 In the [[highlander_mystery_train|Highlander Mystery Train]] affair a freight
 train the twins were meant to crew left its station on its own while they
 napped in the staff office. They chased it by subway and bus with Sensei and
-a Freight Logistics engineer, [[aoba-utsumi|Aoba Utsumi]]; Nozomi's radio
+a Freight Logistics engineer, [[aoba-utsumi|Utsumi Aoba]]; Nozomi's radio
 call to hold the train went out live on the
 [[kronos_news_club|Kronos]] stream, and half the gangs of Kivotos joined the
 chase. The cargo, valuables for a rich client's charity auction, arrived on

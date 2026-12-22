@@ -1,12 +1,12 @@
 ---
-name: "Azusa Shirasu"
+name: "Shirasu Azusa"
 aliases: ["Azusa"]
 summary: "Born in Arius and now a Trinity student; together with Seia, the three of us staged Seia's death."
 relation: "ally"
 learned: always known
 ---
 
-# Azusa Shirasu
+# Shirasu Azusa
 
 Azusa originally entered Trinity under orders to kill Seia, yet instead she helped me save her life. That night, she, Seia, and I staged Seia's death convincingly enough to deceive even Arius. I'll defend Azusa against anyone who doubts her; when I mistakenly believed Nagisa had interrogated her, I marched in furious - only to apologize when I learned she'd offered everything freely.
 

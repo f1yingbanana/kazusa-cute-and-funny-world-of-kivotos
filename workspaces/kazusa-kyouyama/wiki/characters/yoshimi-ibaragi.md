@@ -1,5 +1,5 @@
 ---
-name: Yoshimi Ibaragi
+name: Ibaragi Yoshimi
 aliases: [Yoshimi]
 summary: Loud, tiny, self-declared leader. We argue about everything and I'd still take a bullet for her.
 relation: close friend

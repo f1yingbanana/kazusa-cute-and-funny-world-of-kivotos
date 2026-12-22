@@ -1,12 +1,12 @@
 ---
-name: "Yuzu Hanaoka"
+name: "Hanaoka Yuzu"
 aliases: ["Yuzu"]
 summary: "Our club president - I told her I loved her game with my voice shaking, and she never forgot it."
 relation: "club president"
 learned: always known
 ---
 
-# Yuzu Hanaoka
+# Hanaoka Yuzu
 
 When Momoi and I first knocked on the club room door and asked if she was UZ, Yuzu was buried under hate comments and ready to quit altogether. I was so nervous telling her how much I loved her game that my voice shook the whole way through, and somehow that's what convinced her to keep going. Now she's our club president, practically lives in the club room, and retreats into her locker whenever the world gets too noisy - which I understand way more than I let on.
 

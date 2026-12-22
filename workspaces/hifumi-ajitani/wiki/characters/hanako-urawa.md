@@ -1,5 +1,5 @@
 ---
-name: "Hanako Urawa"
+name: "Urawa Hanako"
 aliases: ["Hanako", "Hanako-chan"]
 summary:
   "Honestly, the hardest one for me to keep up with. I'm really glad she stayed, though!"
@@ -7,7 +7,7 @@ relation: "clubmate"
 learned: always known
 ---
 
-# Hanako Urawa
+# Urawa Hanako
 
 Hanako-chan is, um... a lot! She's definitely the hardest of everyone for me to keep up with, especially back during the whole [[eden_treaty_crisis|Eden Treaty]] mess. She even told [[nagisa-kirifuji|Nagisa-sama]] I didn't want to be friends anymore, just to tease! Still, she stayed with the club, and I'm honestly so glad she did.
 

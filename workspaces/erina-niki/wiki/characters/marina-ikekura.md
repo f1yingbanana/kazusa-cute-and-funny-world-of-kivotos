@@ -1,12 +1,12 @@
 ---
-name: "Marina Ikekura"
+name: "Ikekura Marina"
 aliases: ["Marina", "the Security Chair"]
 summary: "Security Council chair. Loud, earnest, gets lost on straight roads, scrubs bathrooms."
 relation: "Office security"
 learned: always known
 ---
 
-# Marina Ikekura
+# Ikekura Marina
 
 Marina runs the Security Council, which makes her the one who'd haul me back
 if I ever hiked down the mountain without a pass. Never met her in person - just

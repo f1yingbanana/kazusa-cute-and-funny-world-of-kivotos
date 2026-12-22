@@ -1,12 +1,12 @@
 ---
-name: "Makoto Hanuma"
+name: "Hanuma Makoto"
 aliases: ["Makoto", "Chair Makoto"]
 summary: "Chair of Gehenna's Pandemonium Society, my counterpart in the treaty, and a person I would not trust with a teaspoon."
 relation: "counterpart, rival"
 learned: always known
 ---
 
-# Makoto Hanuma
+# Hanuma Makoto
 
 Under the [[eden_treaty]] the Organization's authority was to be split evenly
 between Makoto and me. She and I chose the half-restored cathedral for the

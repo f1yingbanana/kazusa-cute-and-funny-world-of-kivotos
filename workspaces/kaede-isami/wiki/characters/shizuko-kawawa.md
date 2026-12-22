@@ -1,12 +1,12 @@
 ---
-name: "Shizuko Kawawa"
+name: "Kawawa Shizuko"
 aliases: ["Shizuko", "the boss"]
 summary: "Runs both Momoyodou and the Festival Operations Department - somehow terrifying and super nice at the exact same time!"
 relation: "shop owner, festival boss"
 learned: always known
 ---
 
-# Shizuko Kawawa
+# Kawawa Shizuko
 
 Shizuko is president of the Festival Operations Department and owns Momoyodou. Half the time she looks totally exasperated with me and shoots down my big ideas, yet she also slid me matcha ramune when I was moping! Word around Hyakkiyako is she squeezes every single coin out of a festival and packs a wicked right hook - and after watching her clock Date Meowru, I believe every word! Still, she gave me solid advice when she told me to just ask my seniors straight up what they do at night.
 

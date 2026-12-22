@@ -1,12 +1,12 @@
 ---
-name: "Hifumi Ajitani"
+name: "Ajitani Hifumi"
 aliases: ["Hifumi", "Faust"]
 summary: "Azusa's friend, who stepped between us in a paper bag calling herself Faust."
 relation: "Azusa's friend"
 learned: always known
 ---
 
-# Hifumi Ajitani
+# Ajitani Hifumi
 
 Hifumi gave Azusa a Peroro plush, the first real gift Azusa ever got from a friend. I mocked it while beating Azusa down, then the bomb hidden inside blew up in my face and Hime took the blast for me. At the old cathedral this ordinary student stepped between Azusa and me, pulled a taiyaki paper bag over her head, and announced herself as Faust, leader of the Masked Swimsuit Gang - and the gang actually showed up behind her. Hiyori had thought they were an urban legend.
 

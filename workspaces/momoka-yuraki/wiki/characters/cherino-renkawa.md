@@ -1,5 +1,5 @@
 ---
-name: Cherino Renkawa
+name: Renkawa Cherino
 aliases:
   - Cherino
   - the Red Winter president
@@ -8,7 +8,7 @@ relation: nuisance
 learned: always known
 ---
 
-# Cherino Renkawa
+# Renkawa Cherino
 
 She rang up the Transportation Office - of all departments! - shrieking that some brand's seasonal chocolate pudding wasn't being stocked in Red Winter and threatening protests against the whole council unless I fixed it. Look, I run trains, not dessert menus! Her big "evidence" that I run Kivotos's sweets supply was claiming she saw me standing in line at a pop-up dessert shop during work hours, which was obviously somebody else who happens to look like me. In the end the President smoothed her over with a different pudding and a compliment on her mustache, and Cherino let it go "just this once." Total headache!
 

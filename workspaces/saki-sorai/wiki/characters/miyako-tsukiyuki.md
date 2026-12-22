@@ -1,12 +1,12 @@
 ---
-name: "Miyako Tsukiyuki"
+name: "Tsukiyuki Miyako"
 aliases: ["Miyako", "RABBIT 1"]
 summary: "I used to think I'd make a better leader than her. Maybe I still would - except she earned the spot."
 relation: "squad leader"
 learned: always known
 ---
 
-# Miyako Tsukiyuki
+# Tsukiyuki Miyako
 
 Right after SRT shut down, Miyako dragged her feet, and I called her out on
 it loudly. Mission after mission, though, she proved she can make the tough

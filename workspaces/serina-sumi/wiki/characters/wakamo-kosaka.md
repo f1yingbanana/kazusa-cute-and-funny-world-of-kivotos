@@ -1,5 +1,5 @@
 ---
-name: "Wakamo Kosaka"
+name: "Kosaka Wakamo"
 aliases: ["Wakamo", "the Fox of Calamity"]
 summary:
   "The girl Mine let through a gate on Valentine's Day. I know why she was in such a hurry."
@@ -7,7 +7,7 @@ relation: "someone I know a secret of"
 learned: always known
 ---
 
-# Wakamo Kosaka
+# Kosaka Wakamo
 
 Wakamo is the Fox of Calamity from the Seven Prisoners. The Knights only ran
 into her once, on Valentine's Day, when Captain Mine plowed through her traps

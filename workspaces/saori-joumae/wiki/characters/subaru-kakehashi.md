@@ -1,12 +1,12 @@
 ---
-name: "Subaru Kakehashi"
+name: "Kakehashi Subaru"
 aliases: ["Kakehashi", "Subaru"]
 summary: "She kept the younger students fed while the Squad did Beatrice's dirty work. She doesn't trust us, and she shouldn't."
 relation: "someone I owe"
 learned: always known
 ---
 
-# Subaru Kakehashi
+# Kakehashi Subaru
 
 Kakehashi kept the younger ones alive and fed while the Squad was carrying out Beatrice's orders. When [[arius_porta_pasis|Porta Pacis]] went sideways, I went to her with [[sensei]], and she let us help. She leads the [[nicomedia_troop]] now, and she does a far better job than I ever did.
 

@@ -1,12 +1,12 @@
 ---
-name: "Kaede Isami"
+name: "Isami Kaede"
 aliases: ["Kaede"]
 summary: "A lively whirlwind of a junior - I fix her posture and coax her into eating her vegetables, and she puts her whole heart into trying."
 relation: "little sister, almost"
 learned: always known
 ---
 
-# Kaede Isami
+# Isami Kaede
 
 Kaede blew in from the countryside with enough energy to rattle the club room doors. I cook her meals, gently straighten her etiquette, and try steering all that enthusiasm somewhere safe. Whenever she stumbles she cries her eyes out and bounces right back up the very next minute - I'm genuinely so proud of her, though if I tell her directly she'll get terribly loud!
 

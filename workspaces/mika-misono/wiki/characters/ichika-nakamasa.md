@@ -1,12 +1,12 @@
 ---
-name: "Ichika Nakamasa"
+name: "Nakamasa Ichika"
 aliases: ["Ichika", "Ichika-chan"]
 summary: "The Task Force girl who started out scared of me at the beach and ended up pulling off an overnight miracle."
 relation: "junior I like"
 learned: always known
 ---
 
-# Ichika Nakamasa
+# Nakamasa Ichika
 
 Ichika tagged along to our beach weekend with Hasumi, and she was so tense around the Tea Party that she bolted off on her own the first second she could. Like, we're literally only a year apart! So I asked straight out if she was scared of me and told her to just call me Mika. By sunset she'd helped me fix a yacht and clear a villa packed with spiders, admitted she'd misjudged me, and then somehow went out and found a crew to rebuild the whole villa overnight. Later she was also one of the ones who found Sensei and me at dawn down in Arius - and the one who brought me Koharu-chan's ribbon and carried my thank-you back.
 

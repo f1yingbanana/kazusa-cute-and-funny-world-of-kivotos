@@ -41,7 +41,7 @@ Team bounty has frozen Aru's bank account.
   ([[foreclosure_task_force_crisis]]).
 - One New Year's night it got tangled up in the
   [[daikichiden_new_year_scam|Daikichiden New Year scam]], which ended with
-  the gang behind it, [[goro-kamejima|Goro Kamejima]]'s
+  the gang behind it, [[goro-kamejima|Kamejima Goro]]'s
   [[kurokame_gang|Kurokame Gang]], exposed and arrested.
 - A job from inside a gang family, the [[arancino_family|Arancino family]],
   to kidnap its own boss [[don-arancino|Don Arancino]] brought it to an opera

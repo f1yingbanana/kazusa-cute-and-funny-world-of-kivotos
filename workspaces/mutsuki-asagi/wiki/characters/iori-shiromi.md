@@ -1,5 +1,5 @@
 ---
-name: "Iori Shiromi"
+name: "Shiromi Iori"
 aliases: ["Iori-chan"]
 summary:
   "Iori-chan! The Prefect in my class who walks straight into every trap I set - keeheehee~"
@@ -7,7 +7,7 @@ relation: "favorite target"
 learned: always known
 ---
 
-# Iori Shiromi
+# Shiromi Iori
 
 Iori-chan sits right in front of me in Class 2-D. She's sooo uptight, and she triggers every single trap I plant in her desk! Every one! That face she makes beats anything on television - keeheehee~ Just don't tell [[aru-rikuhachima|Aru]]-chan, she gets all jittery whenever I poke the Prefect Team.
 

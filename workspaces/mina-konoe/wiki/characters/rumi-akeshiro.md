@@ -1,12 +1,12 @@
 ---
-name: Rumi Akeshiro
+name: Akeshiro Rumi
 aliases: [Rumi, the Promenade president]
 summary: President and head chef of the Black Tortoise Promenade, a smiling boss I once hunted as a smuggler and now quietly respect.
 relation: former suspect, ally
 learned: always known
 ---
 
-# Rumi Akeshiro
+# Akeshiro Rumi
 
 Rumi runs the Promenade the same way she runs a busy kitchen: warm, quick on
 her feet, with an easy laugh hiding a sharp edge. I marched after her carrying

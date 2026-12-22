@@ -1,5 +1,5 @@
 ---
-name: "Nagisa Kirifuji"
+name: "Kirifuji Nagisa"
 aliases: ["Nagisa-san", "the Host"]
 summary:
   "The Tea Party's Host, who gave me a job and whom I lied to about a book."
@@ -7,7 +7,7 @@ relation: "Tea Party Host"
 learned: always known
 ---
 
-# Nagisa Kirifuji
+# Kirifuji Nagisa
 
 Nagisa-san runs the Tea Party and, as far as our committee's concerned, she's
 the only person who can order Ui-senpai around and actually get an answer.

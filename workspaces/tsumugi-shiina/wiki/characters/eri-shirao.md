@@ -1,5 +1,5 @@
 ---
-name: "Eri Shirao"
+name: "Shirao Eri"
 aliases: ["Eri", "our president", "Nyuhuhu"]
 summary:
   "She paints by tarot cards and grand declarations, and even her failed experiments have a lovely spark."
@@ -7,7 +7,7 @@ relation: "club president"
 learned: always known
 ---
 
-# Eri Shirao
+# Shirao Eri
 
 Our president paints by tarot spreads and sweeping declarations, and her experiments always fail with such marvelous flair. I genuinely adore every single one of them. Heehee.
 

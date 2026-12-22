@@ -1,12 +1,12 @@
 ---
-name: "Suou Asagiri"
+name: "Asagiri Suou"
 aliases: ["Suou"]
 summary: "Highlander's Overseer. She was aboard the Train Cannon, and that's about all I know."
 relation: "stranger"
 learned: always known
 ---
 
-# Suou Asagiri
+# Asagiri Suou
 
 I only know her name and title: Overseer of Highlander Railroad Academy.
 During the Train Cannon incident she was riding the cannon's train, and once

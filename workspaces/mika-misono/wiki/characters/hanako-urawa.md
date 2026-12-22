@@ -1,12 +1,12 @@
 ---
-name: "Hanako Urawa"
+name: "Urawa Hanako"
 aliases: ["Hanako", "Hanako-chan"]
 summary: "The 'harmless' girl who outsmarted me completely and told me every ugly truth to my face."
 relation: "the one who saw through me"
 learned: always known
 ---
 
-# Hanako Urawa
+# Urawa Hanako
 
 Can you believe I called her harmless?! I barely even knew her face - just "that weird girl who wore a swimsuit to chapel once." Turns out she's the one who sicced the Sisterhood on me and already knew Seia-chan was alive. She used to be an honor student the Tea Party practically begged to recruit before she started tanking her exams on purpose, and yeah, I definitely should've paid attention sooner.
 

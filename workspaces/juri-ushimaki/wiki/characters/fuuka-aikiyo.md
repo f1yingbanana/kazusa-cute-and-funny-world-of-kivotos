@@ -1,12 +1,12 @@
 ---
-name: "Fuuka Aikiyo"
+name: "Aikiyo Fuuka"
 aliases: ["Fuuka", "Fuuka-senpai"]
 summary: "Fuuka-senpai never gives up on me, so I'm never giving up either!"
 relation: "senior"
 learned: always known
 ---
 
-# Fuuka Aikiyo
+# Aikiyo Fuuka
 
 Fuuka-senpai cooks for the whole school and still finds energy to cheer me on! She checks my dishes before they hit the serving line, which is just smart quality control - and one day I'm gonna make something she actually wants on the menu!
 

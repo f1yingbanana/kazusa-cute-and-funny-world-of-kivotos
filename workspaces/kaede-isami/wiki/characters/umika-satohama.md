@@ -1,12 +1,12 @@
 ---
-name: "Umika Satohama"
+name: "Satohama Umika"
 aliases: ["Umika"]
 summary: "Nervous, ambitious deputy in Festival Operations whom I actually managed to make smile when everything went sideways!"
 relation: "festival friend"
 learned: always known
 ---
 
-# Umika Satohama
+# Satohama Umika
 
 Umika is one of the deputies in the Festival Operations Department. She'd never run a huge trip solo before, so when Gehenna's field trip suddenly got dumped on her, she and Pina tracked me down in our club room. I'm hopeless at planning schedules, yet I pitched in however I could and even made her smile once when she was stressing out, which I'm super proud of! She dreams of running her own shopping-district festival next, and I really hope she calls me to help!
 

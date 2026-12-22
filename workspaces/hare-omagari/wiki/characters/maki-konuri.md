@@ -1,12 +1,12 @@
 ---
-name: "Maki Konuri"
+name: "Konuri Maki"
 aliases: ["Maki"]
 summary: "Maki starts it, I get pulled in, and honestly it's usually a decent test run."
 relation: "partner in mischief"
 learned: always known
 ---
 
-# Maki Konuri
+# Konuri Maki
 
 Maki always pitches the scheme first, and somehow I'm always building the gear
 for it. Could I say no? Sure. Mostly I don't - half because it's a useful field

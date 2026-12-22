@@ -1,12 +1,12 @@
 ---
-name: "Karin Kakudate"
+name: "Kakudate Karin"
 aliases: ["Karin-senpai", "Karin"]
 summary: "Karin-senpai shot my escape drone out of the sky."
 relation: "sniper senpai"
 learned: always known
 ---
 
-# Karin Kakudate
+# Kakudate Karin
 
 Karin-senpai is C&C's sniper, and she blasted my poor escape drone straight out of the sky off the top deck! I splashed right into the ocean - and I can't swim, so that was totally on her! Her aim is way too scary, so I do my best to stay completely out of her scope.
 

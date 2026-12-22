@@ -1,5 +1,5 @@
 ---
-name: "Airi Kurimura"
+name: "Kurimura Airi"
 aliases: ["Airi", "the protagonist"]
 summary:
   "Trinity's gentle Sweets Club keyboardist. I left the lyrics to my melody in her hands."
@@ -7,7 +7,7 @@ relation: "friend from the Festival"
 learned: always known
 ---
 
-# Airi Kurimura
+# Kurimura Airi
 
 I met Airi during the Trinity Festival, composed a song for her After-School Sweets Club, and entrusted the lyrics to her because hers seemed the gentlest hands I met all day. I still find myself wondering what words she'll give it.
 

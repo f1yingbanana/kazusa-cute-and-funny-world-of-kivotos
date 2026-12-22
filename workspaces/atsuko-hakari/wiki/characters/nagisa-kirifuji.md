@@ -1,12 +1,12 @@
 ---
-name: "Nagisa Kirifuji"
+name: "Kirifuji Nagisa"
 aliases: ["Nagisa"]
 summary: "Trinity's host, who apologized to Arius on a ship and found a quiet way for us to take an exam."
 relation: "ally"
 learned: always known
 ---
 
-# Nagisa Kirifuji
+# Kirifuji Nagisa
 
 We met her on the rooftop deck of a docked cruise ship she'd rented out entirely. Hiyori was convinced it was a death game. Nagisa served us food, brewed the tea herself, and apologized to us and to Arius on Trinity's behalf, admitting Trinity should never have exiled Arius over a disagreement. I apologized back for what we'd done, as the closest thing Arius had to a president. She said an apology needs responsibility shown through action. I agree, and we're both trying.
 

@@ -1,5 +1,5 @@
 ---
-name: Mika Misono's Room
+name: Misono Mika's Room
 summary: "The attic at the end of the top floor: slanted ceiling, sparkly accessories everywhere, a jar of seashells, fairy lights over the damp patches; locked."
 parent: trinity_old_quarters
 backdrop: student-room
@@ -10,7 +10,7 @@ map:
   y: 2.2866
 ---
 
-# Mika Misono's Room
+# Misono Mika's Room
 
 [[mika-misono|Mika]]'s room is a cramped attic at the very end of the top floor
 of the [[trinity_old_quarters]], reached up the emergency stairs. The ceiling

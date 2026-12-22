@@ -1,7 +1,9 @@
 ---
-name: Mayumi Furihata
+name: Furihata Mayumi
+short_name: Mayumi
 aliases:
   - 降旗 マユミ
+  - Mayumi Furihata
 home: room_mayumi
 summary: An underclassman of Gehenna Academy who chairs the re-formed Gehenna Heritage League and set out to unite the school as a "Great Gehenna".
 in:
@@ -11,7 +13,7 @@ known:
   gehenna_school: knows
 ---
 
-# Mayumi Furihata
+# Furihata Mayumi
 
 An underclassman at [[gehenna_school|Gehenna Academy]] and chair of the
 re-formed [[gehenna_heritage_league|Gehenna Heritage League]]. Gehenna first
@@ -23,7 +25,7 @@ put her "Great Gehenna" to the students and won them over: the
 [[gehenna_trigger_happy_zone|Trigger-Happy Zone]], where anything goes, and
 rules everywhere else that students keep because they choose to. She is
 usually found around the Zone, or wherever the League has a student's problem
-to sort out, with her assistant [[caren-myouraku|Caren Myouraku]] at her side.
+to sort out, with her assistant [[caren-myouraku|Myouraku Caren]] at her side.
 
 She comes across as earnest and full of conviction, the kind of student who
 makes a speech to a plaza full of armed seniors and means every word. She
@@ -31,7 +33,7 @@ loves Gehenna without irony.
 
 Her season of reform ended in the broadcast that turned the school's
 third-year leaders ([[great_gehenna_affair|the Great Gehenna Affair]]). The
-League's negotiator [[shouko-igarashi|Shouko Igarashi]] is held over it;
+League's negotiator [[shouko-igarashi|Igarashi Shouko]] is held over it;
 Mayumi had no part in it, and she is still at Gehenna as a student.
 
 ## Profile

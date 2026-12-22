@@ -1,12 +1,12 @@
 ---
-name: "Chinatsu Hinomiya"
+name: "Hinomiya Chinatsu"
 aliases: ["Chinatsu"]
 summary: "Chinatsu is in Ibuki's class! She's quiet and super kind and reads giant books."
 relation: "classmate"
 learned: always known
 ---
 
-# Chinatsu Hinomiya
+# Hinomiya Chinatsu
 
 Chinatsu sits near Ibuki in 1-B, and she reads huge books with zero pictures! Ibuki helped her with a math graph once and she said thank you really politely. She's a Prefect, though she isn't scary at all - she even smiles at Ibuki's bears!
 

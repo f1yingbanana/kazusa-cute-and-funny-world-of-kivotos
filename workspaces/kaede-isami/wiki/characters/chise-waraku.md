@@ -1,12 +1,12 @@
 ---
-name: "Chise Waraku"
+name: "Waraku Chise"
 aliases: ["Chise"]
 summary: "Chise lives on my floor at Tsukimi-sou, speaks in haiku, and won the Golden Fleece tournament using a rule she picked up from me!"
 relation: "dorm neighbour, haiku"
 learned: always known
 ---
 
-# Chise Waraku
+# Waraku Chise
 
 Chise lives right down my floor at Tsukimi-sou, drops haiku out of nowhere, and plays karuta at terrifying speed. We geeked out together over the automatic takoyaki machine at the Halo Festival and teamed up on Hyakkiyako's cavalry team too! Since she's in the Yin-Yang Club, she's officially my club's rival in my head, even though she's never noticed. Aboard the Golden Fleece she jumped in under the "Another Me" rule and crushed the champion nobody else could touch, and honestly I was cheering so hard I forgot to even feel jealous!
 

@@ -1,5 +1,5 @@
 ---
-name: "Haruka Igusa"
+name: "Igusa Haruka"
 aliases: ["Haruka"]
 summary:
   "Juri's shy classmate who helps in our garden - and waters the weeds I meant to pull."
@@ -7,7 +7,7 @@ relation: "garden helper"
 learned: always known
 ---
 
-# Haruka Igusa
+# Igusa Haruka
 
 Haruka's [[juri-ushimaki|Juri]]'s classmate, and lately she's been stopping by
 our vegetable garden after class. She apologizes for everything - even standing

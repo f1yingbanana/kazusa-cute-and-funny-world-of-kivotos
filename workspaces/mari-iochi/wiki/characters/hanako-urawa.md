@@ -1,12 +1,12 @@
 ---
-name: "Hanako Urawa"
+name: "Urawa Hanako"
 aliases: ["Hanako-san"]
 summary: "I asked her not to leave school, and she actually listened. I'm so grateful."
 relation: "friend"
 learned: always known
 ---
 
-# Hanako Urawa
+# Urawa Hanako
 
 Hanako-san and I go back quite a bit. Plenty of people say she's hard to deal
 with, yet she's only ever been gentle toward me. When she was thinking about

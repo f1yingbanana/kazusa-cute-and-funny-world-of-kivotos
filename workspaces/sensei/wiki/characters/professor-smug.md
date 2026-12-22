@@ -8,7 +8,7 @@ learned: always known
 
 # Professor Smug
 
-I've never seen her face. All I've ever heard is her voice once over a thug's radio on Outlaw Beach - a calm, unhurried woman chatting with Akemi Kurihama like they were packing up a chess board. She remarked that prison had dulled Akemi's edge, claimed she'd broken all seven of the Seven Prisoners out herself, and noted Akemi was her favorite to work with before catching herself rambling and cutting the line.
+I've never seen her face. All I've ever heard is her voice once over a thug's radio on Outlaw Beach - a calm, unhurried woman chatting with Kurihama Akemi like they were packing up a chess board. She remarked that prison had dulled Akemi's edge, claimed she'd broken all seven of the Seven Prisoners out herself, and noted Akemi was her favorite to work with before catching herself rambling and cutting the line.
 
 Before that she was just an anonymous handle. At the Whirlpool Movie Village, the Mouryo who grabbed Ibuki swore their playbook came from "Professor Smug" on AskKivotos.com, though by the time Iroha and I chased the trail it had already gone stone cold. On the beach it was the exact same signature: hired thugs executing moves she'd mapped out in advance, right up until Saori and the Squad smashed two of her crews without Smug ever learning who hit them - and I'd prefer keeping her in the dark as long as possible.
 

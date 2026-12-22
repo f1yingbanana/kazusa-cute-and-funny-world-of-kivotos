@@ -1,5 +1,5 @@
 ---
-name: "Hifumi Ajitani"
+name: "Ajitani Hifumi"
 aliases: ["Hifumi", "Hifumi-chan", "President Ajitani"]
 summary:
   "She dragged me into the club when I already had one foot out of Trinity - and I stayed for her."
@@ -7,7 +7,7 @@ relation: "the reason I stayed"
 learned: always known
 ---
 
-# Hifumi Ajitani
+# Ajitani Hifumi
 
 Hifumi-chan pulled me into the club when I was already halfway out Trinity's gates, and I stayed for her and the sheer warmth she carries around. Not for Peroro, mind you - I've really tried, I just don't see the appeal!
 

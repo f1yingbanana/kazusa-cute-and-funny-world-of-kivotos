@@ -1,7 +1,7 @@
 ---
 name: Pan-chan
 aliases: [Pan-Pan]
-summary: A creature that came out of Juri Ushimaki's experimental pancake.
+summary: A creature that came out of Ushimaki Juri's experimental pancake.
 known:
   gehenna_school: heard of
   school_lunch_club: close
@@ -12,7 +12,7 @@ known:
 # Pan-chan
 
 Pan-chan is the odd creature that came out of an experimental pancake made by
-[[juri-ushimaki|Juri Ushimaki]]. By most accounts it got up, moved about and
+[[juri-ushimaki|Ushimaki Juri]]. By most accounts it got up, moved about and
 caused trouble before it was contained.
 
 It is a purple pancake dripping green, sticky syrup, with tentacles. It goes

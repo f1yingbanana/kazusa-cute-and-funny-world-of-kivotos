@@ -1,12 +1,12 @@
 ---
-name: "Shun Sunohara"
+name: "Sunohara Shun"
 aliases: ["Shun"]
 summary: "Kokona's older sister at Plum Blossom Garden - serene, graceful, and impossible to read."
 relation: "an ally in a plot"
 learned: always known
 ---
 
-# Shun Sunohara
+# Sunohara Shun
 
 Shun is Kokona's older sister and the senior instructor at Plum Blossom Garden. She carries the exact effortless composure I've spent years drilling for and still occasionally lose. She greets practically everything with a gentle "oh my," making it impossible to tell whether she's amused or quietly furious - endlessly patient with children, right up until one genuinely needs discipline.
 

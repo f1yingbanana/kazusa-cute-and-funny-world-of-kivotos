@@ -16,7 +16,7 @@ known:
 Facing the closure of their club, the [[game_development_department]] of
 [[millennium_school]] went into the school's ruins and found
 [[aris-tendou|Aris]]. They brought her into the club, made a game, and won the
-right to carry on. Later [[rio-tsukatsuki|Rio Tsukatsuki]], fearing Aris's
+right to carry on. Later [[rio-tsukatsuki|Tsukatsuki Rio]], fearing Aris's
 link to a dangerous system, took her away to Eridu. [[sensei]] and several
 Millennium clubs worked together to bring Aris back and prevent a catastrophe.
 Rio withdrew afterward, and Aris returned to her friends.
@@ -28,7 +28,7 @@ given at the [[millennium_prize|Millennium Prize]]. On the way the club,
 Aris turned out to be AL-1S, a machine from the ruins that Rio called the
 princess of the [[nameless_gods|Nameless Gods]]; Rio held her in [[eridu]], a
 fortress city built in secret with Seminar's money. Afterwards Rio resigned
-and disappeared, and [[toki-asuma|Toki Asuma]], her bodyguard, joined C&C.
+and disappeared, and [[toki-asuma|Asuma Toki]], her bodyguard, joined C&C.
 
 ## The girl in the ruins
 

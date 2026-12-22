@@ -1,12 +1,12 @@
 ---
-name: "Subaru Kakehashi"
+name: "Kakehashi Subaru"
 aliases: ["Subaru"]
 summary: "Arius's kind centurion, who guarded the nest after we left and became its last angel."
 relation: "colleague"
 learned: always known
 ---
 
-# Subaru Kakehashi
+# Kakehashi Subaru
 
 Subaru was always the kind one: whenever Sao-Sao drilled the juniors too hard, they ran to Subaru afterward. When Madame vanished and we fled, Subaru stayed behind and looked after everyone who stumbled back hurt from outside. She had every right to be angry with us, and she certainly was.
 

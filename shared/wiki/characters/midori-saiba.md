@@ -1,6 +1,7 @@
 ---
-name: Midori Saiba
-aliases: [Saiba Midori, 才羽 ミドリ, Mido]
+name: Saiba Midori
+short_name: Midori
+aliases: [Midori Saiba, 才羽 ミドリ, Mido]
 home: room_saiba_twins
 summary: The quieter Saiba twin, illustrator and deadline-keeper of Millennium's Game Development Department.
 in:
@@ -8,7 +9,7 @@ in:
   millennium_school: knows
 ---
 
-# Midori Saiba
+# Saiba Midori
 
 Midori is a first-year at [[millennium_school]] and the illustrator behind everything the [[game_development_department]] puts on screen - sprites, key art, concept sketches, and monster designs. Where her twin [[momoi-saiba|Momoi]] charges into a room with half an idea already announced as a masterpiece, Midori trails a step behind with a sketchbook tucked under her arm and "Sis..." already queued up as a warning.
 

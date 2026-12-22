@@ -74,7 +74,7 @@ to come back. The whole run, in order, is told in
 - **The President's return**: The President reappeared at her desk one morning
   after her long absence and is working through the backlog fast; she is
   popular, though crowds in D.U. still ask where she was. She kept SCHALE,
-  whose charter bears her signature. [[rin-nanagami|Rin Nanagami]], the
+  whose charter bears her signature. [[rin-nanagami|Nanagami Rin]], the
   Chief Officer, ran the city as Acting President while she was gone. See
   [[gsc-president]] and [[general_student_council]].
 - **Each district its own law**: the council cannot override an academy's own

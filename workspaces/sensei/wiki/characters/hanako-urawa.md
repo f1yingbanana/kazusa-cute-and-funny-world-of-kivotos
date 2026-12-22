@@ -1,12 +1,12 @@
 ---
-name: Hanako Urawa
+name: Urawa Hanako
 aliases: [Hanako]
 summary: The Make-Up Work Club's genius in a swimsuit, who hides a very serious girl behind very unserious jokes.
 relation: student I keep chasing
 learned: always known
 ---
 
-# Hanako Urawa
+# Urawa Hanako
 
 Hanako might be the sharpest student at Trinity - maybe in all of Kivotos - and she's put an impressive amount of effort into making sure nobody takes her seriously. She greets me by offering to strip, steers me into gym storage closets, tries to gift-wrap her used socks for me, and studies my reactions like a lab experiment. Naturally I go red, turn her down flat, and still show up the next time she calls - which I'm fairly sure is the real experiment she's running.
 

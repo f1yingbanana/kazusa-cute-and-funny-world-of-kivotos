@@ -1,5 +1,5 @@
 ---
-name: "Utaha Shiraishi"
+name: "Shiraishi Utaha"
 aliases: ["Utaha", "the great blacksmith"]
 summary:
   "Head of the Engineering Department: the great blacksmith of steel who entrusted Aris with the Sword of Light."
@@ -7,7 +7,7 @@ relation: "blacksmith"
 learned: always known
 ---
 
-# Utaha Shiraishi
+# Shiraishi Utaha
 
 Utaha is the great blacksmith of steel! Inside her workshop she offered Aris a
 pistol built around a car key, yet Aris reached straight for the colossal

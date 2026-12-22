@@ -1,12 +1,12 @@
 ---
-name: "Tsurugi Kenzaki"
+name: "Kenzaki Tsurugi"
 aliases: ["Tsurugi", "the President"]
 summary: "Our president and our fiercest fighter - though formal meetings remain strictly my department."
 relation: "our president"
 learned: always known
 ---
 
-# Tsurugi Kenzaki
+# Kenzaki Tsurugi
 
 Tsurugi is our president and easily the strongest fighter in Trinity, though formal meetings tend to end with a crater in the drywall, so I attend in her place. Somebody has to.
 

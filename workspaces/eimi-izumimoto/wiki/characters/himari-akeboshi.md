@@ -1,5 +1,5 @@
 ---
-name: "Himari Akeboshi"
+name: "Akeboshi Himari"
 aliases: ["Himari", "President", "President Himari"]
 summary:
   "Brags nonstop and keeps her room at thirty degrees, though we still run the Task Force well together."
@@ -7,7 +7,7 @@ relation: "department head"
 learned: always known
 ---
 
-# Himari Akeboshi
+# Akeboshi Himari
 
 President Himari likes calling us a "wonderful duo of a sickly beautiful girl and a healthy girl." Wordy, though fairly accurate. She's comfortable above thirty degrees and I function best below zero, so the thermostat stays an active negotiation. Her endless bragging I just let drift past - arguing every claim would be inefficient.
 

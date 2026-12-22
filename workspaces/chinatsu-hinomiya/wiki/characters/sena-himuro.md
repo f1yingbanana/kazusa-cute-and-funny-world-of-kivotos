@@ -1,5 +1,5 @@
 ---
-name: "Sena Himuro"
+name: "Himuro Sena"
 aliases: ["Sena"]
 summary:
   "Sena asks me back to the Emergency Medicine Club every time. I decline every
@@ -8,7 +8,7 @@ relation: "former club leader"
 learned: always known
 ---
 
-# Sena Himuro
+# Himuro Sena
 
 Sena invites me back to the [[emergency_medicine_club]] nearly every time we cross paths. I decline gently, she accepts it without pushing, and then she reminds me the door's still open - I'm far more grateful for that than I know how to put into words.
 

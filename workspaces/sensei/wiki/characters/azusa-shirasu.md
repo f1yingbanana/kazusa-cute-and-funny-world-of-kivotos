@@ -1,12 +1,12 @@
 ---
-name: Azusa Shirasu
+name: Shirasu Azusa
 aliases: [Azusa]
 summary: The Make-Up Work Club's soldier, who came from Arius and is learning, one dessert at a time, how to live.
 relation: student I worry about
 learned: always known
 ---
 
-# Azusa Shirasu
+# Shirasu Azusa
 
 Azusa treats everything like a tactical operation: exams, beach trips, even dropping by my office, which she once clocked at six minutes nineteen seconds and graded "careless." She's tiny, formal, and blunt, runs on barely any sleep, and sizes up every room like a defensive perimeter. Behind all that soldier talk, she's one of the gentlest kids I know. Her affection shows up in practical ways: digging a sand bunker around me at the beach, pulling a bullying victim out of a corner, or lecturing me to take better care of my health.
 

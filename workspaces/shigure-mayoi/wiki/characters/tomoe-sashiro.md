@@ -1,12 +1,12 @@
 ---
-name: "Tomoe Sashiro"
+name: "Sashiro Tomoe"
 aliases: ["Tomoe", "Chief Secretary Tomoe"]
 summary: "The calm, clever brain of the Secretariat who guided Cherino to us and nudged her at just the right second."
 relation: "the President's secretary"
 learned: always known
 ---
 
-# Tomoe Sashiro
+# Sashiro Tomoe
 
 Tomoe is easily the sharpest head inside the Red Winter Office. She escorted President Cherino up the snowy road to the Former Institute alongside Sensei and politely reminded her who Nodoka and I even were. She keeps the President steered by agreeing smoothly with everything she says, which takes real finesse, and she stays unfailingly courteous to everyone, even an exile handing her a cup of mors in a steaming bath.
 

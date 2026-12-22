@@ -1,12 +1,12 @@
 ---
-name: "Umika Satohama"
+name: "Satohama Umika"
 aliases: ["Umika"]
 summary: A first-year of Hyakkiyako's Festival Operations Department who turned a passing remark of mine into a festival for one.
 relation: student
 learned: always known
 ---
 
-# Umika Satohama
+# Satohama Umika
 
 Umika's a Hyakkiyako first-year who seems to have memorized every festival in Kivotos and will happily talk your ear off about all of them. She works at Momoyodou, scouts material for the Festival Operations Department, and shows up with a fresh pamphlet and a full itinerary practically every time we cross paths. She's polite, warmhearted, and a little scatterbrained the second festival fever kicks in, and honestly she's impossible not to root for.
 

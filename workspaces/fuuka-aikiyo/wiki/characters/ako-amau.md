@@ -1,12 +1,12 @@
 ---
-name: "Ako Amau"
+name: "Amau Ako"
 aliases: ["Ako"]
 summary: "Runs the Prefect Team's daily grind - and actually ordered twelve artillery pieces for a pancake."
 relation: "prefect"
 learned: always known
 ---
 
-# Ako Amau
+# Amau Ako
 
 Ako's the Prefect Team's senior administrator, and I don't think I've ever seen
 her without a frown. She looked completely wiped out, sleepless, and furious

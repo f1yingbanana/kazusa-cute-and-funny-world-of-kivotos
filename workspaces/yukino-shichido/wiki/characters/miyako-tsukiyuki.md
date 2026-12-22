@@ -1,12 +1,12 @@
 ---
-name: Miyako Tsukiyuki
+name: Tsukiyuki Miyako
 aliases: [Squad Leader Tsukiyuki, RABBIT 1]
 summary: RABBIT's commander - the junior who beat me at Kousagi Station and insisted on choosing tomorrow.
 relation: junior I owe
 learned: always known
 ---
 
-# Miyako Tsukiyuki
+# Tsukiyuki Miyako
 
 She watched our debut broadcast and believed every single line. Once SRT shut down she held her squad together in a public park with practically nothing. I ambushed her in a corridor, graded her a second and a half too slow and too predictable, and absorbed RABBIT into FOX to take a burden off their shoulders that belonged to us.
 

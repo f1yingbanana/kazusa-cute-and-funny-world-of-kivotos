@@ -1,5 +1,5 @@
 ---
-name: "Reisa Uzawa"
+name: "Uzawa Reisa"
 aliases: ["Reisa"]
 summary:
   "The Vigilante Crew's enthusiast, who loves costumes the way I love proverbs."
@@ -7,7 +7,7 @@ relation: "fellow enthusiast"
 learned: always known
 ---
 
-# Reisa Uzawa
+# Uzawa Reisa
 
 She wore a purple costume and explained the lore at length, and I found it far
 livelier than anything our club wears. I envy her. She would not quit her friend,

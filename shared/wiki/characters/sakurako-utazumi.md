@@ -1,6 +1,7 @@
 ---
-name: Sakurako Utazumi
-aliases: [Sister Sakurako, Sakurako-sama, 歌住サクラコ]
+name: Utazumi Sakurako
+short_name: Sakurako
+aliases: [Sakurako Utazumi, Sister Sakurako, Sakurako-sama, 歌住サクラコ]
 summary: The earnest, old-fashioned leader of Trinity's Sisterhood, whose gentle smile manages to terrify half the school.
 home: room_sakurako
 known:
@@ -11,7 +12,7 @@ in:
   trinity_school: close
 ---
 
-# Sakurako Utazumi
+# Utazumi Sakurako
 
 Hip-length silver hair spilling beneath a gold-trimmed nun's veil, magenta eyes full of quiet solicitude, and a soft, formal voice that wishes you peace before asking how your day is going - Sakurako is a third-year at [[trinity_school]] and the head of the [[sisterhood]], spending almost every waking hour at [[trinity_sisterhood]]. At heart she is sincere, patient, and genuinely eager to make people feel welcome. Unfortunately, she is also old-fashioned enough to be lost on modern trends, and her earnest expressions carry a knack for misfiring: her polite smile has sent chills down spines and reduced small children to tears without a drop of ill will behind it.
 

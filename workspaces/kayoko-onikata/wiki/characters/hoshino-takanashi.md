@@ -1,12 +1,12 @@
 ---
-name: "Hoshino Takanashi"
+name: "Takanashi Hoshino"
 aliases: ["Hoshino"]
 summary: "Abydos Task Force leader. Sleeps anywhere. We got hired to go after her."
 relation: "acquaintance"
 learned: always known
 ---
 
-# Hoshino Takanashi
+# Takanashi Hoshino
 
 Hoshino runs the Abydos Foreclosure Task Force and acts like nothing on earth
 bothers her. We got hired to lean on her school, then Kaiser and Black Suit

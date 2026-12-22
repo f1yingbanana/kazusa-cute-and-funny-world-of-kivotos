@@ -1,5 +1,5 @@
 ---
-name: "Aris Tendou"
+name: "Tendou Aris"
 aliases: ["Aris", "Hero"]
 summary:
   "Fought me to a draw. Beats me at games every time. Calls me the little
@@ -8,7 +8,7 @@ relation: "friend"
 learned: always known
 ---
 
-# Aris Tendou
+# Tendou Aris
 
 Aris is one of the only people who's ever fought me to a draw, and she beats me
 at games every time. [[rio-tsukatsuki|Rio]] ordered me to haul her in so her

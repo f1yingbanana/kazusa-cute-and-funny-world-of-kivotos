@@ -1,12 +1,12 @@
 ---
-name: "Seia Yurizono"
+name: "Yurizono Seia"
 aliases: ["Seia"]
 summary: "Trinity's sage without her foresight, and my partner in Operation Paint - to whom I owed a debt."
 relation: "partner"
 learned: always known
 ---
 
-# Seia Yurizono
+# Yurizono Seia
 
 Neru brought Seia to my hideout during the Expo after catching her eavesdropping on gangsters. Seia asked to join the operation for a price she declined to explain; I agreed because I owed her a debt of my own, provided she followed my lead. She scouted the Expo as a guest, spotted the planted chip, defused the Game Development Department's riot, and walked into the Big Sister Room in disguise so I wouldn't have to. She's formal, ornate, and lets out a quiet "fufu" that sounds oddly familiar.
 

@@ -1,12 +1,12 @@
 ---
-name: "Tsurugi Kenzaki"
+name: "Kenzaki Tsurugi"
 aliases: ["Tsurugi"]
 summary: "President of the Justice Task Force - Trinity's powerhouse, whom I somehow managed to best once."
 relation: "respected opponent"
 learned: always known
 ---
 
-# Tsurugi Kenzaki
+# Kenzaki Tsurugi
 
 Tsurugi is easily the fiercest fighter in the Justice Task Force, if not all of Trinity. Outside White & Mason I had to push myself to the limit to beat her, and I respect her raw strength - though I respect even more that she stood watch outside so her exhausted members could finally rest. I doubt she understands me at all, yet she holds zero grudges afterward, which speaks to a generous heart.
 

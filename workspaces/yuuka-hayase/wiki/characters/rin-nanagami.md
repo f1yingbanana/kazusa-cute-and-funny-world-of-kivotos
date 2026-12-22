@@ -1,12 +1,12 @@
 ---
-name: "Rin Nanagami"
+name: "Nanagami Rin"
 aliases: ["Rin"]
 summary: "The General Student Council's acting chief - called me annoying on day one, then captained our ship to the Ark."
 relation: "acquaintance"
 learned: always known
 ---
 
-# Rin Nanagami
+# Nanagami Rin
 
 I marched into Sanctum Tower on Sensei's first day demanding the President explain why Millennium's wind generator had died - and Rin looked straight at me and called me annoying! I objected on the spot, of course, and then she conscripted four of us into retaking SCHALE's building anyway. Still, watching her run the council feels painfully familiar: mountain after mountain of work, and nobody ever says thank you.
 

@@ -1,5 +1,5 @@
 ---
-name: "Subaru Kakehashi"
+name: "Kakehashi Subaru"
 aliases: ["Subaru", "Subaru-san"]
 summary:
   "The Arius student leader. I was her nurse for a while, and I never quite know whether she hates us."
@@ -7,7 +7,7 @@ relation: "my patient"
 learned: always known
 ---
 
-# Subaru Kakehashi
+# Kakehashi Subaru
 
 Subaru-san is the girl who held Arius together after Madame vanished. She sees
 right through you in a second - back in Arius she realized we were the Remedial

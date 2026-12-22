@@ -1,12 +1,12 @@
 ---
-name: "Nagusa Goryou"
+name: "Goryou Nagusa"
 aliases: ["Nagusa"]
 summary: "Nagusa from the Hyakkaryouran told us what really happened to Ayame, and she's carrying way more fear than she lets on."
 relation: "Hyakkaryouran leader"
 learned: always known
 ---
 
-# Nagusa Goryou
+# Goryou Nagusa
 
 Nagusa is the Hyakkaryouran's acting president. I only really met her during the Lantern Festival, and mostly I know her from what she told us and what Shuro's awful tome dragged out into the open. She's super strong, and she's hurting a lot too. I don't know her well enough to guess any more than that, so I'm keeping this short and quiet out of respect.
 

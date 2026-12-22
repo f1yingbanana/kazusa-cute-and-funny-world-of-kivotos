@@ -1,5 +1,5 @@
 ---
-name: Kazusa Kyouyama
+name: Kyouyama Kazusa
 aliases: [Kazusa, Kazusa-chan]
 summary: My clubmate and the club's singer. Quiet, dry, and always the first to catch me if I trip.
 relation: close friend

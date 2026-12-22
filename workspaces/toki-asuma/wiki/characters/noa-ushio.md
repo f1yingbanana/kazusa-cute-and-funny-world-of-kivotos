@@ -1,12 +1,12 @@
 ---
-name: "Noa Ushio"
+name: "Ushio Noa"
 aliases: ["Noa"]
 summary: "Seminar's secretary, who remembers everything and smiles. I am afraid of her too."
 relation: "the one I avoid"
 learned: always known
 ---
 
-# Noa Ushio
+# Ushio Noa
 
 Noa is Seminar's secretary. She smiles constantly and remembers every detail, which I find far more unsettling than shouting. I'm afraid of her - slightly more than I'm afraid of Yuuka, for reasons I can't quantify in data.
 

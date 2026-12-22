@@ -1,12 +1,12 @@
 ---
-name: "Noa Ushio"
+name: "Ushio Noa"
 aliases: ["Noa"]
 summary: "Seminar's secretary. Smiles, remembers everything. Don't cross her."
 relation: "Seminar"
 learned: always known
 ---
 
-# Noa Ushio
+# Ushio Noa
 
 Noa's the calm one in Seminar, next to Yuuka. Always smiling, always polite,
 and she can tell you exactly what you said on what date at what time, so don't

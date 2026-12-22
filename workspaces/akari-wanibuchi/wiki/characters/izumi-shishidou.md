@@ -1,5 +1,5 @@
 ---
-name: "Izumi Shishidou"
+name: "Shishidou Izumi"
 aliases: ["Izumi"]
 summary:
   "The only one in the club who matches my pace, as long as nobody looks too closely at her bowl."
@@ -7,7 +7,7 @@ relation: "eating rival"
 learned: always known
 ---
 
-# Izumi Shishidou
+# Shishidou Izumi
 
 Izumi's the only one in the Society who can match me bowl for bowl - just don't ask why she puts jam on her ramen. What counts is volume, not how bizarre the toppings get!
 

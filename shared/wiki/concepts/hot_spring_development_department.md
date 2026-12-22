@@ -15,7 +15,7 @@ The Hot Spring Development Department of [[gehenna_school]] searches for hot
 springs and develops them, wherever they might be and whoever owns the ground.
 Its digging is done with explosives, which has made it enemies all over the
 district and put a Gehenna bounty on
-[[kasumi-kinugawa|Kasumi Kinugawa]]. The [[prefect_team]] chases it constantly.
+[[kasumi-kinugawa|Kinugawa Kasumi]]. The [[prefect_team]] chases it constantly.
 
 Gehenna calls it a terrorist club, and the Prefect Team counts it the worst
 offender for property damage at the school. It works with heavy machinery and

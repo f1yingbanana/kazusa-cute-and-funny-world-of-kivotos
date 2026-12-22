@@ -10,8 +10,8 @@ known:
 
 # The Cath Palug Rumour
 
-In [[trinity_market]], [[reisa-uzawa|Reisa Uzawa]] of the [[vigilante_crew]]
-loudly announced that [[kazusa-kyouyama|Kazusa Kyouyama]] of the
+In [[trinity_market]], [[reisa-uzawa|Uzawa Reisa]] of the [[vigilante_crew]]
+loudly announced that [[kazusa-kyouyama|Kyouyama Kazusa]] of the
 [[after_school_sweets_club]] was "Cath Palug", a thug of legend, back to found
 a gang called the After-School Sweets Gang, and that she had kidnapped
 [[sensei|Sensei]]. Students shopping there heard it and worried. The thugs of

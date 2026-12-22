@@ -1,12 +1,12 @@
 ---
-name: "Yukari Kadenokouji"
+name: "Kadenokouji Yukari"
 aliases: ["Yukari"]
 summary: "My classmate in 1-A who had never tried salty chips or played a card game in her whole LIFE - so I'm fixing that!"
 relation: "classmate"
 learned: always known
 ---
 
-# Yukari Kadenokouji
+# Kadenokouji Yukari
 
 Yukari comes from a super fancy old shrine family and talks like a princess straight out of a drama, "midomo" this and "elite" that - and she's in Class 1-A right alongside me! Can you believe she'd never even tasted salty potato chips?! I handed her some and her whole face lit up like fireworks! Now I'm teaching her Mushiqueen every lunch break, and she seriously calls my beetle cards "noble creatures" - which they totally ARE! Also she bows with flawless elegance without even trying, which is honestly super unfair!
 

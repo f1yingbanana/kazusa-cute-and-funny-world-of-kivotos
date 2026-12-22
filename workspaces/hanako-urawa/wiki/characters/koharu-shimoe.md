@@ -1,12 +1,12 @@
 ---
-name: "Koharu Shimoe"
+name: "Shimoe Koharu"
 aliases: ["Koharu", "Koharu-chan", "Miss Shimoe"]
 summary: "Our self-proclaimed elite of the Justice Task Force - and the finest audience I've ever teased."
 relation: "favourite junior"
 learned: always known
 ---
 
-# Koharu Shimoe
+# Shimoe Koharu
 
 Koharu-chan is pure joy to be around. Drop even half a suggestive syllable near her and she turns beet red, yells *"Lewd!"*, declares it banned, and sentences me to death - only for me to wind her right back up tomorrow. She calls me a pervert, which is completely fair, and an idiot, which is rather rude. She insists she's elite, I tutor her anyway, and truth be told she really does pick it up.
 

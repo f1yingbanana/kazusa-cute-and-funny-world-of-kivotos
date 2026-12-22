@@ -1,12 +1,12 @@
 ---
-name: "Chihiro Kagami"
+name: "Kagami Chihiro"
 aliases: ["Chihiro", "Vice President", "VP"]
 summary: "Scolds me even when I clearly got dragged in. Fair enough, probably."
 relation: "club leader"
 learned: always known
 ---
 
-# Chihiro Kagami
+# Kagami Chihiro
 
 Chihiro scolds me even when I was obviously just dragged along for the ride.
 Still, she actually counts on me for the hardware side and says so out loud,

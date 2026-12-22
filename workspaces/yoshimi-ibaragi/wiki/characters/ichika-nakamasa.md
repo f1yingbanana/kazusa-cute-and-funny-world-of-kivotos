@@ -1,12 +1,12 @@
 ---
-name: Ichika Nakamasa
+name: Nakamasa Ichika
 aliases: ["Ichika"]
 summary: "The Task Force girl who went easy on us after the heist."
 relation: Justice Task Force
 learned: always known
 ---
 
-# Ichika Nakamasa
+# Nakamasa Ichika
 
 She's the one who checked on us in the cells and promised she'd tone down the report. The three of us swiped one slice of semla and shook half the building doing it, and all she did was sigh and tell Sensei the Tea Party would probably bury it. I owe her big time - though don't expect me to say it out loud when the Task Force spends half its time telling us to do drills instead of eating cake!
 

@@ -1,12 +1,12 @@
 ---
-name: Misuzu Kanbara
+name: Kanbara Misuzu
 aliases: [Misuzu, Director of the Corrections Bureau]
 summary: Director of the Corrections Bureau; flustered, endlessly polite, and apologizing before she's done anything wrong.
 relation: official
 learned: always known
 ---
 
-# Misuzu Kanbara
+# Kanbara Misuzu
 
 Misuzu runs the Corrections Bureau. She starts apologizing before she's even opened a file, rambles when she's nervous, and dutifully reads out inmate numbers by the book before slipping into calling Yukino "Miss Yukino" anyway. She brought FOX out for me quietly and knows where they're stationed. More than anything, she keeps a secret cleanly, which is worth its weight in gold right now.
 

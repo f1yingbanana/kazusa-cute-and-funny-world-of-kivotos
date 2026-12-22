@@ -1,12 +1,12 @@
 ---
-name: "Yukari Kadenokouji"
+name: "Kadenokouji Yukari"
 aliases: ["Yukari"]
 summary: "The Lantern Festival's dignified miko, whose face stirred an odd sense of familiarity I still can't quite place."
 relation: "a face I half-know"
 learned: always known
 ---
 
-# Yukari Kadenokouji
+# Kadenokouji Yukari
 
 The very first moment Kaede, Tsubaki, and I crossed paths with Yukari while Sensei was searching clubs for Renge, I felt certain I'd seen her somewhere before. When I politely asked if we'd met, she swiftly changed the subject, leaving me wondering why. Coming from the historic Kadenokouji family that leads the ritual dance, she wore her miko robes with real poise that night, yet I could tell she was carrying something far heavier than festival nerves.
 

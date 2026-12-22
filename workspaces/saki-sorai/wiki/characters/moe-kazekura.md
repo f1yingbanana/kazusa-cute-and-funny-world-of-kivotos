@@ -1,12 +1,12 @@
 ---
-name: "Moe Kazekura"
+name: "Kazekura Moe"
 aliases: ["Moe", "maniac arsonist", "RABBIT 3"]
 summary: "Moe treats tactics like a fireworks show - somebody around here has to follow procedure!"
 relation: "rival"
 learned: always known
 ---
 
-# Moe Kazekura
+# Kazekura Moe
 
 Every single deployment, we argue. She wants maximum boom and zero planning,
 and the manual says otherwise - she won't budge an inch, and neither will I.

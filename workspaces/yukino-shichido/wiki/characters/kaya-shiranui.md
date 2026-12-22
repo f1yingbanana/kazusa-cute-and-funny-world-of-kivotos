@@ -1,12 +1,12 @@
 ---
-name: Kaya Shiranui
+name: Shiranui Kaya
 aliases: [Kaya, Chief of Defense, Inmate 1192]
 summary: Former Chief of Defense who used FOX to run her coup; currently awaiting trial.
 relation: former patron
 learned: always known
 ---
 
-# Kaya Shiranui
+# Shiranui Kaya
 
 She called me the finest partner she'd ever worked with, claimed only she understood me, and promised "ten new SRTs" the moment her power stabilized - yet every time I asked when, the answer was always later. I still carried out her orders right down to the final one: haul the A.N.T.I.O.C.H. warhead into the silo under Kousagi Station, detonate it as a show of force, and pin the blast on transit staff. I pointed out civilians were still living overhead, and then I still said "FOX 1. Understood."
 

@@ -1,12 +1,12 @@
 ---
-name: "Noa Ushio"
+name: "Ushio Noa"
 aliases: ["Noa"]
 summary: "Orders politely, remembers every price tag - and reads our blueprints."
 relation: "client"
 learned: always known
 ---
 
-# Noa Ushio
+# Ushio Noa
 
 Noa's Seminar's secretary, and the one client who actually reads blueprints.
 Places orders in a gentle voice while smiling and reciting our last shipment - the

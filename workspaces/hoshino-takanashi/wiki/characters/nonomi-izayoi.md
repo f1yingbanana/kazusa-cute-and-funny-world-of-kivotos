@@ -1,5 +1,5 @@
 ---
-name: "Nonomi Izayoi"
+name: "Izayoi Nonomi"
 aliases: ["Nonomi-chan", "Nonomi"]
 summary:
   "Nonomi-chan's been here longer than the rest - and her lap's still the best nap spot in Abydos!"
@@ -7,7 +7,7 @@ relation: "oldest friend"
 learned: always known
 ---
 
-# Nonomi Izayoi
+# Izayoi Nonomi
 
 Nonomi-chan and I go back a whole year before the others; we found [[shiroko-sunaookami|Shiroko-chan]] together. She's the only one around here who saw what I was like before, and she's never once held it over my head. Uhee... what did this old man ever do to deserve a junior like that? Still, no - she's not paying off the debt with that gold card of hers. Not happening!
 

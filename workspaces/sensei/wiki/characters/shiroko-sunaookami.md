@@ -1,12 +1,12 @@
 ---
-name: Shiroko Sunaookami
+name: Sunaookami Shiroko
 aliases: [Shiroko]
 summary: The Abydos second-year who found me face down in the road, carried me to school, and has been running ahead of me ever since.
 relation: student
 learned: always known
 ---
 
-# Shiroko Sunaookami
+# Sunaookami Shiroko
 
 Shiroko was the first student in Kivotos to save my life. I'd gotten hopelessly lost out in Abydos and collapsed face down in the road when a gray-haired girl on a road bike pulled over, shared her energy drink, and piggybacked me all the way to school while apologizing for being sweaty. Drinking straight from her bottle and telling her she smelled nice was, in hindsight, not my finest first impression.
 

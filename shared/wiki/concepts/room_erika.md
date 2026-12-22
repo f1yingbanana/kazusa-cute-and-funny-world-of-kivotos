@@ -1,5 +1,5 @@
 ---
-name: Erika Hatami's Room
+name: Hatami Erika's Room
 summary: A room of catalogue stacks and a clothing rail, with a window seat facing the sky; locked when she wants time alone.
 parent: gehenna_dorm13_4f
 backdrop: student-room
@@ -10,7 +10,7 @@ map:
   y: 3.0845
 ---
 
-# Erika Hatami's Room
+# Hatami Erika's Room
 
 [[erika-hatami|Erika]]'s room: shopping catalogues stacked by season, a clothing
 rail of finds, a mood board of outfits, and a cushioned window seat where she

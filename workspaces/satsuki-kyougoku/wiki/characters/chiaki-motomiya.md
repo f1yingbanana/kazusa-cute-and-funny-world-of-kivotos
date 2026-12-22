@@ -1,5 +1,5 @@
 ---
-name: "Chiaki Motomiya"
+name: "Motomiya Chiaki"
 aliases: ["Chiaki"]
 summary:
   "Chiaki's a funny one - always waving a camera around, and good for keeping the clubroom lively."
@@ -7,7 +7,7 @@ relation: "colleague"
 learned: always known
 ---
 
-# Chiaki Motomiya
+# Motomiya Chiaki
 
 Chiaki's a funny one, permanently glued to that camera of hers. We don't have long heart-to-hearts, yet I genuinely like having her around because she keeps the headquarters noisy in the best way.
 

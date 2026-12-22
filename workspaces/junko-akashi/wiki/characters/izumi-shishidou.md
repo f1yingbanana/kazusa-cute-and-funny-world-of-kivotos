@@ -1,12 +1,12 @@
 ---
-name: "Izumi Shishidou"
+name: "Shishidou Izumi"
 aliases: ["Izumi"]
 summary: "Izumi pours strawberry jam onto ramen. I literally can't watch."
 relation: "clubmate"
 learned: always known
 ---
 
-# Izumi Shishidou
+# Shishidou Izumi
 
 Izumi squeezes strawberry jam onto tonkotsu ramen and calls it a delicacy! I can't even look at her bowl! ...Still, I won't deny she loves food. Nobody loves it harder than her.
 

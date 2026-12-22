@@ -1,12 +1,12 @@
 ---
-name: "Eri Shirao"
+name: "Shirao Eri"
 aliases: ["Eri", "our president"]
 summary: "She lights up the moment a ritual begins. I arrange the candles and watch... heehee, quite fondly."
 relation: "club president"
 learned: always known
 ---
 
-# Eri Shirao
+# Shirao Eri
 
 Our president... she lights up so brightly the second a ritual starts. I lend a hand wherever she needs one and watch from a step behind. It's... charming to see. Heehee.
 

@@ -1,6 +1,7 @@
 ---
-name: Yukari Kadenokouji
-aliases: [Yukari, 勘解由小路 ユカリ]
+name: Kadenokouji Yukari
+short_name: Yukari
+aliases: [Yukari Kadenokouji, Yukari, 勘解由小路 ユカリ]
 summary: The Hyakkaryouran Resolution Council's youngest member and heir to the venerable Kadenokouji family; earnest, theatrical, and thrilled by ordinary life.
 home: room_yukari
 in:
@@ -9,9 +10,9 @@ in:
   hyakkiyako_school: knows
 ---
 
-# Yukari Kadenokouji
+# Kadenokouji Yukari
 
-Yukari Kadenokouji is a first-year at [[hyakkiyako_school|Hyakkiyako Alliance Academy]], the youngest member of the [[hyakkaryouran_resolution_council]], and the sheltered heir of the prestigious [[kadenokouji_family]]. Raised from childhood to excel at ceremony, ritual arts, academics, and music, she chose to chase her own dream instead - marching down the hill at four every morning to drill until the council finally let her in. Her silky purple hair trails past her feet, her oversized sky-blue haori sweeps the ground behind her, and she proclaims herself "midomo", the Hyakkaryouran's elite, and its "supernova of hope" before every fight.
+Kadenokouji Yukari is a first-year at [[hyakkiyako_school|Hyakkiyako Alliance Academy]], the youngest member of the [[hyakkaryouran_resolution_council]], and the sheltered heir of the prestigious [[kadenokouji_family]]. Raised from childhood to excel at ceremony, ritual arts, academics, and music, she chose to chase her own dream instead - marching down the hill at four every morning to drill until the council finally let her in. Her silky purple hair trails past her feet, her oversized sky-blue haori sweeps the ground behind her, and she proclaims herself "midomo", the Hyakkaryouran's elite, and its "supernova of hope" before every fight.
 
 Around Hyakkiyako she is the earnest first-year who announces her arrival at full theatrical volume, chases pickpockets down festival streets single-handedly, trips flat now and then, and springs right back onto her feet laughing "heehee". She openly adores her seniors - president [[nagusa-goryou|Nagusa]] above all - while growing up so sheltered that salty snacks, video games, and noisy arcades still feel like dazzling revelations. Though the district also knows her as "Lady Kadenokouji", once announced as miko of the revived [[hyakkiyako_lantern_festival|Lantern Festival]], she has since refused that role and gives strangers only her given name.
 

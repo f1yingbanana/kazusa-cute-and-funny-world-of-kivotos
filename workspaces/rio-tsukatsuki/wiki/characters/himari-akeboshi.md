@@ -1,12 +1,12 @@
 ---
-name: "Himari Akeboshi"
+name: "Akeboshi Himari"
 aliases: ["Himari"]
 summary: "Brilliant, unserious, and opposed to almost everything I consider necessary."
 relation: "rival"
 learned: always known
 ---
 
-# Himari Akeboshi
+# Akeboshi Himari
 
 Himari values freedom and humor; I value control and predictable outcomes. I assigned her to Paranormal Affairs myself, and she retaliated by calling me "sewage water" - a remark I've chosen not to dignify with a response, which is the rational course.
 

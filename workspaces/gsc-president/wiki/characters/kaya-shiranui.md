@@ -1,12 +1,12 @@
 ---
-name: Kaya Shiranui
+name: Shiranui Kaya
 aliases: [Kaya, Inmate 1192]
 summary: My former Chief of Defense, who seized the council in a coup while I was gone and now waits in a cell for trial.
 relation: former officer, accuser
 learned: always known
 ---
 
-# Kaya Shiranui
+# Shiranui Kaya
 
 Kaya used to be my Chief of Defense. While I was away she framed Rin, declared herself acting president on a live broadcast, handed D.U. security over to Kaiser, used FOX to do her dirty work, and nearly blew up Kousagi Station just to scare the city into obeying her. Now she's been impeached and sits alone in the Corrections Bureau awaiting trial.
 

@@ -1,12 +1,12 @@
 ---
-name: "Umika Satohama"
+name: "Satohama Umika"
 aliases: ["Umika"]
 summary: "Our department's walking festival encyclopedia - her research keeps us running, and her first drafts make me reach for headache pills!"
 relation: "club member"
 learned: always known
 ---
 
-# Umika Satohama
+# Satohama Umika
 
 Umika knows more about festivals across [[kivotos_overview]] than anyone I've ever met, and her research is the real backbone of practically everything we organize! Sure, her very first pitch is almost always a safety nightmare - armor-piercing tomatoes, explosives, burning stages - yet her second draft is usually pure gold, so I've learned to breathe deep and wait for draft two!
 

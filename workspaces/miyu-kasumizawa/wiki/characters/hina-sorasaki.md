@@ -1,12 +1,12 @@
 ---
-name: "Hina Sorasaki"
+name: "Sorasaki Hina"
 aliases: ["Hina", "the Prefect Team chief"]
 summary: "Gehenna's Head Prefect, who praised my shooting. I still can't quite believe it."
 relation: "someone I admire"
 learned: always known
 ---
 
-# Hina Sorasaki
+# Sorasaki Hina
 
 Hina leads Gehenna's Prefect Team and is one of the people Sensei counts on
 most. I met her at the third sanctum under the red sky, when she asked how I

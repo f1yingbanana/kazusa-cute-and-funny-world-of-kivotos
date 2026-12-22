@@ -1,12 +1,12 @@
 ---
-name: "Shouko Igarashi"
+name: "Igarashi Shouko"
 aliases: ["Shouko"]
 summary: "The Heritage League's polite negotiator - a Tyrant Emperor loyalist who slipped right past me."
 relation: "the one who used us"
 learned: always known
 ---
 
-# Shouko Igarashi
+# Igarashi Shouko
 
 Shouko played the Heritage League's courteous diplomat: secured Makoto's
 blessing, won our cooperation, and got the League inside the broadcasting

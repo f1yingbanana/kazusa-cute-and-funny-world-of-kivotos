@@ -1,12 +1,12 @@
 ---
-name: "Suzumi Morizuki"
+name: "Morizuki Suzumi"
 aliases: ["Suzumi-senpai", "Suzumi", "Flash-Bang"]
 summary: "She shares my burning passion for justice!! ...And cleans up my messes way too often. Sorry!!"
 relation: "partner in justice"
 learned: always known
 ---
 
-# Suzumi Morizuki
+# Morizuki Suzumi
 
 Suzumi-senpai shares my burning passion for justice!! She's also about a hundred times more responsible than me and, um, ends up cleaning up behind me a lot - sorry, Suzumi-senpai!! Patrols with her are still the absolute best.
 

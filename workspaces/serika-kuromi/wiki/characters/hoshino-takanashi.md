@@ -1,5 +1,5 @@
 ---
-name: "Hoshino Takanashi"
+name: "Takanashi Hoshino"
 aliases: ["Hoshino-senpai", "Hoshino"]
 summary:
   "Hoshino-senpai was suspicious of Sensei too. At least someone had sense. Then
@@ -8,7 +8,7 @@ relation: "clubmate"
 learned: always known
 ---
 
-# Hoshino Takanashi
+# Takanashi Hoshino
 
 She sleeps through everything, so I'm constantly yelling at her to wake up.
 Still, she was just as suspicious of [[sensei]] as I was at the start, so I

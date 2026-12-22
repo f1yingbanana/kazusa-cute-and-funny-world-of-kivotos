@@ -19,7 +19,7 @@ Sanctums appeared. Students and organisations from every academy joined
 confront it, and in the end they won. Kivotos rebuilt afterwards.
 
 It began at [[gsc_headquarters|Sanctum Tower]]. Acting President
-[[rin-nanagami|Rin Nanagami]] called an Emergency Response Committee of every
+[[rin-nanagami|Nanagami Rin]] called an Emergency Response Committee of every
 district over strange energy readings; it broke up in disorder, and Rin was
 censured. Within hours [[kaiser_pmc|Kaiser PMC]] seized the council and the
 tower and put D.U. under martial law. [[schale]] was taken back, but a strange
@@ -37,7 +37,7 @@ fought, was left in ruins.
 
 ## The committee and the coup
 
-It followed [[mika-misono|Mika Misono]]'s verdict at
+It followed [[mika-misono|Misono Mika]]'s verdict at
 [[trinity_school|Trinity]]: she lost every [[tea_party|Tea Party]] privilege
 but was freed to return to class, and students protested, calling her a witch.
 Meanwhile Kaiser PMC moved into its dig in the [[abydos_desert]] in force, and
@@ -52,7 +52,7 @@ away for an emergency of its own. Without Sensei the meeting fell apart:
 [[makoto-hanuma|Makoto]] called it a council conspiracy and walked out,
 [[cherino-renkawa|Cherino]] left to put down a coup at home, and
 [[nagisa-kirifuji|Nagisa]] said the Tea Party would act alone. Then
-[[aoi-oki|Aoi Oki]], Chief of Finance, moved a censure motion; six members of
+[[aoi-oki|Oki Aoi]], Chief of Finance, moved a censure motion; six members of
 the Administration Board voted no confidence, and Rin's orders were suspended
 until a confidence vote. That night the [[kaiser-general|Kaiser General]]
 seized Rin, occupied the tower, disbanded the Administration Board and

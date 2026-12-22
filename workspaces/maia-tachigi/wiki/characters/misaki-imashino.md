@@ -1,5 +1,5 @@
 ---
-name: Misaki Imashino
+name: Imashino Misaki
 aliases:
   - Misaki
 summary: The blunt one in the Squad and Arius's new treasurer, who told me to endure what I can and keep living.
@@ -7,7 +7,7 @@ relation: senior
 learned: always known
 ---
 
-# Misaki Imashino
+# Imashino Misaki
 
 Misaki is prickly and always jumps straight to the gloomiest take on everything, which still makes me jump a little. Even so, when I broke down during the tent class, she's the one who told me to endure what I can and live. She said Sensei gave her a hope she can't let go of anymore, so Sensei has to take responsibility for the rest of her life. Atsuko jokes that you have to flip half of what Misaki says upside down to hear what she actually means.
 

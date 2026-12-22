@@ -1,5 +1,5 @@
 ---
-name: "Koharu Shimoe"
+name: "Shimoe Koharu"
 aliases: ["Koharu", "Koharu-chan"]
 summary:
   "She rescued Mika-sama's things and trusted me to deliver them - that took real guts."
@@ -7,7 +7,7 @@ relation: "teammate"
 learned: always known
 ---
 
-# Koharu Shimoe
+# Shimoe Koharu
 
 When the bullying got ugly, Koharu quietly gathered up what was left of [[mika-misono|Mika]]-sama's things and asked me to pass them along to her. That took way more nerve than she'd ever admit, and of course I did what she asked.
 

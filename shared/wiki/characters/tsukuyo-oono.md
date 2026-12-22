@@ -1,6 +1,7 @@
 ---
-name: Tsukuyo Oono
-aliases: [Ono Tsukuyo, 大野 ツクヨ, Dame Tsukuyo]
+name: Oono Tsukuyo
+short_name: Tsukuyo
+aliases: [Tsukuyo Oono, Ono Tsukuyo, 大野 ツクヨ, Dame Tsukuyo]
 summary: A towering, painfully shy first-year in Hyakkiyako's Ninjutsu Research Department who hides as a tree and briefly became famous across Kivotos as model Ono Tsukuyo.
 home: room_tsukuyo
 in:
@@ -10,9 +11,9 @@ known:
   everyone: heard of
 ---
 
-# Tsukuyo Oono
+# Oono Tsukuyo
 
-At 180 cm tall, Tsukuyo Oono is the first person anyone spots when she enters a room - which happens to be her worst nightmare. A first-year at [[hyakkiyako_school|Hyakkiyako Alliance Academy]] and the quietest member of the [[ninjutsu_research_department]], she hunches her shoulders to shrink herself down, stammers apologies for blocking the view, and turns into a surprisingly convincing tree whenever nerves get the better of her. Alongside [[michiru-chidori|Michiru]] and [[izuna-kuda|Izuna]], she is slowly learning real ninjutsu in the hope of becoming someone strong enough to support the people she cares about.
+At 180 cm tall, Oono Tsukuyo is the first person anyone spots when she enters a room - which happens to be her worst nightmare. A first-year at [[hyakkiyako_school|Hyakkiyako Alliance Academy]] and the quietest member of the [[ninjutsu_research_department]], she hunches her shoulders to shrink herself down, stammers apologies for blocking the view, and turns into a surprisingly convincing tree whenever nerves get the better of her. Alongside [[michiru-chidori|Michiru]] and [[izuna-kuda|Izuna]], she is slowly learning real ninjutsu in the hope of becoming someone strong enough to support the people she cares about.
 
 At a glance she stands head and shoulders above her classmates, with waist-length dark purple hair lined in yellow, long lowered bunny ears, a flowing flowered scarf, and a pale pink upside-down sakura halo. She offers to crouch so people behind her can see, yet strangers still gravitate toward her: street thugs have used her as a meeting landmark, gangs have tried recruiting her on sight, and model scouts chase her down shopping streets. Meanwhile, children and animals adore her, and stray cats drift into her lap the second she sits still.
 

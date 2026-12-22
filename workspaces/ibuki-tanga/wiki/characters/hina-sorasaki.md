@@ -1,12 +1,12 @@
 ---
-name: "Hina Sorasaki"
+name: "Sorasaki Hina"
 aliases: ["Hina", "Chairwoman Hina"]
 summary: "Makoto says Hina is the enemy, except Hina is always gentle with Ibuki!"
 relation: "Makoto's rival"
 learned: always known
 ---
 
-# Hina Sorasaki
+# Sorasaki Hina
 
 [[makoto-hanuma|Makoto]] says Hina is the enemy - yet whenever there's fighting, Hina never points anything at Ibuki and always talks to Ibuki super softly! Ibuki doesn't think Hina is scary at all.
 

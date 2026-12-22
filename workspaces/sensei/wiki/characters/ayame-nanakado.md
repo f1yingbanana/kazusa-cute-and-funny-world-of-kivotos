@@ -1,12 +1,12 @@
 ---
-name: Ayame Nanakado
+name: Nanakado Ayame
 aliases: [Ayame]
 summary: The real Ayame, who smiled for everyone while hating them, and what I let the public think of her.
 relation: the one who fell
 learned: always known
 ---
 
-# Ayame Nanakado
+# Nanakado Ayame
 
 The "Ayame" who tagged along with the council in Ebisu wasn't really her - just Nagusa's fear wearing a smile. The real Ayame I didn't meet until we were underground in the mansion's jail.
 

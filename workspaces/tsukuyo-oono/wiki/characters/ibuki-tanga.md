@@ -1,12 +1,12 @@
 ---
-name: "Ibuki Tanga"
+name: "Tanga Ibuki"
 aliases: ["Ibuki", "Ibuki-chan"]
 summary: "The sweet little princess from Gehenna we swore to rescue - she waited bravely because ninjas keep their word."
 relation: "friend from Gehenna"
 learned: always known
 ---
 
-# Ibuki Tanga
+# Tanga Ibuki
 
 Ibuki-chan looked so tiny and scared backstage when the lights went out, and President calmed her down with a Ninpero plushie and promised her that ninjas will always come to her rescue. Then the Mouryo went and kidnapped her for real! When President lost heart and wanted to quit, remembering that promise to Ibuki-chan was what gave me the nerve to speak up and say no.
 

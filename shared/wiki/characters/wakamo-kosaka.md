@@ -1,6 +1,7 @@
 ---
-name: Wakamo Kosaka
-aliases: [Wakamo, the Fox of Calamity, 災厄の狐, 狐坂ワカモ]
+name: Kosaka Wakamo
+short_name: Wakamo
+aliases: [Wakamo Kosaka, Wakamo, the Fox of Calamity, 災厄の狐, 狐坂ワカモ]
 summary: The Fox of Calamity, a suspended Hyakkiyako student and one of the Seven Prisoners, infamous across Kivotos for theatrical destruction and fierce, single-minded devotion to Sensei.
 known:
   everyone: heard of
@@ -10,9 +11,9 @@ in:
   hyakkiyako_school: knows
 ---
 
-# Wakamo Kosaka
+# Kosaka Wakamo
 
-Across Kivotos, the name "Fox of Calamity" sends police patrols scrambling and shopkeepers reaching for their shutters. Suspended from [[hyakkiyako_school|Hyakkiyako]] and counted among the notorious [[seven_prisoners|Seven Prisoners]], Wakamo Kosaka is skilled, unpredictable, and legendary for leaving fire, wreckage, and baffled pursuers in her wake. Even SRT's [[fox_platoon|FOX Squad]] only managed to lock her inside the [[valkyrie_correctional|Corrections Bureau's prison]] temporarily; she has escaped more than once and never stays behind bars for long.
+Across Kivotos, the name "Fox of Calamity" sends police patrols scrambling and shopkeepers reaching for their shutters. Suspended from [[hyakkiyako_school|Hyakkiyako]] and counted among the notorious [[seven_prisoners|Seven Prisoners]], Kosaka Wakamo is skilled, unpredictable, and legendary for leaving fire, wreckage, and baffled pursuers in her wake. Even SRT's [[fox_platoon|FOX Squad]] only managed to lock her inside the [[valkyrie_correctional|Corrections Bureau's prison]] temporarily; she has escaped more than once and never stays behind bars for long.
 
 She is impossible to miss on a street or a rooftop: long dark brown hair flowing all the way to her feet, red fox ears, a bushy tail tied with a large white bow, a traditional kitsune mask hiding her face, and a cherry-blossom-printed short black kimono paired with a long bayoneted rifle slung easily over her shoulder. With no club and no classes during her suspension, she moves on her own schedule, laughing softly ("Ufufufu...") and speaking with courtly, old-fashioned politeness even while casually promising to blow a building off the map.
 

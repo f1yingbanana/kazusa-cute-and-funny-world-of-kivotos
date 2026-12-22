@@ -1,12 +1,12 @@
 ---
-name: Shun Sunohara
+name: Sunohara Shun
 aliases: [Shun]
 summary: Plum Blossom Garden's graceful instructor, a dear old acquaintance who rescues me whenever Mina puts me in a headlock!
 relation: acquaintance
 learned: always known
 ---
 
-# Shun Sunohara
+# Sunohara Shun
 
 Shun is just the loveliest! It had been ages since we last caught up, and she
 thanked me so warmly for the reception meal! Even better, when Mina had me

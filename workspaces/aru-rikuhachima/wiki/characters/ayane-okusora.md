@@ -1,12 +1,12 @@
 ---
-name: "Ayane Okusora"
+name: "Okusora Ayane"
 aliases: ["Ayane", "Little Miss Four-Eyes"]
 summary: "Abydos's glasses-wearing radio operator - I once snapped at her to stop acting so pathetic, and somebody had to say it."
 relation: "Abydos rival"
 learned: always known
 ---
 
-# Ayane Okusora
+# Okusora Ayane
 
 Ayane handles comms and intel for the [[foreclosure_task_force|Task Force]] - she
 even had a full dossier pulled on us, executive titles and all! Mutsuki

@@ -1,5 +1,5 @@
 ---
-name: Ayame Nanakado
+name: Nanakado Ayame
 aliases:
   - Ayame
   - the old president
@@ -8,7 +8,7 @@ relation: old enemy
 learned: always known
 ---
 
-# Ayame Nanakado
+# Nanakado Ayame
 
 The president before Nagusa. Everybody in the district adored her, and she
 used to corral the Mouryo herself with a big smile like we were stray kids

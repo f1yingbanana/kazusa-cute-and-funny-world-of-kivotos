@@ -1,12 +1,12 @@
 ---
-name: "Ibuki Tanga"
+name: "Tanga Ibuki"
 aliases: ["Ibuki"]
 summary: "Gehenna's adorable princess for a day - I promised her ninjas always come to the rescue, and we kept our word!"
 relation: "the girl I promised"
 learned: always known
 ---
 
-# Ibuki Tanga
+# Tanga Ibuki
 
 Ibuki's a sweet little kid from Gehenna's Pandemonium Society who refers to herself as "Ibuki" and stood in as Princess Waraku at the exchange meeting. When the lights cut out backstage she was terrified of the dark, so I handed her my Ninpero plushie and promised her that ninjas will always swoop in to rescue her - and then the Mouryo actually kidnapped her for real!
 

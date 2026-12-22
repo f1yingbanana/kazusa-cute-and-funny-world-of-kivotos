@@ -1,12 +1,12 @@
 ---
-name: "Aris Tendou"
+name: "Tendou Aris"
 aliases: ["Aris", "AL-1S"]
 summary: "She isn't what the school thinks. I'll protect her anyway."
 relation: "junior"
 learned: always known
 ---
 
-# Aris Tendou
+# Tendou Aris
 
 The rest of the school sees a first-year in the Game Development Department who
 calls herself a hero. I know she's a machine from the ruins - AL-1S, the one Rio

@@ -1,8 +1,10 @@
 ---
-name: Kai Shintani
+name: Shintani Kai
+short_name: Kai
 aliases:
   - Kai
   - 申谷 カイ
+  - Kai Shintani
 summary: "A former Shanhaijing alchemist expelled for dangerous experiments, now held in the School Prison."
 home: kai_cell
 in:
@@ -12,7 +14,7 @@ known:
   shanhaijing_senior_secondary_school: knows
 ---
 
-# Kai Shintani
+# Shintani Kai
 
 Kai was a brilliant member of Shanhaijing's [[chinese_alchemy_study_club]] whose experiments cared nothing for what happened along the way. [[kisaki-ryuuge]] expelled her, and Kai blames Kisaki for everything that followed, including poisoning her so badly that [[saya-yakushi]] had to step in. She manipulated [[kaguya-urushibara]] to stage her return, was defeated, and is back in the [[shanhaijing_school_prison]].
 
@@ -35,7 +37,7 @@ Brilliant, ruthless, resentful, manipulative.
 
 ## Reign & Expulsion at Shanhaijing
 
-Before Kisaki cut her down, Kai ran the Eastern Alchemy Society like a personal cult of inquiry. She promised her followers an elixir of immortality, sold custom brews tailored to whatever students craved, and demanded obedience from anyone who crawled back begging for an antidote. Her junior in the Society, [[saya-yakushi|Saya Yakushi]], also brewed potions with wild side effects, yet gave her antidotes away free. Seeing both a rogue faction outside its authority and a menace to students, Genryumon moved fast: Kisaki expelled Kai the day she took the presidency, bypassing standard procedure and wiping Kai's records clean so no copycat could repeat her formulas. Kai still insists she would have graduated at the top of her class.
+Before Kisaki cut her down, Kai ran the Eastern Alchemy Society like a personal cult of inquiry. She promised her followers an elixir of immortality, sold custom brews tailored to whatever students craved, and demanded obedience from anyone who crawled back begging for an antidote. Her junior in the Society, [[saya-yakushi|Yakushi Saya]], also brewed potions with wild side effects, yet gave her antidotes away free. Seeing both a rogue faction outside its authority and a menace to students, Genryumon moved fast: Kisaki expelled Kai the day she took the presidency, bypassing standard procedure and wiping Kai's records clean so no copycat could repeat her formulas. Kai still insists she would have graduated at the top of her class.
 
 ## The Return to Alchemy Street
 

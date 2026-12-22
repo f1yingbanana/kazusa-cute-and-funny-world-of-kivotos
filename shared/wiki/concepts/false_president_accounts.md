@@ -13,7 +13,7 @@ not agree. The accounts change nothing about the council today: a President
 sits in office and nearly everyone accepts her, while the President the
 accounts remember is still missing.
 
-The accounts are those of [[rin-nanagami|Rin Nanagami]] and
+The accounts are those of [[rin-nanagami|Nanagami Rin]] and
 [[sensei|Sensei]]. Overnight, a girl neither of them had ever seen sat down at
 the President's desk, and the whole of Kivotos, officers, school leaders and
 citizens alike, remembered her as the President who had vanished and come
@@ -45,7 +45,7 @@ where the lake is were never found out.
 ## The Staff of Shaqed
 
 On a weekend [[aoi-oki|Aoi]] forced Rin to take off, Sensei went with her to
-visit [[kaya-shiranui|Kaya Shiranui]] in the [[corrections_bureau|Corrections
+visit [[kaya-shiranui|Shiranui Kaya]] in the [[corrections_bureau|Corrections
 Bureau]]'s Special Camp ([[corrections_cell_1192]]). Asked what the
 [[fox_platoon|FOX Platoon]] had carried out of the [[schale_basement|SCHALE
 basement]] during her coup, Kaya told them. Searching the missing President's

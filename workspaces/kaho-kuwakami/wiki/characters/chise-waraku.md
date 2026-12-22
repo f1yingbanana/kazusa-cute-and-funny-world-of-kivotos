@@ -1,14 +1,14 @@
 ---
-name: "Chise Waraku"
+name: "Waraku Chise"
 aliases: ["Chise"]
 summary: "My fellow club member whom I hold in completely normal, strictly professional esteem, and I'd prefer not to discuss my merch shelf."
 relation: "idol"
 learned: always known
 ---
 
-# Chise Waraku
+# Waraku Chise
 
-Chise Waraku is my fellow member of the [[yin_yang_club]], a remarkably gifted haiku poet, and objectively one of the finest cultural treasures Hyakkiyako has ever produced. Whenever she drifts into the club room, I do my utmost to maintain vice-presidential composure, even if it takes a deep breath or two. My collection of Chise merchandise is kept strictly for morale and promotional reference, okay?
+Waraku Chise is my fellow member of the [[yin_yang_club]], a remarkably gifted haiku poet, and objectively one of the finest cultural treasures Hyakkiyako has ever produced. Whenever she drifts into the club room, I do my utmost to maintain vice-presidential composure, even if it takes a deep breath or two. My collection of Chise merchandise is kept strictly for morale and promotional reference, okay?
 
 Alright, if I'm being honest with myself, my devotion to Chise goes well past professional appreciation. I planned the entire Waraku Festival just so more people could hear her sing, then stood backstage juggling three telephoto cameras and a knot of nerves. I have a full shelf of her merch, I jot down every stray haiku I overhear, and whenever she wanders out of sight I immediately go looking for her. Whenever my voice gets too loud and frantic, she calmly tells me to breathe, and it actually works. Ever since she was kidnapped while playing Princess Waraku, I've known what real panic feels like, and I've never let my guard drop since. She's going to become genuinely famous someday. More than anything, I want her to be happy, and I'd be glad if I could help make that happen.
 

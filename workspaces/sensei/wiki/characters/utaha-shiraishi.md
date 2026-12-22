@@ -1,12 +1,12 @@
 ---
-name: Utaha Shiraishi
+name: Shiraishi Utaha
 aliases: [Utaha]
 summary: "Millennium's Engineering Department president: a perfectionist meister who makes me pencil holders and sells me expensive tools."
 relation: student
 learned: always known
 ---
 
-# Utaha Shiraishi
+# Shiraishi Utaha
 
 Utaha runs Millennium's Engineering Department and holds every single object in existence to standards it was never built to clear. She 3D-printed me a pencil holder, hated every test run, and churned through eleven prototypes before letting me keep one - I asked her to stop after the second, and she didn't even seem to hear me. She also marched me into the mall hardware store and upsold me from a 1,000-yen multi-tool to a 100,000-yen toolkit; I covered the difference over budget out of pocket, and the annoying part is she was completely right about the quality.
 

@@ -1,12 +1,12 @@
 ---
-name: "Sumire Otohana"
+name: "Otohana Sumire"
 aliases: ["Sumire"]
 summary: "The Gym Training Department's trainer; I built her a machine."
 relation: "fellow defender of the campus"
 learned: always known
 ---
 
-# Sumire Otohana
+# Otohana Sumire
 
 Sumire's the tireless trainer running the Gym Training Department, and we built her a squat machine complete with shackles and a posture lock - literally the kind of contraption that makes her eyes light up! She chased away every single new recruit she had at the Halo Festival with her own workout routines. Honestly, the two of us couldn't be more opposite, yet during the Chroma crisis she and the three of us held Millennium's grounds side by side.
 

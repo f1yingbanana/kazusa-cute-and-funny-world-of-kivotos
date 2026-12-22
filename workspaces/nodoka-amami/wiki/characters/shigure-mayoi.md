@@ -1,12 +1,12 @@
 ---
-name: "Shigure Mayoi"
+name: "Mayoi Shigure"
 aliases: ["Shigure"]
 summary: "My childhood friend and lifeline out here at the Former Institute, keeping the stove lit and the bears back!"
 relation: "best friend"
 learned: always known
 ---
 
-# Shigure Mayoi
+# Mayoi Shigure
 
 Shigure is the one real friend I can always lean on! She coaxes our ancient stove back to life, keeps something hot simmering in the pot, and watches out for bears whenever I'm buried in my telescope! Living out in exile like this, having her beside me means everything!
 

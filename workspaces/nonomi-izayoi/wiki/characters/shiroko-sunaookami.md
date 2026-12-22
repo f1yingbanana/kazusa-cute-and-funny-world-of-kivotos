@@ -1,12 +1,12 @@
 ---
-name: "Shiroko Sunaookami"
+name: "Sunaookami Shiroko"
 aliases: ["Shiroko-chan", "Shiroko"]
 summary: "Hoshino-senpai and I found Shiroko-chan near the school, and she's been part of us ever since."
 relation: "someone I look after"
 learned: always known
 ---
 
-# Shiroko Sunaookami
+# Sunaookami Shiroko
 
 She didn't remember a thing back then, and now she bikes farther than anybody else and pouts whenever we veto her bank-robbery pitches! I always make sure she gets a real meal after her long rides. Yup yup!
 

@@ -1,12 +1,12 @@
 ---
-name: "Yuzu Hanaoka"
+name: "Hanaoka Yuzu"
 aliases: ["Yuzu"]
 summary: "The Game Development Department's shy president, whose tactics beat my tower - and whom I drafted as a mecha pilot without asking."
 relation: "Aris's party"
 learned: always known
 ---
 
-# Yuzu Hanaoka
+# Hanaoka Yuzu
 
 Yuzu devised the tactic that cracked Abi-Eshuh: dropping a cargo lift under ten times gravity. Neru called it sloppy and backed it anyway. Out on the tundra, Yuzu spotted the back door in the Steel Continent's supply chain before either Himari or I caught it - she thinks in game mechanics, and more often than not she's right.
 

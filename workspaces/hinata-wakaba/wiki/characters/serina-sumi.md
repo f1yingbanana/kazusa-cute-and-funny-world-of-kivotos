@@ -1,5 +1,5 @@
 ---
-name: "Serina Sumi"
+name: "Sumi Serina"
 aliases: ["Serina-san"]
 summary:
   "The Remedial Knights nurse who catches me on evening rounds and checks whether I've eaten and slept."
@@ -7,7 +7,7 @@ relation: "friend"
 learned: always known
 ---
 
-# Serina Sumi
+# Sumi Serina
 
 Serina-san does her rounds in the evening and always catches me hauling something! She asks if I've eaten and whether I've slept, I tell her yes, and she never believes me for a second. When I needed holy tonic she fetched two bottles herself and handled the withdrawal paperwork on her own. She works all alone in the ward with an endless line of hurt students after every Task Force demonstration, so I stayed to help her out - and honestly, I was happy to!
 

@@ -1,6 +1,7 @@
 ---
-name: Juri Ushimaki
-aliases: [Juri, ジュリ, 牛牧ジュリ]
+name: Ushimaki Juri
+short_name: Juri
+aliases: [Juri Ushimaki, Juri, ジュリ, 牛牧ジュリ]
 summary: Fuuka's tall, eager helper in Gehenna's School Lunch Club, whose cooking goes wrong in spectacular ways.
 home: room_juri
 in:
@@ -11,9 +12,9 @@ known:
   prefect_team: knows
 ---
 
-# Juri Ushimaki
+# Ushimaki Juri
 
-If you smell fresh garlic at four-thirty in the morning - followed shortly by a smoke alarm, a muffled shotgun blast, or a grilled fish making a break for the door - Juri Ushimaki is hard at work. First-year at [[gehenna_school]] and the sole junior member of the [[school_lunch_club]], she helps [[fuuka-aikiyo|Fuuka]] turn out thousands of meals a day with bottomless enthusiasm, meticulous recipe-reading, and culinary results that regularly defy biology.
+If you smell fresh garlic at four-thirty in the morning - followed shortly by a smoke alarm, a muffled shotgun blast, or a grilled fish making a break for the door - Ushimaki Juri is hard at work. First-year at [[gehenna_school]] and the sole junior member of the [[school_lunch_club]], she helps [[fuuka-aikiyo|Fuuka]] turn out thousands of meals a day with bottomless enthusiasm, meticulous recipe-reading, and culinary results that regularly defy biology.
 
 At 170 cm, Juri towers over most first-years: long straight pink hair falling to her legs under a white cooking bandana, buffalo-like horns, long elven ears, emerald-green eyes, and a violet uniform with a white apron and a black shotgun slung across her back. She's cheerful, unfailingly polite, quick to apologize, and prone to stammering whenever somebody compliments her. Behind the cafeteria counter she's all warm smiles; at the market stalls, she's the sharp-eyed buyer squeezing produce and checking bread by scent.
 

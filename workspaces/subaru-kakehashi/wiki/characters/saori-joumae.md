@@ -1,12 +1,12 @@
 ---
-name: "Saori Joumae"
-aliases: ["Joumae", "Saori", "Joumae Saori"]
+name: "Joumae Saori"
+aliases: ["Joumae", "Saori", "Saori Joumae"]
 summary: "She led the Squad that carried out Beatrice's orders, and yet when Porta Pacis went to hell she still came for me."
 relation: "complicated"
 learned: always known
 ---
 
-# Saori Joumae
+# Joumae Saori
 
 Joumae led the [[arius_squad]], carrying out Beatrice's work while the rest of us scraped by hungry. Then [[arius_porta_pasis|Porta Pacis]] went wrong and she walked right into the fire for me anyway alongside [[sensei]]. Now she pushes council paperwork and escorts students to exam classes, and I honestly don't know what to make of any of it yet.
 

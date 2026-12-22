@@ -1,5 +1,5 @@
 ---
-name: "Hiyori Tsuchinaga"
+name: "Tsuchinaga Hiyori"
 aliases: ["Hiyori"]
 summary:
   "A Squad girl who loves magazines. I promised her digital back issues, and I keep promises."
@@ -7,7 +7,7 @@ relation: "Arius Squad member I met by call"
 learned: always known
 ---
 
-# Hiyori Tsuchinaga
+# Tsuchinaga Hiyori
 
 Hiyori cries at the drop of a hat and adores magazines - she lit up so much
 when I promised to send her digital back issues that I felt like I'd done a

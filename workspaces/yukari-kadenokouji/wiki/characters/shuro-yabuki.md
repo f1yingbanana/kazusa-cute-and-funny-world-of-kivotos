@@ -1,12 +1,12 @@
 ---
-name: "Shuro Yabuki"
+name: "Yabuki Shuro"
 aliases: ["Shuro"]
 summary: "Nature's Beauty's bard, who cast me as her tragic lead and turned my sorrow into a monster - before writing the silly tale that saved our festival. I am thoroughly vexed!"
 relation: "enemy"
 learned: always known
 ---
 
-# Shuro Yabuki
+# Yabuki Shuro
 
 Everything I did at the Lantern Festival began with a subtle rumor Shuro whispered into my ear: challenging Nagusa to a succession contest to bring everyone home, just as she whispered separate seeds to Renge and Kikyou. Then she woke me on the shattered plaza stage, pointed at the burning streets claiming they were born of my own bitterness, and forged the Faceless Katashiro out of my despair until I collapsed believing it was punishment for daring to dream. Once I broke free, I arrested her myself - only for her to rip a page from her tome and vanish!
 

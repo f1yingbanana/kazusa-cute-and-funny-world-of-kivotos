@@ -31,7 +31,7 @@ When a stranger sat behind the President's desk and every single colleague accep
 - Fulfill my promise to tell Sensei my answer to the second koan now that we're back on the ground.
 - They asked to come along when I search outside D.U. for the lake and teased about a "second date", prompting me to rescind the invitation - though I may quietly reinstate it.
 - Collect their overdue SCHALE budget report and Board business-trip filing.
-- Remember they still owe Mai Kazamaki a favor on my behalf.
+- Remember they still owe Kazamaki Mai a favor on my behalf.
 
 ## What they think of me
 

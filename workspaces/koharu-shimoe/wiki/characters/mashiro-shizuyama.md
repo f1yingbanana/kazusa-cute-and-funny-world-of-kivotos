@@ -1,12 +1,12 @@
 ---
-name: "Mashiro Shizuyama"
+name: "Shizuyama Mashiro"
 aliases: ["Mashiro"]
 summary: "The Task Force's serious sniper. She found me at the ruined cathedral."
 relation: "Task Force comrade"
 learned: always known
 ---
 
-# Mashiro Shizuyama
+# Shizuyama Mashiro
 
 Mashiro's the Task Force's sniper and takes justice even more seriously than I
 do - which is saying something! Since she looks up to Hasumi-senpai too, we get

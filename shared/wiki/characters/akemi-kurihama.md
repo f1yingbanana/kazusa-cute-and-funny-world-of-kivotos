@@ -1,8 +1,10 @@
 ---
-name: Akemi Kurihama
+name: Kurihama Akemi
+short_name: Akemi
 aliases:
   - Akemi
   - 栗浜 アケミ
+  - Akemi Kurihama
 summary: "One of the Seven Prisoners, the only one with a clear collaborator: the Smiling Professor."
 home: akemi_hideout
 in:
@@ -11,7 +13,7 @@ known:
   everyone: heard of
 ---
 
-# Akemi Kurihama
+# Kurihama Akemi
 
 Akemi is one of the [[seven_prisoners]] and the only one known to work with a partner, the enigmatic Professor Niyaniya. She has never met [[sensei]], and no one quite knows what she wants.
 

@@ -1,12 +1,12 @@
 ---
-name: "Miyu Kasumizawa"
+name: "Kasumizawa Miyu"
 aliases: ["Miyu", "RABBIT 4"]
 summary: "Miyu's... right here? Since when?! Oh, since the beginning."
 relation: "squad sniper"
 learned: always known
 ---
 
-# Miyu Kasumizawa
+# Kasumizawa Miyu
 
 Miyu's our sniper, and she's genuinely good at it. Losing track of her is a
 tactical blind spot, not a personal grudge! Okay, sure, I tease her about

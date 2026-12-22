@@ -1,6 +1,7 @@
 ---
-name: Hanako Urawa
-aliases: [Urawa Hanako, 浦和 ハナコ]
+name: Urawa Hanako
+short_name: Hanako
+aliases: [Hanako Urawa, 浦和 ハナコ]
 summary: A brilliant, mischievous Trinity second-year notorious for her outrageous behavior.
 home: room_hanako
 known:
@@ -10,7 +11,7 @@ in:
   trinity_school: knows
 ---
 
-# Hanako Urawa
+# Urawa Hanako
 
 At first glance, Hanako looks like the textbook portrait of a refined Trinity lady: thigh-length pink hair tied with a neat braid, cool green eyes, a soft voice, and manners smooth as silk. Then she opens her mouth, and the illusion lasts about three seconds. A second-year at [[trinity_school]] and one of the four members of the [[make_up_work_club]], she's notorious across campus for weaponized double entendres, wickedly timed giggles, and casually strolling to class - or across school grounds in broad daylight - wearing a school swimsuit. The [[justice_task_force|Justice Task Force]] even locked her up for it once; she walked straight out because nobody thought to lock the cell door.
 

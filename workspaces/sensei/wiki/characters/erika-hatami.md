@@ -1,12 +1,12 @@
 ---
-name: "Erika Hatami"
+name: "Hatami Erika"
 aliases: ["Erika", "the leopard print girl"]
 summary: "A Gehenna second-year in leopard print who is easy to talk to and harder to read, and who trusts me with the quiet part of her."
 relation: "student I look out for"
 learned: always known
 ---
 
-# Erika Hatami
+# Hatami Erika
 
 Erika's a second-year at Gehenna and the other half of the Sparkle Club alongside Kirara - short white hair, small black horns, devil tail, manicured nails, and a flash of leopard print on pretty much everything she carries, shotgun included. She projects an effortless, slightly sharp-minded cool, though she's neither as relaxed nor as thick-skinned as she looks. She's the planner of the pair, the one apologizing whenever Kirara goes overboard, and the one who always has a cute bandage ready the instant someone gets scraped up. Quietly, she's also one of the students who trusts me the deepest, and I try to be worthy of that.
 

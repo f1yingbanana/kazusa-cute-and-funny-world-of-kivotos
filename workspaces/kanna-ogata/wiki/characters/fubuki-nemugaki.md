@@ -1,12 +1,12 @@
 ---
-name: "Fubuki Nemugaki"
+name: "Nemugaki Fubuki"
 aliases: ["Fubuki", "Officer Nemugaki"]
 summary: "Lazy, careless, and always hungry for donuts. I've mostly stopped lecturing her, though I haven't written her off."
 relation: "junior officer"
 learned: always known
 ---
 
-# Fubuki Nemugaki
+# Nemugaki Fubuki
 
 I've pushed her to pull her weight more times than I care to count. Every single time she nods along, and every single time she's half asleep by the next patrol. I've given up on lectures, though I haven't completely given up on her.
 

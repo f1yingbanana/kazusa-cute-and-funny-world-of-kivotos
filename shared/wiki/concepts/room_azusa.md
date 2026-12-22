@@ -1,5 +1,5 @@
 ---
-name: Azusa Shirasu's Room
+name: Shirasu Azusa's Room
 summary: "East Wing room: a spartan cot, gear laid out in rows, a tripwire across the doorway at night; one shelf of plushes given by a friend."
 parent: trinity_magnolia_east
 backdrop: student-room
@@ -10,7 +10,7 @@ map:
   y: 2.2646
 ---
 
-# Azusa Shirasu's Room
+# Shirasu Azusa's Room
 
 [[azusa-shirasu|Azusa]]'s room in the [[trinity_magnolia_east|East Wing]] is
 almost bare: a cot made with military corners and equipment laid out in rows.

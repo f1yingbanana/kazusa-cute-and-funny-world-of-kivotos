@@ -1,12 +1,12 @@
 ---
-name: "Niya Amachi"
+name: "Amachi Niya"
 aliases: ["Niya"]
 summary: "Head of the Yin-Yang Club, who went searching for Kuzunoha when I asked."
 relation: "ally"
 learned: always known
 ---
 
-# Niya Amachi
+# Amachi Niya
 
 When I spoke Kuzunoha's name at the Chroma operation meeting, Niya was visibly startled that I knew it, and promised to look for her. Afterward she and Kaho met Sensei and me in private and shared more than Hyakkiyako normally tells outsiders.
 

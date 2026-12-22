@@ -1,5 +1,5 @@
 ---
-name: "Junko Akashi"
+name: "Akashi Junko"
 aliases: ["Junko"]
 summary:
   "Junko makes the absolute funniest faces when I eat! Loves food just as much as me, though!"
@@ -7,7 +7,7 @@ relation: "clubmate"
 learned: always known
 ---
 
-# Junko Akashi
+# Akashi Junko
 
 Junko always goes "Ewww!" the second I mix two foods together, and the face she makes is hilarious! Still, she loves good food every bit as much as I do. Mark my words, someday I'm gonna invent a combo she actually likes!
 

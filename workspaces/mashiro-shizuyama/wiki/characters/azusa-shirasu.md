@@ -1,5 +1,5 @@
 ---
-name: "Azusa Shirasu"
+name: "Shirasu Azusa"
 aliases: ["Azusa"]
 summary:
   "The Make-Up Work Club sniper I once took for a deviant, and now a rival I respect."
@@ -7,7 +7,7 @@ relation: "rival and ally"
 learned: always known
 ---
 
-# Azusa Shirasu
+# Shirasu Azusa
 
 I arrested her myself alongside Hasumi-senpai, and her only regret was running out of ammunition before taking three more of us down. At the time I took her for a dangerous deviant; then we spent a summer afternoon building sand fortresses and firing blindfolded at watermelons, and I realized she is a sniper every bit as stubborn as I am. She still insists on calling me by a title I haven't asked her to use.
 

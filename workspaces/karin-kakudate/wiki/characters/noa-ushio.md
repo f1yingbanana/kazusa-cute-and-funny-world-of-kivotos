@@ -1,12 +1,12 @@
 ---
-name: "Noa Ushio"
+name: "Ushio Noa"
 aliases: ["Noa"]
 summary: "Seminar's secretary, who put C&C in the air right when it counted."
 relation: "Seminar contact"
 learned: always known
 ---
 
-# Noa Ushio
+# Ushio Noa
 
 Noa is Seminar's secretary - calm, polite, and exact. She's the one who had the
 helicopter waiting before the Chroma crisis even kicked off, and she stepped in

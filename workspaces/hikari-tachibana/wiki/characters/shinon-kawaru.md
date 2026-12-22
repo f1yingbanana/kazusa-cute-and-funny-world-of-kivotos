@@ -1,5 +1,5 @@
 ---
-name: "Shinon Kawaru"
+name: "Kawaru Shinon"
 aliases: ["Shinon", "Kronos"]
 summary:
   "Shinon. Kronos reporter who broadcast our train as treasure to the whole city. Oops."
@@ -7,7 +7,7 @@ relation: "Kronos reporter"
 learned: always known
 ---
 
-# Shinon Kawaru
+# Kawaru Shinon
 
 Shinon and Mai run the Kronos stream. Totally didn't mean to end up on TV! I
 handed over the walkie-talkie, Nozomi told the next station to hold the train,

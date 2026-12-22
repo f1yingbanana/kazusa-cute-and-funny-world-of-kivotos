@@ -1,12 +1,12 @@
 ---
-name: "Utaha Shiraishi"
+name: "Shiraishi Utaha"
 aliases: ["Utaha-san"]
 summary: "The Engineering Department president who helped me pick a song - and sings enka!"
 relation: "kind helper"
 learned: always known
 ---
 
-# Utaha Shiraishi
+# Shiraishi Utaha
 
 Utaha-san came into Sensei's office carrying a stack of songs and an enka plan
 of her own for the Carnival! She called herself a meister and assumed *I* was

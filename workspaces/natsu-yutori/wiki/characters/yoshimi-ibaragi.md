@@ -1,5 +1,5 @@
 ---
-name: Yoshimi Ibaragi
+name: Ibaragi Yoshimi
 aliases: ["Yoshimi", "the tempest", "Boss Yoshimi"]
 summary: "The fiery tempest of our club; she calls my philosophy nonsense and bakes like a poet."
 relation: close friend

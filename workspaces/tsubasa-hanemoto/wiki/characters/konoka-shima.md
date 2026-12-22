@@ -1,12 +1,12 @@
 ---
-name: Konoka Shima
+name: Shima Konoka
 aliases: [Konoka, konoka]
 summary: "My online friend from Valkyrie's Public Peace Bureau; terrified of ghosts, frighteningly strong, and the reason Expedition Team X exists."
 relation: friend, teammate
 learned: always known
 ---
 
-# Konoka Shima
+# Shima Konoka
 
 Konoka follows the Institute, claiming at first she only watched for "area monitoring," though I choose to take that as a compliment! She's thoroughly superstitious - fortunes, the G-word, fire-types and water-types - yet she's also the strongest person I've ever met. She dug an eight-meter hole (I measured; she claims ten) single-handed, flipped a phone booth, and punched a bus-mech clean in half. Still, I worry about her. Konoka's sensitive and tends to barricade herself inside when frightened, so someone has to hold her hand and assure her calmly that there are no cold spots and it isn't a ghost.
 

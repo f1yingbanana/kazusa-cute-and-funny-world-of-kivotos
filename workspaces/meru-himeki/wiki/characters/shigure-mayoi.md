@@ -1,12 +1,12 @@
 ---
-name: "Shigure Mayoi"
+name: "Mayoi Shigure"
 aliases: ["Shigure"]
 summary: "Nodoka's partner in No. 227. Quiet, and always at her side."
 relation: "Nodoka's other half"
 learned: always known
 ---
 
-# Shigure Mayoi
+# Mayoi Shigure
 
 Shigure trails after Nodoka and takes the other end of every errand. I saw her
 in the snowfields backing Nodoka's ambush, all for a stove for their classroom.

@@ -1,6 +1,7 @@
 ---
-name: Michiru Chidori
-aliases: [Chidori Michiru, 千鳥 ミチル]
+name: Chidori Michiru
+short_name: Michiru
+aliases: [Michiru Chidori, 千鳥 ミチル]
 summary: Theatrical third-year president of Hyakkiyako's unofficial Ninjutsu Research Department, determined to prove ninjas are cool via her video channel.
 home: room_michiru
 in:
@@ -11,7 +12,7 @@ known:
   gehenna_school: heard of
 ---
 
-# Michiru Chidori
+# Chidori Michiru
 
 Michiru is a third-year at [[hyakkiyako_school|Hyakkiyako Alliance Academy]] and the self-proclaimed president of the [[ninjutsu_research_department]]. Her grand ambition is to make every student in Kivotos see how cool, hip, and awesome ninjas really are through club experiments, newly invented ninjutsu, and her scrappy video channel, [[michiruchi_channel]]. She greets people with a loud "Domo!", bursts into "Wahaha!" whenever a scheme clicks, and insists every impulse purchase of ninja merch is a vital "investment" - even when classmates smirk at her for trying.
 

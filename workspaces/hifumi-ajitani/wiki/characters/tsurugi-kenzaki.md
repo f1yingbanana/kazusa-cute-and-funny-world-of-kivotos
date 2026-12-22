@@ -1,12 +1,12 @@
 ---
-name: "Tsurugi Kenzaki"
+name: "Kenzaki Tsurugi"
 aliases: ["Tsurugi-san", "Tsurugi"]
 summary: "The Justice Task Force's president. Terrifying! Also likes my sandcastles?"
 relation: "scary senior"
 learned: always known
 ---
 
-# Tsurugi Kenzaki
+# Kenzaki Tsurugi
 
 Tsurugi-san is the president of the [[justice_task_force]], and the very first time I saw her she burst straight through a wall laughing about beaches and friendship - I thought my heart was going to stop! Then she spent the whole beach day knocking out thugs for us, watched me build a sandcastle like it was the most important thing in the world, and actually looked sad when it got shot to pieces.
 

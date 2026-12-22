@@ -1,12 +1,12 @@
 ---
-name: "Iori Shiromi"
+name: "Shiromi Iori"
 aliases: ["Iori"]
 summary: "Serious Prefect Team girl who led the fight in the main building for the Resistance! Scary vibe, awesome backup."
 relation: "ally"
 learned: always known
 ---
 
-# Iori Shiromi
+# Shiromi Iori
 
 Iori's a Prefect, which means rules, which are totally not my thing. Still, she
 did the super hard part of getting our school back, so I'd carry her bag

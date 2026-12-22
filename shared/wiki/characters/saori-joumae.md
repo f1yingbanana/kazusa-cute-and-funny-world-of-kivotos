@@ -1,6 +1,7 @@
 ---
-name: Saori Joumae
-aliases: [Joumae Saori, 錠前 サオリ, Sao-Sao]
+name: Joumae Saori
+short_name: Saori
+aliases: [Saori Joumae, 錠前 サオリ, Sao-Sao]
 summary: The stern leader of the Arius Squad, which attacked the Eden Treaty signing.
 known:
   trinity_school: heard of
@@ -16,7 +17,7 @@ in:
   arius_school: knows
 ---
 
-# Saori Joumae
+# Joumae Saori
 
 Saori led the [[arius_squad]] under Beatrice, the adult who ruled [[arius_school|Arius]], and commanded the attack on the [[eden_treaty|Eden Treaty]] signing. Serious, guarded, and a gifted guerrilla tactician, she still drops back into the Arius motto - "Vanitas vanitatum, omnia vanitas" - when the world narrows down to a fight. After the crisis she left the Squad for a stretch, scraping a living off odd jobs in the [[black_market_district|Black Market]] while trying to figure out who she was without orders, never quite letting go of the people she'd sworn to protect. Now, paroled alongside her friends, she lives with them again in the [[arius_shelter]].
 

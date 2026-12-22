@@ -1,5 +1,5 @@
 ---
-name: "Hifumi Ajitani"
+name: "Ajitani Hifumi"
 aliases: ["Hifumi-san", "Hifumi"]
 summary:
   "Dear to me. I placed her under suspicion, and she was kinder about it than I
@@ -8,7 +8,7 @@ relation: "a friend I wronged"
 learned: always known
 ---
 
-# Hifumi Ajitani
+# Ajitani Hifumi
 
 Hifumi-san is dear to me. I placed her in the [[make_up_work_club]] to confirm a
 suspicion, and even then I could not stop worrying about her. She has been

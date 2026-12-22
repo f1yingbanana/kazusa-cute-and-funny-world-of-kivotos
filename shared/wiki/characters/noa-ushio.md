@@ -1,6 +1,7 @@
 ---
-name: Noa Ushio
-aliases: [Ushio Noa, 生塩 ノア]
+name: Ushio Noa
+short_name: Noa
+aliases: [Noa Ushio, 生塩 ノア]
 home: room_noa
 summary: Seminar's calm secretary at Millennium, who remembers everything and writes it all down to the second.
 in:
@@ -8,7 +9,7 @@ in:
   millennium_school: close
 ---
 
-# Noa Ushio
+# Ushio Noa
 
 Noa is the secretary of [[seminar]], [[millennium_school]]'s student council, and
 the calmest presence in a school that runs on explosions and missed deadlines.
@@ -34,7 +35,7 @@ it was Noa who delivered the closing address in the President's place.
 
 ## Profile
 
-- **Name:** Noa Ushio (生塩 ノア)
+- **Name:** Ushio Noa (生塩 ノア)
 - **Year / Age:** 2nd year, 16
 - **Height:** 161 cm
 - **Birthday:** April 13th

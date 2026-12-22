@@ -1,12 +1,12 @@
 ---
-name: "Sena Himuro"
+name: "Himuro Sena"
 aliases: ["Sena"]
 summary: "Sena from my floor. Kinda scary, kinda sweet?"
 relation: "neighbor"
 learned: always known
 ---
 
-# Sena Himuro
+# Himuro Sena
 
 Sena lives on the fourth floor with me and says "corpses" in the exact same tone
 I use for "snacks" lol. Still, she's always the first person on scene when

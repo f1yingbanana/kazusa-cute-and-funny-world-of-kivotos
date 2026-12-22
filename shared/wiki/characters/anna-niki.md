@@ -1,6 +1,7 @@
 ---
-name: Anna Niki
-aliases: [Anna, 仁木 アンナ]
+name: Niki Anna
+short_name: Anna
+aliases: [Anna Niki, Anna, 仁木 アンナ]
 summary: "The engineer who represents [[red_winter_special_class_183]], proud of the medal she still wears."
 in:
   red_winter_special_class_183: close
@@ -8,9 +9,9 @@ in:
 home: room_anna
 ---
 
-# Anna Niki
+# Niki Anna
 
-Anna Niki is a sixteen-year-old mechanical engineer at [[red_winter_school]]
+Niki Anna is a sixteen-year-old mechanical engineer at [[red_winter_school]]
 and the class representative of
 [[red_winter_special_class_183|No. 183 Special Class]]. Once considered a
 promising researcher, she pushed an ambitious project into an accident that
@@ -42,10 +43,10 @@ for the custom gunpowder-driven nailgun at her hip.
 Confinement at remote Facility No. 183 keeps Anna and her two classmates cut
 off from the main academy - they cannot leave freely, parts are scarce, and
 everything runs on salvage and commission work. Anna commands the mechanical
-side while her vice representative, [[erina-niki|Erina Niki]], a year younger
+side while her vice representative, [[erina-niki|Niki Erina]], a year younger
 and unrelated despite the matching surname, handles chemistry (usually after
 Anna drags her out of bed or away from a minor lab fire). The youngest,
-[[rana-furuhata|Rana Furuhata]], logs their records and referees.
+[[rana-furuhata|Furuhata Rana]], logs their records and referees.
 
 When Anna and Erina clash over method, they don't hold a vote - they step onto
 the chalk ring on the [[red_winter_183_workshop|workshop]] mat, where Anna

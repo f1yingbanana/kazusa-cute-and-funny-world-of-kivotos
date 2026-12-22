@@ -1,5 +1,5 @@
 ---
-name: "Iori Shiromi"
+name: "Shiromi Iori"
 aliases: ["Iori", "Gehenna's field captain"]
 summary:
   "I took her down once when my temper got loose - and how easy it was is the part that bothers me."
@@ -7,7 +7,7 @@ relation: "someone I fought"
 learned: always known
 ---
 
-# Iori Shiromi
+# Shiromi Iori
 
 I took Iori down once when the other side of me got out, and how easily she went down is honestly the part that still bothers me. Definitely not looking for a repeat - with her or anyone else.
 

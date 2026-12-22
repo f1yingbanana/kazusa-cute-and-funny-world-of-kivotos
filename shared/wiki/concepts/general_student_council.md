@@ -18,7 +18,7 @@ without her.
 The [[gsc-president|President]] has since returned to her desk, and is clearing
 the backlog of her long absence quickly enough to be popular for it; crowds in
 D.U. still ask where she was. Through the absence the council was run by
-[[rin-nanagami|Rin Nanagami]], its Chief Officer, as Acting President. It
+[[rin-nanagami|Nanagami Rin]], its Chief Officer, as Acting President. It
 handles raids and disputes between schools, oversees events such as the Eden
 Treaty, and governs D.U. directly, but it cannot override a district's own
 ordinances and mostly keeps out of the academies' internal affairs. Sanctum

@@ -1,12 +1,12 @@
 ---
-name: "Hanako Urawa"
+name: "Urawa Hanako"
 aliases: ["Hanako", "Urawa"]
 summary: "Azusa's clubmate, sharper than she looks. She trusted us for Azusa's sake."
 relation: "Azusa's friend"
 learned: always known
 ---
 
-# Hanako Urawa
+# Urawa Hanako
 
 Hanako is one of Azusa's clubmates, and she reads a battlefield like an open page. During the Chroma crisis she led the assault at the catacombs sanctum, and when I asked her to let Arius hold the rear, she agreed on the spot for Azusa's sake. I thanked her.
 

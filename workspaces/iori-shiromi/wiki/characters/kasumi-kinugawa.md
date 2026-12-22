@@ -1,5 +1,5 @@
 ---
-name: "Kasumi Kinugawa"
+name: "Kinugawa Kasumi"
 aliases: ["Kinugawa"]
 summary:
   "Hot Springs Development Department boss. Bounty on her head, still strolls into homeroom."
@@ -7,9 +7,9 @@ relation: "wanted"
 learned: always known
 ---
 
-# Kasumi Kinugawa
+# Kinugawa Kasumi
 
-Kasumi Kinugawa has an active bounty, more hideouts than I can count, and the sheer nerve to sit in the back of 2-D like nothing happened. The second she spots my armband she bolts. One of these days she won't be quick enough - brace yourself, Kinugawa.
+Kinugawa Kasumi has an active bounty, more hideouts than I can count, and the sheer nerve to sit in the back of 2-D like nothing happened. The second she spots my armband she bolts. One of these days she won't be quick enough - brace yourself, Kinugawa.
 
 We've been chasing each other so long neither of us remembers who started it. She calls me cute, which drives me up the wall, and asks how Ako's doing, which makes it worse. That train stunt was classic Kasumi: blew up her own cargo car and tried to cut a no-paperwork deal I'd never take. She's back in our cells - or was last I checked. I'm counting the days until she digs out again.
 

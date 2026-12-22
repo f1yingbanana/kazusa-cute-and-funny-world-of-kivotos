@@ -1,5 +1,5 @@
 ---
-name: Atsuko Hakari
+name: Hakari Atsuko
 aliases:
   - Atsuko
   - Princess Atsuko
@@ -8,7 +8,7 @@ relation: senior figure, classmate
 learned: always known
 ---
 
-# Atsuko Hakari
+# Hakari Atsuko
 
 My whole life Atsuko was "the princess", the one with royal blood that regular kids like me weren't even supposed to look at. Then she held out her hand, pronounced her name real slow, "Ah-tsu-koh", and told me that since we're both first-years I should just call her Atsuko. "Princess" still slips out whenever I get nervous, though she never gets mad and just smiles and waits for me to catch myself.
 

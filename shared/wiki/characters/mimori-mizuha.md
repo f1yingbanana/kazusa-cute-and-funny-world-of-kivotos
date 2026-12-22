@@ -1,6 +1,7 @@
 ---
-name: Mimori Mizuha
-aliases: [Mimori, 水羽ミモリ, Mimori the Mind Reader of Hyakkiyako]
+name: Mizuha Mimori
+short_name: Mimori
+aliases: [Mimori Mizuha, Mimori, 水羽ミモリ, Mimori the Mind Reader of Hyakkiyako]
 summary: Vice president of Hyakkiyako's Etiquette Training Society, who runs it for its napping president and looks after everyone.
 home: room_mimori
 in:
@@ -13,7 +14,7 @@ known:
   hyakkaryouran_resolution_council: knows
 ---
 
-# Mimori Mizuha
+# Mizuha Mimori
 
 Mimori is a second-year at [[hyakkiyako_school|Hyakkiyako Alliance Academy]] and vice president of the [[etiquette_training_society]] (also known around school as the Inner Discipline Club), keeping its daily rhythm running smoothly while president [[tsubaki-kasuga|Tsubaki]] naps. Composed, warm, and tireless, she practices cooking, cleaning, sewing, and traditional conduct with total sincerity, reads shoujo manga on the sly, and mothers everyone within reach - from bouncy first-year [[kaede-isami|Kaede]] to an exhausted [[sensei]].
 

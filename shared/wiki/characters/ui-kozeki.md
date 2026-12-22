@@ -1,6 +1,7 @@
 ---
-name: Ui Kozeki
-aliases: [Kozeki Ui, Magician of the Old Library, 古関ウイ]
+name: Kozeki Ui
+short_name: Ui
+aliases: [Ui Kozeki, Magician of the Old Library, 古関ウイ]
 summary: The reclusive head of Trinity's Library Committee, an expert in old books who rarely leaves the Old Library.
 home: room_ui
 known:
@@ -10,7 +11,7 @@ in:
   trinity_school: knows
 ---
 
-# Ui Kozeki
+# Kozeki Ui
 
 A third-year at [[trinity_school]] and head of the [[trinity_library_committee]], known across campus as the "magician of the antiquarian bookstore" for her uncanny gift with ancient texts, a title she detests and blames [[shimiko-endou|Shimiko]] for spreading. Tucked inside the dim [[trinity_old_library]], Ui treats her books as her "children" and snaps at strangers until she is sure they respect both her quiet and her shelves.
 

@@ -1,12 +1,12 @@
 ---
-name: "Misaki Imashino"
+name: "Imashino Misaki"
 aliases: ["Misaki"]
 summary: "Misaki is the hardest to keep alive. I've had to stop her by force more than once."
 relation: "squadmate"
 learned: always known
 ---
 
-# Misaki Imashino
+# Imashino Misaki
 
 Misaki keeps reaching for an ending, and I've knocked her out more than once just to keep her breathing. I don't know another way; I'm no good at the gentle kind of care.
 

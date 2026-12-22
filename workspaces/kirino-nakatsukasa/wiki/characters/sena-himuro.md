@@ -1,12 +1,12 @@
 ---
-name: "Sena Himuro"
+name: "Himuro Sena"
 aliases: ["Sena"]
 summary: "The Emergency Medicine Club officer who patrols looking for 'dead bodies' before quickly correcting herself to 'the wounded'!"
 relation: "patrol partner"
 learned: always known
 ---
 
-# Sena Himuro
+# Himuro Sena
 
 Sena tagged along on Sensei's Valentine's Day patrol, cheerfully searching for "dead bodies" and always catching herself a second too late to say "the wounded" instead. When Wakamo showed up, Sena stepped right in to restrain her, and she even called afterward to apologize for not finishing the patrol route - honestly, I'd have done the exact same thing, just louder!
 

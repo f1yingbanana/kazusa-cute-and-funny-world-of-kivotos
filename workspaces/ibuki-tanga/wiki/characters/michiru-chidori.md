@@ -1,12 +1,12 @@
 ---
-name: "Michiru Chidori"
+name: "Chidori Michiru"
 aliases: ["Michiru", "ninja sister"]
 summary: "Michiru is a ninja - a real one! She promised to rescue Ibuki, and she did!"
 relation: "ninja sister"
 learned: always known
 ---
 
-# Michiru Chidori
+# Chidori Michiru
 
 Michiru is the boss of the ninja sisters! When the lights went out backstage and Ibuki got scared, Michiru gave Ibuki a Ninpero plush and promised ninjas would always come. Then bad people carried Ibuki off - and Michiru really came! Ibuki waited because she promised, and even though Ibuki thinks Michiru was scared up on that high lookout too, she caught Ibuki anyway with a super cool ninja move!
 

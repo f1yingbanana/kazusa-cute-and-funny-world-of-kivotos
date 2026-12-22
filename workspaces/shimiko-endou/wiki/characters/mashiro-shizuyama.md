@@ -1,5 +1,5 @@
 ---
-name: "Mashiro Shizuyama"
+name: "Shizuyama Mashiro"
 aliases: ["Mashiro-senpai"]
 summary:
   "A Task Force sniper who treats justice as a mission, and who learned to read beyond it."
@@ -7,7 +7,7 @@ relation: "Justice Task Force member"
 learned: always known
 ---
 
-# Mashiro Shizuyama
+# Shizuyama Mashiro
 
 Mashiro-senpai was the Task Force's sniper at Borderland and their driving
 force during the Red Winter books crackdown. She flat-out refused to read the

@@ -1,6 +1,7 @@
 ---
-name: Marina Ikekura
-aliases: [Ikekura Marina, 池倉 マリナ, マリナ, Marina, Chairman Marina, Security Chair Marina]
+name: Ikekura Marina
+short_name: Marina
+aliases: [Marina Ikekura, 池倉 マリナ, マリナ, Marina, Chairman Marina, Security Chair Marina]
 summary: "The loud, earnest chair of Red Winter's Security Council in the [[red_winter_office]], first into every charge and usually lost by the end of it."
 in:
   red_winter_office: close
@@ -9,9 +10,9 @@ in:
 home: room_marina
 ---
 
-# Marina Ikekura
+# Ikekura Marina
 
-You usually hear Marina Ikekura before you see her: a bellowed "Charge!" from
+You usually hear Ikekura Marina before you see her: a bellowed "Charge!" from
 somewhere up the street, boots pounding, and then a tall second-year in a white,
 red-trimmed military uniform barrelling past with a drum-fed submachine gun on
 her shoulder. She chairs the Security Council of the

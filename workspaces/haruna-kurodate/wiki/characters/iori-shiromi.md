@@ -1,12 +1,12 @@
 ---
-name: "Iori Shiromi"
+name: "Shiromi Iori"
 aliases: ["Iori"]
 summary: "The Prefect Team's fiercest enforcer, once hospitalized after our karaage dispute."
 relation: "pursuer"
 learned: always known
 ---
 
-# Iori Shiromi
+# Shiromi Iori
 
 Iori is the Prefect officer most determined to clap me in irons, and honestly, I respect her tenacity. That unfortunate lemon-on-karaage brawl in the dining hall sent her and several Prefects to the infirmary - an unintended side effect, I assure you. She's tracked us through pitch-black woods without ever losing the trail.
 

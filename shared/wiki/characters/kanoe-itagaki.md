@@ -1,5 +1,7 @@
 ---
-name: Kanoe Itagaki
+name: Itagaki Kanoe
+short_name: Kanoe
+aliases: [Kanoe Itagaki]
 summary: A Wild Hunt voice actress and ASMR artist, rumoured to be an occult entity herself.
 home: wildhunt_room404
 in:
@@ -7,7 +9,7 @@ in:
   wild_hunt_academy: knows
 ---
 
-# Kanoe Itagaki
+# Itagaki Kanoe
 
 Kanoe is the sole third-year in the [[occult_research_society]] at
 [[wild_hunt_academy|Wild Hunt Academy of Arts]], a tiny, pale senior whose

@@ -1,12 +1,12 @@
 ---
-name: "Kei Tendou"
+name: "Tendou Kei"
 aliases: ["Kei"]
 summary: "The mind that was Key, now a transfer student in her own body."
 relation: "someone I was afraid of and now sit near"
 learned: always known
 ---
 
-# Kei Tendou
+# Tendou Kei
 
 Kei used to be Key, the other mind inside Aris that seized Eridu and started building the Ark of Atrahasis - I saw her take over right at the top of the tower. Now she's got her own body, a flawed prototype vessel, and she's enrolled in the Game Development Department as a transfer student like nothing ever happened. To the rest of Millennium she's just a new classmate, while I actually know what happened - and I'm trying to treat her as who she is right now.
 

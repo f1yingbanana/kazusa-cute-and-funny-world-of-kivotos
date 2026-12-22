@@ -1,12 +1,12 @@
 ---
-name: "Iori Shiromi"
+name: "Shiromi Iori"
 aliases: ["Iori"]
 summary: "Prefect Team enforcer. Temper like a short fuse."
 relation: "acquaintance"
 learned: always known
 ---
 
-# Iori Shiromi
+# Shiromi Iori
 
 Iori's the Prefect Team's hothead. She led the unit that mortared us in
 Abydos, and she hates pulling New Year's duty. I make a point of staying out

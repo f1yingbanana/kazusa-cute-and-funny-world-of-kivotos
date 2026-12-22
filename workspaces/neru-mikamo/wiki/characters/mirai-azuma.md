@@ -1,12 +1,12 @@
 ---
-name: "Mirai Azuma"
+name: "Azuma Mirai"
 aliases: ["Mirai"]
 summary: "Ex-head of the Pseudoscience Club. Set up the Expo mess. Got away."
 relation: "enemy"
 learned: always known
 ---
 
-# Mirai Azuma
+# Azuma Mirai
 
 Mirai ran the Pseudoscience Club until Rio cut its budget and it went broke.
 Now she hates Rio, and Rio doesn't even remember her, which is about the most

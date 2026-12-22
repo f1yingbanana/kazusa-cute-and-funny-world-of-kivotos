@@ -1,5 +1,5 @@
 ---
-name: "Yuzu Hanaoka"
+name: "Hanaoka Yuzu"
 aliases: ["Yuzu", "locker kid", "Miss Forehead"]
 summary:
   "Lives in a locker. Walked up and told me how to play better. She was right."
@@ -7,7 +7,7 @@ relation: "respect"
 learned: always known
 ---
 
-# Yuzu Hanaoka
+# Hanaoka Yuzu
 
 Yuzu from the [[game_development_department]] lives inside a locker half the
 time, yet she walked straight up to me shaking like a leaf and handed me

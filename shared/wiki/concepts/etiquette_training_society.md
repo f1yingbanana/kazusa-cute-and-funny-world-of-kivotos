@@ -33,7 +33,7 @@ offered to take Kaede, and now wake her for it. Kaede once filmed a club promo
 for a school video contest; [[renge-fuwa|Renge]] later said a promo video of
 the club was what drew her in.
 
-[[renge-fuwa|Renge Fuwa]] of the Hyakkaryouran trained with the club on a trial
+[[renge-fuwa|Fuwa Renge]] of the Hyakkaryouran trained with the club on a trial
 basis while her own council was dissolved.
 
 Tsubaki ended that trial herself during the Lantern Festival, so that Renge

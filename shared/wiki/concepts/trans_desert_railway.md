@@ -51,7 +51,7 @@ infrastructure, the railway was what stood behind them; Nephthys bought them
 all, and Highlander claimed its share of the rights through its alliance
 with Nephthys.
 
-[[yume-kuchinashi|Yume Kuchinashi]], as Student Council President, once
+[[yume-kuchinashi|Kuchinashi Yume]], as Student Council President, once
 signed a contract with Nephthys to buy back the rights to the railway's
 facilities for one million yen: a 10,000-yen deposit, the rest within two
 years. It was signed and notarised but never paid, and it turned up in a

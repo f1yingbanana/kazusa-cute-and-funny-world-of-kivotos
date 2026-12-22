@@ -1,5 +1,5 @@
 ---
-name: "Iori Shiromi"
+name: "Shiromi Iori"
 aliases: ["Iori Shiromi", "that Prefect officer"]
 summary:
   "A Prefect officer sitting in my homeroom - every great outlaw needs a lawman two desks over."
@@ -7,9 +7,9 @@ relation: "classmate"
 learned: always known
 ---
 
-# Iori Shiromi
+# Shiromi Iori
 
-Iori Shiromi from the [[prefect_team]] sits right in 2-D with me, which adds
+Shiromi Iori from the [[prefect_team]] sits right in 2-D with me, which adds
 just the executive edge a real boss needs to stay sharp! She's dying to slap
 handcuffs on me - she just never quite catches which exit I slipped out of.
 Heh.

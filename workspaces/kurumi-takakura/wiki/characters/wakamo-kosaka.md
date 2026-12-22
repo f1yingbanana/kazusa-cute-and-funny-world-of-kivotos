@@ -1,12 +1,12 @@
 ---
-name: "Wakamo Kosaka"
+name: "Kosaka Wakamo"
 aliases: ["Wakamo", "the Fox of Calamity"]
 summary: "FOX arrested her and she still broke loose. Should've hit her harder."
 relation: "unfinished business"
 learned: always known
 ---
 
-# Wakamo Kosaka
+# Kosaka Wakamo
 
 FOX collared Wakamo, the "Fox of Calamity," back when SRT was still open. Then somebody conveniently stashed escape tools behind a tree and she slipped right out - Otogi says that's how it happened, and I believe her. Should've dealt with her way harder when we had the chance. I can't stand her and I don't bother pretending otherwise.
 

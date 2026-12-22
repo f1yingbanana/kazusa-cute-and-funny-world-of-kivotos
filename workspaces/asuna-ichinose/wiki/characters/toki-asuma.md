@@ -1,5 +1,5 @@
 ---
-name: "Toki Asuma"
+name: "Asuma Toki"
 aliases: ["Toki", "Zero-Four"]
 summary:
   "Used to shoot at each other, now she's on our team - gonna make her tons of
@@ -8,7 +8,7 @@ relation: "new teammate"
 learned: always known
 ---
 
-# Toki Asuma
+# Asuma Toki
 
 Toki was on the opposing side when we first met, and now she's officially
 ours! Still doesn't really know how to hang out for fun, so I'm dragging her

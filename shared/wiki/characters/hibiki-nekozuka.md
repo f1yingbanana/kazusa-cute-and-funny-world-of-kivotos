@@ -1,6 +1,7 @@
 ---
-name: Hibiki Nekozuka
-aliases: [Nekozuka Hibiki, 猫塚 ヒビキ, ヒビキ, Hibiki-chan]
+name: Nekozuka Hibiki
+short_name: Hibiki
+aliases: [Hibiki Nekozuka, 猫塚 ヒビキ, ヒビキ, Hibiki-chan]
 home: room_hibiki
 summary: A shy first-year inventor of Millennium's Engineering Department whose creations always hide a strange extra feature.
 in:
@@ -12,7 +13,7 @@ known:
   game_development_department: knows
 ---
 
-# Hibiki Nekozuka
+# Nekozuka Hibiki
 
 Hibiki is a quiet first-year at [[millennium_school]] and the resident builder
 of the [[engineering_department]]. Small, border-collie eared, and wearing

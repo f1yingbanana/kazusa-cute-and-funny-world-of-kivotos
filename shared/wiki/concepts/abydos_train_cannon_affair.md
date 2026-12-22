@@ -47,7 +47,7 @@ permits, and their overseer [[suou-asagiri|Suou]] took them back. She returned
 with the [[nephthys-butler|Nephthys officer]] who had raised Nonomi and the
 lawyer of a private fund of loan, pawn, auction and construction outfits that
 now held the bonds. The lawyer brought a contract found in Highlander storage:
-President [[yume-kuchinashi|Yume Kuchinashi]] of the old council had agreed to
+President [[yume-kuchinashi|Kuchinashi Yume]] of the old council had agreed to
 buy back the railway's facilities from Nephthys for one million yen, ten
 thousand down and the rest within two years. Unpaid but still valid, it kept
 the railway's "auxiliary facilities" from the fund. Sensei stopped Hoshino

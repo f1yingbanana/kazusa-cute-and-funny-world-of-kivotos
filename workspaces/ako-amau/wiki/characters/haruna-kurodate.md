@@ -1,12 +1,12 @@
 ---
-name: "Haruna Kurodate"
+name: "Kurodate Haruna"
 aliases: ["Haruna", "the Gourmet Research Society president"]
 summary: "Leader of the Gourmet Research Society. Explosive food critic, repeat offender."
 relation: "wanted delinquent"
 learned: always known
 ---
 
-# Haruna Kurodate
+# Kurodate Haruna
 
 Haruna blows up restaurants that offend her palate and calls it "gourmet
 research." She once kidnapped Fuuka right out of the Dining Hall over whether

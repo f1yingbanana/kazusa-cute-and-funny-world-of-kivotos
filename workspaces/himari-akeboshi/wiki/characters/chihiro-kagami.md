@@ -1,12 +1,12 @@
 ---
-name: "Chihiro Kagami"
+name: "Kagami Chihiro"
 aliases: ["Chii-chan", "Chihiro", "Chi", "little Chihiro"]
 summary: "Chii-chan: my ever-reliable deputy and the sorely needed conscience of Veritas."
 relation: "deputy"
 learned: always known
 ---
 
-# Chihiro Kagami
+# Kagami Chihiro
 
 I entrusted [[veritas]] to Chii-chan when I stepped aside, and I haven't
 regretted it for a second. She's sharp, level-headed, and the only soul

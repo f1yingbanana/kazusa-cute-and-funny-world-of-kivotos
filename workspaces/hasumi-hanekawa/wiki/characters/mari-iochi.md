@@ -1,12 +1,12 @@
 ---
-name: "Mari Iochi"
+name: "Iochi Mari"
 aliases: ["Mari"]
 summary: "The Sisterhood's gentle mediator, who kept the Halo Festival committee from tearing itself to pieces."
 relation: "fellow committee member"
 learned: always known
 ---
 
-# Mari Iochi
+# Iochi Mari
 
 Mari sat beside me for Trinity on the Halo Festival Executive Committee and smoothed over every argument I picked with Ako. She also staffed a lounge for lost kids and weary students - where one of my own Task Force members apparently went to ask what justice even means. Honestly, I probably should've been the one answering that.
 

@@ -1,12 +1,12 @@
 ---
-name: "Kei Tendou"
+name: "Tendou Kei"
 aliases: ["Kei", "Kei-Kei"]
 summary: "Key, the other mind inside Aris who erased herself to save her - and came back as our club's stern big sister."
 relation: "clubmate"
 learned: always known
 ---
 
-# Kei Tendou
+# Tendou Kei
 
 I insisted on calling her "Key" for a long time, after the locked folder in the G.BIBLE and the program that hijacked Eridu. Momoi kept calling her "Kei," which I thought was asking for trouble - until she erased herself on the Ark so Aris could survive breaking the barrier. After that, I stopped arguing about her name.
 

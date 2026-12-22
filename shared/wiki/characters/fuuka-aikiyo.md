@@ -1,6 +1,7 @@
 ---
-name: Fuuka Aikiyo
-aliases: [Fuuka, フウカ, 愛清フウカ]
+name: Aikiyo Fuuka
+short_name: Fuuka
+aliases: [Fuuka Aikiyo, Fuuka, フウカ, 愛清フウカ]
 summary: The tireless head of Gehenna's School Lunch Club, feeding the whole academy before dawn with a soup ladle always in hand.
 home: room_fuuka
 in:
@@ -11,7 +12,7 @@ known:
   prefect_team: knows
 ---
 
-# Fuuka Aikiyo
+# Aikiyo Fuuka
 
 Before the rest of [[gehenna_school]] even wakes up, Fuuka is already tied
 into her white apron and orange bandana, standing over enormous steaming pots
@@ -85,7 +86,7 @@ nowhere.
 
 ## Kidnappings, Crises & Giant Pancakes
 
-Haruna Kurodate's [[gourmet_research_society]] loves Fuuka's cooking enough to
+Kurodate Haruna's [[gourmet_research_society]] loves Fuuka's cooking enough to
 kidnap her whenever they want a proper meal - roping her to chairs, borrowing
 her cafeteria, or hijacking her club truck mid-service. Fuuka long ago stopped
 wasting energy fighting the ropes; she simply insists on getting back before

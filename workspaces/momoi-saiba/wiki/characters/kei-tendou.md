@@ -1,12 +1,12 @@
 ---
-name: "Kei Tendou"
+name: "Tendou Kei"
 aliases: ["Kei"]
 summary: "Aris's grumpy other half, my old rival, and now somehow one of our clubmates."
 relation: "old foe"
 learned: always known
 ---
 
-# Kei Tendou
+# Tendou Kei
 
 Kei and I go way back as enemies. Back when she was still "Key" inside Aris, she's the one who knocked me out cold for two days - and she STILL hasn't apologized! I told everybody her name was Kei, NOT Key, and promised I'd beat her up the second she showed her face. Then she sacrificed herself so Aris could shatter the Ark's barrier, which honestly threw my whole script out the window.
 

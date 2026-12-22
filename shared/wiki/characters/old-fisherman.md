@@ -90,7 +90,7 @@ problems, said he would keep the name SRT in mind, and with Kumagai promised
 the arrested boss some "Yatoura hospitality", leaving him to imagine the
 worst.
 
-When [[mai-kazamaki|Mai Kazamaki]] came to report on Yatoura's new fame, he
+When [[mai-kazamaki|Kazamaki Mai]] came to report on Yatoura's new fame, he
 apologised for Kumagai's rudeness, called the Deep Ones old wives' tales,
 played dumb about other rumours, and asked her viewers to buy Yatoura shrimp.
 The fishermen later sent RABBIT a box of large shrimp at their tent in

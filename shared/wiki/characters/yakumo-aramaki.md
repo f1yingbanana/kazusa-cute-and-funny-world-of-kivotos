@@ -1,6 +1,7 @@
 ---
-name: Yakumo Aramaki
-aliases: ["荒槇 ヤクモ", "Yakumo", "the Red Bear's editor-in-chief"]
+name: Aramaki Yakumo
+short_name: Yakumo
+aliases: [Yakumo Aramaki, "荒槇 ヤクモ", "Yakumo", "the Red Bear's editor-in-chief"]
 summary: "Head of Red Winter's [[publishing_department]] and editor of the Red Bear: a tiny, cunning dealmaker with a proposal for everything and a timetable in every pocket."
 in:
   publishing_department: close
@@ -11,9 +12,9 @@ known:
 home: room_yakumo
 ---
 
-# Yakumo Aramaki
+# Aramaki Yakumo
 
-Yakumo Aramaki looks like someone sent out to run an errand: a very small
+Aramaki Yakumo looks like someone sent out to run an errand: a very small
 third-year in a baggy light brown trench coat and a brown newsboy cap, a white
 backpack on her shoulders, hay-coloured hair in two messy low ponytails, and
 soft white dog ears and tail edged in grey. She lets people go on thinking so

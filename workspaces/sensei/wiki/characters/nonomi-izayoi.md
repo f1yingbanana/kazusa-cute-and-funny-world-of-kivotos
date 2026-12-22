@@ -1,12 +1,12 @@
 ---
-name: Nonomi Izayoi
+name: Izayoi Nonomi
 aliases: [Nonomi]
 summary: Abydos's sunny second-year, the Task Force's "snack president" and glue, who quietly walked away from an enormous fortune just to stay with her friends.
 relation: student
 learned: always known
 ---
 
-# Nonomi Izayoi
+# Izayoi Nonomi
 
 Nonomi was the very first Abydos student to decide I was okay. While the others were still debating whether an outsider could be trusted with their debt problem, she was already offering me her lap and her gold card. She smooths over every argument in that clubroom, chases Serika down the hall whenever Serika storms out, and keeps the snack shelf stocked straight out of her own pocket. She jokes about being the "snack president," though really she's holding an entire school together with biscuits and stubborn cheer.
 

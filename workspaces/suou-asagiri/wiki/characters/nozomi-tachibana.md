@@ -1,12 +1,12 @@
 ---
-name: Nozomi Tachibana
+name: Tachibana Nozomi
 aliases: [Nozomi, officer Tachibana, Dumb]
 summary: The louder half of the Control Center twins, who calls me a villain to my face whenever she gets the chance.
 relation: the twins I keep in line
 learned: always known
 ---
 
-# Nozomi Tachibana
+# Tachibana Nozomi
 
 Loud, reckless, and allergic to filing a single form on time. Nozomi acts as if
 a timetable outranks every permit in Kivotos and laughs "Pahyahyahya" while

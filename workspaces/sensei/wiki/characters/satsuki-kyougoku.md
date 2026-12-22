@@ -1,12 +1,12 @@
 ---
-name: "Satsuki Kyougoku"
+name: "Kyougoku Satsuki"
 aliases: ["Satsuki", "Director Satsuki"]
 summary: "Gehenna's hypnotist and head of information, who tries to blackmail, torment and hypnotise me, and is afraid of needles and the dark."
 relation: "student"
 learned: always known
 ---
 
-# Satsuki Kyougoku
+# Kyougoku Satsuki
 
 Satsuki's a third-year at [[gehenna_school]] and Director of the [[pandemonium_society]]'s [[gehenna_intelligence_committee|Intelligence Committee]]. She always arrives with a grand flourish, announces I'm the Society's future partner, and spends the rest of her visit trying to force a yes out of me - first with "blackmail" that turned out to be a list of completely harmless confessions, then with "torture" consisting of clipped nails, curry udon while wearing a white T-shirt, and an unskippable ad, and finally with hypnosis that never once worked until she accidentally put herself under at midnight.
 

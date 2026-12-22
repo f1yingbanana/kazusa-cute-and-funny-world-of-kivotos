@@ -1,12 +1,12 @@
 ---
-name: "Aris Tendou"
+name: "Tendou Aris"
 aliases: ["Aris"]
 summary: "The Game Development Department's newest member - and definitely not what she looks like on paper."
 relation: "friend of the club"
 learned: always known
 ---
 
-# Aris Tendou
+# Tendou Aris
 
 Aris came out of the Millennium Ruins. As far as the rest of school knows, she's
 just an ordinary student in the Game Development Department. I know better - they

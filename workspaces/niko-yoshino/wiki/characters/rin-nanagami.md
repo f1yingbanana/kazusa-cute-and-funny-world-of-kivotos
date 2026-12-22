@@ -1,12 +1,12 @@
 ---
-name: "Rin Nanagami"
+name: "Nanagami Rin"
 aliases: ["Rin", "the Chief Officer"]
 summary: "We hurt her people, and she's still the one holding the council together."
 relation: "someone we wronged"
 learned: always known
 ---
 
-# Rin Nanagami
+# Nanagami Rin
 
 I've barely spoken a word to her directly. Rin keeps the council running strictly by the book, and when Kaya wanted her out of the way, FOX went after her supporters first. The Board's Culture and Medical officers were still recovering when Kaya put Rin under house arrest using a letter we'd pulled from SCHALE's basement. I wasn't the one who kicked in Sanctum Tower's doors, yet I didn't stop it either - and I doubt Rin even knows my name.
 

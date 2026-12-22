@@ -1,12 +1,12 @@
 ---
-name: "Minori Yasumori"
+name: "Yasumori Minori"
 aliases: ["Minori"]
 summary: "Labor Party president. She respects the Front and wanted a revolution out of our book."
 relation: "Labor Party, opponent"
 learned: always known
 ---
 
-# Minori Yasumori
+# Yasumori Minori
 
 President of the Labor Party. She reads the Front's library books, which makes
 Momiji grateful and me twitchy. In the snowfields she wanted our Luna volume

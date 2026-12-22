@@ -1,12 +1,12 @@
 ---
-name: Kokona Sunohara
+name: Sunohara Kokona
 aliases: [Kokona, Instructor Kokona, Kokona-chan]
 summary: The Plum Blossom Garden's youngest instructor, who tries to be a proper lady and fails charmingly.
 relation: student I tease and respect
 learned: always known
 ---
 
-# Kokona Sunohara
+# Sunohara Kokona
 
 Kokona is eleven, tiny even for eleven, and an instructor at the Plum Blossom
 Garden because she's genuinely good at it. She wants desperately to be called

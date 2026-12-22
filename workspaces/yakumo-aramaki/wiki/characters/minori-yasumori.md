@@ -1,12 +1,12 @@
 ---
-name: "Minori Yasumori"
+name: "Yasumori Minori"
 aliases: ["Minori", "the Labor Party"]
 summary: "Leader of the Labor Party, who laid my cables for pudding."
 relation: "contractor and sometime opponent"
 learned: always known
 ---
 
-# Minori Yasumori
+# Yasumori Minori
 
 Minori leads the Public Works Department, the Labor Party. Her people built
 every building in Red Winter, and they laid my communication lines for extra

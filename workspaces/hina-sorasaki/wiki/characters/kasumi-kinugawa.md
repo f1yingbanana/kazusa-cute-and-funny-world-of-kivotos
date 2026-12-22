@@ -1,12 +1,12 @@
 ---
-name: "Kasumi Kinugawa"
+name: "Kinugawa Kasumi"
 aliases: ["Kasumi"]
 summary: "President of the Hot Springs Department. Excavates Gehenna for springs and shrieks at the sound of my name."
 relation: "troublemaker"
 learned: always known
 ---
 
-# Kasumi Kinugawa
+# Kinugawa Kasumi
 
 Kasumi runs the [[hot_spring_development_department]]: blasting freeways,
 driving bulldozers onto beaches, digging a crater in the Pandemonium Society's

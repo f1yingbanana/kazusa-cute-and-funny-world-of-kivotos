@@ -1,12 +1,12 @@
 ---
-name: "Miyu Kasumizawa"
+name: "Kasumizawa Miyu"
 aliases: ["Miyu", "RABBIT 4"]
 summary: "Everyone forgets Miyu's there. I make sure I'm never one of them."
 relation: "my sniper"
 learned: always known
 ---
 
-# Miyu Kasumizawa
+# Kasumizawa Miyu
 
 Miyu is the sharpest shot in the platoon and the easiest person in Kivotos to
 lose sight of, so I count her first at every single roll call. When she gets

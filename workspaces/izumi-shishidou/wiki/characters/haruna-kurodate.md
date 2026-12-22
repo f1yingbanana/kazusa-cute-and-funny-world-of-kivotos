@@ -1,5 +1,5 @@
 ---
-name: "Haruna Kurodate"
+name: "Kurodate Haruna"
 aliases: ["Haruna", "President"]
 summary:
   "Haruna always tracks down the coolest eats! I'll try literally anything she puts in front of me!"
@@ -7,7 +7,7 @@ relation: "club president"
 learned: always known
 ---
 
-# Haruna Kurodate
+# Kurodate Haruna
 
 Haruna always finds the coolest hidden spots and the wildest dishes, and I eat every single bite - even when everybody else goes pale! The ultimate flavor's waiting out there somewhere, and we're gonna find it together!
 

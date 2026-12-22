@@ -1,12 +1,12 @@
 ---
-name: "Rana Furuhata"
+name: "Furuhata Rana"
 aliases: ["Rana", "the kid", "Vice-Vice"]
 summary: "Our youngest. Hacks, pokes, breaks things, and refs the mat with a shotgun."
 relation: "youngest of the class"
 learned: always known
 ---
 
-# Rana Furuhata
+# Furuhata Rana
 
 Rana's twelve - smallest of the three of us - handles the old punch cards and
 records, and has a loud opinion on plenty of stuff she's never even tried.

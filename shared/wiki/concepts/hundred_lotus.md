@@ -14,7 +14,7 @@ The Hundred Lotus, also called the White Lotus, is a navy blue Type 38 Arisaka
 rifle with a black barrel and receiver, handed down through every president of
 the [[hyakkaryouran_resolution_council]] since its founder, the prophet
 [[kuzunoha]]. It is the Authority of the President: whoever carries it leads the
-council. [[nagusa-goryou|Nagusa Goryou]] carries it now.
+council. [[nagusa-goryou|Goryou Nagusa]] carries it now.
 
 Students call it the legendary exorcist spell gun, and the council shows it on
 its website. The legend says that its holder can exorcise ghosts, and that only
@@ -35,12 +35,12 @@ with the title.
 
 ## Whose hands it passed through
 
-When [[ayame-nanakado|Ayame Nanakado]] left, some months before the Lantern
+When [[ayame-nanakado|Nanakado Ayame]] left, some months before the Lantern
 Festival, she gave the Authority to her vice president, Nagusa, who
 would only call herself acting president.
 
 When the former president Ayame disappeared and Nagusa left the council, she
-handed it to [[kikyou-kiryuu|Kikyou Kiryuu]]. Nagusa took it up again during the
+handed it to [[kikyou-kiryuu|Kiryuu Kikyou]]. Nagusa took it up again during the
 Lantern Festival crisis ([[hyakkaryouran_crisis]]) and raised it against Shuro of
 [[natures_beauty]], crying as she did. It worked anyway.
 

@@ -48,7 +48,7 @@ General Student Council's press conferences and public-service films.
   a runaway Highlander train, which people blame Kronos for chasing
   ([[highlander_mystery_train]]), and a New Year camping ground in the Higashi
   Alps ([[higashi_alps_mural_scare]]).
-- The live interview in which the new model Tsukuyo Oono said she would keep
+- The live interview in which the new model Oono Tsukuyo said she would keep
   modelling ([[hyakkiyako_fashion_show]]), and the opening of Trinity's new
   public beach, at the Tea Party's invitation ([[summer_sky_promise]]).
 - Yatoura Village's sudden fame, for "Good Morning Kivotos"

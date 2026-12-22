@@ -1,12 +1,12 @@
 ---
-name: "Fubuki Nemugaki"
+name: "Nemugaki Fubuki"
 aliases: ["Fubuki"]
 summary: "Valkyrie Public Safety cop who didn't even buy the robot alligator story."
 relation: "sarcastic cop"
 learned: always known
 ---
 
-# Fubuki Nemugaki
+# Nemugaki Fubuki
 
 Fubuki didn't even believe her own boss about the alligator at first, then had the nerve to lecture me that better life choices would've kept me out of cuffs - which, fine, isn't totally wrong. When I demanded an apology from Valkyrie afterward, she shrugged and said I looked like the likeliest suspect anyway. I let it go, though a real apology wouldn't have killed her.
 

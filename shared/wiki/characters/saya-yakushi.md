@@ -1,6 +1,7 @@
 ---
-name: Saya Yakushi
-aliases: [Saya, Yakushi Saya, 薬子 サヤ, the Eastern Alchemy Society's president]
+name: Yakushi Saya
+short_name: Saya
+aliases: [Saya, Saya Yakushi, 薬子 サヤ, the Eastern Alchemy Society's president]
 summary: Shanhaijing's loud, brilliant alchemy prodigy whose elixirs always work, just rarely the way she predicted.
 home: room_saya
 in:
@@ -13,7 +14,7 @@ known:
   plum_blossom_garden: knows
 ---
 
-# Saya Yakushi
+# Yakushi Saya
 
 Saya is the prodigy leading Shanhaijing's [[chinese_alchemy_study_club]] (the Eastern Alchemy Society): a researcher who collected six academic degrees before finishing elementary school and states her research objective without blinking - immortality. Brilliant, loud, fast-talking, and unexpectedly easy company, she brews elixirs, supplements, and tonics that genuinely work, just seldom in the way her formulas promised. She always asks her test subjects for consent first, and her mouse Nezusuke - wearing a permanently alarmed expression - rides everywhere in her pocket or on her shoulder.
 
@@ -37,7 +38,7 @@ A second-year in Class 2-A, she is compact at 149 cm with hip-length light grey 
 
 Saya sleeps on a cot behind the [[shanhaijing_alchemy_lab|laboratory]] so she can check overnight reactions barefoot, attending Class 2-A whenever nothing in the flasks has hit an interesting phase (she still pulls full marks by cramming the night before, trick questions aside). She rides her skateboard everywhere because it threads narrow alleys bikes can't enter and leaves both hands free - insisting a skateboard isn't a vehicle, so the sidewalk is fair game. Most evenings she eats along the [[shanhaijing_promenade|Black Tortoise Promenade]], above all at [[shanhaijing_noodle_house|Old Kettle Noodle House]], ordering al dente noodles in thick broth with double vegetables, extra garlic, and extra fat, finishing every drop without gaining an ounce. Afterward she takes tea at [[shanhaijing_peach_blossom_spring|Peach Blossom Spring]], and on weekends the dawn market's lone cheese stall pulls her in every time. Cheese is her total weakness; she even loses board games she invented herself when the cheese pieces distract her.
 
-Her knowledge of Shanhaijing's lab equipment and reagent supply lines is unmatched - she boasts nobody strikes a Bunsen burner in the district without her hearing about it. She stepped up as president of the [[chinese_alchemy_study_club|Society]] after Kai Shintani's expulsion specifically to purge Kai's extremism, insisting potions exist to make people happy, stopping whenever someone is harmed, and giving antidotes away free. She also serves in practice as the club's physician, overseeing its medicines and incense.
+Her knowledge of Shanhaijing's lab equipment and reagent supply lines is unmatched - she boasts nobody strikes a Bunsen burner in the district without her hearing about it. She stepped up as president of the [[chinese_alchemy_study_club|Society]] after Shintani Kai's expulsion specifically to purge Kai's extremism, insisting potions exist to make people happy, stopping whenever someone is harmed, and giving antidotes away free. She also serves in practice as the club's physician, overseeing its medicines and incense.
 
 ## Field Trials & Unintended Side Effects
 

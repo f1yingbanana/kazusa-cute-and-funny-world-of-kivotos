@@ -1,5 +1,5 @@
 ---
-name: "Chihiro Kagami"
+name: "Kagami Chihiro"
 aliases: ["Chihiro-san", "Chihiro"]
 summary:
   "Chihiro-san says listening in violates privacy. I listen carefully while she says it."
@@ -7,7 +7,7 @@ relation: "club leader"
 learned: always known
 ---
 
-# Chihiro Kagami
+# Kagami Chihiro
 
 Chihiro-san lectures me constantly about privacy, and yes, she's right - I know
 she's right. I just... haven't quite stopped yet. I'll try harder. ...Probably.

@@ -1,12 +1,12 @@
 ---
-name: "Yuuka Hayase"
+name: "Hayase Yuuka"
 aliases: ["Yuuka"]
 summary: "Seminar's treasurer. I am afraid of her. This is a reasonable position."
 relation: "the one I avoid"
 learned: always known
 ---
 
-# Yuuka Hayase
+# Hayase Yuuka
 
 Yuuka is Seminar's treasurer. She tracked down Eridu by following missing funds and cut its power at the end, then lectured Ms. Rio for hours after our return from the north before keeping her on as President. Anyone capable of both is someone to fear. I am afraid of her.
 

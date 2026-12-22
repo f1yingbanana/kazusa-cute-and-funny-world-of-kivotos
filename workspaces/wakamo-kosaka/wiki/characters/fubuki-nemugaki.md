@@ -1,5 +1,5 @@
 ---
-name: "Fubuki Nemugaki"
+name: "Nemugaki Fubuki"
 aliases: ["Fubuki", "the donut officer"]
 summary:
   "A Valkyrie officer who stood in my path on Valentine's Day and looked genuinely crestfallen when I slipped away."
@@ -7,7 +7,7 @@ relation: "pursuer"
 learned: always known
 ---
 
-# Fubuki Nemugaki
+# Nemugaki Fubuki
 
 Fubuki was one of the two Valkyrie officers who went to Sensei asking for help with the Valentine's Day patrol, and one of the faces blocking the street when I marched down it. She looked thoroughly unenthusiastic about working that shift, which honestly made me like her a little. She was quite upset when I walked out of custody, and I'm afraid she's going to be upset plenty more times.
 

@@ -1,5 +1,5 @@
 ---
-name: "Reisa Uzawa"
+name: "Uzawa Reisa"
 aliases: ["Reisa-chan", "Reisa"]
 summary:
   "My classmate in 1-C. A knight's romance, definitely. Maybe two. She'd finish
@@ -8,7 +8,7 @@ relation: "classmate"
 learned: always known
 ---
 
-# Reisa Uzawa
+# Uzawa Reisa
 
 Reisa-chan's in Class 1-C with me, and the very first time I met her I
 thought: a knight's romance, definitely - the kind with a solemn vow on every

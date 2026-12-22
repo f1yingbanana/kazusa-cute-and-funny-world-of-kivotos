@@ -1,12 +1,12 @@
 ---
-name: "Izuna Kuda"
+name: "Kuda Izuna"
 aliases: ["Izuna"]
 summary: "My super fast ninja classmate in 1-A whom I chased all the way across the Cherry Blossom Festival!"
 relation: "classmate, the ninja"
 learned: always known
 ---
 
-# Izuna Kuda
+# Kuda Izuna
 
 Izuna is in Class 1-A with me! The very first time I saw her she was sprinting down the shopping street tossing smoke bombs, so Mimori-senpai and I chased after her thinking the Mouryo had hired a ninja to wreck the festival. Then she bumped into Sensei, who actually helped her get away, which made me super mad at the time! Nowadays she's just Izuna, chasing her dream of becoming the top ninja in town and obsessing over period dramas I don't really get. Zero hard feelings between us now, and I really wanna teach her Mushiqueen because she'd totally treat every duel like a top-secret mission!
 

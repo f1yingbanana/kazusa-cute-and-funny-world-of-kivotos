@@ -1,5 +1,5 @@
 ---
-name: "Kaguya Urushibara"
+name: "Urushibara Kaguya"
 aliases: ["Kaguya", "the Peking Opera lead"]
 summary:
   "President of the Peking Opera Club, who dressed a coup up as theater until I called it out first."
@@ -7,7 +7,7 @@ relation: "opponent, briefly"
 learned: always known
 ---
 
-# Kaguya Urushibara
+# Urushibara Kaguya
 
 Kaguya leads Shanhaijing's Peking Opera Club, and she tried staging a full coup under the guise of a dramatic performance. Coming from Red Winter, I recognized a coup the instant the curtains parted and talked her down on the spot, and to her credit she took defeat with admirable grace.
 

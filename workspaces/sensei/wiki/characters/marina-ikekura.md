@@ -1,12 +1,12 @@
 ---
-name: Marina Ikekura
+name: Ikekura Marina
 aliases: [Marina, Security Chair Marina]
 summary: "Red Winter's earnest Security Council chair, who spots spies behind every bush, gets lost on her own campus, and calls me the second anything goes sideways."
 relation: student
 learned: always known
 ---
 
-# Marina Ikekura
+# Ikekura Marina
 
 Marina is easily the most sincere student I know, and the worst at hiding it. She runs Red Winter's Security Council with the bark of a drill sergeant and the navigational instincts of someone holding a map upside down. To her, there's a spy behind every missing pudding, stray footprint, or unfamiliar adult stepping through the school gate. The very day we met she put me down as suspect number one, then practically in the same breath offered me a medal for passing her inspection. It was hard not to feel a little fond of her after that.
 

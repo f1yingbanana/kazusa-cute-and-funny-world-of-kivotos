@@ -1,12 +1,12 @@
 ---
-name: "Iroha Natsume"
+name: "Natsume Iroha"
 aliases: ["Iroha"]
 summary: "The Pandemonium Society officer stuck cleaning up after Makoto - and auditing us on her orders."
 relation: "council officer"
 learned: always known
 ---
 
-# Iroha Natsume
+# Natsume Iroha
 
 Iroha's the one sensible person trapped in Makoto's office, and she knows it -
 leaving her with a bone-deep exhaustion I recognize immediately. When Makoto

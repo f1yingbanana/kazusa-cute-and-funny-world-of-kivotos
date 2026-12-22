@@ -1,12 +1,12 @@
 ---
-name: "Pina Asahina"
+name: "Asahina Pina"
 aliases: ["Pina"]
 summary: "Izuna's dormmate at Kawabata and nightly rival for the TV remote - ninja dramas versus gangster flicks! Nin nin!"
 relation: "TV rival"
 learned: always known
 ---
 
-# Pina Asahina
+# Asahina Pina
 
 Pina's in Class 1-A with Izuna and lives at the [[hyakkiyako_kawabata_house]] too! Every single night we clash for control of the parlor TV: Izuna wants ninja dramas, Pina wants gangster movies. Pina insists gangsters and ninjas live by the exact same code of loyalty, so we're practically kindred spirits, and Izuna totally agrees! Still doesn't mean she's getting the remote, though!
 

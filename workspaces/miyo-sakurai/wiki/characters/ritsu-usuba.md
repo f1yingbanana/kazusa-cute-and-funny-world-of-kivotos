@@ -1,12 +1,12 @@
 ---
-name: "Ritsu Usuba"
+name: "Usuba Ritsu"
 aliases: ["Ritsu"]
 summary: "Much easier on my nerves than Fuyu. She pitches in cheerfully and knows when to stay quiet."
 relation: "clubmate"
 learned: always known
 ---
 
-# Ritsu Usuba
+# Usuba Ritsu
 
 Ritsu's much easier to be around than Fuyu. She's eager to help and knows when to keep quiet, even if she insists on scaling the outside of buildings instead of taking the stairs.
 

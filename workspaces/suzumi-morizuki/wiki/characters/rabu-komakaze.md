@@ -1,5 +1,5 @@
 ---
-name: "Rabu Komakaze"
+name: "Komakaze Rabu"
 aliases: ["Rabu", "the Splash Helmet captain"]
 summary:
   "Captain of the Splash Helmet Gang. I mistook her for the culprit at Borderland, and she turned out to be chasing the same scammer."
@@ -7,7 +7,7 @@ relation: "unexpected ally"
 learned: always known
 ---
 
-# Rabu Komakaze
+# Komakaze Rabu
 
 Rabu leads the [[splash_helmet_gang]]. At Borderland we assumed her gang had gathered to stir up trouble, when in reality they were tracking down the exact same counterfeit seller we were. She looks out for her members - enough to make me wonder what "vigilante" even means, if a gang captain can end up doing the same work.
 

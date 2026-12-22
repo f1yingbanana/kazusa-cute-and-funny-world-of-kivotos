@@ -1,12 +1,12 @@
 ---
-name: "Koharu Shimoe"
+name: "Shimoe Koharu"
 aliases: ["Koharu"]
 summary: "Task Force first-year who denies reading the sample. A customer in denial."
 relation: "Trinity Task Force"
 learned: always known
 ---
 
-# Koharu Shimoe
+# Shimoe Koharu
 
 Koharu is a first-year who helps the Task Force and the Library Committee both,
 depending on the hour. She wants more of the book and can't bring herself to say

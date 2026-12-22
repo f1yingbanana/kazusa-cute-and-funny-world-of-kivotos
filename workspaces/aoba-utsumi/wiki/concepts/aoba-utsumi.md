@@ -1,5 +1,5 @@
 ---
-name: "Aoba Utsumi"
+name: "Utsumi Aoba"
 summary: "What I actually know from the repair shop and the yard, and how I know it."
 learned: always known
 ---

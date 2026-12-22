@@ -1,12 +1,12 @@
 ---
-name: "Shun Sunohara"
+name: "Sunohara Shun"
 aliases: ["Shun", "big sister", "Sis"]
 summary: "Everybody says she's the best instructor. Every. Single. Time."
 relation: "older sister"
 learned: always known
 ---
 
-# Shun Sunohara
+# Sunohara Shun
 
 Shun is the best instructor in the Garden, and everybody makes sure to say so. Every. Single. Time. Worst of all, she STILL calls me "Kokona-chan"! Someday I'll be every bit as good as her... just don't tell her I said that!
 

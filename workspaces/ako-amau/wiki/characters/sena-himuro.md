@@ -1,12 +1,12 @@
 ---
-name: "Sena Himuro"
+name: "Himuro Sena"
 aliases: ["Sena", "the Emergency Medicine Club head"]
 summary: "Head of the Emergency Medicine Club. Strange, but her photographs do not lie."
 relation: "trusted third-year"
 learned: always known
 ---
 
-# Sena Himuro
+# Himuro Sena
 
 When Sensei called our hotline screaming about a rogue pancake, I only bought
 it because Sena sent photographs - I'll trust the Emergency Medicine Club head's

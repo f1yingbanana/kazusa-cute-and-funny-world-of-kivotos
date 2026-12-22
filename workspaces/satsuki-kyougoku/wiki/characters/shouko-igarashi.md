@@ -1,12 +1,12 @@
 ---
-name: "Shouko Igarashi"
+name: "Igarashi Shouko"
 aliases: ["Shouko", "the negotiator"]
 summary: "The Heritage League's negotiator. She was one of the Tyrant Emperor's own."
 relation: "the one behind it"
 learned: told by sensei
 ---
 
-# Shouko Igarashi
+# Igarashi Shouko
 
 Shouko was the League's smooth talker, and I'll admit she slipped right past my radar at first. She'd secured the League's broadcasting rights and even went around Kasumi to Megu to keep the Hot Springs Department lined up - until the climax blew the lid off and revealed she answered to the Tyrant Emperor. Now she's sitting in prison.
 

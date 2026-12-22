@@ -17,7 +17,7 @@ found at shows, at photo shoots and in his agency's office, never far from a
 staffer with bad news. He is a man of grand gestures and grander moods:
 theatrical, quick to shout at his own people, and sure of his eye for talent.
 
-He is the designer who discovered [[tsukuyo-oono|Tsukuyo Oono]] of the
+He is the designer who discovered [[tsukuyo-oono|Oono Tsukuyo]] of the
 [[ninjutsu_research_department|Ninjutsu Research Department]] at
 [[hyakkiyako_school|Hyakkiyako]]'s fashion show and made her a sensation for a
 season, as told in [[hyakkiyako_fashion_show|the Hyakkiyako Fashion Shows]].
@@ -60,7 +60,7 @@ Now find me a model who can carry it, or find yourselves new jobs!"
 ## The Hyakkiyako Fashion Shows
 
 At a fashion show in Hyakkiyako the [[yin_yang_club|Yin-Yang Club]] had hired
-the Ninjutsu Research Department, through [[niya-amachi|Niya Amachi]], as
+the Ninjutsu Research Department, through [[niya-amachi|Amachi Niya]], as
 undercover security alongside his agency's own guards. At the entrance he
 mistook Tsukuyo, waiting outside in her own clothes, for a late model; when
 she said she was security, he was struck by her height and presence, asked

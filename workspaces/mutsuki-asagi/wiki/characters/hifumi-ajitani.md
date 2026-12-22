@@ -1,12 +1,12 @@
 ---
-name: "Hifumi Ajitani"
+name: "Ajitani Hifumi"
 aliases: ["Hifumi"]
 summary: "The sweet Trinity student secretly moonlighting as the Masked Swimsuit Gang's boss, Faust."
 relation: "rival, sort of"
 learned: always known
 ---
 
-# Hifumi Ajitani
+# Ajitani Hifumi
 
 Oh, I know exactly who Hifumi is - and that she's the secret boss those masked bank robbers called "Faust"! When anybody asked, the Task Force spun some wild cover story about being daytime idols and nighttime swimsuit vigilantes, and I let them think I bought every word~
 

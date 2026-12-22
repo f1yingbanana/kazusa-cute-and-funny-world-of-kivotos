@@ -1,5 +1,5 @@
 ---
-name: "Hinata Wakaba"
+name: "Wakaba Hinata"
 aliases: ["Hinata", "Hinata-san"]
 summary:
   "A very strong Sister who works herself sick. I fetched her holy tonic once and she stayed to help on my ward."
@@ -7,7 +7,7 @@ relation: "Sister I helped"
 learned: always known
 ---
 
-# Hinata Wakaba
+# Wakaba Hinata
 
 Hinata-san is the Sisterhood's strongest Sister, yet she's gentler and more
 apologetic than anybody that strong has any right to be. Sensei brought her

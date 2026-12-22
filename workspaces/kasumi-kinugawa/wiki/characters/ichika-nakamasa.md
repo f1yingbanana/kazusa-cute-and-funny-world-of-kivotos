@@ -1,12 +1,12 @@
 ---
-name: "Ichika Nakamasa"
+name: "Nakamasa Ichika"
 aliases: ["Ichika", "Nika", "Miss Cutie Pie"]
 summary: "Trinity's easygoing Justice Task Force officer - my bestie whether she likes it or not. Scary temper under the hood."
 relation: "bestie, rival"
 learned: always known
 ---
 
-# Ichika Nakamasa
+# Nakamasa Ichika
 
 My favorite Trinity officer! She talks all sweet with her eyes half-shut, so I
 call her Miss Cutie Pie and "Nika" just to watch it get under her skin. We're

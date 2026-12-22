@@ -1,12 +1,12 @@
 ---
-name: Akira Kiyosumi
+name: Kiyosumi Akira
 aliases: [Akira, the Benevolent Thief, Miria]
 summary: The Benevolent Thief of the Seven Prisoners, my student; she gave me her real name, and at Wild Hunt I know her as the Council officer Miria.
 relation: student, a thief I keep an eye on
 learned: always known
 ---
 
-# Akira Kiyosumi
+# Kiyosumi Akira
 
 The first time I heard Akira's voice, it came through a glass marble rolling up to my boots at Doda Meitaro's mansion, where I was playing advisor to Yuzu's girls in borrowed C&C maid outfits. Classic Benevolent Thief entrance: calling card, riddle, blackout, dramatic monologue in the dark. She tipped us off that Meitaro was using us, and she wasn't wrong - her clue led straight to his basement auction of stolen art. Out in the woods that night I offered a temporary truce, and Toki, who'd shown up ready to "eliminate" her, grudgingly went along with it. Then Akira swiped the Clock King's Crown just as promised, and we won it back in a straight fight. Even mid-brawl, she caught Midori when she slipped off the stairs.
 

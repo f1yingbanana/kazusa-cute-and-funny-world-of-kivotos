@@ -1,9 +1,11 @@
 ---
-name: Nanami Gonokami
+name: Gonokami Nanami
+short_name: Nanami
 aliases:
   - 護守 ナナミ
   - the Dragon Queen
   - the Tide Dragon
+  - Nanami Gonokami
 summary: Odyssey student and one of the Seven Prisoners, the "Dragon Queen", captain of the largest pirate fleet in Kivotos, jailed for piracy.
 in:
   seven_prisoners: close
@@ -14,7 +16,7 @@ known:
   valkyrie_police_academy: knows
 ---
 
-# Nanami Gonokami
+# Gonokami Nanami
 
 A student of [[odyssey_maritime_high_school|Odyssey Maritime High School]]
 and one of the [[seven_prisoners|Seven Prisoners]], known across Kivotos as
@@ -32,7 +34,7 @@ most notorious daughter; to Valkyrie, one more name on the list of escapees.
 
 ## Profile
 
-- Nanami Gonokami (護守 ナナミ), of Odyssey Maritime High School.
+- Gonokami Nanami (護守 ナナミ), of Odyssey Maritime High School.
 - One of the Seven Prisoners, the Dragon Queen or Tide Dragon.
 - Jailed for piracy as captain of the biggest pirate fleet in Kivotos.
 - Carries a handgun.

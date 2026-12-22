@@ -1,12 +1,12 @@
 ---
-name: "Sumire Otohana"
+name: "Otohana Sumire"
 aliases: ["Sumire"]
 summary: "Trains everybody hard - so we built her a squat machine to match."
 relation: "athlete client"
 learned: always known
 ---
 
-# Sumire Otohana
+# Otohana Sumire
 
 Sumire runs the Athletics Training Club, and we built her a squat machine
 complete with shackles and a posture lock. Think about that posture lock every

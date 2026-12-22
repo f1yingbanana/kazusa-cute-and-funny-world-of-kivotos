@@ -76,7 +76,7 @@ The squad swept the sites of four earlier victims in the heat, at
 [[business_district_3|Business District 3]], a demolition site in a closed
 zone, the [[tsukiten_outer_market|Tsukiten Outer Market]] and a highway
 overpass, and found nothing. Sensei turned up as "SCHALE EATS" with cold
-drinks. On the overpass they met [[natsuki-asakusa|Natsuki Asakusa]] of
+drinks. On the overpass they met [[natsuki-asakusa|Asakusa Natsuki]] of
 [[hyakkiyako_rickshaw_club|Hyakkiyako's Rickshaw Club]], out scouting routes
 beyond Hyakkiyako. She knew the "white scarecrow" at once: the kunekune of
 Hyakkiyako's countryside, which rickshaw pullers take for the heat haze, a

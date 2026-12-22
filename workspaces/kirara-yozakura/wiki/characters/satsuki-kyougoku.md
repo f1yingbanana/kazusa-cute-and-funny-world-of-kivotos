@@ -1,12 +1,12 @@
 ---
-name: "Satsuki Kyougoku"
+name: "Kyougoku Satsuki"
 aliases: ["Satsuki"]
 summary: "Tall Pandemonium girl with the coin who tried hypnotizing us! Super funny - and weirdly smart too."
 relation: "curious senior"
 learned: always known
 ---
 
-# Satsuki Kyougoku
+# Kyougoku Satsuki
 
 Satsuki's the senior with the coin on a string who swung it at us in the
 shelter saying we were getting sleepy! I totally played along 'cause it was the

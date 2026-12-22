@@ -1,12 +1,12 @@
 ---
-name: Aoi Oki
+name: Oki Aoi
 aliases: [Aoi, Chief of Finance]
 summary: "The council's Chief of Finance - intimidating, razor-exact, and the one who censured Rin."
 relation: senior officer
 learned: always known
 ---
 
-# Aoi Oki
+# Oki Aoi
 
 I always call her Chief of Finance and instinctively straighten my posture whenever she walks in. Every single form has to be spotless for her - every digit, every stamp, every seal.
 

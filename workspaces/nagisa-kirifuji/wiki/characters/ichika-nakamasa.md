@@ -1,12 +1,12 @@
 ---
-name: "Ichika Nakamasa"
+name: "Nakamasa Ichika"
 aliases: ["Ichika-san", "Ichika"]
 summary: "A Justice Task Force second-year who brought back the first Tea Party's teacup set, in pieces, and apologised as if she had broken Trinity."
 relation: "junior I am fond of"
 learned: always known
 ---
 
-# Ichika Nakamasa
+# Nakamasa Ichika
 
 Ichika-san is cheerful, conscientious and very anxious not to disappoint me.
 I asked the Justice Task Force to fetch a relic, the teacup set from the very

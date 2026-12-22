@@ -1,12 +1,12 @@
 ---
-name: Renge Fuwa
+name: Fuwa Renge
 aliases: [Renge]
 summary: The Hyakkaryouran's hotheaded loudmouth, who swallowed every lie whole and called me a snake.
 relation: enemy
 learned: always known
 ---
 
-# Renge Fuwa
+# Fuwa Renge
 
 All fiery bravado - touching in its own simple-minded way. She thought my village tour was wonderful, treated the hot spring like a girls' getaway, and never doubted the fake Ayame for half a second. The instant Kikyou unmasked me, she shrieked that I was a conniving, cruel snake and charged headlong without the Hundred Lotus and without Sensei - so I put her down right alongside Kikyou.
 

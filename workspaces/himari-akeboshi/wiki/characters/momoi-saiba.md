@@ -1,12 +1,12 @@
 ---
-name: Momoi Saiba
+name: Saiba Momoi
 aliases: [Momoi]
 summary: The noisy half of the Game Development twins, who wandered into the ruins on my hint and returned with Aris.
 relation: junior
 learned: always known
 ---
 
-# Momoi Saiba
+# Saiba Momoi
 
 Momoi asks the blunt question everyone else is too polite to touch. Out on the
 Glacial Sea, she asked Rio straight to her face whether she'd still sacrifice

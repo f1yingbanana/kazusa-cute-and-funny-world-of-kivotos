@@ -1,8 +1,10 @@
 ---
-name: Suou Asagiri
+name: Asagiri Suou
+short_name: Suou
 aliases:
   - Suou
   - 朝霧 スオウ
+  - Suou Asagiri
 summary: "A senior of Highlander's Supervisory Office who oversees railway operations and scolds the Tachibana sisters."
 home: room_suou
 in:
@@ -12,7 +14,7 @@ known:
   nephthys_group: knows
 ---
 
-# Suou Asagiri
+# Asagiri Suou
 
 Suou works in the [[highlander_supervisory_office]] of [[highlander_railroad_academy]], overseeing railway operations and arriving to stop conflicts on the lines. She treats [[hikari-tachibana]] and [[nozomi-tachibana]] with weary older-sister patience, scolding them because she worries.
 

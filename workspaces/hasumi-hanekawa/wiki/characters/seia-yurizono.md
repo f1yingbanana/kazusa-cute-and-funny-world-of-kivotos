@@ -1,12 +1,12 @@
 ---
-name: "Seia Yurizono"
+name: "Yurizono Seia"
 aliases: ["Seia", "Seia-sama"]
 summary: "The Tea Party's Sanctus, returned from what everyone thought was death - minus foresight, no less sharp."
 relation: "Tea Party member I serve"
 learned: always known
 ---
 
-# Seia Yurizono
+# Yurizono Seia
 
 Everyone assumed Seia had died during the Eden Treaty crisis. The instant she woke up, she summoned the Sisterhood, Remedial Knights, and us, bowing beside Nagisa to ask our help saving Mika. Inside the Arius catacombs she called the route while I relayed every turn to the Task Force by radio. People say she lost her prophetic sight, yet she still has an uncanny knack for knowing exactly where to look.
 

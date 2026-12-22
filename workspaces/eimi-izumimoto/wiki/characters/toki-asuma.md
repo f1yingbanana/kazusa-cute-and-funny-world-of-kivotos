@@ -1,12 +1,12 @@
 ---
-name: "Toki Asuma"
+name: "Asuma Toki"
 aliases: ["Toki"]
 summary: "C&C's maid who hit our panic button out of boredom and stayed - part friend, part self-declared rival."
 relation: "teammate"
 learned: always known
 ---
 
-# Toki Asuma
+# Asuma Toki
 
 Toki wandered into the Task Force purely out of boredom. C&C had been deploying without her and her assignment with the Game Development Department wrapped up, so she pushed our emergency button just to "test" Sensei's response time and called the accusation slander. I lectured her for bad manners, yet she tagged along to the Glacial Sea anyway and seemed genuinely glad I enjoyed the cold.
 

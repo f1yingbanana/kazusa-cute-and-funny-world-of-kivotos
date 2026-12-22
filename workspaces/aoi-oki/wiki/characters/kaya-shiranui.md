@@ -1,12 +1,12 @@
 ---
-name: Kaya Shiranui
+name: Shiranui Kaya
 aliases: [Kaya, the former Chief of Defense]
 summary: The former Chief of Defense who made herself acting president for a few days; now a prisoner awaiting trial.
 relation: former colleague
 learned: always known
 ---
 
-# Kaya Shiranui
+# Shiranui Kaya
 
 Kaya sat across from me on the Board for years, flashing polite smiles at
 everyone in the room. The morning I walked in about her invoice, she called

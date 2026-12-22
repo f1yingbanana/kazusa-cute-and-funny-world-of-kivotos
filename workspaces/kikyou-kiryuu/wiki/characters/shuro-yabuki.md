@@ -1,12 +1,12 @@
 ---
-name: "Shuro Yabuki"
-aliases: ["Shuro", "Yabuki Shuro"]
+name: "Yabuki Shuro"
+aliases: ["Shuro", "Shuro Yabuki"]
 summary: "Nature's Beauty's bard, who planted the idea of sending Yukari home in my head. I answered by dropping her through a stage floor."
 relation: "enemy, of a kind"
 learned: always known
 ---
 
-# Shuro Yabuki
+# Yabuki Shuro
 
 Before the Lantern Festival, Shuro quietly seeded rumors into all three of us: the succession contest for Yukari, the pursuit of lost youth for Renge, and for me the conviction that Yukari ought to be sent home. Acting on that impulse was my own responsibility, not hers, yet I have not forgotten who placed the blade in my hand. On the plaza stage I cut off her line of retreat and dropped her cleanly through the floor, though she tore a page from her tome and escaped.
 

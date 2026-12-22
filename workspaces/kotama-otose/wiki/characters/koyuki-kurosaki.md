@@ -1,12 +1,12 @@
 ---
-name: "Koyuki Kurosaki"
+name: "Kurosaki Koyuki"
 aliases: ["Koyuki-san", "Koyuki"]
 summary: "A gifted provoker - she, Hare-san, and I teamed up for one memorable night."
 relation: "sometime ally"
 learned: always known
 ---
 
-# Koyuki Kurosaki
+# Kurosaki Koyuki
 
 Koyuki-san is Seminar's headache and, for one night at least, our ally. She's
 a genuinely gifted provoker - almost as good at rattling people as I am at

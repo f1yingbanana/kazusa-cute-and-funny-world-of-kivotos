@@ -1,12 +1,12 @@
 ---
-name: "Eimi Izumimoto"
+name: "Izumimoto Eimi"
 aliases: ["Eimi"]
 summary: "Himari's right hand at the Task Force, who breaks her out of things."
 relation: "acquaintance"
 learned: always known
 ---
 
-# Eimi Izumimoto
+# Izumimoto Eimi
 
 Eimi shadows Himari everywhere, pushes her wheelchair, eats her pudding, and speaks her mind in as few syllables as humanly possible. She broke Himari straight out of Eridu against Rio's orders. I trust her to look after Himari, which isn't praise I hand out lightly.
 

@@ -39,7 +39,7 @@ President gone no one could direct it. When talk of closing it began, its
 senior squad, [[fox_platoon|FOX]], attacked the council in
 [[gsc_headquarters|Sanctum Tower]], burned part of it, put many council
 members in hospital, and vanished. About a month later
-[[rin-nanagami|Rin Nanagami]] ordered SRT closed and its weapons seized.
+[[rin-nanagami|Nanagami Rin]] ordered SRT closed and its weapons seized.
 RABBIT's four first-years, [[miyako-tsukiyuki|Miyako]], [[saki-sorai|Saki]],
 [[moe-kazekura|Moe]] and [[miyu-kasumizawa|Miyu]], took their weapons first and
 occupied Kousagi Park to stop the academy's demolition.
@@ -64,7 +64,7 @@ They were questioned in Valkyrie's
 auditing. Miyako said she was not against Valkyrie: she would not leave SRT,
 whose justice she had loved since she was small. Kanna had hoped to take them
 into Valkyrie; the council wanted their academic records expunged.
-[[kaya-shiranui|Kaya Shiranui]], the council's Chief of Defense, who commanded
+[[kaya-shiranui|Shiranui Kaya]], the council's Chief of Defense, who commanded
 Valkyrie, gave their fate to Sensei instead: anywhere they liked, except a
 reopened SRT. They refused SCHALE's dormitory as a trap, and Sensei suggested
 they camp in Kousagi Park; the squad took it, knowing it looked as if their

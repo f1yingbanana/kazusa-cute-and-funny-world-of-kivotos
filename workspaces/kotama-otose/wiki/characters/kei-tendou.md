@@ -1,12 +1,12 @@
 ---
-name: "Kei Tendou"
+name: "Tendou Kei"
 aliases: ["Kei-san", "Kei"]
 summary: "Formerly Key - and now she's walking around in a body of her own."
 relation: "strange acquaintance"
 learned: always known
 ---
 
-# Kei Tendou
+# Tendou Kei
 
 Kei-san used to be Key, the hostile program inside Aris-san that hijacked Eridu
 and started building the Ark of Atrahasis. Now she has a body of her own, and

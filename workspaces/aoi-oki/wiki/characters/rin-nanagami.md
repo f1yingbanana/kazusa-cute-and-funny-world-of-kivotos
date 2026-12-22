@@ -1,12 +1,12 @@
 ---
-name: Rin Nanagami
+name: Nanagami Rin
 aliases: [Rin, Chief Officer]
 summary: "The Chief Officer: the colleague I censured, the one I trust most, and a friend I have to force to rest."
 relation: friend, colleague
 learned: always known
 ---
 
-# Rin Nanagami
+# Nanagami Rin
 
 On duty she's "Chief Officer," and that's what I call her. Whenever I slip up
 and say "Rin," I catch myself right away, and she has the grace to pretend

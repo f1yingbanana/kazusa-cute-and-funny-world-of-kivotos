@@ -1,12 +1,12 @@
 ---
-name: "Satsuki Kyougoku"
+name: "Kyougoku Satsuki"
 aliases: ["Satsuki"]
 summary: "Director of the Intelligence Committee I used to sit on - and the lone senior untouched by the broadcast."
 relation: "old colleague"
 learned: always known
 ---
 
-# Satsuki Kyougoku
+# Kyougoku Satsuki
 
 Satsuki runs the [[gehenna_intelligence_committee|Intelligence Committee]] for
 the Pandemonium Society now, complete with her swinging coin and talk of

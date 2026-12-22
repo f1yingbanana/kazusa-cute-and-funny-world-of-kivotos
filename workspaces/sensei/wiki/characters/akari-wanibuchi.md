@@ -1,12 +1,12 @@
 ---
-name: "Akari Wanibuchi"
+name: "Wanibuchi Akari"
 aliases: ["Akari", "Wanibuchi"]
 summary: "A calm Gehenna third-year who eats like a bottomless pit and drags me to every table in Kivotos."
 relation: "student, dining companion"
 learned: always known
 ---
 
-# Akari Wanibuchi
+# Wanibuchi Akari
 
 Akari's a third-year at Gehenna, part of the Gourmet Research Society, and the undefeated champion of the shopping district's New Year eating contest. Soft-spoken, always smiling, ending half her sentences on a happy little lilt, she's somehow both impeccably polite and completely ruthless toward whatever's on her plate. She's also one of the few students around who can actually drive, so the School Lunch Club's truck usually ends up "borrowed" by her.
 

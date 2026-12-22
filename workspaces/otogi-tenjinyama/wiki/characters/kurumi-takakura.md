@@ -1,12 +1,12 @@
 ---
-name: "Kurumi Takakura"
+name: "Takakura Kurumi"
 aliases: ["Kurumi", "our point woman"]
 summary: "Easily one of the sharpest point women around - who also swears I'm the one stealing salmon roe inarizushi."
 relation: "squadmate"
 learned: always known
 ---
 
-# Kurumi Takakura
+# Takakura Kurumi
 
 Kurumi's fast, reads room layouts like a comic book, and never loses her head. We bicker nonstop, and neither of us would dream of quitting because dead silence would be way worse. Oh, and she got dropped by a first-year - yeah, I'm dining out on that one for years.
 

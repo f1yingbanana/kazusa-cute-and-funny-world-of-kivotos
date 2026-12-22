@@ -1,12 +1,12 @@
 ---
-name: Ui Kozeki
+name: Kozeki Ui
 aliases: [Ui]
 summary: The Library Committee's president, who lives in the Old Library with her "children", shouts at the door, and lets me in.
 relation: student
 learned: always known
 ---
 
-# Ui Kozeki
+# Kozeki Ui
 
 I first met Ui holding a box of shredded scripture crumbs with Hinata bawling beside me. She shrieked at the mess, called it a Trinity treasure, and wasn't exaggerating. Once she cooled down she took the restoration job anyway, sending us on two impossible fetch quests - moss glue scraped off old window frames and holy tonic from a hospital - plus a third errand for a limited-edition cake "for brain sugar" that turned out to be pure spite. She can't stand sweets. She admitted that at the end of the night when I showed up with a lemon smoothie instead, and requested an iced Americano next time. That was our first meeting, and she finished it by inviting me back, so I've kept showing up ever since.
 

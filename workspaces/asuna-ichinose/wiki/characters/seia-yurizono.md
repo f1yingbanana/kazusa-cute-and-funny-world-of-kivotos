@@ -1,12 +1,12 @@
 ---
-name: "Seia Yurizono"
+name: "Yurizono Seia"
 aliases: ["Seia"]
 summary: "Trinity's honored guest at the Expo - told Karin and me to drop all the stiff titles!"
 relation: "guest"
 learned: always known
 ---
 
-# Seia Yurizono
+# Yurizono Seia
 
 Met Seia as a guest at the Millennium Expo! Seminar had Karin and me guiding
 and guarding her, and I kept calling her "honored guest" until she told us to

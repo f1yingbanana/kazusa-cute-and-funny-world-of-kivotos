@@ -1,12 +1,12 @@
 ---
-name: "Ayane Okusora"
+name: "Okusora Ayane"
 aliases: ["Ayane", "Ayane-chan"]
 summary: "Abydos's quiet organizer, who read the real oath beside me at the Halo Festival and later sat next to me on the bridge."
 relation: "colleague I admire"
 learned: always known
 ---
 
-# Ayane Okusora
+# Okusora Ayane
 
 Ayane-chan read the athletes' oath at the Halo Festival straight off the page, just as written. I read mine... with a few personal flourishes. Watching her admire how poised I seemed right before her face turned utterly betrayed was delightful. Still, I meant every word at SCHALE later when I told her she's stronger than me for fighting so long for her school - she reminds me very much of a dear friend.
 

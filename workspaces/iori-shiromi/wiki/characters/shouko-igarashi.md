@@ -1,5 +1,5 @@
 ---
-name: "Shouko Igarashi"
+name: "Igarashi Shouko"
 aliases: ["Shouko"]
 summary:
   "The League's negotiator - turned out to be a Tyrant Emperor follower. Locked up now."
@@ -7,9 +7,9 @@ relation: "betrayer"
 learned: always known
 ---
 
-# Shouko Igarashi
+# Igarashi Shouko
 
-Shouko Igarashi was the League's negotiator. She helped talk Makoto around, got the Prefect Team playing nice with the League, and the whole time she was working for the Tyrant Emperor's legacy. Didn't spot it myself, and she fooled Hina too.
+Igarashi Shouko was the League's negotiator. She helped talk Makoto around, got the Prefect Team playing nice with the League, and the whole time she was working for the Tyrant Emperor's legacy. Didn't spot it myself, and she fooled Hina too.
 
 ## Notes
 

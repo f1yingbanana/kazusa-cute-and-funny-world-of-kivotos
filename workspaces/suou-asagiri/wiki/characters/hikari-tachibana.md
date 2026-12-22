@@ -1,12 +1,12 @@
 ---
-name: Hikari Tachibana
+name: Tachibana Hikari
 aliases: [Hikari, officer Tachibana, Dumber]
 summary: The sleepy half of the Control Center twins, who refers to herself in the third person and pockets hydrazine.
 relation: the twins I keep in line
 learned: always known
 ---
 
-# Hikari Tachibana
+# Tachibana Hikari
 
 Half asleep, deadpan, and forever referring to herself as "Hikari" as though
 speaking of a third party. Because she stays quiet, people underestimate her,

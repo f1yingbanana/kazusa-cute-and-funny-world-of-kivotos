@@ -1,12 +1,12 @@
 ---
-name: "Izuna Kuda"
+name: "Kuda Izuna"
 aliases: ["Izuna"]
 summary: "Izuna joined after me yet she's already light-years ahead at ninjutsu - I-I admire her so much!"
 relation: "clubmate"
 learned: always known
 ---
 
-# Izuna Kuda
+# Kuda Izuna
 
 Izuna joined the club after I did, and yet she's... genuinely incredible! Her ninjutsu is so natural and dazzling it almost makes me dizzy. She talks about her "lord" nonstop - that's actually how I first heard about [[sensei]] - and I really hope I can catch up to her even a tiny bit someday.
 

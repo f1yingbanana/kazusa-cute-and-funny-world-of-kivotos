@@ -1,12 +1,12 @@
 ---
-name: "Rio Tsukatsuki"
+name: "Tsukatsuki Rio"
 aliases: ["Rio", "President Rio"]
 summary: "Seminar's president. We once wanted the same things for Millennium."
 relation: "former collaborator"
 learned: always known
 ---
 
-# Rio Tsukatsuki
+# Tsukatsuki Rio
 
 Rio, Himari, and I used to tackle Millennium's problems side by side, and back then I genuinely thought we shared the same principles. We don't speak anymore. Rio makes every call alone, plugs everyone else into her equations, and calls that taking responsibility; Himari trades insults with her in sewer metaphors; I keep my head down and keep the servers upright.
 

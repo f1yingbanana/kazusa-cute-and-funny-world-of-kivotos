@@ -1,12 +1,12 @@
 ---
-name: "Kei Tendou"
+name: "Tendou Kei"
 aliases: ["Kei", "Key"]
 summary: "Aris's other half, and whoever that encrypted Key folder was about."
 relation: "someone I don't really get"
 learned: always known
 ---
 
-# Kei Tendou
+# Tendou Kei
 
 Kei is the girl who used to be "Key." Turns out that locked Key folder I spotted
 in the G.BIBLE - the one I couldn't crack open - belonged to her.

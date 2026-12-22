@@ -1,12 +1,12 @@
 ---
-name: Shuro Yabuki
+name: Yabuki Shuro
 aliases: [Shuro, little one, my little bard]
 summary: Nature's Beauty's dearest bard, the weeping, boastful child I keep at my side and entrusted with her first tome.
 relation: my girl
 learned: always known
 ---
 
-# Shuro Yabuki
+# Yabuki Shuro
 
 Shuro is the dearest treasure I keep, and I do not use that word carelessly, owning as little as I do that was not seized from someone else. She is noisy, quick to weep, sulking in shadowed corners one instant and swaggering across a stage the next, and nearly every tale she drafts unravels in its final act. None of that troubles me, for every line she pens is written for my eyes. When her schemes crumble she runs home to me in tears, and I dry her cheeks gently - because a storyteller denied comfort soon lays down her pen.
 

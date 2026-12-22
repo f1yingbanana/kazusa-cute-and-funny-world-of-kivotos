@@ -1,12 +1,12 @@
 ---
-name: "Otogi Tenjinyama"
+name: "Tenjinyama Otogi"
 aliases: ["Otogi", "FOX 4"]
 summary: "Wonderful company, and an absolute menace to Kurumi's blood pressure."
 relation: "squadmate"
 learned: always known
 ---
 
-# Otogi Tenjinyama
+# Tenjinyama Otogi
 
 Otogi makes everything look effortless and raids [[kurumi-takakura|Kurumi]]'s plate without a flicker of guilt - and honestly, I've never once stepped in to stop her. Beneath all the teasing, she cares far more seriously about FOX and Yukino than she'll ever let on.
 

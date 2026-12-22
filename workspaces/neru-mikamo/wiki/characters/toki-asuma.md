@@ -1,5 +1,5 @@
 ---
-name: "Toki Asuma"
+name: "Asuma Toki"
 aliases: ["Toki", "Zero-Four"]
 summary:
   "Fought us for Rio. Now she's C&C. Grudges are grudges, but she's ours."
@@ -7,7 +7,7 @@ relation: "new teammate"
 learned: always known
 ---
 
-# Toki Asuma
+# Asuma Toki
 
 Toki was on the other side back when she worked for [[rio-tsukatsuki|Rio]]. After Rio vanished, she
 had nowhere to go, so I brought her into [[cleaning_and_clearing|C&C]]. I still remember the old fights.

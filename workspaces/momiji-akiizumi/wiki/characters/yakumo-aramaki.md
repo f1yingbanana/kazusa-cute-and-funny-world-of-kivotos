@@ -1,12 +1,12 @@
 ---
-name: "Yakumo Aramaki"
+name: "Aramaki Yakumo"
 aliases: ["Yakumo", "the director"]
 summary: "Runs the Publishing Department like a sharp business and loves her contracts; I respect her more than Meru does."
 relation: "printer and creditor"
 learned: always known
 ---
 
-# Yakumo Aramaki
+# Aramaki Yakumo
 
 Yakumo heads the Publishing Department, which prints almost everything in Red
 Winter, including the Front's books. She talks about budgets and profit margins

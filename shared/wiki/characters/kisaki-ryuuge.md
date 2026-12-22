@@ -1,6 +1,7 @@
 ---
-name: Kisaki Ryuuge
-aliases: [Ryuuge Kisaki, 竜華 キサキ]
+name: Ryuuge Kisaki
+short_name: Kisaki
+aliases: [Kisaki Ryuuge, 竜華 キサキ]
 summary: The president of Shanhaijing's Genryumon, tiny, unhurried, and quietly commanding behind a trail of medicinal incense.
 home: room_kisaki
 in:
@@ -11,11 +12,11 @@ known:
   red_winter_office: knows
 ---
 
-# Kisaki Ryuuge
+# Ryuuge Kisaki
 
-Kisaki Ryuuge sits at the head of the [[xuanlong_office]], the Genryumon, governing [[shanhaijing_senior_secondary_school]] from the red-pillared halls of its Old Palace. Tiny at 142 cm and dressed in a black dragon-embroidered qipao beneath a long pinstriped coat, she moves without haste and never has to raise her voice to quiet a room. Wherever she settles, a censer of medicinal incense is lit beside her, and her formal verdicts close with the weight of tradition: "That is the will of Ryuuge Kisaki, President of Genryumon."
+Ryuuge Kisaki sits at the head of the [[xuanlong_office]], the Genryumon, governing [[shanhaijing_senior_secondary_school]] from the red-pillared halls of its Old Palace. Tiny at 142 cm and dressed in a black dragon-embroidered qipao beneath a long pinstriped coat, she moves without haste and never has to raise her voice to quiet a room. Wherever she settles, a censer of medicinal incense is lit beside her, and her formal verdicts close with the weight of tradition: "That is the will of Ryuuge Kisaki, President of Genryumon."
 
-Appointed in her second year after her predecessor's fall, a full year earlier than custom expects, Kisaki wasted no time establishing her authority; one of her first acts as president was the swift expulsion of [[kai-shintani|Kai Shintani]]. Officially a student of Class 3-A, she is kept from most lessons by petitions and council affairs. Shanhaijing addresses her as "Madam" and knows well that her constitution is delicate: she tires quickly in the summer heat, eats like a bird, and keeps her public outings brief, though rumors still swirl around her fondness for tea ceremonies and the occasional discreet excursion beyond the palace gates.
+Appointed in her second year after her predecessor's fall, a full year earlier than custom expects, Kisaki wasted no time establishing her authority; one of her first acts as president was the swift expulsion of [[kai-shintani|Shintani Kai]]. Officially a student of Class 3-A, she is kept from most lessons by petitions and council affairs. Shanhaijing addresses her as "Madam" and knows well that her constitution is delicate: she tires quickly in the summer heat, eats like a bird, and keeps her public outings brief, though rumors still swirl around her fondness for tea ceremonies and the occasional discreet excursion beyond the palace gates.
 
 Under her rule, Genryumon has begun the careful, contested work of opening Shanhaijing to the wider world. She bowed in person to apologize to the Black Tortoise Promenade, invited Red Winter's council for a historic exchange visit, and stood down Kai when the expelled alchemist returned. Even so, Shanhaijing delights in gossiping about its dignified Madam, lately over her "secret" dawn exercises in [[shanhaijing_white_tiger_park|White Tiger Park]], which went on quietly until half the academy showed up to stretch alongside her.
 

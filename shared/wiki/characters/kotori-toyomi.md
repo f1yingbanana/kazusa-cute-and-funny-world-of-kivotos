@@ -1,6 +1,7 @@
 ---
-name: Kotori Toyomi
-aliases: [Toyomi Kotori, 豊見 コトリ, コトリ, Walking Encyclopedia]
+name: Toyomi Kotori
+short_name: Kotori
+aliases: [Kotori Toyomi, 豊見 コトリ, コトリ, Walking Encyclopedia]
 home: room_kotori
 summary: A talkative first-year engineer at Millennium, the "Walking Encyclopedia" who will explain anything at length.
 in:
@@ -8,7 +9,7 @@ in:
   millennium_school: knows
 ---
 
-# Kotori Toyomi
+# Toyomi Kotori
 
 Kotori is a first-year in [[millennium_school]]'s [[engineering_department]],
 universally known around campus as the "Walking Encyclopedia." Ask her why a

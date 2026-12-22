@@ -1,5 +1,5 @@
 ---
-name: "Saori Joumae"
+name: "Joumae Saori"
 aliases: ["Joumae-san"]
 summary:
   "She shot Sensei, and she was Azusa-chan's old leader. She comes to Trinity for classes now, and I'm trying to be okay with it."
@@ -7,7 +7,7 @@ relation: "hard to forgive"
 learned: always known
 ---
 
-# Saori Joumae
+# Joumae Saori
 
 Joumae-san led the [[arius_squad]], and she's the one who shot [[sensei]] during the Eden Treaty. She was [[azusa-shirasu|Azusa-chan]]'s leader back in Arius, too. Now she walks the Arius students to exam classes at the old school building, and Sensei forgave her - so I'm, um, really trying to be okay with that. For Azusa-chan.
 

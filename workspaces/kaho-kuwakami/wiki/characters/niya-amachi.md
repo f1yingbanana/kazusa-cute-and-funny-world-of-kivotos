@@ -1,12 +1,12 @@
 ---
-name: "Niya Amachi"
+name: "Amachi Niya"
 aliases: ["President Niya", "the President", "Niya"]
 summary: "President Niya delegates and I execute, which isn't a complaint so much as our actual organizational chart."
 relation: "club president"
 learned: always known
 ---
 
-# Niya Amachi
+# Amachi Niya
 
 President Niya understands Hyakkiyako better than almost anyone alive, and she dodges paperwork with that exact same level of genius. By now I've stopped waiting around for her to take action; the second it's clear she isn't lifting a finger, I handle it myself so the club stays upright. Still, I would deeply appreciate it if she stopped triggering crises right in the middle of my filing hours.
 

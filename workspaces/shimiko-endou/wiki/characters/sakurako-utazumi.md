@@ -1,5 +1,5 @@
 ---
-name: "Sakurako Utazumi"
+name: "Utazumi Sakurako"
 aliases: ["Sakurako"]
 summary:
   "The Sister who was to read the scripture aloud. She doesn't know what almost happened."
@@ -7,7 +7,7 @@ relation: "Sister who doesn't know"
 learned: always known
 ---
 
-# Sakurako Utazumi
+# Utazumi Sakurako
 
 Sakurako was supposed to read the first part of the scripture in the old
 language before hundreds, and I was afraid for her. The worst case was that

@@ -1,5 +1,5 @@
 ---
-name: "Mine Aomori"
+name: "Aomori Mine"
 aliases: ["Mine-san", "Captain Mine"]
 summary:
   "The Remedial Knights captain who refuses to let me walk home alone after dark."
@@ -7,7 +7,7 @@ relation: "friend"
 learned: always known
 ---
 
-# Mine Aomori
+# Aomori Mine
 
 Mine-san says the Knights never walk alone at night, so she walks me home herself! She leads the Remedial Knights and is always so sure of what's right. She sang alongside Mari and Sakurako-sama in the carnival too, which still amazes me. She's accused the Sisterhood of running on secrets and losing students' trust - and honestly, she has a point. Since I happen to know a few of those secrets, I never quite know what to say back to her.
 

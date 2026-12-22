@@ -1,6 +1,7 @@
 ---
-name: Hoshino Takanashi
-aliases: [Takanashi Hoshino, 小鳥遊 ホシノ]
+name: Takanashi Hoshino
+short_name: Hoshino
+aliases: [Hoshino Takanashi, 小鳥遊 ホシノ]
 summary: A sleepy third-year at Abydos High School who chairs its Foreclosure Task Force. Since the Train Cannon Affair she is also Abydos's Student Council President.
 home: room_hoshino
 in:
@@ -12,7 +13,7 @@ known:
   problem_solver_68: knows
 ---
 
-# Hoshino Takanashi
+# Takanashi Hoshino
 
 Hoshino is the last third-year left at [[abydos_school]], chair of the [[foreclosure_task_force]], and - since the [[abydos_train_cannon_affair|Train Cannon Affair]] - President of the [[abydos_student_council|Abydos Student Council]], a seat that stood empty for two years after she served as its last vice president. She yawns through half the day, complains about her creaky old bones like an overworked uncle, and disappears to nap wherever a patch of sunlight lands. Give her a whale notebook or an aquarium brochure, though, and the sleepy grin sharpens fast - and when trouble reaches her school, she is the one standing out front with her shield raised.
 
@@ -28,7 +29,7 @@ Small, with hip-length pink hair and heterochromatic eyes (one blue, one orange)
 - **Outfit:** Abydos uniform worn loose and lazy - no blazer, top two buttons undone, slack tie - tucked into a black-and-gray pleated skirt, fingerless black tracking gloves, a buckled tactical brace, white socks, and navy-blue sneakers with white laces and soles.
 - **Primary Weapon:** *Eye of Horus*, a two-tone Beretta 1301 Tactical semi-automatic shotgun with a black vent-ribbed 21" Comp barrel, bolt carrier, and tubular magazine (+3 Nordic Extension Tube), white body with pink accents, extended choke tube, Mesa Tactical top rail, polymer side saddle for spare buckshot rounds, and Abydos's insignia on the cheek rest. No matter how lazy she acts, she never skimps on maintaining it.
 - **Shield & Backup:** *Iron Horus*, a collapsible ballistic shield with a white strap housing extra buckshot rounds and a backup Beretta 92FS pistol for when things turn truly ugly.
-- **Posts & Stored Gear:** President of the [[abydos_student_council|Abydos Student Council]] (formerly vice president under [[yume-kuchinashi|Yume Kuchinashi]]) and founder/chair of the [[foreclosure_task_force|Foreclosure Task Force]]. Her locker in the [[abydos_student_council_room|old student council room]] holds a bulletproof vest, spare sidearms, heavy gear, and a clean, folded old combat uniform.
+- **Posts & Stored Gear:** President of the [[abydos_student_council|Abydos Student Council]] (formerly vice president under [[yume-kuchinashi|Kuchinashi Yume]]) and founder/chair of the [[foreclosure_task_force|Foreclosure Task Force]]. Her locker in the [[abydos_student_council_room|old student council room]] holds a bulletproof vest, spare sidearms, heavy gear, and a clean, folded old combat uniform.
 
 ## Naps, Whales & Abydos Life
 
@@ -38,7 +39,7 @@ She founded the Task Force with Nonomi and [[shiroko-sunaookami|Shiroko]] in the
 
 ## What She Has Lived Through
 
-Hoshino arrived at Abydos as a sharp-tongued, hot-tempered first-year spoiling for a fight when enrollment was in single digits and the school kept retreating from the encroaching sand. She drifted into becoming vice president under Yume Kuchinashi, the council's only other member; when Yume died in the desert and Hoshino found her, Hoshino locked the council room for two years, shouldered everything alone, and refused the presidency. Her friends now know that history from her own mouth (see [[abydos_train_cannon_affair]]).
+Hoshino arrived at Abydos as a sharp-tongued, hot-tempered first-year spoiling for a fight when enrollment was in single digits and the school kept retreating from the encroaching sand. She drifted into becoming vice president under Kuchinashi Yume, the council's only other member; when Yume died in the desert and Hoshino found her, Hoshino locked the council room for two years, shouldered everything alone, and refused the presidency. Her friends now know that history from her own mouth (see [[abydos_train_cannon_affair]]).
 
 - **[[foreclosure_task_force_crisis|The Foreclosure Task Force Crisis]]:** She planned the strike on the Helmet Gang's camp, sliced open the Stygian Bank's security in the [[masked_swimsuit_gang]] heist, and ordered the cash left behind - then signed herself away to clear most of the debt, leaving a resignation, withdrawal notice, and farewell letter until the Task Force, Sensei, and allies broke her out of a desert bunker.
 - **[[eden_treaty_crisis|The Eden Treaty Crisis]]:** She arrived masked behind Faust, fought beside [[hina-sorasaki|Hina]], and told Hina to drop the titles and use her name.

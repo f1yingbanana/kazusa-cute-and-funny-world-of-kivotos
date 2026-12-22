@@ -43,7 +43,7 @@ Its weapons come from Kaiser Industries, the only maker able to mass-produce
 HEIAP rounds. [[kaiser-general|The General]] lectures on obedience and power, holds a grudge
 against SRT, and boasts that he never makes the same mistake twice; he has
 lost to [[rabbit_platoon|RABBIT Platoon]] and to
-[[hoshino-takanashi|Hoshino Takanashi]].
+[[hoshino-takanashi|Takanashi Hoshino]].
 
 ## Hired out
 

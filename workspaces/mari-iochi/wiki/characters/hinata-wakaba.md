@@ -1,5 +1,5 @@
 ---
-name: "Hinata Wakaba"
+name: "Wakaba Hinata"
 aliases: ["Hinata-senpai", "Sister Hinata"]
 summary:
   "We're very different, yet we look out for each other. I always worry about
@@ -8,7 +8,7 @@ relation: "fellow Sister"
 learned: always known
 ---
 
-# Hinata Wakaba
+# Wakaba Hinata
 
 Hinata-senpai and I are very different people, yet we lean on each other all the
 same. After her long days hauling supplies and doing heavy work, I worry she'll

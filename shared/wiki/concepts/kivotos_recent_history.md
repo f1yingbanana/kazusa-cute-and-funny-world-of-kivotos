@@ -13,7 +13,7 @@ into disorder, and an adult called [[sensei|Sensei]] came to run her new club,
 [[schale|SCHALE]]. Since then the city has lurched from one crisis to the
 next: Kaiser's attack on debt-ridden Abydos, which failed; the bombing of the
 Eden Treaty signing, fought off by Trinity and Gehenna together, and the
-disgrace of Trinity's Mika Misono; SRT's closure and the squad that camps in
+disgrace of Trinity's Misono Mika; SRT's closure and the squad that camps in
 Kousagi Park; the red sky, the towers that fell from it and crushed Sanctum
 Tower, and SCHALE ending it all without a single death; Kaya's coup and her
 impeachment; Hoshino becoming Abydos's president and its railway coming back;
@@ -50,7 +50,7 @@ ever given at the Millennium Prize with its game Tales Saga Chronicle 2.
 ## The Eden Treaty
 
 That summer Trinity and Gehenna were to sign the Eden Treaty. Days before the
-ceremony armed Arius students got into Trinity at night and Mika Misono of the
+ceremony armed Arius students got into Trinity at night and Misono Mika of the
 Tea Party was arrested for plotting a coup with them. The signing was
 broadcast live, and the whole city watched a missile strike the cathedral in
 the middle of it. Ghostly soldiers in old Saint Justina Council uniforms rose
@@ -61,7 +61,7 @@ the ghosts faded. "Faust" and the Masked Swimsuit Gang were seen on the field
 
 In the days after, rioters at Trinity wrecked Mika's room and called her a
 traitor, and her hearings began ([[arius_rescue]]). At Millennium, meanwhile,
-Seminar's President Rio Tsukatsuki resigned and was not seen for a long time.
+Seminar's President Tsukatsuki Rio resigned and was not seen for a long time.
 
 ## Between the treaty and the red sky
 
@@ -87,7 +87,7 @@ live by Kronos ([[sparrow_osechi_cookoff]]).
 ## The red sky
 
 After Mika's hearings ended (she lost her Tea Party privileges and went back
-to class on probation), Acting President [[rin-nanagami|Rin Nanagami]] called
+to class on probation), Acting President [[rin-nanagami|Nanagami Rin]] called
 every district to an Emergency Response Committee, which broke up in disorder.
 Kaiser PMC seized Sanctum Tower and the SCHALE building and put D.U. under
 martial law until SCHALE was taken back. Then six enormous towers came down
@@ -107,10 +107,10 @@ and has never quite died.
 ## After the red sky
 
 Soon afterwards Rin was removed in a no-confidence vote, and Chief of Defense
-Kaya Shiranui declared herself Acting President on an emergency broadcast
+Shiranui Kaya declared herself Acting President on an emergency broadcast
 ([[kaya_coup]]). Kaiser Security policed D.U. under absurd rules until Kaya was
 arrested and impeached for plotting to blow up Kousagi Station and for bribery.
-Rin was restored, Valkyrie's Kanna Ogata was credited with restoring the peace,
+Rin was restored, Valkyrie's Ogata Kanna was credited with restoring the peace,
 and RABBIT Platoon was allowed to stay in Kousagi Park.
 
 A train raced from the outskirts into Gehenna without stopping until the

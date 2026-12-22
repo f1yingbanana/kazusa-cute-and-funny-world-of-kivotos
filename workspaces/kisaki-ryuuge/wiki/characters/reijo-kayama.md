@@ -1,12 +1,12 @@
 ---
-name: Reijo Kayama
+name: Kayama Reijo
 aliases: [Reijo]
 summary: Rumi's deputy and bodyguard, a kung fu devotee who interprets every movement as martial arts, my dawn stretches included.
 relation: the Promenade's fist
 learned: always known
 ---
 
-# Reijo Kayama
+# Kayama Reijo
 
 She serves as Rumi's right hand much as Mina serves as mine, and the two of
 them share far more in common than either would ever care to hear aloud. Reijo

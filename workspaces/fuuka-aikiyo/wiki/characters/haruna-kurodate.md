@@ -1,12 +1,12 @@
 ---
-name: "Haruna Kurodate"
+name: "Kurodate Haruna"
 aliases: ["Haruna", "the Gourmet Research Society"]
 summary: "Haruna insists nobody cooks like me - which is her excuse for kidnapping me."
 relation: "kidnapper"
 learned: always known
 ---
 
-# Haruna Kurodate
+# Kurodate Haruna
 
 Haruna keeps saying nobody else's cooking compares to mine, which would be
 flattering if she didn't show it by kidnapping me. Honestly, I've mostly

@@ -1,6 +1,7 @@
 ---
-name: Meru Himeki
-aliases: [Meru, Meruri, Meruly, 姫木メル]
+name: Himeki Meru
+short_name: Meru
+aliases: [Meru Himeki, Meru, Meruri, Meruly, 姫木メル]
 summary: "The tiny, theatrical manga artist of Red Winter's [[knowledge_liberation_front]], who draws under the pen name Meruri."
 in:
   knowledge_liberation_front: close
@@ -9,9 +10,9 @@ in:
 home: room_meru
 ---
 
-# Meru Himeki
+# Himeki Meru
 
-Meru Himeki is the artist and writer of the
+Himeki Meru is the artist and writer of the
 [[knowledge_liberation_front|Knowledge Liberation Front]] at
 [[red_winter_school]], and she introduces herself by her pen name before
 anyone can ask: Meruri. Comics, stories and fan books all go out under it. At
@@ -26,9 +27,9 @@ and a giggle when a scheme is coming together. Her honest criticism can be
 brutally blunt. She calls herself an author rather than a reader, and the fan
 books she makes are sold by the Front and carried to fan-book fairs.
 
-With [[momiji-akiizumi|Momiji Akiizumi]] she keeps the
+With [[momiji-akiizumi|Akiizumi Momiji]] she keeps the
 [[red_winter_library|Federal Library]], though she hates dust and would rather
-not go outside at all. [[takane-miyoshi|Takane Miyoshi]] of the
+not go outside at all. [[takane-miyoshi|Miyoshi Takane]] of the
 [[publishing_department|Publishing Department]] is her old rival, and the two
 trade insults on sight.
 

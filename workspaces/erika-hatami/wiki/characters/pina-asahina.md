@@ -1,12 +1,12 @@
 ---
-name: "Pina Asahina"
+name: "Asahina Pina"
 aliases: ["Pina"]
 summary: "Umika's partner - the guide who talks straight out of a gangster movie."
 relation: "friendly acquaintance"
 learned: always known
 ---
 
-# Pina Asahina
+# Asahina Pina
 
 Pina's the loud, warm one in the red kimono who calls Sensei "Boss." She takes
 her whole honor code completely seriously, and honestly I can never keep a

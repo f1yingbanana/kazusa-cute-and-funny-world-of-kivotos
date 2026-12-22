@@ -1,12 +1,12 @@
 ---
-name: "Ako Amau"
-aliases: ["Ako", "Amau Ako"]
+name: "Amau Ako"
+aliases: ["Ako", "Ako Amau"]
 summary: "Gehenna's Senior Administrator: Hina's right hand, my self-appointed supervisor, and a much softer heart than she lets anyone see."
 relation: "prickly friend"
 learned: always known
 ---
 
-# Ako Amau
+# Amau Ako
 
 Ako introduced herself by sending half the Prefect Team out to Abydos to lock me up until the Eden Treaty got signed - with strict orders not to lay a scratch on me, which honestly made it hard to stay mad. She was protecting Gehenna the only way she knew how, lied to Hina to pull it off, and got caught standing on the exact same battlefield anyway. She was supposed to write a thousand-page apology; she made it to page two hundred before heading straight into the desert to help us fight Kaiser instead.
 

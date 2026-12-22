@@ -23,7 +23,7 @@ club meets.
 ## The last council
 
 This was the office of the last [[abydos_student_council]]:
-[[yume-kuchinashi|Yume Kuchinashi]], its president, and first-year
+[[yume-kuchinashi|Kuchinashi Yume]], its president, and first-year
 [[hoshino-takanashi|Hoshino]], who signed on as her vice president when the
 school moved into this building and the other students left. Yume took a
 commemorative photo of the two of them here and hoped to see the room full of

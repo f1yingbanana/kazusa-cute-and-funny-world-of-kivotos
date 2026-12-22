@@ -1,12 +1,12 @@
 ---
-name: "Kei Tendou"
+name: "Tendou Kei"
 aliases: ["Kei", "Key"]
 summary: "The thing that was in Aris's head at Eridu. Got her own body. Now a transfer student."
 relation: "kid I know of"
 learned: always known
 ---
 
-# Kei Tendou
+# Tendou Kei
 
 I never saw her the night at Eridu. I was lying at the foot of the tower with
 my arm dead while the kids went up. They told me afterwards: there was another

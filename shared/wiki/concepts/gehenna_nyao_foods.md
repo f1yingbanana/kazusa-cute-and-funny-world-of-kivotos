@@ -28,7 +28,7 @@ promises affordable food for the community.
 Past the gate is the factory floor, where conveyor lines fill crates of cheap
 bulk ingredients and bottles of the company's patented seasoning for the shops
 and for its own franchise, Cafe Nyao. Above it is the president's office, a
-drawing room kept for [[kan-nyaomoto|Kan Nyaomoto]], who insists on being called
+drawing room kept for [[kan-nyaomoto|Nyaomoto Kan]], who insists on being called
 "Chairman Nyao" and lives on the site, though he has not been seen here since
 the cook-off.
 

@@ -1,12 +1,12 @@
 ---
-name: Anna Niki
+name: Niki Anna
 aliases: [Anna, Representative]
 summary: Our class representative and engineer! She's building the tank and can explain any machine right down to the bolts.
 relation: class representative
 learned: always known
 ---
 
-# Anna Niki
+# Niki Anna
 
 Anna's the Representative of No. 183, and she can build practically anything
 out of scrap! Whenever I'm dying to know how a machine works, she's the one who

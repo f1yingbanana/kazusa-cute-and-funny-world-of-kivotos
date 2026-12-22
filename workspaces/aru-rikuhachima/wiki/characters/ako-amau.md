@@ -1,12 +1,12 @@
 ---
-name: "Ako Amau"
+name: "Amau Ako"
 aliases: ["Ako"]
 summary: "The Prefect Team's sharp-tongued administrator who marched an army into Abydos supposedly for us - when she was really after Sensei."
 relation: "Prefect enemy"
 learned: always known
 ---
 
-# Ako Amau
+# Amau Ako
 
 Ako runs the [[prefect_team|Prefect Team]] right under Hina while calling
 herself a mere secretary. Out in Abydos she hauled a whole miniature army in

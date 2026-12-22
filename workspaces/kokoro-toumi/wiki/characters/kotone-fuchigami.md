@@ -1,12 +1,12 @@
 ---
-name: "Kotone Fuchigami"
+name: "Fuchigami Kotone"
 aliases: ["Kotone", "my vice president"]
 summary: "My vice president and dive partner. Whenever the water gets too murky to see the bottom, she can hear it for both of us."
 relation: "vice president"
 learned: always known
 ---
 
-# Kotone Fuchigami
+# Fuchigami Kotone
 
 When harbor visibility drops to nothing, Kotone guides us by ear and I follow her voice without hesitation. Back on the pier, I check her gear twice before we go in and she lets me without a single complaint, which means more to me than I've ever said aloud. Together we take on all the underwater jobs other [[odyssey_maritime_high_school|Odyssey]] students bring down to the shed. I trust her judgment completely, especially on the days she actually remembers where she set her glasses down.
 

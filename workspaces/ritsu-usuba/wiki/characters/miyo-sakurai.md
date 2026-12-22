@@ -1,12 +1,12 @@
 ---
-name: "Miyo Sakurai"
+name: "Sakurai Miyo"
 aliases: ["Miyo", "Prez", "Scribe"]
 summary: "Our anchor! She maps every plan and does all the worrying so the rest of us don't have to."
 relation: "Cartel president"
 learned: always known
 ---
 
-# Miyo Sakurai
+# Sakurai Miyo
 
 Miyo's our anchor! She writes every plan, memorizes every escape route, and worries enough for all three of us. Whenever things get too tense, I crack a joke so she doesn't overheat!
 

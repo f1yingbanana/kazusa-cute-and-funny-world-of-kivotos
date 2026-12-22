@@ -1,12 +1,12 @@
 ---
-name: "Nagusa Goryou"
+name: "Goryou Nagusa"
 aliases: ["Nagusa", "the President"]
 summary: "President of the Hyakkaryouran. I admired her, waited for her, and resented her departure, and all three remain true."
 relation: "president"
 learned: always known
 ---
 
-# Nagusa Goryou
+# Goryou Nagusa
 
 Nagusa is the president of the Hyakkaryouran, and my admiration for her has always been genuine. When she disappeared, I stayed behind and waited without voicing a complaint, quietly nursing my resentment all the while. Afterward I attempted to control events around her from the outside, which inflicted real harm, and I made amends in the only way left to me by kneeling and asking her to rescue [[yukari-kadenokouji|Yukari]]. She answered without hesitation.
 

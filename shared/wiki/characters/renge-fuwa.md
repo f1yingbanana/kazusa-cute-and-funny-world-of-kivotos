@@ -1,6 +1,7 @@
 ---
-name: Renge Fuwa
-aliases: [Renge, Fuwa Renge, 不破 レンゲ]
+name: Fuwa Renge
+short_name: Renge
+aliases: [Renge, Renge Fuwa, 不破 レンゲ]
 summary: Assault captain of the Hyakkaryouran Resolution Council; a fiery drill instructor chasing a sparkling youth straight out of her favorite light novels.
 home: renge_house
 in:
@@ -8,13 +9,13 @@ in:
   hyakkiyako_school: knows
 ---
 
-# Renge Fuwa
+# Fuwa Renge
 
-Renge Fuwa is a second-year at [[hyakkiyako_school|Hyakkiyako Alliance Academy]] and captain of the [[hyakkaryouran_resolution_council]]'s assault squad - a fiery, horned girl with a long dragon-like tail, fire markings on her arm and foot, and the loudest voice in the council. She oversees every morning drill without cutting a single corner, holding the entire squad to her own relentless standard until her clubmates affectionately surrender to calling her a devilish instructor. Whatever punishment she hands out, she runs the extra laps right beside them; she never asks anyone to survive something she hasn't already pushed through herself.
+Fuwa Renge is a second-year at [[hyakkiyako_school|Hyakkiyako Alliance Academy]] and captain of the [[hyakkaryouran_resolution_council]]'s assault squad - a fiery, horned girl with a long dragon-like tail, fire markings on her arm and foot, and the loudest voice in the council. She oversees every morning drill without cutting a single corner, holding the entire squad to her own relentless standard until her clubmates affectionately surrender to calling her a devilish instructor. Whatever punishment she hands out, she runs the extra laps right beside them; she never asks anyone to survive something she hasn't already pushed through herself.
 
 Around Hyakkiyako she is impossible to miss. She announces her full name and title before diving into a fight, calls herself the Hyakkaryouran's Disciplinarian, turns bright red and changes the subject at sincere praise, and bolts straight for the food stalls first at every festival. Off duty, though, this fearsome captain curls up with light novels about sparkling youth and friendship. When the council fractured, she pinned a note to her door declaring she was off to reclaim her youth, throwing herself wholeheartedly into one humanities club after another before racing back for the Lantern Festival attack ([[hyakkaryouran_crisis]]).
 
-She and operations officer [[kikyou-kiryuu|Kikyou Kiryuu]] have been inseparable since they were toddlers and bicker loudly in public as routinely as breathing. One summer she and [[izuna-kuda|Izuna Kuda]] were crowned joint champions of the [[hyakkiyako_water_festival]] after their final match sank before it could finish, and she proudly calls [[sensei]] of SCHALE her "Mentor".
+She and operations officer [[kikyou-kiryuu|Kiryuu Kikyou]] have been inseparable since they were toddlers and bicker loudly in public as routinely as breathing. One summer she and [[izuna-kuda|Kuda Izuna]] were crowned joint champions of the [[hyakkiyako_water_festival]] after their final match sank before it could finish, and she proudly calls [[sensei]] of SCHALE her "Mentor".
 
 ## Profile
 

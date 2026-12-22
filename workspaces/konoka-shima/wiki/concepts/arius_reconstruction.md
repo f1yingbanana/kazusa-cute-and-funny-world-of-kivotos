@@ -12,4 +12,4 @@ When Saori calmly offered to let me shatter her halo if they ever slipped up, th
 
 ## Notes
 
-- 2026-11-01 (always known, sure): Hina Sorasaki was injured in the attack and furious over what happened to Sensei, yet forgave them at Sensei's request - leaving only Makoto's hair-styling bill, which I made sure to pass along!
+- 2026-11-01 (always known, sure): Sorasaki Hina was injured in the attack and furious over what happened to Sensei, yet forgave them at Sensei's request - leaving only Makoto's hair-styling bill, which I made sure to pass along!

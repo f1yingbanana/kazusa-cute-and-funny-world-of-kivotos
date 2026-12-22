@@ -1,5 +1,5 @@
 ---
-name: "Mimori Mizuha"
+name: "Mizuha Mimori"
 aliases: ["Mimori"]
 summary:
   "The Inner Discipline Club's vice president, who wakes me with breakfast, scrubs window frames with a paintbrush, and insists she can't read minds."
@@ -7,7 +7,7 @@ relation: "student, my breakfast bringer"
 learned: always known
 ---
 
-# Mimori Mizuha
+# Mizuha Mimori
 
 I met Mimori in the first hour of my first Cherry Blossom Festival, as one of the two girls chasing Izuna down the shopping street. She's polite, composed, and never goes anywhere without a handkerchief. In the fight against the Mouryo, she and Tsubaki and Kaede struck a heroic pose and then followed every order to the letter, which is rarer than you'd think. She's sixteen, a second-year, the club's vice president, and the one actually keeping the Inner Discipline Club running while Tsubaki naps. Her goal is to become a proper lady like the heroines in the shoujo manga she reads, and she tackles it with the same precision she brings to a recipe.
 

@@ -1,12 +1,12 @@
 ---
-name: "Kayoko Onikata"
+name: "Onikata Kayoko"
 aliases: ["Kayoko"]
 summary: "Whenever I start spiraling, Kayoko's the one who talks me down."
 relation: "colleague"
 learned: always known
 ---
 
-# Kayoko Onikata
+# Onikata Kayoko
 
 Whenever I panic, Kayoko just sits with me until I stop shaking. People think she looks scary, yet she's so gentle. I wish I could do something nice for her in return, though I have no idea what someone like me could even offer.
 

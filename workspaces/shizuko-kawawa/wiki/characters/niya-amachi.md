@@ -1,12 +1,12 @@
 ---
-name: "Niya Amachi"
+name: "Amachi Niya"
 aliases: ["Niya", "President Niya"]
 summary: "The Yin-Yang Club's smug, fan-waving president - loves forms, disappears when needed, and somehow stays one step ahead."
 relation: "rival"
 learned: always known
 ---
 
-# Niya Amachi
+# Amachi Niya
 
 Niya adores written applications, dramatic pauses, and looking smug behind that folding fan! The exact day I urgently needed her for the Cherry Blossom Festival she was off "petting a cat", she skims my hard-won festival proposals smirking, and she laughs "nyahaha" at stuff nobody else finds funny. I flat-out refuse to hand her the upper hand, though honestly we've been trading barbs so long it's half reflex by now.
 

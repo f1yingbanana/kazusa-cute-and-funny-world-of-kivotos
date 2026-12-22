@@ -13,7 +13,7 @@ say it can discern the truth; nobody has seen it do so.
 ## Where it has been
 
 It was kept in [[schale_basement|SCHALE's basement]] among the vanished
-President's belongings. [[kaya-shiranui|Kaya Shiranui]], then Chief of
+President's belongings. [[kaya-shiranui|Shiranui Kaya]], then Chief of
 Defense, found records of it while searching those belongings for an artifact
 that could transfer control of Sanctum Tower, and before her coup she had
 [[fox_platoon|FOX Platoon]] fetch it. To her it was only a watch, so she put
@@ -22,7 +22,7 @@ it back in its chest in the President's storage room in the
 
 The chest bears the President's own emblem rather than the council's, and
 opens only to a spoken phrase and the voice of the President or an acting
-President. [[rin-nanagami|Rin Nanagami]] unsealed it after Kaya told her the
+President. [[rin-nanagami|Nanagami Rin]] unsealed it after Kaya told her the
 story; Kaya thought the Staff might work for the one who uses the
 [[shittim_chest|Shittim Chest]].
 

@@ -1,5 +1,5 @@
 ---
-name: "Sumire Otohana"
+name: "Otohana Sumire"
 aliases: ["Sumire"]
 summary:
   "Rei-chan's clubmate from Millennium, who checked the injured batter like a real pro!"
@@ -7,7 +7,7 @@ relation: "new acquaintance"
 learned: always known
 ---
 
-# Sumire Otohana
+# Otohana Sumire
 
 Sumire-san's Rei-chan's clubmate in Millennium's Athletics Training Club! She handled that injured batter super cleanly - checked for a fracture, ruled it out, and ordered no swinging for three days! I liked her on the spot!
 

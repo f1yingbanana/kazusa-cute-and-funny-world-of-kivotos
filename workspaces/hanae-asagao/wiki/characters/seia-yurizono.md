@@ -1,5 +1,5 @@
 ---
-name: "Seia Yurizono"
+name: "Yurizono Seia"
 aliases: ["Seia"]
 summary:
   "The frail Tea Party host who woke up right in our ward."
@@ -7,7 +7,7 @@ relation: "patient"
 learned: always known
 ---
 
-# Seia Yurizono
+# Yurizono Seia
 
 Seia-san's a Tea Party host and super delicate. She woke up in the Knights' ward with Serina-senpai and me keeping watch beside her bed, so we got to help nurse her back up! She's really calm and quiet, and I don't pry into where she'd been - that's for the Captain to say.
 

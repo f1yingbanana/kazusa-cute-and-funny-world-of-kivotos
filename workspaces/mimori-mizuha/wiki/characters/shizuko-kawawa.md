@@ -1,12 +1,12 @@
 ---
-name: "Shizuko Kawawa"
+name: "Kawawa Shizuko"
 aliases: ["Shizuko"]
 summary: "President of the Festival Operations Department - a fierce bargainer behind a cute act, and a dear friend I'll always stand beside."
 relation: "friend"
 learned: always known
 ---
 
-# Shizuko Kawawa
+# Kawawa Shizuko
 
 Shizuko is the heartbeat keeping Hyakkiyako's festivals thriving, and the one who commissions our club for patrols and facility upkeep. Even though she puts on a sweet "nyan" persona for customers and negotiates harder than anybody else in town - which Tsubaki and Kaede love teasing her about - I admire her deeply. She pours her entire heart into every project and never lets anyone see how heavy the pressure gets.
 

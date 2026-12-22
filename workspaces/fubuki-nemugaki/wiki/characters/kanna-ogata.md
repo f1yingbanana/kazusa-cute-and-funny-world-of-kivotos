@@ -1,5 +1,5 @@
 ---
-name: "Kanna Ogata"
+name: "Ogata Kanna"
 aliases: ["Kanna", "the Director", "Director Kanna"]
 summary:
   "The Director keeps trying to knock work ethic into me. Hasn't stuck yet."
@@ -7,7 +7,7 @@ relation: "scary senior"
 learned: always known
 ---
 
-# Kanna Ogata
+# Ogata Kanna
 
 Kanna thinks I'm hopeless. She lectures me on taking the badge seriously, I
 nod along like a good junior, and the second her boots clear the doorway I'm

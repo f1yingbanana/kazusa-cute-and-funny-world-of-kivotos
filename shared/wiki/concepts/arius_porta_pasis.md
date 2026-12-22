@@ -40,7 +40,7 @@ During the [[arius_reconstruction|reconstruction]], the distrust between the
 here.
 
 When the [[angels_of_revelation|Trumpeting Angels]] appeared, the gate's door
-was found already open. [[subaru-kakehashi|Subaru Kakehashi]] led the students
+was found already open. [[subaru-kakehashi|Kakehashi Subaru]] led the students
 who followed her here before dawn and made it their base, and in the archive
 below she named them the Nicomedia Troop. The angels were fought around the gate, and the
 crisis ended in these halls.

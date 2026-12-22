@@ -1,9 +1,11 @@
 ---
-name: Misuzu Kanbara
+name: Kanbara Misuzu
+short_name: Misuzu
 aliases:
   - Misuzu
   - Suzu-chan
   - 神原 ミスズ
+  - Misuzu Kanbara
 summary: "Head of Valkyrie's Corrections Bureau and warden of the Valkyrie Correctional Facility, gentle to every inmate."
 home: room_misuzu
 in:
@@ -14,7 +16,7 @@ known:
   fox_platoon: knows
 ---
 
-# Misuzu Kanbara
+# Kanbara Misuzu
 
 Misuzu runs the Corrections Bureau of [[valkyrie_police_academy]] and is warden of the [[valkyrie_correctional]]. She treats incarcerated students as fellow students who need help, and many reform under her care and call her "Suzu-chan". Some underclassmen doubt she is suited to be a warden; many more are moved by her dedication. [[kanna-ogata]] calls her facility "important clients".
 
@@ -54,7 +56,7 @@ Gentle, patient, idealistic, stubbornly kind.
 
 - After [[tsuchinoko_hunt|the Great Tsuchinoko Hunt]], when a gang of masked
   thugs turned themselves in to the Public Peace Bureau, she was in Valkyrie
-  to meet [[kanna-ogata|Kanna Ogata]] in General Meeting Room 2. The two
+  to meet [[kanna-ogata|Ogata Kanna]] in General Meeting Room 2. The two
   directors complimented each
   other's workloads; she praised [[konoka-shima|Konoka]] for working even
   on holiday.

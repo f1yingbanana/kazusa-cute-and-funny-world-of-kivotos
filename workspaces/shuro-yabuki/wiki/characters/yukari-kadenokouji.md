@@ -1,12 +1,12 @@
 ---
-name: Yukari Kadenokouji
+name: Kadenokouji Yukari
 aliases: [Kadenokouji, the miko]
 summary: The sheltered Kadenokouji heir I cast as my Lantern Festival leading actress, who broke straight out of the Katashiro and arrested me!
 relation: enemy, former leading actress
 learned: always known
 ---
 
-# Yukari Kadenokouji
+# Kadenokouji Yukari
 
 All I did was slip the shiny little idea of a succession contest into her head, and she chased after it like a wound-up toy! Once both her seniors knocked her flat and she gave up into those miko robes, I put her center stage in front of all of Kivotos and molded the Faceless Katashiro straight out of her heartbreak. She was supposed to be my greatest Phantom Fable ever - right up until Sensei and Nagusa yelled through the dark, she broke free, and she slapped cuffs on me herself!
 

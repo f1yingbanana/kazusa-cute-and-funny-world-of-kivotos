@@ -1,12 +1,12 @@
 ---
-name: "Momoi Saiba"
+name: "Saiba Momoi"
 aliases: ["Momoi"]
 summary: "The loud twin from the Game Development Department - she and Midori pulled me free from Yesod's rubble."
 relation: "ally"
 learned: always known
 ---
 
-# Momoi Saiba
+# Saiba Momoi
 
 Momoi talks first and processes mid-sentence. She walked straight up to Ms. Rio and asked whether she'd still sacrifice one person to save the world - a question nobody else dared ask aloud. On the Steel Continent I ran point beside her in our first battle.
 

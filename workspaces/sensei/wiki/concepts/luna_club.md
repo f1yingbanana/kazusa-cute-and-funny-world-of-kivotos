@@ -12,7 +12,7 @@ about how the club runs comes straight from that trip.
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): [[takane-miyoshi|Takane Miyoshi]] is the club's
+- 2026-11-01 (seen it, sure): [[takane-miyoshi|Miyoshi Takane]] is the club's
   president and runs the whole convention. Another member accidentally called
   her "President" right in front of Meru and me, and she admitted it's what
   they call her behind closed doors - asking us to keep quiet since she

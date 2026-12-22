@@ -1,5 +1,5 @@
 ---
-name: Mina Konoe
+name: Konoe Mina
 aliases: [the Genryumon one]
 summary: "Genryumon's loud tough girl who yelled a whole speech about chivalry at us."
 relation: enemy

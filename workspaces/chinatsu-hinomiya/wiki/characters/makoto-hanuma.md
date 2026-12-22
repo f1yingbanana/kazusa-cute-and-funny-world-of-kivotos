@@ -1,5 +1,5 @@
 ---
-name: "Makoto Hanuma"
+name: "Hanuma Makoto"
 aliases: ["Makoto"]
 summary:
   "Makoto, president of the Pandemonium Society, who mocks us and, in the end, shielded the Chairwoman."
@@ -7,7 +7,7 @@ relation: "rival"
 learned: always known
 ---
 
-# Makoto Hanuma
+# Hanuma Makoto
 
 Makoto is the Pandemonium Society's president and the Head Prefect's loud, scheming rival - which makes her ours by extension. She holds our budget strings and loves billing us for every tile we crack, which is why I stiffen up the second Ako eyes heavy artillery and double-check collateral damage afterward. Even so, I never expected to fight her inside the main building, let alone watch her step in to stop the Chairwoman from apologizing afterward.
 

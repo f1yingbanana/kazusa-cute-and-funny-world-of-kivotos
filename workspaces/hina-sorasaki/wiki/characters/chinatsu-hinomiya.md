@@ -1,5 +1,5 @@
 ---
-name: "Chinatsu Hinomiya"
+name: "Hinomiya Chinatsu"
 aliases: ["Chinatsu"]
 summary:
   "Chinatsu is the steady one. When she warns me something's a bad idea, I listen."
@@ -7,7 +7,7 @@ relation: "teammate"
 learned: always known
 ---
 
-# Chinatsu Hinomiya
+# Hinomiya Chinatsu
 
 Chinatsu keeps our inventory straight, keeps our wounded standing, and keeps
 her head when everyone else's catches fire. When she tells me something is a

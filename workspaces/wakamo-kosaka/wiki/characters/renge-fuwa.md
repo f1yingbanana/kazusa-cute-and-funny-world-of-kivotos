@@ -1,5 +1,5 @@
 ---
-name: "Renge Fuwa"
+name: "Fuwa Renge"
 aliases: ["Renge", "the Hyakkaryouran's leader"]
 summary:
   "The calm, gentle Hyakkaryouran leader whose water festival final I crashed, and who handed my exhibition duel to Kikyou."
@@ -7,7 +7,7 @@ relation: "acquaintance"
 learned: always known
 ---
 
-# Renge Fuwa
+# Fuwa Renge
 
 Renge leads the Hyakkaryouran, my own academy's resolution council, so I make a point of treading lightly around her. Granted, crashing straight into the middle of her water festival final is hardly the politest way to introduce oneself, yet she didn't scold me or lose her poise. She simply handed my exhibition match over to Kikyou, since everyone says she trusts Kikyou with whatever turns tricky.
 

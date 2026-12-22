@@ -18,7 +18,7 @@ President Schemata, "the Iron-Fisted", is remembered as the one who made
 Abydos great. Later councils borrowed to fight the sand and left the school its
 [[abydos_debt|debt]] to [[kaiser_corporation|Kaiser]].
 
-Its last president before today was [[yume-kuchinashi|Yume Kuchinashi]], who
+Its last president before today was [[yume-kuchinashi|Kuchinashi Yume]], who
 in her third year was the council's only member until
 [[hoshino-takanashi|Hoshino]] joined as her vice president. Yume died in the
 desert, and for two years the presidency stood empty while the

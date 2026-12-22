@@ -1,12 +1,12 @@
 ---
-name: "Tsukuyo Oono"
+name: "Oono Tsukuyo"
 aliases: ["Tsukuyo"]
 summary: "Tall, super polite ninja from the Ninjutsu Research Club who saved our hat on the cavalry team!"
 relation: "cavalry teammate"
 learned: always known
 ---
 
-# Tsukuyo Oono
+# Oono Tsukuyo
 
 Tsukuyo is super tall, quiet, and somehow always apologizing before anything even goes wrong! She's in the Ninjutsu Research Club with Michiru and Izuna, and at the Halo Festival her slick doll-swap trick totally saved our hat! She was also one of the three who beat me inside my Trick House at Movie Village. I really like her, plus all the park cats follow her around!
 

@@ -1,6 +1,7 @@
 ---
-name: Chiaki Motomiya
-aliases: [Chiaki, 元宮 チアキ]
+name: Motomiya Chiaki
+short_name: Chiaki
+aliases: [Chiaki Motomiya, Chiaki, 元宮 チアキ]
 summary: The Pandemonium Society's lively secretary, who writes and publishes its weekly magazine.
 home: room_chiaki
 in:
@@ -12,9 +13,9 @@ known:
   schale: knows
 ---
 
-# Chiaki Motomiya
+# Motomiya Chiaki
 
-Chiaki Motomiya is a second-year at [[gehenna_school]] and the secretary of
+Motomiya Chiaki is a second-year at [[gehenna_school]] and the secretary of
 Gehenna's student council, the [[pandemonium_society]] - which in practice means
 she's the reporter, editor, photographer, and sole publisher behind *Weekly
 Pandemonium Society*. You can spot her down any hallway before she even opens

@@ -1,5 +1,5 @@
 ---
-name: "Kanoe Itagaki"
+name: "Itagaki Kanoe"
 aliases: ["Kanoe", "Eheehee"]
 summary:
   "She weaves voices and I weave music - whenever the two overlap, something lovely always answers."
@@ -7,7 +7,7 @@ relation: "fellow artist"
 learned: always known
 ---
 
-# Kanoe Itagaki
+# Itagaki Kanoe
 
 Kanoe works in voice, and I work in music. Whenever our two worlds meet inside the studio, something strange and lovely always blooms out of it.
 

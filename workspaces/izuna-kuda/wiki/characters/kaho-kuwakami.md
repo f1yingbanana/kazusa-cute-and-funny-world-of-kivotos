@@ -1,12 +1,12 @@
 ---
-name: "Kaho Kuwakami"
+name: "Kuwakami Kaho"
 aliases: ["Kaho", "Vice President Kaho"]
 summary: "The Yin-Yang Club's hardworking vice president, who gives our briefings and sends the giant bills."
 relation: "Yin-Yang Club officer"
 learned: always known
 ---
 
-# Kaho Kuwakami
+# Kuwakami Kaho
 
 Kaho handles all the Yin-Yang Club's real work. She gave the three of us our secret Great Snowfield briefing when the sky turned red, and she kept the Waraku Festival from falling apart when those creepy eyes showed up; Izuna dashed over with Niya's message, and she sent Izuna running straight for Shizuko. She's also the one who billed us eight figures for the Movie Village damage. Izuna doesn't hold a grudge, though, because a true ninja always pays her debts!
 

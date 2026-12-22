@@ -1,12 +1,12 @@
 ---
-name: "Akira Kiyosumi"
+name: "Kiyosumi Akira"
 aliases: ["the Benevolent Thief"]
 summary: "The legendary art thief who leaves riddles behind - Kanoe claims not even she has cracked the Assembly President's museum."
 relation: "legend"
 learned: always known
 ---
 
-# Akira Kiyosumi
+# Kiyosumi Akira
 
 The Benevolent Thief - announces every heist by riddle and only steals the grandest prizes! Kanoe insists not even she has ever broken into the Assembly President's museum, which honestly just makes that museum twice as tempting.
 

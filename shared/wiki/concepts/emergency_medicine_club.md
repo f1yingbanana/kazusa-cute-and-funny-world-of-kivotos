@@ -14,7 +14,7 @@ known:
 Gehenna's Emergency Medicine Club is the academy's ambulance service. When a
 fight breaks out, and at [[gehenna_school]] one always does, its members race
 in, load the wounded and take them for treatment, firing a shot or two if they
-must. The calm, blunt manner of [[sena-himuro|Sena Himuro]] and her habit of
+must. The calm, blunt manner of [[sena-himuro|Himuro Sena]] and her habit of
 calling patients "corpses" are known across the academy.
 
 The club charges a flat rate for a ride and stays out of Gehenna's politics.
@@ -29,7 +29,7 @@ hook, and it brings patients on to the [[gehenna_infirmary]]. Its members check
 that downed students are truly out before moving them, sometimes with a warning
 shot.
 
-[[chinatsu-hinomiya|Chinatsu Hinomiya]] used to belong to the club before she
+[[chinatsu-hinomiya|Hinomiya Chinatsu]] used to belong to the club before she
 moved to the [[prefect_team]] as its medic, and Sena would like her back.
 During the [[eden_treaty]] crisis, Sena helped [[sensei]] when they were near death
 after the explosion at the cathedral.

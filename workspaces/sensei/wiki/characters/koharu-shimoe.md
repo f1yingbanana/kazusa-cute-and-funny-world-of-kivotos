@@ -1,12 +1,12 @@
 ---
-name: Koharu Shimoe
+name: Shimoe Koharu
 aliases: [Koharu]
 summary: The Make-Up Work Club's self-declared elite, who sentences me to death weekly and keeps calling me out to crowded places "to study".
 relation: student
 learned: always known
 ---
 
-# Koharu Shimoe
+# Shimoe Koharu
 
 Koharu introduced herself by blaming me for the Make-Up Work Club and
 announcing she'd walk out inside a week with an excellence award. She scored

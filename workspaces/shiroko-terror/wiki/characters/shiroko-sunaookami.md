@@ -1,12 +1,12 @@
 ---
-name: Shiroko Sunaookami
-aliases: [Sunaookami Shiroko, Shiroko, this world's Shiroko]
+name: Sunaookami Shiroko
+aliases: [Shiroko Sunaookami, Shiroko, this world's Shiroko]
 summary: Myself, from a timeline where things haven't gone wrong yet.
 relation: myself
 learned: always known
 ---
 
-# Shiroko Sunaookami
+# Sunaookami Shiroko
 
 She's me. I pulled her off her bicycle and held her inside the Ark because I believed there could only be one of us, and thought it had to be the one who ends worlds. She was furious, told me to shut my lying mouth, and meant every word. Every shot she fired at Phrenapates missed, yet she kept firing.
 

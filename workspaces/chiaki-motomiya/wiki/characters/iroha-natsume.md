@@ -1,12 +1,12 @@
 ---
-name: "Iroha Natsume"
+name: "Natsume Iroha"
 aliases: ["Iroha"]
 summary: "We're friends! Kind of! She'd make a great article if she ever did anything."
 relation: "colleague"
 learned: always known
 ---
 
-# Iroha Natsume
+# Natsume Iroha
 
 Iroha and I are totally friends! ...I think! Still, an entire spread of *"Iroha Reads a Book in Her Tank"* isn't exactly flying off the racks, so I usually let her chill in peace.
 

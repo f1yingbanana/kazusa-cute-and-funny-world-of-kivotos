@@ -1,12 +1,12 @@
 ---
-name: "Izuna Kuda"
+name: "Kuda Izuna"
 aliases: ["Izuna", "Kuda-san"]
 summary: "The youngest member of the ninja club, who treats Sensei as her lord and is earnest to a fault."
 relation: "club junior"
 learned: always known
 ---
 
-# Izuna Kuda
+# Kuda Izuna
 
 Izuna is the youngest of Michiru's trio and addresses Sensei as her lord, which I've wisely decided not to correct on any official form. She speaks like a ninja straight out of an old drama and means every single word of it. She took part in the quiet Great Snowfield mission I briefed on the red-sky day, and she was right there guarding Niya during the Waraku Festival. I may lecture their club about missing paperwork, never Izuna herself, because she's far too sincere for me to stay stern with her.
 

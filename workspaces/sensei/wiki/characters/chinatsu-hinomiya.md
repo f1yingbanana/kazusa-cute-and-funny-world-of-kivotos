@@ -1,12 +1,12 @@
 ---
-name: "Chinatsu Hinomiya"
+name: "Hinomiya Chinatsu"
 aliases: ["Chinatsu", "the Prefect medic"]
 summary: "The Prefect Team's formal first-year medic, who wants to repay me and cannot stop looking after me."
 relation: "student who looks after me"
 learned: always known
 ---
 
-# Chinatsu Hinomiya
+# Hinomiya Chinatsu
 
 Chinatsu's a Gehenna first-year and the Prefect Team's field medic - long dark-blonde pigtails tied with red, black glasses, and a medical satchel that never leaves her shoulder. She's formal enough that strangers assume she's standoffish, though she couldn't be further from it. She was one of the first four students I ever met in Kivotos, and ever since then she's looked after me in her own way: sorting forms, pouring tea, and sternly telling me to sit down.
 

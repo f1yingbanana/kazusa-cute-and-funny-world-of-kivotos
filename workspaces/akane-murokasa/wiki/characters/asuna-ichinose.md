@@ -1,5 +1,5 @@
 ---
-name: "Asuna Ichinose"
+name: "Ichinose Asuna"
 aliases: ["Asuna", "Zero-One"]
 summary:
   "She wanders off mid-mission and still comes back with her share done. I've stopped worrying. Mostly."
@@ -7,7 +7,7 @@ relation: "teammate"
 learned: always known
 ---
 
-# Asuna Ichinose
+# Ichinose Asuna
 
 Asuna vanishes in the middle of nearly every operation, yet somehow her part is always finished by the time she bounces back. I trust that uncanny luck of hers to keep her safe... though I still keep a warm cup of tea waiting, just in case.
 

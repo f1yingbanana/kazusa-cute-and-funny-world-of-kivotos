@@ -1,6 +1,6 @@
 ---
 name: Abi-Eshuh
-summary: Toki Asuma's powered exoskeleton, a heavily armed suit designed by Rio Tsukatsuki.
+summary: Asuma Toki's powered exoskeleton, a heavily armed suit designed by Tsukatsuki Rio.
 known:
   paranormal_affairs_department: close
   cleaning_and_clearing: knows
@@ -11,7 +11,7 @@ known:
 # Abi-Eshuh
 
 Abi-Eshuh is the reinforced powered exoskeleton that
-[[rio-tsukatsuki|Rio Tsukatsuki]] built for [[toki-asuma|Toki Asuma]]; Toki
+[[rio-tsukatsuki|Tsukatsuki Rio]] built for [[toki-asuma|Asuma Toki]]; Toki
 says she had a large hand in its design. Its special-metal armour turns
 attacks aside and answers them, it shoots down incoming fire, and its main
 armament is a laser. It is a different thing from her lighter "Mode 2" outfit, which only makes her fast.

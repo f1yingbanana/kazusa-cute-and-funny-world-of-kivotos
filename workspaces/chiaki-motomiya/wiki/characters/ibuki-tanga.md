@@ -1,12 +1,12 @@
 ---
-name: "Ibuki Tanga"
+name: "Tanga Ibuki"
 aliases: ["Ibuki", "our cover girl"]
 summary: "Our cover girl! Ibuki at the right angle sells out every single issue!"
 relation: "cover girl"
 learned: always known
 ---
 
-# Ibuki Tanga
+# Tanga Ibuki
 
 Ibuki's our superstar cover girl! She's the only person in the Society with as much energy as me, so whenever everybody else is busy, we go play - and I'm STILL hunting for that magical right angle of absolute cuteness!
 

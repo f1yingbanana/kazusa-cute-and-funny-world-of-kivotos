@@ -1,12 +1,12 @@
 ---
-name: "Yuzu Hanaoka"
+name: "Hanaoka Yuzu"
 aliases: ["Yuzu"]
 summary: "The Game Development Department's timid president, and a natural disaster at games."
 relation: "friend"
 learned: always known
 ---
 
-# Yuzu Hanaoka
+# Hanaoka Yuzu
 
 Yuzu is shy yet remarkably capable. She tucks herself into boxes and lockers, scouts cleaner routes than almost anyone, and solves riddles effortlessly. At the mansion I relied on her recon without hesitation.
 

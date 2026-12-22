@@ -1,12 +1,12 @@
 ---
-name: "Michiru Chidori"
+name: "Chidori Michiru"
 aliases: ["Michiru", "the ninja president"]
 summary: "President of an unofficial ninja club - way more heart than common sense."
 relation: fellow rescuer
 learned: always known
 ---
 
-# Michiru Chidori
+# Chidori Michiru
 
 Michiru's the third-year leading a ninja club that technically doesn't exist. Met her at the exchange meeting while she was frantically trying to hush up Ibuki's kidnapping to avoid a diplomatic mess. Ibuki told me later that Michiru calmed her down backstage with a plush toy and a promise - and in the end, Michiru caught Ibuki when the Mouryo boss held her over the drop. Not going to say it to her face, but I owe her one.
 

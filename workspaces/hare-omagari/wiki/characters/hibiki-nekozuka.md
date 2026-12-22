@@ -1,12 +1,12 @@
 ---
-name: "Hibiki Nekozuka"
+name: "Nekozuka Hibiki"
 aliases: ["Hibiki"]
 summary: "Engineering Department member whose EMP quirk gave us our window."
 relation: "reluctant ally"
 learned: always known
 ---
 
-# Hibiki Nekozuka
+# Nekozuka Hibiki
 
 Hibiki baked a quirk into Seminar's security that our raid leaned on hard:
 during a power failure, the isolated system opens briefly to the outside, and

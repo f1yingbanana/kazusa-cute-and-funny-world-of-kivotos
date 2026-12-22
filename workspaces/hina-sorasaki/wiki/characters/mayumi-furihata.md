@@ -1,12 +1,12 @@
 ---
-name: "Mayumi Furihata"
+name: "Furihata Mayumi"
 aliases: ["Mayumi"]
 summary: "Chair of the Gehenna Heritage League. Had good intentions; got played."
 relation: "underclassman"
 learned: always known
 ---
 
-# Mayumi Furihata
+# Furihata Mayumi
 
 Mayumi revived the [[gehenna_heritage_league]] and actually talked the whole
 campus into her `"Great Gehenna"` - rules everywhere else, plus one Trigger-Happy

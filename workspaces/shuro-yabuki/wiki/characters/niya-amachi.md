@@ -1,12 +1,12 @@
 ---
-name: Niya Amachi
+name: Amachi Niya
 aliases: [Niya, that conniving little lady]
 summary: President of the Yin-Yang Club - a sneaky schemer who is also, weirdly enough, the only person who ever told me she liked my novels!
 relation: enemy, my reader
 learned: always known
 ---
 
-# Niya Amachi
+# Amachi Niya
 
 Ugh, that conniving little lady! First I mailed my dramatic invitation straight to her club, and she calmly skipped reading the punchiest last line aloud to Sensei! Then she dug up my pen name, read every single chapter of my web novel, and announced right in front of everybody that she actually liked it - before sliding my restored blank Records into my hands and daring me to write my own Hundred Ghost Stories and show all my doubters! So, fine, I wrote!
 

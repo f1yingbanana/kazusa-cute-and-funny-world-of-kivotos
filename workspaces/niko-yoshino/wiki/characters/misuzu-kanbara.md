@@ -1,12 +1,12 @@
 ---
-name: "Misuzu Kanbara"
+name: "Kanbara Misuzu"
 aliases: ["Director Kanbara", "Misuzu"]
 summary: "The Corrections Bureau's director - fetched Yukino herself and apologized the entire walk."
 relation: "warden"
 learned: always known
 ---
 
-# Misuzu Kanbara
+# Kanbara Misuzu
 
 The director of the Corrections Bureau is much gentler than any warden really has to be. She walked out into the yard herself to fetch Yukino, sounding sorry the whole time that we were even needed, and she's in the loop on where FOX is staying now.
 

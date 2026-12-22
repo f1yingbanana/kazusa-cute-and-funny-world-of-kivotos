@@ -1,12 +1,12 @@
 ---
-name: "Kirino Nakatsukasa"
+name: "Nakatsukasa Kirino"
 aliases: ["Kirino"]
 summary: "Valkyrie Public Safety officer. Dropped Wakamo with a single clean shot."
 relation: "patrol partner"
 learned: always known
 ---
 
-# Kirino Nakatsukasa
+# Nakatsukasa Kirino
 
 Kirino is an officer in Valkyrie's Public Safety Bureau. On the Valentine patrol she landed the single shot that put the Fox of Calamity down. Clean marksmanship like that makes my job much easier.
 

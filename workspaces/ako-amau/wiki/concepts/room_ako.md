@@ -1,6 +1,6 @@
 ---
 place_id: room_ako
-name: "Ako Amau's Room"
+name: "Amau Ako's Room"
 summary: "Home: my own room, where I live and sleep."
 learned: always known
 ---

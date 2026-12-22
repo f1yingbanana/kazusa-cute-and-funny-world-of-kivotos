@@ -15,7 +15,7 @@ Technically no supernatural wish popped out - even the Council proved it was LED
 ## Notes
 
 - 2026-11-01 (always known, sure): Yes, the circle runs on LEDs, wires, and reflective tape - the coven and Master know, while the rest of Wild Hunt treats it like grand art, and I'm certainly not spoiling the illusion!
-- 2026-11-01 (always known, sure): Kanoe met Miyo Sakurai, the Free Trade Cartel smuggler, on campus with a coded passphrase and deposit so the materials got buried at our markers before the full moon while Miyo swore it was her last job - Master and I saw it all, and it stays strictly between us (see [[miyo-sakurai]]).
+- 2026-11-01 (always known, sure): Kanoe met Sakurai Miyo, the Free Trade Cartel smuggler, on campus with a coded passphrase and deposit so the materials got buried at our markers before the full moon while Miyo swore it was her last job - Master and I saw it all, and it stays strictly between us (see [[miyo-sakurai]]).
 - 2026-11-01 (always known, sure): Rena climbed and rang the Nameless Bell Tower as a distraction, then turned herself in to join us in the Meditation Room (see [[wildhunt_nameless_bell_tower]]).
 - 2026-11-01 (always known, sure): When an officer caught Master near the Council dorm, a crow dropped a torn Chapter 13 page and freaked her out so Master slipped away - pretty sure that crow was Kanoe's, though she'll never admit it!
 - 2026-11-01 (always known, sure): Master spotted my covered canvases under black cloth while helping clean Room 404 and kindly kept quiet.

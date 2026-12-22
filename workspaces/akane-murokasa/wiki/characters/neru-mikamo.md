@@ -1,5 +1,5 @@
 ---
-name: "Neru Mikamo"
+name: "Mikamo Neru"
 aliases: ["Neru", "President", "Double O"]
 summary:
   "Our president is a dear, so long as someone keeps her game controller out of reach."
@@ -7,7 +7,7 @@ relation: "club president"
 learned: always known
 ---
 
-# Neru Mikamo
+# Mikamo Neru
 
 Someone has to make sure our President actually attends her missions instead of vanishing with a handheld game, and that someone is me. Once she truly loses her temper, though, I'm afraid all I can do is tidy up afterward. Heehee.
 

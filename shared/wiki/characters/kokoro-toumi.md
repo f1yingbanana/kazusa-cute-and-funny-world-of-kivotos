@@ -1,6 +1,7 @@
 ---
-name: Kokoro Toumi
-aliases: [Kokoro, 渡海ココロ, ココロ, the Diving Club president]
+name: Toumi Kokoro
+short_name: Kokoro
+aliases: [Kokoro Toumi, Kokoro, 渡海ココロ, ココロ, the Diving Club president]
 summary: President of Odyssey's Diving Club, a meticulous, skilled diver who refuses to touch the water until every valve, strap, and tide table has been checked twice.
 home: room_kokoro
 in:
@@ -8,9 +9,9 @@ in:
   odyssey_maritime_high_school: knows
 ---
 
-# Kokoro Toumi
+# Toumi Kokoro
 
-When something sinks off Terminal 3 or an underwater cable goes slack, everyone at [[odyssey_maritime_high_school|Odyssey Maritime High School]] walks straight down to the dive shed and asks for Kokoro Toumi by name. As president of the [[odyssey_diving_club|Odyssey Diving Club]], she is the school's best diver, handling practical salvage and repair work alongside recreational dives with her vice president, [[kotone-fuchigami|Kotone Fuchigami]]. You can spot her easily in her Odyssey uniform: a second-year just under average height, quietly inspecting a tank strap, checking the wind, and running her finger down the harbor tide table a second time just to be sure.
+When something sinks off Terminal 3 or an underwater cable goes slack, everyone at [[odyssey_maritime_high_school|Odyssey Maritime High School]] walks straight down to the dive shed and asks for Toumi Kokoro by name. As president of the [[odyssey_diving_club|Odyssey Diving Club]], she is the school's best diver, handling practical salvage and repair work alongside recreational dives with her vice president, [[kotone-fuchigami|Fuchigami Kotone]]. You can spot her easily in her Odyssey uniform: a second-year just under average height, quietly inspecting a tank strap, checking the wind, and running her finger down the harbor tide table a second time just to be sure.
 
 Polite, earnest, and impossible to rush, Kokoro is famous for her calm "not yet" whenever someone urges her into the water before the equipment checks are complete. Most of the fleet finds her thorough worrying genuinely reassuring, because nobody who dives with her ever runs short of air or gear. The only time her clubmates actually bolt is when she starts singing: she genuinely enjoys it, completely undeterred by the fact that her voice clears out the pier in seconds.
 

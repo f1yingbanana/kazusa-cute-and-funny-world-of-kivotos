@@ -1,12 +1,12 @@
 ---
-name: Mina Konoe
+name: Konoe Mina
 aliases: [Executive Officer Mina, Mina]
 summary: Genryumon's Executive Officer and Madam's fiercely obedient bodyguard, who threw my club in the cells and dismissed my principles as nonsense.
 relation: antagonist
 learned: always known
 ---
 
-# Mina Konoe
+# Konoe Mina
 
 Executive Officer Mina would march straight off a cliff at Madam's word and
 call it devotion! That isn't loyalty, that's blind obedience, and I told her so

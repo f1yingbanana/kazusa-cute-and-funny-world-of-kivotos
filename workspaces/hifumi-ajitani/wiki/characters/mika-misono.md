@@ -1,12 +1,12 @@
 ---
-name: "Mika Misono"
+name: "Misono Mika"
 aliases: ["Mika-san", "Mika"]
 summary: "The Tea Party host who turned out to be the traitor. Honestly, I'm still a bit scared of her."
 relation: "Tea Party host"
 learned: always known
 ---
 
-# Mika Misono
+# Misono Mika
 
 Mika-san walked right into our annex at the head of an Arius army, smiling, and told us she was Trinity's traitor! She wanted to lock Nagisa-sama away and start a war with Gehenna, and she claimed she'd sent the people who attacked Seia-sama - and that Azusa-chan was one of them. I didn't even know what to believe until the Sisterhood arrested her. Honestly, I'm still a bit scared of her.
 

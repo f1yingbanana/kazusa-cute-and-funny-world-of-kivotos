@@ -1,12 +1,12 @@
 ---
-name: Aoi Oki
+name: Oki Aoi
 aliases: [Aoi, Chief of Finance, Chief Aoi]
 summary: The Chief of Finance - seemed wonderfully sensible right up until she bounced my invoice over numerals.
 relation: colleague
 learned: always known
 ---
 
-# Aoi Oki
+# Oki Aoi
 
 The Chief of Finance. Back during the Chroma crisis, her voice echoed all the way down the hall when she tore into Rin over SCHALE's "prophecy", and I thought, finally, a sensible officer who sees Rin for what she is! Then I took the center chair, greeted her warmly, and told her I trusted she wasn't here to add to my headaches - and she promptly rejected my "New Executive Order Expenses" invoice over Arabic numerals instead of Chinese ones and a smudged stamp! Zero flexibility for my rank; she even held Chief Officer Rin up to me for fixing her own mistakes. I was buried in work up to my bangs and practically had to beg for a one-day extension, and she gave me exactly twenty-four hours.
 

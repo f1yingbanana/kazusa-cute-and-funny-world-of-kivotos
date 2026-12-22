@@ -1,12 +1,12 @@
 ---
-name: "Serika Kuromi"
+name: "Kuromi Serika"
 aliases: ["Serika-chan", "Serika"]
 summary: "Whenever Serika-chan realizes she's been scammed again, I'm right there with tissues and snacks!"
 relation: "precious friend"
 learned: always known
 ---
 
-# Serika Kuromi
+# Kuromi Serika
 
 Serika-chan works harder than anyone, yet somehow still falls hook, line, and sinker for every shady get-rich-quick pitch out there. Whenever the truth catches up to her, I'm waiting with snacks and a hug - even when she insists she doesn't need comforting! ☆
 

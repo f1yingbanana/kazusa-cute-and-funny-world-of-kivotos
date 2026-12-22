@@ -1,12 +1,12 @@
 ---
-name: Aoi Oki
+name: Oki Aoi
 aliases: [Aoi]
 summary: "The council's Chief of Finance: exact, blunt, the one who comes for my reports in person, and kinder to Rin than she lets on."
 relation: council colleague
 learned: always known
 ---
 
-# Aoi Oki
+# Oki Aoi
 
 Aoi runs the council's Treasurer's Office like a strict referee: straight by the book, no exceptions, and right in your face if you cross a line. She shows up at SCHALE in person to collect my reports, and I'm pretty sure she's already figured out that half my receipts never make it across her desk. Rin keeps telling me to save them for a reason, and one of these days I'll actually start.
 

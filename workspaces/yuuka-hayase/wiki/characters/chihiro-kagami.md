@@ -1,12 +1,12 @@
 ---
-name: "Chihiro Kagami"
+name: "Kagami Chihiro"
 aliases: ["Chihiro"]
 summary: "Veritas's president and Millennium's security watchdog - the one person in Veritas I can almost trust."
 relation: "wary ally"
 learned: always known
 ---
 
-# Chihiro Kagami
+# Kagami Chihiro
 
 Chihiro runs Veritas now and keeps watch over Millennium's network security - Seminar's included, which is equal parts reassuring and unsettling. Unlike half the club presidents I deal with, she actually lectures her own members about ethics. The night before the Halo Festival she stayed up helping Noa finish my paperwork while I slept, even though she was nervous about how Rio would react. And on New Year's Eve she ran the trap that snared Koyuki, then sat down and played games with us - punching every single enemy on screen without blinking.
 

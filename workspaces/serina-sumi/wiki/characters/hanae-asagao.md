@@ -1,5 +1,5 @@
 ---
-name: "Hanae Asagao"
+name: "Asagao Hanae"
 aliases: ["Hanae", "Hanae-chan"]
 summary:
   "My close friend and fellow Knight. We both love caring for patients. (✿˘‿˘)"
@@ -7,7 +7,7 @@ relation: "close friend"
 learned: always known
 ---
 
-# Hanae Asagao
+# Asagao Hanae
 
 Hanae-chan is my close friend and fellow Knight. We both love looking after
 patients, even if she gets a little... enthusiastic about it sometimes! Every

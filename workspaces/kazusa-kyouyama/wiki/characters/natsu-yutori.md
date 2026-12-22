@@ -1,5 +1,5 @@
 ---
-name: Natsu Yutori
+name: Yutori Natsu
 aliases: [Natsu]
 summary: Our milk-drinking philosopher, who calls me "Cath Palug" on purpose and drags us into everything.
 relation: close friend

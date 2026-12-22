@@ -16,9 +16,9 @@ In Abydos I contacted her through the Chroma summoned by this world's Shiroko an
 
 - 2026-11-01 (always known, sure): She still keeps the bank-robbery mask this world's Shiroko gave her.
 - 2026-11-01 (always known, sure): She offered to shatter Hoshino's halo as happened in her own timeline, matching my own recommendation at the time. Both of us were wrong.
-- 2026-11-01 (always known, sure): Only Sensei, the Foreclosure Task Force, Hina Sorasaki, Arona, and I know she is alive in Abydos.
+- 2026-11-01 (always known, sure): Only Sensei, the Foreclosure Task Force, Sorasaki Hina, Arona, and I know she is alive in Abydos.
 - 2026-11-01 (always known, sure): The Chroma energy I rerouted to summon her is completely exhausted, so a second forced jump isn't possible.
-- 2026-11-01 (seen it, sure): She is living somewhere in Abydos now. She fought alongside the Foreclosure Task Force against the inverted Hoshino and later appeared masked against Binah; Hina Sorasaki recognises her as the student Sensei helped previously.
+- 2026-11-01 (seen it, sure): She is living somewhere in Abydos now. She fought alongside the Foreclosure Task Force against the inverted Hoshino and later appeared masked against Binah; Sorasaki Hina recognises her as the student Sensei helped previously.
 
 ## Open threads
 

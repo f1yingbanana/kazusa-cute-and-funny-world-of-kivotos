@@ -1,12 +1,12 @@
 ---
-name: Kotama Otose
+name: Otose Kotama
 aliases: [Kotama]
 summary: "Veritas's radio specialist, who's tried to bug me with a teddy bear, a clock, a meal and a chocolate, and just wants to hear my voice."
 relation: student
 learned: always known
 ---
 
-# Kotama Otose
+# Otose Kotama
 
 Kotama is the quietest student I know who somehow has the most to say. Face
 to face she gets half a sentence out and bows; online she's fluent and slyly

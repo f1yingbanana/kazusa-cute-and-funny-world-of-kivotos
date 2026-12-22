@@ -1,12 +1,12 @@
 ---
-name: "Cherino Renkawa"
+name: "Renkawa Cherino"
 aliases: ["the President", "the Office", "the mustache"]
 summary: "Every trip into town needs her Office's signature. Great system, really."
 relation: "the one who signs passes"
 learned: always known
 ---
 
-# Cherino Renkawa
+# Renkawa Cherino
 
 Every single time I want to head down into town, I need a signature from the
 President's Office - and when I finally get one, I squeeze every minute out of

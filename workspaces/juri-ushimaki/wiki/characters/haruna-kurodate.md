@@ -1,5 +1,5 @@
 ---
-name: "Haruna Kurodate"
+name: "Kurodate Haruna"
 aliases: ["Haruna"]
 summary:
   "Haruna's club kidnaps me with Fuuka-senpai sometimes, yet never asks me to cook. Why?"
@@ -7,7 +7,7 @@ relation: "kidnapper"
 learned: always known
 ---
 
-# Haruna Kurodate
+# Kurodate Haruna
 
 Sometimes Haruna's club grabs me right alongside [[fuuka-aikiyo|Fuuka]]-senpai! Funny thing is, they never once ask me to cook! Maybe they're saving me as a trump card for a super-special occasion?
 

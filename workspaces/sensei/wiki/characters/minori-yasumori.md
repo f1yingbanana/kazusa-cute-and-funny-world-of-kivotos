@@ -1,12 +1,12 @@
 ---
-name: Minori Yasumori
+name: Yasumori Minori
 aliases: [Minori, President Minori]
 summary: "Red Winter's Labor Party president: a sharp foreman, a fierce striker, and an unexpectedly thoughtful reader."
 relation: student
 learned: always known
 ---
 
-# Minori Yasumori
+# Yasumori Minori
 
 Minori runs Red Winter's Labor Party like an old-school site boss: hard hat first, safety second, and proper wages ahead of everything else. The first time her crews hauled me straight off a bus stop onto a job site, I saw firsthand how fast her welders and plaster teams move. She's dead serious about everything she does, slogans included, and the moment she gets fired up she reaches straight for her megaphone. It's equal parts endearing and exhausting, though I wouldn't swap her for anyone calmer.
 

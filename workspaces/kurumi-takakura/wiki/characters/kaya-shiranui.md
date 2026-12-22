@@ -1,12 +1,12 @@
 ---
-name: "Kaya Shiranui"
+name: "Shiranui Kaya"
 aliases: ["Kaya", "the Chief of Defense"]
 summary: "Promised us SRT would come back, then used us to try hijacking the council."
 relation: "the employer who used us"
 learned: always known
 ---
 
-# Kaya Shiranui
+# Shiranui Kaya
 
 Kaya was the council's Chief of Defense when she brought FOX in. She promised SRT would be revived, Yukino took her word for it, and I went along because I wanted SRT back just as badly. Turns out her word wasn't worth scrap: she took a rebate from Kaiser herself while letting Kanna eat the blame for the Public Peace Bureau's deal, and she ordered us to plant an undisarmable warhead in a silo under a train station and set it off.
 

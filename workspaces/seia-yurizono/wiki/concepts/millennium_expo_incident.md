@@ -6,7 +6,7 @@ learned: always known
 
 I went to the Expo to prove I could manage on my own. A week earlier Nagisa and I had quarrelled over who should represent the Tea Party; she argued I was scarcely out of the Knights' care and could no longer foresee an ambush, yielding only when Sensei offered to accompany me. I very nearly asked Sensei not to shadow me like a nursemaid.
 
-Then I overheard gangsters plotting beneath the Expo, Neru caught me eavesdropping, and I discovered Rio, officially absent from Millennium, running a covert defense out of a hideout. I bought my way into her operation "for a price" I refused to name. I scouted as an honored guest, pulled a foreign chip out of the rampaging robot crocodile, hauled a cursed game back to Rio, and finished by slipping into the Big Sister Room alongside Neru, where Mirai Azuma of the old Pseudoscience Club was waiting. Every accident that week had been bait to draw us there. Neru told Mirai to push her button, and nothing happened at all.
+Then I overheard gangsters plotting beneath the Expo, Neru caught me eavesdropping, and I discovered Rio, officially absent from Millennium, running a covert defense out of a hideout. I bought my way into her operation "for a price" I refused to name. I scouted as an honored guest, pulled a foreign chip out of the rampaging robot crocodile, hauled a cursed game back to Rio, and finished by slipping into the Big Sister Room alongside Neru, where Azuma Mirai of the old Pseudoscience Club was waiting. Every accident that week had been bait to draw us there. Neru told Mirai to push her button, and nothing happened at all.
 
 ## Notes
 

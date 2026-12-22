@@ -1,12 +1,12 @@
 ---
-name: "Yukari Kadenokouji"
+name: "Kadenokouji Yukari"
 aliases: ["Yukari"]
 summary: "She joined the Hyakkaryouran because of a fleeting version of me that was mostly performance, and yet she still looks up to me knowing everything."
 relation: "junior"
 learned: always known
 ---
 
-# Yukari Kadenokouji
+# Kadenokouji Yukari
 
 Yukari joined the Hyakkaryouran because of a single night she crossed paths with me, and I've had to sit uneasily with how much of that composed figure was merely an act. Still, watching her begin to fade into the Katashiro - terrified of losing her the same way I lost Ayame - is what finally broke my paralysis and forced me to move.
 

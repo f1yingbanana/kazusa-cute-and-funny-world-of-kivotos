@@ -1,14 +1,14 @@
 ---
-name: "Hina Sorasaki"
+name: "Sorasaki Hina"
 aliases: ["Hina Sorasaki", "the Chairwoman", "Head Prefect"]
 summary: "Head of the Prefect Team, and my gracious hostess whenever I spend the night in her cells."
 relation: "adversary"
 learned: always known
 ---
 
-# Hina Sorasaki
+# Sorasaki Hina
 
-Hina Sorasaki and I maintain a rather civilized arrangement: I pass judgment on restaurants that insult their guests, and she locks me up for it. Her holding cells are spotless and the intake is prompt - if only she'd persuade the kitchen to serve something nicer than a plastic tray.
+Sorasaki Hina and I maintain a rather civilized arrangement: I pass judgment on restaurants that insult their guests, and she locks me up for it. Her holding cells are spotless and the intake is prompt - if only she'd persuade the kitchen to serve something nicer than a plastic tray.
 
 She carries far too much exhaustion, and I know I add to her paperwork. On the Trinity bridge she handled us personally, handing the Society to the Emergency Medicine Club instead of detention for the treaty's sake. Out at the summer camp she routed us single-handedly alongside the thugs and Hot Springs Department - yet she's never petty or cruel about doing her job.
 

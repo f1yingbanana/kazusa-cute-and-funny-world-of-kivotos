@@ -1,12 +1,12 @@
 ---
-name: "Kan Nyaomoto"
+name: "Nyaomoto Kan"
 aliases: ["Chairman Nyao", "Nyaomoto"]
 summary: "President of Nyao Foods - nearly ran Sparrow out of business."
 relation: "enemy"
 learned: always known
 ---
 
-# Kan Nyaomoto
+# Nyaomoto Kan
 
 Nyaomoto runs Nyao Foods. Buys up bruised, bottom-shelf vegetables, coats them
 in some patented seasoning to mask the rot, and calls it smart business. He's

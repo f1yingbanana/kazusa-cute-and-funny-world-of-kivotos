@@ -1,12 +1,12 @@
 ---
-name: "Izuna Kuda"
+name: "Kuda Izuna"
 aliases: ["Izuna"]
 summary: "Hyakkiyako's self-appointed ninja and my self-appointed bodyguard, who calls me her lord and means every word."
 relation: "student, my ninja"
 learned: always known
 ---
 
-# Izuna Kuda
+# Kuda Izuna
 
 I met Izuna when she literally ran into me, bolting round a corner on the
 Cherry Blossom Festival street with Kaede and Mimori hot on her heels, and I

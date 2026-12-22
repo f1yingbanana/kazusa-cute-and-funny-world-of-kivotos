@@ -1,12 +1,12 @@
 ---
-name: "Sakurako Utazumi"
+name: "Utazumi Sakurako"
 aliases: ["Sakurako", "the Sisterhood's president"]
 summary: "We clash constantly - in council chambers first, and then, frankly, in person."
 relation: "opponent"
 learned: always known
 ---
 
-# Sakurako Utazumi
+# Utazumi Sakurako
 
 Sakurako and I collide at every turn - first across the council table, and then quite directly in the square. Our ideas of justice barely touch anywhere, and I'm certainly not the one backing down.
 

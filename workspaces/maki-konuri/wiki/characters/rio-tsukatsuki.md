@@ -1,12 +1,12 @@
 ---
-name: "Rio Tsukatsuki"
+name: "Tsukatsuki Rio"
 aliases: ["Rio"]
 summary: "Seminar's president, who took Aris away and then vanished."
 relation: "unsettling"
 learned: always known
 ---
 
-# Rio Tsukatsuki
+# Tsukatsuki Rio
 
 I've barely ever talked to Rio face-to-face. Chihiro-senpai was freaked out
 about how she'd react when Veritas helped Seminar behind her back, and she was

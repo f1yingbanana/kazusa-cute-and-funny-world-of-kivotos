@@ -1,12 +1,12 @@
 ---
-name: "Aoba Utsumi"
+name: "Utsumi Aoba"
 aliases: ["Aoba"]
 summary: A shy second-year engineer of Highlander's Freight Logistics who hits machines until they work, and is learning to look forward to tomorrow.
 relation: student
 learned: always known
 ---
 
-# Aoba Utsumi
+# Utsumi Aoba
 
 Aoba's a second-year engineer at Highlander - small, quiet, and so relentlessly polite it takes a second to realize how sharp her tongue actually is. She mutters biting little remarks under her breath and rushes to take them back before anyone can react. She's worn down the way kids get when they're doing everyone else's job and paying for the stationery out of pocket. Whenever something breaks she calls me, always starting with an apology, and I always show up.
 

@@ -1,12 +1,12 @@
 ---
-name: "Kei Tendou"
+name: "Tendou Kei"
 aliases: ["Kei"]
 summary: "The transfer student I enrolled the day she showed up out of thin air - she used to be Key."
 relation: "junior"
 learned: always known
 ---
 
-# Kei Tendou
+# Tendou Kei
 
 Kei strolled into the Seminar office with Rio and the others after the Steel Continent, and Rio had already decided to enroll her as a transfer student. Millennium admits anyone willing to learn, so I processed the paperwork myself that same day. Just please, never ask me to explain how someone *"magically appeared"* on a balance sheet again.
 

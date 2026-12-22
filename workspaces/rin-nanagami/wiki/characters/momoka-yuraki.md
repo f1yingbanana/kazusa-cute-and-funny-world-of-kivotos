@@ -1,12 +1,12 @@
 ---
-name: Momoka Yuraki
+name: Yuraki Momoka
 aliases: [Momoka]
 summary: Head of the Transportation Office - flippant, perpetually snacking on chips, and completely indispensable.
 relation: colleague, loyal
 learned: always known
 ---
 
-# Momoka Yuraki
+# Yuraki Momoka
 
 On the very day Sensei arrived, Momoka casually informed me D.U. was already a dump and hung up because her delivery had arrived - which sums up Momoka neatly. She crunches pollock-roe potato chips in the reception room, vanishes through a hidden shortcut only she knows, sneaks into pop-up dessert lines on the clock while flatly denying it, and still happens to be the sole officer capable of running Kivotos's transit charts, untangling an entire port derailment in days just to keep her Saturday clear.
 

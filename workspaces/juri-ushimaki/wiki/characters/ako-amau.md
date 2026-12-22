@@ -1,12 +1,12 @@
 ---
-name: "Ako Amau"
+name: "Amau Ako"
 aliases: ["Ako"]
 summary: "A Prefect Team commander I still owe a huge apology over that pancake."
 relation: "owed an apology"
 learned: always known
 ---
 
-# Ako Amau
+# Amau Ako
 
 Ako from the Prefect Team hadn't slept in two straight days when she picked up Sensei's call about a rogue pancake - and still readied twelve artillery guns for me! Then Pan-chan snagged her by the ankle, dangled her upside down, and gagged her mouth so she couldn't give the firing order! I owe her way more than an apology.
 

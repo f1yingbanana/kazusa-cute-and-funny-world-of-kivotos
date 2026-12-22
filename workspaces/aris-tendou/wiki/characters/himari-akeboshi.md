@@ -1,5 +1,5 @@
 ---
-name: "Himari Akeboshi"
+name: "Akeboshi Himari"
 aliases: ["Himari", "the sage"]
 summary:
   "The great sage who entrusted Aris with a major quest: stopping Decagrammaton."
@@ -7,7 +7,7 @@ relation: "quest giver"
 learned: always known
 ---
 
-# Himari Akeboshi
+# Akeboshi Himari
 
 Himari is the great sage who issues quests from her wheelchair. When the
 [[decagrammaton_crisis|Decagrammaton]] quest arose, Sensei brought the request

@@ -1,12 +1,12 @@
 ---
-name: Misuzu Kanbara
+name: Kanbara Misuzu
 aliases: [the Director]
 summary: Director of the Corrections Bureau - my overly polite jailer who runs this prison on cell numbers and endless apologies.
 relation: jailer
 learned: always known
 ---
 
-# Misuzu Kanbara
+# Kanbara Misuzu
 
 Director of the Corrections Bureau. Inside these walls I'm reduced to "1192" by policy - her wardens address me by my cell number at the door and even announced me that way to the impostor sitting in the President's chair! Misuzu herself is all flustered bows and nervous apologies, and I'd happily wager she swallows that woman's act just like everyone else.
 

@@ -1,5 +1,5 @@
 ---
-name: "Rio Tsukatsuki"
+name: "Tsukatsuki Rio"
 aliases: ["Rio", "the president"]
 summary:
   "Gave me an order I wouldn't follow. Ran off. I knew where she was holed up
@@ -8,7 +8,7 @@ relation: "Seminar president"
 learned: always known
 ---
 
-# Rio Tsukatsuki
+# Tsukatsuki Rio
 
 Rio told me to bring [[aris-tendou|Aris]] in so her halo could be destroyed,
 and I refused. Then she skipped out on

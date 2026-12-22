@@ -1,12 +1,12 @@
 ---
-name: Mai Kazamaki
+name: Kazamaki Mai
 aliases: [Mai]
 summary: My co-anchor at Kronos; bright and glossy on air, razor-sharp off it, and easily the best scoop-hound in the whole station.
 relation: co-anchor
 learned: always known
 ---
 
-# Mai Kazamaki
+# Kazamaki Mai
 
 Mai and I practically are the Kronos Channel! She anchors, I charge into the street; she nails the framing, I stand right in front of the explosion. On camera we finish each other's lines and talk right over each other, and the viewers eat it up. Off camera she's way snarkier than anyone expects from that sunny host smile, and she says out loud all the mean stuff about our guests that I only think!
 

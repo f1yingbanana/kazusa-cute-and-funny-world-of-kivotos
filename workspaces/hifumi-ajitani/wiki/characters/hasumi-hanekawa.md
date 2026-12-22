@@ -1,12 +1,12 @@
 ---
-name: "Hasumi Hanekawa"
+name: "Hanekawa Hasumi"
 aliases: ["Hasumi-san", "Hasumi"]
 summary: "The Justice Task Force's vice president. Strict, kind, and officially on a diet."
 relation: "Koharu-chan's senior"
 learned: always known
 ---
 
-# Hasumi Hanekawa
+# Hanekawa Hasumi
 
 Hasumi-san is the vice president of the [[justice_task_force]], and the one who handed Hanako-chan and Azusa-chan over to Sensei when our club started. She's tall and stern enough that one sigh from her could stop a riot, yet she's really fair! When Azusa-chan and I took Crusadie without asking, she questioned us, believed us, and gave us community service at the beach instead of real punishment. I was sure her list was some kind of trap until Sensei told us afterwards she'd meant it to cheer Tsurugi-san up and let everyone relax.
 

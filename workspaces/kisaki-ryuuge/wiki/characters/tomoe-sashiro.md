@@ -1,12 +1,12 @@
 ---
-name: Tomoe Sashiro
+name: Sashiro Tomoe
 aliases: [Tomoe]
 summary: Red Winter's Chief Secretary, sharp-eyed and probing, who pressed me on what I truly wanted from the exchange.
 relation: guest
 learned: always known
 ---
 
-# Tomoe Sashiro
+# Sashiro Tomoe
 
 The sharpest mind in Red Winter's party. Across the dining table she asked
 plainly what I truly hoped to gain from inviting them; I answered only that I

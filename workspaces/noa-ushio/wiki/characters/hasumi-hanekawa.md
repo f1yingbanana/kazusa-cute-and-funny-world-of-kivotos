@@ -1,12 +1,12 @@
 ---
-name: "Hasumi Hanekawa"
+name: "Hanekawa Hasumi"
 aliases: ["Hasumi"]
 summary: "Trinity's Justice Task Force vice president, a Halo Festival committee colleague with sharp aim and fierce pride."
 relation: "acquaintance"
 learned: always known
 ---
 
-# Hasumi Hanekawa
+# Hanekawa Hasumi
 
 Hasumi represented Trinity on the Halo Festival Executive Committee, shot the runaway cheer bot's turret cleanly without a scope, and wound up running the anchor leg she'd sworn off earlier. Over tea afterward I asked why she had held back from competing, and when she admitted it felt improper, I told her anything can happen if you simply try.
 

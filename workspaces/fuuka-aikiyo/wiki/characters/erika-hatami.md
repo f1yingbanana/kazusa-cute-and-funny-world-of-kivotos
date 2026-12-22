@@ -1,12 +1,12 @@
 ---
-name: "Erika Hatami"
+name: "Hatami Erika"
 aliases: ["Erika"]
 summary: "The practical one in our class who spends half her time apologizing for Kirara."
 relation: "classmate"
 learned: always known
 ---
 
-# Erika Hatami
+# Hatami Erika
 
 Erika's calm and sensible, even if she spends half her week apologizing on her
 friend's behalf. I trust her more than most students around here - she doesn't

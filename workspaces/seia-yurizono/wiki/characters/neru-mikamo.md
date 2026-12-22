@@ -1,12 +1,12 @@
 ---
-name: "Neru Mikamo"
+name: "Mikamo Neru"
 aliases: ["Neru"]
 summary: "C&C's leader: loud, swift, terrifying, and the finest partner I've worked with in the dark."
 relation: "partner"
 learned: always known
 ---
 
-# Neru Mikamo
+# Mikamo Neru
 
 Neru caught me eavesdropping on gangsters beneath the Expo and dragged me straight to Rio. She started out suspicious of me; by the end we were creeping through Millennium together and she remarked she'd rather take me on a stealth job than Rio. I admire her greatly, and I am a little afraid of her, which seems the sensible reaction.
 

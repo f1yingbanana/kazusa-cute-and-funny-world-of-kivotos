@@ -1,12 +1,12 @@
 ---
-name: Mina Konoe
+name: Konoe Mina
 aliases: [Mina, dear Mina]
 summary: Genryumon's executive officer and my noisy opposite number, who yells at me nonstop while handling everything outside my door.
 relation: colleague, sparring partner
 learned: always known
 ---
 
-# Mina Konoe
+# Konoe Mina
 
 Mina runs everything outside Genryumon's walls while I run everything inside,
 and Madam even compared us to yin and yang! Mina's response? Calling me crazy!

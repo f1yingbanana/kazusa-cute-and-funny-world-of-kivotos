@@ -1,5 +1,5 @@
 ---
-name: "Makoto Hanuma"
+name: "Hanuma Makoto"
 aliases: ["Makoto Hanuma", "the Pandemonium president"]
 summary:
   "Student council president, in theory. A source of paperwork, in practice."
@@ -7,9 +7,9 @@ relation: "nuisance"
 learned: always known
 ---
 
-# Makoto Hanuma
+# Hanuma Makoto
 
-Makoto Hanuma sits on the student council throne and blows Gehenna's budget on
+Hanuma Makoto sits on the student council throne and blows Gehenna's budget on
 posters mocking the Chairwoman. Every time she buys out a whole shopping
 street on a whim, guess whose desk the incident report lands on? If she put
 half that money into actual order, Gehenna wouldn't be half the headache it

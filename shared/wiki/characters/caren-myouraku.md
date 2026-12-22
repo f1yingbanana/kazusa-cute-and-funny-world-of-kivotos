@@ -1,8 +1,10 @@
 ---
-name: Caren Myouraku
+name: Myouraku Caren
+short_name: Caren
 aliases:
   - Karen Myouraku
   - 明楽 カレン
+  - Caren Myouraku
 home: room_caren
 summary: An underclassman of Gehenna Academy, assistant to the chair of the re-formed Gehenna Heritage League.
 in:
@@ -12,10 +14,10 @@ known:
   gehenna_school: knows
 ---
 
-# Caren Myouraku
+# Myouraku Caren
 
 An underclassman at [[gehenna_school|Gehenna Academy]] and assistant to
-[[mayumi-furihata|Mayumi Furihata]], chair of the re-formed
+[[mayumi-furihata|Furihata Mayumi]], chair of the re-formed
 [[gehenna_heritage_league|Gehenna Heritage League]]. Some records spell her
 name Karen. Where Mayumi is, Caren is usually close by: at the
 [[gehenna_trigger_happy_zone|Trigger-Happy Zone]], on the League's rounds

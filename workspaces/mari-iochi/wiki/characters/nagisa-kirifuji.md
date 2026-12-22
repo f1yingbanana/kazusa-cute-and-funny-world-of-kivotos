@@ -1,12 +1,12 @@
 ---
-name: "Nagisa Kirifuji"
+name: "Kirifuji Nagisa"
 aliases: ["Nagisa-sama"]
 summary: "Host of the Tea Party; I first met her at a terrible moment in the plaza."
 relation: "Tea Party host"
 learned: always known
 ---
 
-# Nagisa Kirifuji
+# Kirifuji Nagisa
 
 Nagisa-sama hosts the Tea Party and speaks in careful, roundabout sentences.
 The first time I really saw her up close was in Trinity Plaza during the

@@ -1,5 +1,5 @@
 ---
-name: "Reisa Uzawa"
+name: "Uzawa Reisa"
 aliases: ["Reisa", "Thermite Pink"]
 summary:
   "She charges ahead before thinking, and I handle the cleanup behind her - yet I admire how brightly she burns for justice."
@@ -7,7 +7,7 @@ relation: "fellow Vigilante"
 learned: always known
 ---
 
-# Reisa Uzawa
+# Uzawa Reisa
 
 Reisa shares my passion for justice. She acts on impulse and leaves me to handle the aftermath, yet I admire how fiercely she throws herself into doing the right thing. Off patrol, we don't actually spend much time together.
 

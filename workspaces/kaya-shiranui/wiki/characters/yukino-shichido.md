@@ -1,12 +1,12 @@
 ---
-name: Yukino Shichido
+name: Shichido Yukino
 aliases: [Yukino, Squad Leader Yukino, FOX 1]
 summary: FOX 1 - the sharpest partner I've ever had, and the weapon that finally jammed at the worst possible moment.
 relation: partner
 learned: always known
 ---
 
-# Yukino Shichido
+# Shichido Yukino
 
 Easily the best partner I've ever worked with! I even told her so with a heart tacked onto the end, and naturally she gave me a dry, deadpan reply. Terse, zero wasted words, carried out orders cleanly - out of an entire council packed with incompetents, Yukino was the one shining exception. She once said a weapon is useless if it can't fulfill its purpose, and I loved her for it.
 

@@ -1,12 +1,12 @@
 ---
-name: "Kirino Nakatsukasa"
+name: "Nakatsukasa Kirino"
 aliases: ["Kirino-san"]
 summary: "A bright Valkyrie student whose dance steps I copied to help a cashier."
 relation: "dance friend"
 learned: always known
 ---
 
-# Kirino Nakatsukasa
+# Nakatsukasa Kirino
 
 Kirino-san is cheerful, earnest, and takes good care of Fubuki-san. I copied
 her dance steps outside the donut shop to draw the robbers' attention while the

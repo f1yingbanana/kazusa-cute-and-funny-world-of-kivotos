@@ -1,12 +1,12 @@
 ---
-name: "Maki Konuri"
+name: "Konuri Maki"
 aliases: ["Maki"]
 summary: "Veritas's graffiti artist - draws faces on everything and treats me like the campus fun police."
 relation: "suspect"
 learned: always known
 ---
 
-# Maki Konuri
+# Konuri Maki
 
 Maki paints everything within arm's reach - walls, flyers, Halo Festival obstacles, the Millennium Expo poster, and once, on festival day, a tiny star right on my cheek, which I only allowed because it was a festival! On New Year's Eve she and Koyuki mixed Frenzy MAX into some horrifying purple concoction and immediately pointed fingers at each other. I once asked why she didn't transfer to Wild Hunt if she loves art that much, and she didn't give me an answer.
 

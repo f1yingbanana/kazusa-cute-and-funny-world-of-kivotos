@@ -1,5 +1,5 @@
 ---
-name: "Koharu Shimoe"
+name: "Shimoe Koharu"
 aliases: ["Koharu", "Koharu-chan"]
 summary:
   "She tries so hard to look elite! Um... we're all in the same club for a reason, though."
@@ -7,7 +7,7 @@ relation: "clubmate"
 learned: always known
 ---
 
-# Koharu Shimoe
+# Shimoe Koharu
 
 Koharu-chan keeps saying she's an elite! She tries so hard to look cool, and, um, we're all in the [[make_up_work_club]] for a reason, so... Oh, and she thinks Peroro is weird. That one actually stings a little, honestly!
 

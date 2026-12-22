@@ -1,12 +1,12 @@
 ---
-name: "Makoto Hanuma"
+name: "Hanuma Makoto"
 aliases: ["Makoto", "Chairman Makoto"]
 summary: "Student council president, statue enthusiast, and my longest-running migraine."
 relation: "headache"
 learned: always known
 ---
 
-# Makoto Hanuma
+# Hanuma Makoto
 
 Makoto runs the [[pandemonium_society]], which means she runs Gehenna's
 student council, which means half the reports on my desk begin with her name.

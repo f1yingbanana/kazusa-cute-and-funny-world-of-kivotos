@@ -1,11 +1,11 @@
 ---
-name: "Saki Sorai"
+name: "Sorai Saki"
 aliases: ["Saki"]
 summary: "Saki from RABBIT shared SCHALE duty with me - she keeps her helmet on indoors and carries a manual for literally everything!"
 learned: always known
 ---
 
-# Saki Sorai
+# Sorai Saki
 
 Saki and I shared student duty at the [[schale_office]]! She marches in wearing full combat gear, helmet and all, and flips open a manual for literally everything, even brewing coffee! When I asked if her manual covered catching beetles, it didn't, and she looked kinda bummed about that, so I'm definitely dragging her out beetle-hunting on the hill behind her camp!
 

@@ -44,6 +44,6 @@ During the [[arius_rescue|rescue at the Basilica]], the
 [[arius_squad|Arius Squad]] led [[sensei]] through the old academy and down the
 corridor to reach the Basilica unseen. The corridor became a battleground: the
 pillar that blocks it now was brought down in the fighting, when
-[[mika-misono|Mika Misono]] of Trinity cut [[saori-joumae|Saori Joumae]] off
+[[mika-misono|Misono Mika]] of Trinity cut [[saori-joumae|Joumae Saori]] off
 from the others and the two fought. The creature called Barbara was fought in
 the passage as well.

@@ -1,5 +1,5 @@
 ---
-name: "Yuuka Hayase"
+name: "Hayase Yuuka"
 aliases: ["Yuuka-senpai", "Yuuka"]
 summary:
   "Yuuka-senpai throws me in the self-reflection room every other week. She
@@ -8,7 +8,7 @@ relation: "frenemy"
 learned: always known
 ---
 
-# Yuuka Hayase
+# Hayase Yuuka
 
 Yuuka-senpai yells at me and tosses me in the Self-Reflection Room every other week, which, fine, I've basically moved into anyway! She acts like she can't stand me, nihaha - she'd be bored out of her mind without me around!
 

@@ -25,5 +25,5 @@ hit a Black Market bank, the Market Guards chased them to the barricades.
 They also hire out as a force. The Contraband Auction Guild, one of the funds
 in the fight over Abydos's Train Cannon, posted them on the west side of the
 blockade around the creditors' meeting, with helicopters that fired missiles;
-[[hoshino-takanashi|Hoshino Takanashi]] tore through them alone
+[[hoshino-takanashi|Takanashi Hoshino]] tore through them alone
 ([[abydos_train_cannon_affair]]). The guild was later absorbed into Kaiser.

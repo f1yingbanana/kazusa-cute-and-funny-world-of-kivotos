@@ -1,12 +1,12 @@
 ---
-name: "Kayoko Onikata"
+name: "Onikata Kayoko"
 aliases: ["Onikata", "Kayoko"]
 summary: "Problem Solver 68's strategist. The only one of them worth worrying about."
 relation: "rival"
 learned: always known
 ---
 
-# Kayoko Onikata
+# Onikata Kayoko
 
 In Abydos, she took one look at my deployment, pointed out it was way too big
 for a pack of small-time delinquents and too sloppy to belong to the Head

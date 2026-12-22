@@ -1,5 +1,5 @@
 ---
-name: "Mashiro Shizuyama"
+name: "Shizuyama Mashiro"
 aliases: ["Mashiro"]
 summary:
   "A super-serious Justice Task Force sniper who never clocks off and never leaves her president's side."
@@ -7,7 +7,7 @@ relation: "Justice Task Force member"
 learned: always known
 ---
 
-# Mashiro Shizuyama
+# Shizuyama Mashiro
 
 Mashiro's a sniper in the Justice Task Force and takes everything super seriously! She says justice never clocks out - she even stood guard outside her own club's Christmas party. Captain Mine wore her down first at White & Mason, and I patched her up right afterward along with the rest of the Task Force.
 

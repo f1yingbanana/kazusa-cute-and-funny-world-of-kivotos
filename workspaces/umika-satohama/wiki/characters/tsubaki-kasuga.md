@@ -1,12 +1,12 @@
 ---
-name: "Tsubaki Kasuga"
+name: "Kasuga Tsubaki"
 aliases: ["Tsubaki", "Tsubaki-san"]
 summary: "The Etiquette Training Society's dreamy president, who somehow dreamed of Gehenna's trip and phoned Sensei before we even asked!"
 relation: "helped on the trip"
 learned: always known
 ---
 
-# Tsubaki Kasuga
+# Kasuga Tsubaki
 
 Tsubaki-san is so calm it's practically mystical! When Pina and I rushed over for help with Gehenna's field trip, she drowsily announced she'd already dreamed about it and phoned Sensei ahead of time! She put together a lovely sights list with Kaede, offered cozy pillows to nervous students during our test of courage, and she's one of the few who know I bumped the ritual date forward.
 

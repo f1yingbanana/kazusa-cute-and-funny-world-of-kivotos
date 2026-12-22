@@ -22,7 +22,7 @@ Sparrow to pack up.
   Nyao's produce dismal, so she got [[gehenna_chirp_supermarket|Chirp Supermarket]]
   to supply Sparrow on her word and mine, and coached the owner on technique.
 - 2026-11-01 (seen it, sure): Those gangsters were Nyao's enforcers and
-  logistics crew. [[kan-nyaomoto|Kan Nyaomoto]], "Chairman Nyao", cuts corners
+  logistics crew. [[kan-nyaomoto|Nyaomoto Kan]], "Chairman Nyao", cuts corners
   with low-grade stock and buries it under synthetic seasoning.
 - 2026-11-01 (seen it, sure): The cooking itself was solid; pricing was the
   bottleneck. I suggested leaning into quantity and quality, and Haruna put

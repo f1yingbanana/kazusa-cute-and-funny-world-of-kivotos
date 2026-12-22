@@ -1,5 +1,5 @@
 ---
-name: "Chiaki Motomiya"
+name: "Motomiya Chiaki"
 aliases: ["Chiakicchi"]
 summary:
   "Chiakicchi! The newsletter girl in my class. Like, my rival for most friends
@@ -8,7 +8,7 @@ relation: "friend"
 learned: always known
 ---
 
-# Chiaki Motomiya
+# Motomiya Chiaki
 
 Chiakicchi sits in 2-D with me and she's always got her camera out, so we take,
 like, a hundred selfies a day! She keeps bugging me to write for her Pandemonium

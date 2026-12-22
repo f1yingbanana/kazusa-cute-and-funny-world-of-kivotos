@@ -1,12 +1,12 @@
 ---
-name: "Cherino Renkawa"
+name: "Renkawa Cherino"
 aliases: ["Cherino", "the Mustache lady"]
 summary: "The Red Winter chief. She fought me over the blast, and then she gave us a medal."
 relation: "rival"
 learned: always known
 ---
 
-# Cherino Renkawa
+# Renkawa Cherino
 
 Cherino runs Red Winter! She charged out in short sleeves in the snow to stop us from blasting the magma under her school, and then turned around and handed our department a medal with a mustache on it. Honestly I don't get Red Winter medals at all - Gehenna definitely doesn't have anything like that!
 

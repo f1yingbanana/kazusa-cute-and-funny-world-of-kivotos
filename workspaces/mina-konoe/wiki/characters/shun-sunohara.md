@@ -1,12 +1,12 @@
 ---
-name: Shun Sunohara
+name: Sunohara Shun
 aliases: [Shun, Instructor Shun]
 summary: Head instructor of the Plum Blossom Garden, who runs a tighter ship than most councils and turns terrifying when she giggles.
 relation: respected, a little feared
 learned: always known
 ---
 
-# Shun Sunohara
+# Sunohara Shun
 
 Shun runs the Plum Blossom Garden smoother than most student councils run an
 entire district. Whenever she lets out that sweet little giggle, I've learned

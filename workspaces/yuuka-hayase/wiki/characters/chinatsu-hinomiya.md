@@ -1,12 +1,12 @@
 ---
-name: "Chinatsu Hinomiya"
+name: "Hinomiya Chinatsu"
 aliases: ["Chinatsu"]
 summary: "Gehenna's Prefect Team medic - one of the four of us who helped Sensei take SCHALE back."
 relation: "acquaintance"
 learned: always known
 ---
 
-# Chinatsu Hinomiya
+# Hinomiya Chinatsu
 
 Chinatsu came over from Gehenna on [[sensei]]'s first day and kept patching people up while the rest of us traded gunfire. She's polite and remarkably careful with her medical supplies, which I appreciated way more than she probably guessed - and she looked just about as chronically overworked as I usually feel.
 

@@ -1,5 +1,5 @@
 ---
-name: "Kasumi Kinugawa"
+name: "Kinugawa Kasumi"
 summary: "What I keep quiet about myself and where I came from."
 learned: always known
 ---

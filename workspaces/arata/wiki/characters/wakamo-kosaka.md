@@ -1,5 +1,5 @@
 ---
-name: Wakamo Kosaka
+name: Kosaka Wakamo
 aliases:
   - Wakamo
   - the Fox girl
@@ -8,7 +8,7 @@ relation: stranger
 learned: always known
 ---
 
-# Wakamo Kosaka
+# Kosaka Wakamo
 
 The Fox of Calamity, straight off the Seven Prisoners list. She tore into
 the Water Festival final while the other crew trashed the stadium in the

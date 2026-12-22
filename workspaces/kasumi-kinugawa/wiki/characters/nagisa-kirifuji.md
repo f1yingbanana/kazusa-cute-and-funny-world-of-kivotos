@@ -1,12 +1,12 @@
 ---
-name: "Nagisa Kirifuji"
+name: "Kirifuji Nagisa"
 aliases: ["Nagisa"]
 summary: "The Tea Party head who pushed a detonator on vacation without realizing it was mine."
 relation: "bystander"
 learned: always known
 ---
 
-# Nagisa Kirifuji
+# Kirifuji Nagisa
 
 Nagisa spotted the detonator I left lying around and pushed the button herself.
 She still has no clue it was mine, or that I'd buried a bomb right beneath her

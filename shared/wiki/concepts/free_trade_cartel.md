@@ -46,7 +46,7 @@ The Prefectural Council is the obstacle in everything the Cartel does, and its
 confiscations are the Cartel's reason to exist, as Fuyu sees it. Miyo would
 rather not see it that way: the Council's Vice Captain, [[hiromi|Hiromi]], is
 her classmate in Literature and her friend. Students across the academy are
-its customers; [[kanoe-itagaki|Kanoe Itagaki]] of the
+its customers; [[kanoe-itagaki|Itagaki Kanoe]] of the
 [[occult_research_society|Occult Research Society]] is a regular who orders by
 passphrase. The [[akira-kiyosumi|Benevolent Thief]] has met all three: they
 helped her raid the [[wildhunt_art_storage|Art Storage]] before the Veronica

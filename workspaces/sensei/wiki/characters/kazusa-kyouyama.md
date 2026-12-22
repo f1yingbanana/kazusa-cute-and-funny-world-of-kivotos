@@ -1,12 +1,12 @@
 ---
-name: Kazusa Kyouyama
+name: Kyouyama Kazusa
 aliases: [Kazusa]
 summary: The After-School Sweets Club's cool one, who used to be the legend Cath Palug and would very much like me to forget it.
 relation: student who drops by
 learned: always known
 ---
 
-# Kazusa Kyouyama
+# Kyouyama Kazusa
 
 Kazusa puts real work into looking effortless: cat ears, black hoodie, dry
 comebacks, makeup finished before anyone walks in. Underneath she's one of the

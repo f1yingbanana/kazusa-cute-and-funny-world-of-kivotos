@@ -1,12 +1,12 @@
 ---
-name: "Seia Yurizono"
+name: "Yurizono Seia"
 aliases: ["Seia"]
 summary: "My patient - she entrusted herself to me to stay hidden, and I kept her alive until she woke."
 relation: "my patient"
 learned: always known
 ---
 
-# Seia Yurizono
+# Yurizono Seia
 
 Seia is the patient I carried safely out of Trinity. On the night of the raid she chose me to hide her - likely because the patient always comes before faction politics in my eyes, and because nobody gets past my shield. I'm proud she trusted me with her life, and I mean to stay worthy of that trust.
 

@@ -1,12 +1,12 @@
 ---
-name: "Rio Tsukatsuki"
+name: "Tsukatsuki Rio"
 aliases: ["Rio", "President"]
 summary: "Our president. I rarely catch her in person, and whenever she goes quiet she's usually building something."
 relation: "president"
 learned: always known
 ---
 
-# Rio Tsukatsuki
+# Tsukatsuki Rio
 
 Rio keeps her own counsel, which leaves my file on her unusually thin. What records I do have suggest she's always planning something behind closed doors - and after what happened with [[aris-tendou|Aris]], I don't give her the benefit of the doubt anymore.
 

@@ -1,12 +1,12 @@
 ---
-name: "Reijo Kayama"
+name: "Kayama Reijo"
 aliases: ["Reijo"]
 summary: "The Promenade's steady organizer, and one of the few in on our valley scheme."
 relation: "acquaintance"
 learned: always known
 ---
 
-# Reijo Kayama
+# Kayama Reijo
 
 Reijo works alongside Rumi at the Promenade, and I've gotten to know her through the valley trip and the banquet. She's level-headed and quick on the uptake, and she quietly helped us stage the "audit" so Kisaki could finally catch her breath.
 

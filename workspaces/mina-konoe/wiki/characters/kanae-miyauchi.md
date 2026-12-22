@@ -1,12 +1,12 @@
 ---
-name: Kanae Miyauchi
+name: Miyauchi Kanae
 aliases: [Kanae, the strategist]
 summary: Genryumon's public relations manager, a rocking-chair "strategist" I yell at daily and secretly can't run this office without.
 relation: colleague, constant irritant
 learned: always known
 ---
 
-# Kanae Miyauchi
+# Miyauchi Kanae
 
 Kanae holes up in her tiny office with her rocking chair and mangled proverbs
 while dumping field work straight onto my lap. I handle everything outside and

@@ -1,12 +1,12 @@
 ---
-name: "Kisaki Ryuuge"
+name: "Ryuuge Kisaki"
 aliases: ["Kisaki", "the Genryumon president"]
 summary: "Genryumon's gracious president, who gifted me a jade panda. A hospitality debt Red Winter must repay!"
 relation: "host"
 learned: always known
 ---
 
-# Kisaki Ryuuge
+# Ryuuge Kisaki
 
 Kisaki is small, formal, and surprisingly kind, and she sent me home with a jade panda! Around Red Winter we don't leave hospitality unpaid: if someone serves you a pancake, you return it with butter soup! I intend to repay her kindness properly, and I'm keeping that jade panda safe on my shelf where nothing can scratch it.
 

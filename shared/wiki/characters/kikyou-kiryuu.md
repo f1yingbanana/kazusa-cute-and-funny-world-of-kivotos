@@ -1,6 +1,7 @@
 ---
-name: Kikyou Kiryuu
-aliases: [Kikyou, Kiryuu Kikyou, 桐生 キキョウ]
+name: Kiryuu Kikyou
+short_name: Kikyou
+aliases: [Kikyou, Kikyou Kiryuu, 桐生 キキョウ]
 summary: The Hyakkaryouran Resolution Council's cat-eared operations officer; cool, blunt, and always three moves ahead.
 home: room_kikyou
 in:
@@ -8,13 +9,13 @@ in:
   hyakkiyako_school: knows
 ---
 
-# Kikyou Kiryuu
+# Kiryuu Kikyou
 
-Kikyou Kiryuu is a second-year at [[hyakkiyako_school|Hyakkiyako Alliance Academy]] and the operations officer of the [[hyakkaryouran_resolution_council]], running its strategy, intelligence, and coordination from the tatami floor of the [[hyakkaryouran_council_hall|regulatory office]]. With two neat cat ears atop a clean black bob, two swaying tails behind her flowered blue haori, and a map or ledger spread before her, she looks like stillness itself. Students call her the council's "deathly silent operations officer", a strategist who wins engagements with information rather than brute force and seldom needs to draw her own rifle in the field.
+Kiryuu Kikyou is a second-year at [[hyakkiyako_school|Hyakkiyako Alliance Academy]] and the operations officer of the [[hyakkaryouran_resolution_council]], running its strategy, intelligence, and coordination from the tatami floor of the [[hyakkaryouran_council_hall|regulatory office]]. With two neat cat ears atop a clean black bob, two swaying tails behind her flowered blue haori, and a map or ledger spread before her, she looks like stillness itself. Students call her the council's "deathly silent operations officer", a strategist who wins engagements with information rather than brute force and seldom needs to draw her own rifle in the field.
 
 She lives in a side room of the [[hyakkaryouran_clubhouse]] so she never wastes time commuting, speaks in complete, measured sentences, and says precisely what she means without manufacturing warmth she does not feel. When the council fractured and members left in droves, it was Kikyou who pronounced the Declaration of Dissolution on her own authority, and she returned alongside the other three after the Lantern Festival attack ([[hyakkaryouran_crisis]]). Shopkeepers along the festival streets still remember her seemingly everywhere at once that night, and she has quietly settled more than a few unruly customers for them since.
 
-The cool facade has unmistakable cracks if you watch her for five minutes. She has been inseparable from assault captain [[renge-fuwa|Renge Fuwa]] since before either of them could walk, and the two bicker in public as routinely as breathing. Her rules for youngest member [[yukari-kadenokouji|Yukari]] are famous across the clubhouse: one ice cream a day, and teeth brushed thoroughly after sweets. Between reports, she plays cat's cradle, reads military history, and claims a patch of warm veranda sun whenever the afternoon allows.
+The cool facade has unmistakable cracks if you watch her for five minutes. She has been inseparable from assault captain [[renge-fuwa|Fuwa Renge]] since before either of them could walk, and the two bicker in public as routinely as breathing. Her rules for youngest member [[yukari-kadenokouji|Yukari]] are famous across the clubhouse: one ice cream a day, and teeth brushed thoroughly after sweets. Between reports, she plays cat's cradle, reads military history, and claims a patch of warm veranda sun whenever the afternoon allows.
 
 ## Profile
 

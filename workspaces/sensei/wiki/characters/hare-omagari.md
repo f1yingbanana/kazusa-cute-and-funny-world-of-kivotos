@@ -1,12 +1,12 @@
 ---
-name: Hare Omagari
+name: Omagari Hare
 aliases: [Hare]
 summary: "Veritas's engineer, who runs on Frenzy MAX, hides her feelings in jargon and has a drone with opinions."
 relation: student
 learned: always known
 ---
 
-# Hare Omagari
+# Omagari Hare
 
 Hare's the quiet backbone of Veritas - totally modest about infrastructure half of Millennium relies on, easy to hang out with, and practically fused to a can of passion-fruit Frenzy MAX. I've spent way more of my Millennium visits sitting in her lounge than I ever budgeted for, usually because she texts a polite, completely reasonable request that wraps up with "you just need to stand there." I end up going every time anyway.
 

@@ -1,12 +1,12 @@
 ---
-name: "Kurumi Takakura"
+name: "Takakura Kurumi"
 aliases: ["Kurumi", "FOX 3"]
 summary: "FOX's point woman. She taught me the buttstock strike, and I used it right back on her."
 relation: "senior, my teacher on point"
 learned: always known
 ---
 
-# Kurumi Takakura
+# Takakura Kurumi
 
 Kurumi is everything a point woman is supposed to be: SRT's original breacher,
 first through every door behind that shield, who once tore an enemy's rifle

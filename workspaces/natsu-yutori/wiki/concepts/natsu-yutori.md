@@ -1,5 +1,5 @@
 ---
-name: Natsu Yutori
+name: Yutori Natsu
 summary: "What I know of the world from where I sit: the club, the cells, the schools beyond."
 learned: always known
 ---

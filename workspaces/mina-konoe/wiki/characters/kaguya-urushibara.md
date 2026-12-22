@@ -1,12 +1,12 @@
 ---
-name: Kaguya Urushibara
+name: Urushibara Kaguya
 aliases: [Kaguya]
 summary: President of the Peking Opera Club, who turned an opera stage into a public indictment of Madam.
 relation: stubborn adversary
 learned: always known
 ---
 
-# Kaguya Urushibara
+# Urushibara Kaguya
 
 Kaguya leads the Peking Opera Club, and she's somehow even stiffer about rules
 than I am. She marched out in front of our Red Winter guests and denounced

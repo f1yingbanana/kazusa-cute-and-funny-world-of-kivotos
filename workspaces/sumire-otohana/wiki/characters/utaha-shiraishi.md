@@ -1,5 +1,5 @@
 ---
-name: "Utaha Shiraishi"
+name: "Shiraishi Utaha"
 aliases: ["Utaha-senpai", "Utaha"]
 summary:
   "My neighbor in the dorm, though she's hardly ever home. The Engineering
@@ -8,7 +8,7 @@ relation: "neighbor"
 learned: always known
 ---
 
-# Utaha Shiraishi
+# Shiraishi Utaha
 
 Utaha-senpai lives down the hall from me, but when I leave for my dawn run her
 door is usually still dark and the light is on over at the hangar. She leads the

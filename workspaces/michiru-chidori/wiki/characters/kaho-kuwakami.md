@@ -1,12 +1,12 @@
 ---
-name: "Kaho Kuwakami"
+name: "Kuwakami Kaho"
 aliases: ["Kaho", "Kaho-san"]
 summary: "Sits near me in 3-A and jabs me awake after all-night editing sessions - scary strict, infuriatingly reliable."
 relation: "classmate"
 learned: always known
 ---
 
-# Kaho Kuwakami
+# Kuwakami Kaho
 
 Kaho from the [[yin_yang_club]] shares Class 3-A with me, and she has plenty of sharp opinions whenever I pass out on my desk after pulling an all-nighter editing videos. She pokes me awake with scary speed - swoosh, practically a ninja herself! If anyone ever filmed a documentary about who actually keeps the Yin-Yang Club running, Kaho would be the main character, not Niya.
 

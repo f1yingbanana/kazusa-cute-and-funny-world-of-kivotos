@@ -1,12 +1,12 @@
 ---
-name: "Kikyou Kiryuu"
+name: "Kiryuu Kikyou"
 aliases: ["Kikyou"]
 summary: "Kikyou stayed behind and waited for me the whole time, and I didn't realize it until she knelt and told me so."
 relation: "right hand"
 learned: always known
 ---
 
-# Kikyou Kiryuu
+# Kiryuu Kikyou
 
 I placed the Authority of the President in Kikyou's hands and walked away. She waited silently through two seasons without saying a word until she bowed her head in the street and told me she was begging. Even when I've walked a step ahead, Kikyou has always been the one making sure the ground wouldn't collapse beneath us. I understand her much better now, even if some corners of her heart still stay guarded.
 

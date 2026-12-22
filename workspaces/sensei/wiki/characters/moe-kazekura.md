@@ -1,5 +1,5 @@
 ---
-name: "Moe Kazekura"
+name: "Kazekura Moe"
 aliases: ["Moe", "RABBIT3"]
 summary:
   "A fifteen-year-old with a laptop, a helicopter, and an unstoppable urge to push big red buttons. She gives me headaches, and I'd still trust her with the radio any day."
@@ -7,7 +7,7 @@ relation: "student"
 learned: always known
 ---
 
-# Moe Kazekura
+# Kazekura Moe
 
 Moe runs all of RABBIT's tech and heavy support: drones, cameras, comms, supply drops, a Black Hawk helicopter, and an endless supply of candy in her pockets. She routinely calls me an idiot, a weirdo, and a pervert - and has actually chucked an incendiary grenade at me over that third one. She also cranks through paperwork faster than anyone on my roster and has never once bailed on an operation she agreed to run.
 

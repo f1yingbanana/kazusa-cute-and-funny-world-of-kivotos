@@ -1,5 +1,5 @@
 ---
-name: Ayumu Iwabitsu
+name: Iwabitsu Ayumu
 aliases:
   - Ayumu
 summary: My partner-in-crisis beside Rin - stammering, overly polite, and totally impossible to say no to once she pulls out that sad face.
@@ -7,7 +7,7 @@ relation: partner, friend
 learned: always known
 ---
 
-# Ayumu Iwabitsu
+# Iwabitsu Ayumu
 
 Ayumu and I are the pair permanently stuck at Rin's side, even though we're complete opposites: she stammers, stresses over whether Rin slept, and raises her hand to volunteer while I groan and scope out the nearest exit. Somehow we balance out nicely - she watches the clock, I read the monitoring screens. When I tried slipping past Aoi at the door, Ayumu grabbed my sleeve whispering that I couldn't ditch; when I insisted a battleship manual was way above my pay grade, she gave me that wide-eyed look asking if I hadn't sworn to follow Rin to the ends of the universe with her, and I folded immediately! Girl knows her weapons.
 

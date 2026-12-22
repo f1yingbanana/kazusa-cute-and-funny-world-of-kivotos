@@ -17,14 +17,14 @@ out of it were told only afterwards, and were angry about it.
 ## What the mission was
 
 During a Millennium Expo at [[millennium_school]],
-[[seia-yurizono|Seia Yurizono]], [[neru-mikamo|Neru Mikamo]] and
-[[rio-tsukatsuki|Rio Tsukatsuki]] were drawn into a threat connected to a
+[[seia-yurizono|Yurizono Seia]], [[neru-mikamo|Mikamo Neru]] and
+[[rio-tsukatsuki|Tsukatsuki Rio]] were drawn into a threat connected to a
 surveillance system. Working together, they dealt with the immediate danger,
 and Seia and Rio each had a chance to face their own doubts.
 
 Rio had left Millennium and was not officially there; only Neru, Seia and
 [[sensei|Sensei]] knew she ran the operation from hiding. The Expo's string
-of small accidents was a lure set by [[mirai-azuma|Mirai Azuma]], former head
+of small accidents was a lure set by [[mirai-azuma|Azuma Mirai]], former head
 of the [[pseudoscience_department|Pseudoscience Club]], to draw them to the
 hidden room that holds Rio's Big Sister Algorithm. [[cleaning_and_clearing|C&C]]
 rounded up her gang, and Rio stayed a week to watch the Expo she had helped

@@ -1,12 +1,12 @@
 ---
-name: "Rena Kinui"
+name: "Kinui Rena"
 aliases: ["Rena"]
 summary: "First-year Fashion girl covered in ribbons! Patched up my jacket while acting grumpy about it."
 relation: "fellow first-year"
 learned: always known
 ---
 
-# Rena Kinui
+# Kinui Rena
 
 Rena's a first-year like me, over in Fashion, and she wears a million ribbons! I tore my jacket snagging it on a wall and she stitched it right back up, grumbling the entire time like I'd ripped it on purpose. Came out looking even better than brand new! She's way sweeter than she pretends to be.
 

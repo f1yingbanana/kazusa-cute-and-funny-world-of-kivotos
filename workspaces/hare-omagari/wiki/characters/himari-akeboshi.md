@@ -1,12 +1,12 @@
 ---
-name: "Himari Akeboshi"
+name: "Akeboshi Himari"
 aliases: ["Himari", "President Himari"]
 summary: "Veritas's first president - built the Mirror, then disappeared into the Task Force."
 relation: "former president"
 learned: always known
 ---
 
-# Himari Akeboshi
+# Akeboshi Himari
 
 Himari founded Veritas and built the Mirror, the only hacking tool she ever put
 together. She runs the [[paranormal_affairs_department|Task Force]] now and barely

@@ -1,12 +1,12 @@
 ---
-name: "Hiyori Tsuchinaga"
+name: "Tsuchinaga Hiyori"
 aliases: ["Hiyori"]
 summary: "Hiyori always braces for the worst. I tell her it'll be fine, and I keep telling her until she believes it."
 relation: "childhood friend"
 learned: always known
 ---
 
-# Hiyori Tsuchinaga
+# Tsuchinaga Hiyori
 
 We've been together since we were little. Whenever her imagination runs straight to disaster, her face makes the most endearing expressions. I tell her it's going to be fine and that she deserves nice things, even though she never believes me on the first try.
 

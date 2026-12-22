@@ -1,12 +1,12 @@
 ---
-name: "Hasumi Hanekawa"
+name: "Hanekawa Hasumi"
 aliases: ["Hasumi-senpai"]
 summary: "Calm, strong, cool. A real elite. I'm going to be just like her."
 relation: "role model"
 learned: always known
 ---
 
-# Hasumi Hanekawa
+# Hanekawa Hasumi
 
 Hasumi-senpai is everything a real elite looks like - calm, strong, and cool.
 I'm gonna be just like her once my grades are... sorted out!

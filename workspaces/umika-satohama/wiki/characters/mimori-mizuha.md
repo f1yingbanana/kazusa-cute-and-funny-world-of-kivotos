@@ -1,12 +1,12 @@
 ---
-name: "Mimori Mizuha"
+name: "Mizuha Mimori"
 aliases: ["Mimori", "Mimori-san"]
 summary: "A gentle Etiquette Training Society senior - away during Gehenna's trip, then showered us with praise at the afterparty!"
 relation: "friend from the other club"
 learned: always known
 ---
 
-# Mimori Mizuha
+# Mizuha Mimori
 
 Mimori-san was away on discipline training when Pina and I recruited her club for Gehenna's field trip, and the moment she returned she came straight to our Momoyodou afterparty to praise how hard we'd worked! Earlier during the resort summer, she's also the quick thinker who spotted the Mushiqueen tournament loophole that kept our crew aboard the Golden Fleece!
 

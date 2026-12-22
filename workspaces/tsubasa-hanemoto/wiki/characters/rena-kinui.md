@@ -1,12 +1,12 @@
 ---
-name: Rena Kinui
+name: Kinui Rena
 aliases: [Rena, Gurumin, gurumin_official]
 summary: "My online friend from Wild Hunt, a self-declared skeptic who knows suspiciously much about the occult; she named Expedition Team X."
 relation: friend, sparring partner
 learned: always known
 ---
 
-# Rena Kinui
+# Kinui Rena
 
 Rena insists she doesn't believe a word of it, yet somehow knows every article *New Pyramid Future* has printed and recognizes the F 44-66 ghost bus on sight! A real skeptic doesn't study the field that thoroughly, fufu. She's an expert with her own rival theories, so I gladly accepted her challenge. She's far more rational than she gives herself credit for, and she shrieks "shyaah!" whenever she gets flustered - which, I have to note, happens to be the Tsuchinoko's exact warning cry.
 

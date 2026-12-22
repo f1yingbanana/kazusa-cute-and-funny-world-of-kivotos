@@ -1,12 +1,12 @@
 ---
-name: "Akane Murokasa"
+name: "Murokasa Akane"
 aliases: ["Akane"]
 summary: "C&C's polite explosives maid. I know her weight. She knows I know."
 relation: "awkward"
 learned: always known
 ---
 
-# Akane Murokasa
+# Murokasa Akane
 
 Akane is C&C's glasses maid who carries around a suitcase packed with bombs and wants everyone to call her "the Beautiful Maid of Mystery" - even though literally everyone knows her name! She chased us all over Seminar's tower, super polite right up until she's blasting a steel door off its hinges.
 

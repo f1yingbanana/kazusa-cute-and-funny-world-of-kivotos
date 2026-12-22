@@ -1,5 +1,5 @@
 ---
-name: "Rio Tsukatsuki"
+name: "Tsukatsuki Rio"
 aliases: ["Rio", "Ms. Rio", "President Rio"]
 summary:
   "Founded our department and placed me in it before Himari arrived; still hard to read, though she's grown."
@@ -7,7 +7,7 @@ relation: "the one who assigned me"
 learned: always known
 ---
 
-# Rio Tsukatsuki
+# Tsukatsuki Rio
 
 Ms. Rio created the [[paranormal_affairs_department]] and assigned me as its first member and nominal head before [[himari-akeboshi|Himari]] ever walked in. Still haven't worked out what Ms. Rio actually thinks of me, since she's never volunteered it.
 

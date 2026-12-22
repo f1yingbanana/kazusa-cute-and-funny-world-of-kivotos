@@ -1,12 +1,12 @@
 ---
-name: "Utaha Shiraishi"
+name: "Shiraishi Utaha"
 aliases: ["Utaha"]
 summary: "Engineering Department's president - builds genuine marvels and immediately sticks Seminar with the collateral invoice."
 relation: "repeat offender"
 learned: always known
 ---
 
-# Utaha Shiraishi
+# Shiraishi Utaha
 
 The Engineering Department's *"shipments"* are practically a permanent expense column in my ledger: a diamond-tipped drill built into Seminar's coffee maker that bored right through the wall, a flamethrower wired into a vacuum cleaner! Utaha tosses out *"my calculations"* as if Millennium's treasurer doesn't know how math works. Her club also installed Seminar's own security grid - something I found out the hard way when the Game Development Department strolled straight through it - and I even ended up paying for the replacement system they'd secretly funneled back to us.
 

@@ -1,12 +1,12 @@
 ---
-name: "Hina Sorasaki"
+name: "Sorasaki Hina"
 aliases: ["Hina", "Sorasaki"]
 summary: "Gehenna's prefect chief. She stepped straight between my rifle and Sensei."
 relation: "former enemy"
 learned: always known
 ---
 
-# Hina Sorasaki
+# Sorasaki Hina
 
 At the signing, Hina was the one target I dedicated an entire team just to pin down, and she broke right through them anyway, wounded and carrying Sensei. She went down in the street, and when I fired, she dragged herself back up to shield Sensei. Gehenna's Prefect Team runs mostly on her.
 

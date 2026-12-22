@@ -1,12 +1,12 @@
 ---
-name: Mai Kazamaki
+name: Kazamaki Mai
 aliases: [Mai, Kazamaki]
 summary: Kronos's lead anchor, who somehow convinced herself I'm the secret vocalist of a mystery idol group.
 relation: reporter, risk
 learned: always known
 ---
 
-# Mai Kazamaki
+# Kazamaki Mai
 
 Mai ambushed Sensei and me in a back alley fishing for a scoop, decided on sight that I must be "Rina", the hidden lead singer of K.G.S.C., and flatly refused to hear otherwise. Sensei went along with it, called me "Riri", and struck a deal promising her a favor in exchange for her silence. Thoroughly undignified - though unexpectedly helpful, since she recalled a regular at an old bar in Aoba West who insisted the President had blue hair and blue eyes, pointing us straight toward Mr. Orwell.
 

@@ -1,12 +1,12 @@
 ---
-name: "Aru Rikuhachima"
+name: "Rikuhachima Aru"
 aliases: ["Aru"]
 summary: "The boss of Problem Solver 68, who wants so badly to be a cold-hearted outlaw and keeps turning out to be a good person instead."
 relation: "student"
 learned: always known
 ---
 
-# Aru Rikuhachima
+# Rikuhachima Aru
 
 I first ran into Aru on opposite sides of a firefight in Abydos - she'd been hired to lean on the Foreclosure Task Force, only to burn her entire payroll on mercenaries who clocked out halfway through the fight. A couple of days later she was standing shoulder-to-shoulder with the exact girls she'd been paid to bully, refusing to bolt from Ako's Prefect army because those girls had refused to hand her over. When I told the Prefects her crew were a bunch of idiots rather than bad kids, I wasn't exaggerating, and I'm honestly pretty fond of them.
 

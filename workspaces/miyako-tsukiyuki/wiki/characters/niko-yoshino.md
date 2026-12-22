@@ -1,12 +1,12 @@
 ---
-name: "Niko Yoshino"
+name: "Yoshino Niko"
 aliases: ["Niko", "FOX 2"]
 summary: "FOX's squad mother, who never lost count of anything. Now my pen pal."
 relation: "senior, pen pal"
 learned: always known
 ---
 
-# Niko Yoshino
+# Yoshino Niko
 
 Niko was the senior every platoon went to for advice, and she always packed
 inarizushi for squads heading out on deployment. Back at SRT the seniors made

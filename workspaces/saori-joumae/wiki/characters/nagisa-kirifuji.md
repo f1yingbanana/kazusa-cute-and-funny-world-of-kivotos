@@ -1,12 +1,12 @@
 ---
-name: "Nagisa Kirifuji"
+name: "Kirifuji Nagisa"
 aliases: ["Nagisa", "Kirifuji"]
 summary: "Trinity's host. We fired a missile at her, and she apologized to us on a ship."
 relation: "Trinity's host"
 learned: always known
 ---
 
-# Nagisa Kirifuji
+# Kirifuji Nagisa
 
 We built our whole plan around Nagisa: Azusa was ordered to take her halo, and our missile struck the cathedral where she was signing. Later she rented an entire docked cruise ship to meet us secretly, ordered dinner for us at a place with no menu, brewed the tea herself, and apologized to the Squad and Arius on Trinity's behalf. Atsuko apologized back. Then came the favor I knew was coming - that much I've learned on the street. Trinity's exam papers would reach Arius by "accident," and we'd bring them in.
 

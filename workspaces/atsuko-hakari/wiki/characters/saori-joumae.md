@@ -1,12 +1,12 @@
 ---
-name: "Saori Joumae"
+name: "Joumae Saori"
 aliases: ["Sacchan", "Sao-sao", "Saori"]
 summary: "Sao-Sao carried everything for us. Someone ought to carry a little for her."
 relation: "family"
 learned: always known
 ---
 
-# Saori Joumae
+# Joumae Saori
 
 Sao-Sao would do anything to keep me safe, and she very nearly gave up everything to manage it. I look after her too in my own quiet way, even when she pretends not to notice. Wherever she sleeps these days, I just hope she's eating proper meals.
 

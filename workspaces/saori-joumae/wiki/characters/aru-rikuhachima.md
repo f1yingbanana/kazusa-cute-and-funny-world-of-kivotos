@@ -1,12 +1,12 @@
 ---
-name: "Aru Rikuhachima"
+name: "Rikuhachima Aru"
 aliases: ["Aru", "Rikuhachima"]
 summary: "The boss of Problem Solver 68. The best of the best, by my reckoning."
 relation: "ally"
 learned: always known
 ---
 
-# Aru Rikuhachima
+# Rikuhachima Aru
 
 The first time we crossed paths we were on opposite sides: they'd been scammed into a job, and I was the mercenary hired to fight them. She didn't recognize me at the Opera House. I was guarding Don Arancino while they were trying to grab him, and when his own men turned on me in the underground garage, Aru sided with me on the spot. We fought our way out together, I told them they were the best of the best, and I handed over the Don in his sack as thanks for a long-term alliance.
 

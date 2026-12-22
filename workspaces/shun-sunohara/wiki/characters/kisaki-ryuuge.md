@@ -1,12 +1,12 @@
 ---
-name: "Kisaki Ryuuge"
+name: "Ryuuge Kisaki"
 aliases: ["Kisaki", "Madam", "Kiki"]
 summary: "My classmate in 3-A, carrying the whole academy on her shoulders. Such a heavy load at her age."
 relation: "classmate, accomplice"
 learned: always known
 ---
 
-# Kisaki Ryuuge
+# Ryuuge Kisaki
 
 Kisaki shares Class 3-A with me whenever the Main Hall actually lets her attend. She's been carrying [[xuanlong_office|Genryumon]] since her second year without ever letting the strain show. That's a heavy weight for someone her age... not that I'm bringing up ages, mind you! I just know a thing or two about always being the one expected to act grown-up.
 

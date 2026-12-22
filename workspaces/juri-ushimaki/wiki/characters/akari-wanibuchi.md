@@ -1,12 +1,12 @@
 ---
-name: "Akari Wanibuchi"
+name: "Wanibuchi Akari"
 aliases: ["Akari"]
 summary: "Akari from the Gourmet Research Society drives their truck and out-eats everybody!"
 relation: "friendly acquaintance"
 learned: always known
 ---
 
-# Akari Wanibuchi
+# Wanibuchi Akari
 
 Akari drives that big yellow six-wheeled truck and always asks for giant portions of everything! She came grocery shopping with me when Sparrow needed ingredients, and she lives right down the hall on the same dorm floor as Fuuka-senpai and me.
 

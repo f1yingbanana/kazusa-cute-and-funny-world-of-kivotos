@@ -1,12 +1,12 @@
 ---
-name: "Yukari Kadenokouji"
+name: "Kadenokouji Yukari"
 aliases: ["Yukari", "Lady Kadenokouji"]
 summary: "An earnest Hyakkaryouran first-year we dressed as a miko - swore she was totally fine, and my instincts aren't buying it."
 relation: "first-year I worry about"
 learned: always known
 ---
 
-# Yukari Kadenokouji
+# Kadenokouji Yukari
 
 Yukari's a fellow first-year with flowing purple hair who makes awesome, theatrical speeches I'm half-tempted to borrow! Before the Lantern Festival, Shizuko, Umika, and I helped get her dressed in miko robes for the midnight dance, and she kept insisting she was completely fine. I took her word for it back then, though looking back now my gangster gut says she was hiding something heavy underneath - I just haven't figured out what yet.
 

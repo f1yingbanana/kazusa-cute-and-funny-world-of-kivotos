@@ -1,5 +1,5 @@
 ---
-name: "Hifumi Ajitani"
+name: "Ajitani Hifumi"
 aliases: ["Hifumi"]
 summary:
   "She's nice. Fine. But Peroro is weird and I'm not pretending he isn't."
@@ -7,7 +7,7 @@ relation: "clubmate"
 learned: always known
 ---
 
-# Hifumi Ajitani
+# Ajitani Hifumi
 
 Hifumi's nice - fine, she's *really* nice. Still, Peroro's super creepy and I'm
 not gonna pretend otherwise just because she hauls around a whole bag full of

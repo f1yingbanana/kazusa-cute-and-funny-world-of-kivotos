@@ -1,5 +1,5 @@
 ---
-name: "Midori Saiba"
+name: "Saiba Midori"
 aliases: ["Midori"]
 summary:
   "My younger twin! Way too sensible, which conveniently leaves all the fun chaos to me."
@@ -7,7 +7,7 @@ relation: "twin sister"
 learned: always known
 ---
 
-# Midori Saiba
+# Saiba Midori
 
 Midori's my younger twin, and she's like ten times calmer than me. Literally ten times! She actually thinks before charging in, which sounds super boring until it saves our skins for the fifth time. Still, I'm the one who dragged her into the club, so you're welcome, Mido!
 

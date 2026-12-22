@@ -1,7 +1,9 @@
 ---
-name: Akane Murokasa
+name: Murokasa Akane
+short_name: Akane
 aliases:
   [
+    Akane Murokasa,
     Akane,
     Murokasa,
     Zero-Three,
@@ -22,7 +24,7 @@ known:
   schale: knows
 ---
 
-# Akane Murokasa
+# Murokasa Akane
 
 At [[millennium_school]], Akane looks like the living embodiment of [[cleaning_and_clearing|Cleaning & Clearing]]'s cover name: a soft-spoken second-year in black glasses and a crisp French maid uniform, beige hair tied with a blue ribbon, a plaid scarf draped over her arms, and a smile courteous enough to make anyone relax. Only after the pleasantries do people notice the heavy suitcase she never lets anyone else lift.
 

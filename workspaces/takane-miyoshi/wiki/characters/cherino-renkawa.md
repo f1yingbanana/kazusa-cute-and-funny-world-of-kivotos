@@ -1,12 +1,12 @@
 ---
-name: "Cherino Renkawa"
+name: "Renkawa Cherino"
 aliases: ["the president", "Cherino"]
 summary: "Red Winter's president: our biggest client, and our most reliable subject."
 relation: "school president"
 learned: always known
 ---
 
-# Cherino Renkawa
+# Renkawa Cherino
 
 Red Winter's president. More than half of the department's money comes from
 printing her propaganda and the Red Bear, so she is, in the strictest sense, our

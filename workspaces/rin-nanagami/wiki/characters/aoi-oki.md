@@ -1,12 +1,12 @@
 ---
-name: Aoi Oki
+name: Oki Aoi
 aliases: [Aoi, the Chief of Finance]
 summary: Chief of Finance - sharp-tongued, exacting, and the friend who once censured me in front of the Board.
 relation: colleague and friend
 learned: always known
 ---
 
-# Aoi Oki
+# Oki Aoi
 
 The Chief of Finance has zero tolerance for a crooked seal or a careless figure, which is precisely why I respect her. Back during the Chroma crisis she told me straight across the Board table that I was only a proxy next in line and would look like an opportunist trading on the President's absence without proof - and then she introduced the censure motion herself. She was wrong about my motives, yet entirely right that I had no evidence to put before the Board.
 

@@ -14,7 +14,7 @@ One full-moon night, lines of light ran across the whole campus of
 pattern. It was the work of the [[occult_research_society]] of
 [[wildhunt_room404|Room 404]], who had been chased by the
 [[wild_hunt_prefectural_council|Prefectural Council]] all evening and were
-being arrested when a call came from [[manami-uruwashi|Manami Uruwashi]],
+being arrested when a call came from [[manami-uruwashi|Uruwashi Manami]],
 President of the [[wild_hunt_assembly_of_arts|Assembly of Arts]]. She called the lights an avant-garde
 masterpiece joining Wild Hunt's past and present, ordered them kept, credited
 to Unit 404, and had an observation deck added.

@@ -1,12 +1,12 @@
 ---
-name: "Iroha Natsume"
+name: "Natsume Iroha"
 aliases: ["Iroha"]
 summary: "The Pandemonium Society officer down my hall who's never home and never in a rush."
 relation: "neighbor on my floor"
 learned: always known
 ---
 
-# Iroha Natsume
+# Natsume Iroha
 
 Iroha lives on the fourth floor too, in that room where you can never tell if
 anyone's actually inside. She's one of the council officers - always half-asleep,

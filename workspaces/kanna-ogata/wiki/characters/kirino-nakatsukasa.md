@@ -1,12 +1,12 @@
 ---
-name: "Kirino Nakatsukasa"
+name: "Nakatsukasa Kirino"
 aliases: ["Kirino", "Officer Nakatsukasa"]
 summary: "Earnest to the bone, terrible aim, and far better with citizens than I've ever been. She turned down a spot in my bureau after Kaya's coup."
 relation: "junior officer"
 learned: always known
 ---
 
-# Kirino Nakatsukasa
+# Nakatsukasa Kirino
 
 Her conviction is real, and I respect it, even if putting an officer who might hit the hostage on a public-security operation is out of the question. I used to tell her we'd talk again once her marksmanship improved, and I meant it honestly rather than unkindly.
 

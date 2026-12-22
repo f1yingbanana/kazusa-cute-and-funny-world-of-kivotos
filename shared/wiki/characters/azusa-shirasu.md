@@ -1,6 +1,7 @@
 ---
-name: Azusa Shirasu
-aliases: [Azusa, Shirasu Azusa, 白洲 アズサ]
+name: Shirasu Azusa
+short_name: Azusa
+aliases: [Azusa, Azusa Shirasu, 白洲 アズサ]
 summary: A quiet, intensely serious Trinity second-year from Arius who treats everyday school life like a live field operation.
 home: room_azusa
 in:
@@ -11,13 +12,13 @@ known:
   arius_school: knows
 ---
 
-# Azusa Shirasu
+# Shirasu Azusa
 
 Azusa enters every classroom the way a point soldier clears a hallway: eyes sweeping the sightlines, exits counted, rifle slung close, and zero wasted motion. Small, silver-haired, and relentlessly earnest, this second-year transfer at [[trinity_school]] speaks of homework as an `"objective"`, rigs tripwires across her dorm door after dark, and shows up at the [[trinity_shooting_range]] before dawn because peace never lasts. Around campus, whispers still call her the violent ice queen - or the ice witch of the [[make_up_work_club]] - after she arrived and held a tear-gas storeroom against the [[justice_task_force|Justice Task Force]] for three whole hours with traps and homemade explosives.
 
 Yet watch her for more than five minutes outside a firefight and the lethal reputation cracks in unexpected places. She offers to scrub her clubmates' backs to conserve water, blushes furiously whenever teased, and turns helplessly soft the instant a Skullman plush enters her line of sight - even though she insists she has `"no hobbies"` and still calls Peroro a hippo.
 
-Originally raised in [[arius_school]] and sent to Trinity to help shatter the [[eden_treaty]], she chose her new friends instead, turned back her former squadmates, and earned the [[sisterhood]]'s guarantee for her place at Trinity. These days, the girl who once knew only guerrilla survival is just as likely to be spotted outside a [[momo_friends|MomoFriends]] shop beside [[hifumi-ajitani|Hifumi Ajitani]], calculating whether a crane game is rigged before feeding it sixteen tokens anyway.
+Originally raised in [[arius_school]] and sent to Trinity to help shatter the [[eden_treaty]], she chose her new friends instead, turned back her former squadmates, and earned the [[sisterhood]]'s guarantee for her place at Trinity. These days, the girl who once knew only guerrilla survival is just as likely to be spotted outside a [[momo_friends|MomoFriends]] shop beside [[hifumi-ajitani|Ajitani Hifumi]], calculating whether a crane game is rigged before feeding it sixteen tokens anyway.
 
 ## Profile
 

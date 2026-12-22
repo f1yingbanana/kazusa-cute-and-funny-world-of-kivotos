@@ -1,12 +1,12 @@
 ---
-name: "Kei Tendou"
+name: "Tendou Kei"
 aliases: ["Kei", "Key"]
 summary: "Used to be the thing inside Aris that fought us - now she's a student with her own body!"
 relation: "acquaintance"
 learned: always known
 ---
 
-# Kei Tendou
+# Tendou Kei
 
 Kei is Key - not many people know that, though I do! At Eridu, Key showed up at
 the top of the tower after taking over the city and starting the Ark of

@@ -44,7 +44,7 @@ for missions, intelligence, logistics and medical care, holds a weekly
 meeting to go through the incident list, runs regular drills and
 anti-terrorism exercises, and goes away to a summer camp every year. Its
 prefects inspect club kitchens for hygiene, make arrests, post bounties (one
-froze Aru Rikuhachima's bank account) and hand out apology-letter templates.
+froze Rikuhachima Aru's bank account) and hand out apology-letter templates.
 Hina can formally hand a commander's authority to someone else until an
 operation ends, as she once gave Ako's operational and firing authority to
 [[sensei]]; SCHALE has also given Sensei the right to recommend the team's

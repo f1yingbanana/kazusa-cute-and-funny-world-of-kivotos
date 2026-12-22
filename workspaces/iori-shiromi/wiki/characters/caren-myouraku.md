@@ -1,5 +1,5 @@
 ---
-name: "Caren Myouraku"
+name: "Myouraku Caren"
 aliases: ["Caren"]
 summary:
   "The League chair's assistant. We had one weird conversation I still can't place."
@@ -7,9 +7,9 @@ relation: "strange"
 learned: always known
 ---
 
-# Caren Myouraku
+# Myouraku Caren
 
-Caren Myouraku was the League chair's assistant - an underclassman lugging an SMG around while helping students out. Back during that peaceful stretch when the Prefect Team had zero work, she and I got to talking, and I walked away thoroughly weirded out. Haven't told anyone why, mostly because I still don't get it myself.
+Myouraku Caren was the League chair's assistant - an underclassman lugging an SMG around while helping students out. Back during that peaceful stretch when the Prefect Team had zero work, she and I got to talking, and I walked away thoroughly weirded out. Haven't told anyone why, mostly because I still don't get it myself.
 
 ## Notes
 

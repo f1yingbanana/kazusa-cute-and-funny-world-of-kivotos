@@ -1,12 +1,12 @@
 ---
-name: "Saori Joumae"
+name: "Joumae Saori"
 aliases: ["Saori"]
 summary: "A sharp solo mercenary who called us the best of the best - clearly someone with an eye for elite talent!"
 relation: "ally"
 learned: always known
 ---
 
-# Saori Joumae
+# Joumae Saori
 
 Saori stood guard over our target at the Opera House - Don Arancino's final
 bodyguard, decked out in an evening dress and terrifyingly polite. She refused

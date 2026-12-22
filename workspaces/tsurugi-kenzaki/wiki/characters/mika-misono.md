@@ -1,12 +1,12 @@
 ---
-name: "Mika Misono"
+name: "Misono Mika"
 aliases: ["Mika"]
 summary: "The Tea Party's Pater. We once argued about who's Trinity's strongest."
 relation: "Tea Party"
 learned: always known
 ---
 
-# Mika Misono
+# Misono Mika
 
 Mika sits at the Tea Party. She's bright and loud, with a smile I can never quite read. One time we argued over who's the strongest in Trinity, and honestly I remember that better than anything else about her. After the signing, the whole school blamed her - even the Task Force couldn't keep up with all the riots. Later we went through the catacombs for her, and I blasted down walls so Sensei and Ichika could get her out. She's back in class now on probation, still having tea with the others.
 

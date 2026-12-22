@@ -1,5 +1,5 @@
 ---
-name: "Aru Rikuhachima"
+name: "Rikuhachima Aru"
 aliases: ["Aru"]
 summary:
   "Boss of Problem Solver 68. Hired to wipe us out, turned on her client, and still quotes our made-up motto back at us."
@@ -7,7 +7,7 @@ relation: "rival turned friend"
 learned: always known
 ---
 
-# Aru Rikuhachima
+# Rikuhachima Aru
 
 Her little outfit got hired to wipe us out, and the very first thing they did was sit down and share bowls of ramen with us at Shiba Seki - right before her crew blew the shop sky-high! Then when Kaiser had us cornered, she showed back up, threw the Masked Swimsuit Gang's motto right at Ayane for giving up on me, and turned her guns straight onto the guy paying her. "Foreclosure Idiot Force," she calls us. Heh, fair enough.
 

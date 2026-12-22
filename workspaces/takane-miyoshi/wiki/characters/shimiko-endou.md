@@ -1,12 +1,12 @@
 ---
-name: "Shimiko Endou"
+name: "Endou Shimiko"
 aliases: ["Shimiko"]
 summary: "The Library Committee's calm one, who silenced Ui and settled the matter."
 relation: "Trinity acquaintance"
 learned: always known
 ---
 
-# Shimiko Endou
+# Endou Shimiko
 
 Shimiko came to the Old Library as the Library Committee's voice and, with a few
 sharp, quiet words, brought Ui to heel when nobody else could. Economy of

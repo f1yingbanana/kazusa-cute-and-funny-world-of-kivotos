@@ -1,12 +1,12 @@
 ---
-name: "Atsuko Hakari"
+name: "Hakari Atsuko"
 aliases: ["Atsuko", "Hime"]
 summary: "Atsuko always tells me I deserve nice things. I don't really believe her, though I like hearing it."
 relation: "family"
 learned: always known
 ---
 
-# Atsuko Hakari
+# Hakari Atsuko
 
 Whenever I'm spiraling or muttering gloomy nonsense, Atsuko sits right beside me and says everything is going to be fine. She's like family. She's completely wrong about me deserving good things, of course... heehee.
 

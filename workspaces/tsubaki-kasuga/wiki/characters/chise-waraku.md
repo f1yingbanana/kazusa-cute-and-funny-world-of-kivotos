@@ -1,12 +1,12 @@
 ---
-name: "Chise Waraku"
+name: "Waraku Chise"
 aliases: ["Chise"]
 summary: "The Yin-Yang Club's dreamy idol, who fights with an unhurried quiet that suits me nicely."
 relation: "Yin-Yang idol"
 learned: always known
 ---
 
-# Chise Waraku
+# Waraku Chise
 
 Chise sings, fights, and drops calm little haiku right in the middle of chaos. She stood beside me at Castle Square without rushing a single step, and honestly, I like someone who moves at her own unhurried pace.
 

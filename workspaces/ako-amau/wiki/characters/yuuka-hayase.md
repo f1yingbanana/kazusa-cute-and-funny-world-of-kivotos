@@ -1,12 +1,12 @@
 ---
-name: "Yuuka Hayase"
+name: "Hayase Yuuka"
 aliases: ["Yuuka", "Seminar's treasurer"]
 summary: "Millennium's Seminar treasurer and the Halo Festival committee's chair in all but name."
 relation: "acquaintance"
 learned: always known
 ---
 
-# Yuuka Hayase
+# Hayase Yuuka
 
 The first thing I ever called her was a monster - she tore into every school for
 sending athletes to sit on the Halo Festival committee, then ran the whole

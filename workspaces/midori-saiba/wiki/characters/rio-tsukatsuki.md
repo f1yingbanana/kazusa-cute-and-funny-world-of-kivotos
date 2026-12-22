@@ -1,12 +1,12 @@
 ---
-name: "Rio Tsukatsuki"
+name: "Tsukatsuki Rio"
 aliases: ["Rio", "Ms. Rio"]
 summary: "Seminar's President, who once called Aris a weapon and took her away - and has been trying to make amends since."
 relation: "senior I'm wary of"
 learned: always known
 ---
 
-# Rio Tsukatsuki
+# Tsukatsuki Rio
 
 Rio walked into our club room the day after Aris's frenzy, called her a malfunctioning AI whose halo had to be destroyed, and shut down the Sword of Light from across the room. I completely lost my temper. Nobody gets to push my club around like that - not even Seminar - and I yelled right to her face that she was out of her mind.
 

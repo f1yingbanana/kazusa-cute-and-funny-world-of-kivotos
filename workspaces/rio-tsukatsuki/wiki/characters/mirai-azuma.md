@@ -1,12 +1,12 @@
 ---
-name: "Mirai Azuma"
+name: "Azuma Mirai"
 aliases: ["Mirai"]
 summary: "A former club president whose budget I zeroed out. She hates me; I didn't even remember her name."
 relation: "enemy"
 learned: always known
 ---
 
-# Mirai Azuma
+# Azuma Mirai
 
 I didn't remember her at all, which turned out to be half the grievance. She used to run the Pseudoscience Club until Seminar cut their funding and shut down their projects - water that "knows," pyramid power, electromagnetic protection stickers - leaving only a germanium bracelet before the club folded. Looking at the proposals, I'd make the exact same budget ruling again, though I probably should have remembered her name.
 

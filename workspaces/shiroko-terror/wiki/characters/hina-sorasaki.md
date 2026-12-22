@@ -1,12 +1,12 @@
 ---
-name: Hina Sorasaki
-aliases: [Hina, Sorasaki Hina]
+name: Sorasaki Hina
+aliases: [Hina, Hina Sorasaki]
 summary: Gehenna's head prefect, who came to Abydos for Sensei and fought the Horus alongside me.
 relation: acquaintance
 learned: always known
 ---
 
-# Hina Sorasaki
+# Sorasaki Hina
 
 Strong, and exhausted in a way I recognize. Sensei called her in, and she caught Hoshino on top of a moving train and brought her down at the oasis before the Horus slammed her into the dirt. Even then she got right back up with a few scrapes and helped pin Hoshino down.
 

@@ -1,12 +1,12 @@
 ---
-name: "Nagisa Kirifuji"
+name: "Kirifuji Nagisa"
 aliases: ["Nagisa", "Nagisa-sama"]
 summary: "The Tea Party's host - disappointing her is pretty close to the top of my nightmares."
 relation: "Tea Party host"
 learned: always known
 ---
 
-# Nagisa Kirifuji
+# Kirifuji Nagisa
 
 Nagisa commands the Task Force through the [[tea_party]], and she asked for me through Hasumi when the very first Tea Party's teacup set was unearthed. When I came back empty-handed that night, bowed on the terrace, and confessed it broke, she told me it didn't matter - having it at all was the point, and broken things can be mended - and actually thanked me! Felt like getting pardoned on the gallows.
 

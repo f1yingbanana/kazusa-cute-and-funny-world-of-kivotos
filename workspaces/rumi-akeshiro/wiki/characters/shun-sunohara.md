@@ -1,12 +1,12 @@
 ---
-name: "Shun Sunohara"
+name: "Sunohara Shun"
 aliases: ["Shun"]
 summary: "Head instructor of Plum Blossom Garden - serene, scary when provoked, and secretly fretting over wrinkles."
 relation: "friend, fellow worrier"
 learned: always known
 ---
 
-# Shun Sunohara
+# Sunohara Shun
 
 Shun leads Plum Blossom Garden and looks after its little ones, and I genuinely like her. She's warm, grounded, and only terrifying when somebody truly asks for it - I've watched her spank all three Peeps with my own eyes! She's also the mastermind who cooked up the child disguises during the outbreak while keeping her own infection hidden from Kokona.
 

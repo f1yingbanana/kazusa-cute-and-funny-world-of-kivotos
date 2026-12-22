@@ -1,5 +1,5 @@
 ---
-name: "Nagisa Kirifuji"
+name: "Kirifuji Nagisa"
 aliases: ["Nagisa-san", "the Tea Party host"]
 summary:
   "We clash sharply, mostly because I think she fears the Sisterhood plans to overrun the Tea Party."
@@ -7,7 +7,7 @@ relation: "political rival"
 learned: always known
 ---
 
-# Nagisa Kirifuji
+# Kirifuji Nagisa
 
 Nagisa-san and I have deep political and personal friction. Mostly, I think she fears the [[sisterhood]] and the Knights might join hands to overrun the Tea Party. We've never intended anything of the sort, though telling her plainly hasn't eased her mind.
 

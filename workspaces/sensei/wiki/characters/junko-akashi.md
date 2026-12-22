@@ -1,12 +1,12 @@
 ---
-name: "Junko Akashi"
+name: "Akashi Junko"
 aliases: ["Junko"]
 summary: "A prim, hungry Gehenna first-year with a temper, a part-time job and a soft spot she hides."
 relation: "student, dining companion"
 learned: always known
 ---
 
-# Junko Akashi
+# Akashi Junko
 
 Junko is a first-year at Gehenna and the youngest member of the Gourmet
 Research Society. She's loud, blunt, quick-tempered, and ridiculously easy to

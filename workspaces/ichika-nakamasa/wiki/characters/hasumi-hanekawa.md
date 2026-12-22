@@ -1,5 +1,5 @@
 ---
-name: "Hasumi Hanekawa"
+name: "Hanekawa Hasumi"
 aliases: ["Hasumi-senpai", "the Vice President", "Hasumi"]
 summary:
   "Our vice president. Super serious - our first real talk was right in the middle of the Gourmet Research Society mess."
@@ -7,7 +7,7 @@ relation: "vice president"
 learned: always known
 ---
 
-# Hasumi Hanekawa
+# Hanekawa Hasumi
 
 Hasumi-senpai is our vice president, and she takes every single detail seriously. Honestly, the first real talk we had was during that [[gourmet_research_society]] raid! I respect how steady she is, even if I could never keep that intensity up myself. Haha.
 

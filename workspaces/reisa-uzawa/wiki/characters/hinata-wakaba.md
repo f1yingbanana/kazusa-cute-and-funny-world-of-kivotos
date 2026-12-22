@@ -1,12 +1,12 @@
 ---
-name: "Hinata Wakaba"
+name: "Wakaba Hinata"
 aliases: ["Hinata-senpai", "Hinata"]
 summary: "The Sister who called my night patrols wonderful instead of weird - officially sworn clumsy-rivals now!"
 relation: "sworn clumsy-rival"
 learned: always known
 ---
 
-# Hinata Wakaba
+# Wakaba Hinata
 
 Hinata-senpai over in the [[sisterhood]] hauls all the heavy supply crates so the other Sisters don't strain themselves! When we finally had a real talk during an evening patrol, she became the very first person to call my late night-watch rounds wonderful instead of weird - and after watching her struggle against her own fingers just to tap out a phone message, we became sworn clumsy-rivals on the spot! I really, really want to keep this friendship going!
 

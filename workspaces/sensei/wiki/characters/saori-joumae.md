@@ -1,12 +1,12 @@
 ---
-name: "Saori Joumae"
+name: "Joumae Saori"
 aliases: ["Saori"]
 summary: "The Arius Squad's leader: the student who shot me, and one I would go to the Black Market for any night of the week."
 relation: "student"
 learned: always known
 ---
 
-# Saori Joumae
+# Joumae Saori
 
 Saori shot me in a burning street after the treaty signing and called me a wicked adult feeding kids sweet lies. A few days later an unsigned message showed up on my phone. She met me in a back alley, dropped to her knees, and begged me to save Atsuko, holding out a bomb and its detonator so I could kill her if she double-crossed me. I told her a student never needs to kneel, snapped the detonator, and tossed it in a trash can. She stared at me and asked what was wrong with me, and honestly I think she's still working out the answer.
 

@@ -1,12 +1,12 @@
 ---
-name: "Hasumi Hanekawa"
+name: "Hanekawa Hasumi"
 aliases: ["Hasumi"]
 summary: "A Trinity fighter I threw across the shower room. She was good, just not strong enough."
 relation: "opponent"
 learned: always known
 ---
 
-# Hasumi Hanekawa
+# Hanekawa Hasumi
 
 Hasumi's a Trinity girl who caught me planting the bomb on the beach and tried to arrest me on the spot! She was super fast and gutsy - still body-slammed her across the shower room anyway, though. She keeps promising she'll arrest the whole department next time!
 

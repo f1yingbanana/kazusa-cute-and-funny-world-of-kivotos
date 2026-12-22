@@ -45,7 +45,7 @@ The usual advice: if a stranger says you will get rich, keep your wallet shut.
 
 ## Who falls for them
 
-[[serika-kuromi|Serika Kuromi]] of Abydos is the classmates' favourite
+[[serika-kuromi|Kuromi Serika]] of Abydos is the classmates' favourite
 example: she bought two germanium bracelets, skipping lunch to afford them,
 later pitched mining Scam Coins to the
 [[foreclosure_task_force|Foreclosure Task Force]] as a way to pay the debt,

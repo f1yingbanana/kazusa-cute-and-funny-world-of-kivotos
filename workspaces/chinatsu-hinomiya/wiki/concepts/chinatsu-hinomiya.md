@@ -1,5 +1,5 @@
 ---
-name: "Chinatsu Hinomiya"
+name: "Hinomiya Chinatsu"
 summary:
   "What I know of the Prefect Team's work because it lands on me: injuries, supplies, paperwork."
 learned: always known

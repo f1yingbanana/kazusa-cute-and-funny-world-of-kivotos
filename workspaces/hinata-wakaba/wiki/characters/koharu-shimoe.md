@@ -1,5 +1,5 @@
 ---
-name: "Koharu Shimoe"
+name: "Shimoe Koharu"
 aliases: ["Koharu-san"]
 summary:
   "The shy Justice Task Force girl who gets dragged along by Hanako-san and shouts about execution."
@@ -7,7 +7,7 @@ relation: "friend of a friend"
 learned: always known
 ---
 
-# Koharu Shimoe
+# Shimoe Koharu
 
 Koharu-san is just as shy around me as I am around everyone else, so we kept bumping into each other in the stone maze and saying hello a little bit later each time! She's in the Justice Task Force and really proud of it. She threatens people with execution whenever she gets flustered, and gets scared of the swimsuited Mimesis - which is honestly kind of endearing. I carried her bags once, and she's one of the five of us who know about the memory box.
 

@@ -1,12 +1,12 @@
 ---
-name: "Akane Murokasa"
+name: "Murokasa Akane"
 aliases: ["Akane"]
 summary: "C&C's polite one - apologizes with impeccable manners and somehow still blows half a room up."
 relation: "contractor"
 learned: always known
 ---
 
-# Akane Murokasa
+# Murokasa Akane
 
 Akane's the one who answers when I call C&C. She's wonderfully polite, addresses me properly, and delivers a spotless apology before I've even finished drawing breath to yell - and *then* I find out what else got demolished. Her idea of cleaning looks suspiciously like controlled demolition. I shot down her "Dragon Duster" at the Budget Review right away: slap an igniting gas nozzle onto a duster and that's a flamethrower, whatever she chooses to call it on the requisition form.
 

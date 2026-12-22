@@ -1,12 +1,12 @@
 ---
-name: Kaya Shiranui
+name: Shiranui Kaya
 aliases: [Kaya, the former Chief of Defense]
 summary: The imprisoned former Chief of Defense who located the Staff of Shaqed and remains fixated on the "superhuman".
 relation: someone to watch
 learned: always known
 ---
 
-# Kaya Shiranui
+# Shiranui Kaya
 
 My data on her comes from Sensei and Rin rather than direct observation. While searching the vanished President's belongings for an artifact comparable to our Chest, she located the Staff of Shaqed, mistook it for an ordinary wristwatch, and left it behind. Her deduction that the Chest's user could activate it turned out to be correct.
 

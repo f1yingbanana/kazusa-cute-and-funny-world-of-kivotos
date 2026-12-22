@@ -1,5 +1,5 @@
 ---
-name: "Saki Sorai"
+name: "Sorai Saki"
 aliases:
   ["Saki", "Manual Girl", "muscle-head", "nagging queen", "Little Miss Perfect"]
 summary: "Saki swears the manual solves everything. Spoiler: it doesn't, and proving her wrong never gets old."
@@ -7,7 +7,7 @@ relation: "rival"
 learned: always known
 ---
 
-# Saki Sorai
+# Sorai Saki
 
 We butt heads over tactics every single deployment - she wants everything by
 the textbook, I want it loud and flashy, and neither of us ever backs down.

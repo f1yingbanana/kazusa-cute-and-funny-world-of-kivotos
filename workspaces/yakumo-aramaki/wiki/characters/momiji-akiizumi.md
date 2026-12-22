@@ -1,12 +1,12 @@
 ---
-name: "Momiji Akiizumi"
+name: "Akiizumi Momiji"
 aliases: ["Momiji", "the librarian"]
 summary: "Meru's librarian, with an eye for a deal."
 relation: "business-minded librarian"
 learned: always known
 ---
 
-# Momiji Akiizumi
+# Akiizumi Momiji
 
 Momiji is the practical half of the Front, and the one I'd rather deal with. She
 orders the books, handles the Front's money, and talks Meru round. I think she's

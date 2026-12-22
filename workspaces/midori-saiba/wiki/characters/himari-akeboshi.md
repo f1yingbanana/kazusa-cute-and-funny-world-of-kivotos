@@ -1,12 +1,12 @@
 ---
-name: "Himari Akeboshi"
+name: "Akeboshi Himari"
 aliases: ["Himari"]
 summary: "The genius hacker in the wheelchair who opened the path into Aris's mind and kept Kei's last two kilobytes safe."
 relation: "senior"
 learned: always known
 ---
 
-# Himari Akeboshi
+# Akeboshi Himari
 
 When I first described Himari to Sensei, I called her a beautiful senior in a wheelchair, one of only three students ever to win the Omniscience Award, with the aura of an all-knowing RPG sage. Every word of that is true - except she says all of it about herself constantly and fishes for compliments, which no sage in an RPG ever does.
 

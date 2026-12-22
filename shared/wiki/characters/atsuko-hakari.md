@@ -1,6 +1,7 @@
 ---
-name: Atsuko Hakari
-aliases: [Hakari Atsuko, 秤 アツコ, Hime]
+name: Hakari Atsuko
+short_name: Atsuko
+aliases: [Atsuko Hakari, 秤 アツコ, Hime]
 summary: Arius's acting student council president, a gentle Arius Squad girl who loves flowers and still slips into sign language.
 known:
   make_up_work_club: knows
@@ -13,7 +14,7 @@ in:
   arius_school: knows
 ---
 
-# Atsuko Hakari
+# Hakari Atsuko
 
 Atsuko is the gentlest of the [[arius_squad]] from [[arius_school]]. She spent years speaking only with her hands; she talks aloud freely now, though signs still slip out from long habit, and she keeps the gas mask she once hid behind in case she wants to disappear for a moment. She greets everyone with "Good morning" no matter the hour, knows flowers by name and habit, and longs for ordinary school days. Her squadmates call her "Hime".
 

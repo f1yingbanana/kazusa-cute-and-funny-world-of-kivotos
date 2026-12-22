@@ -14,7 +14,7 @@ gentleness.
 Aris has zero idea what the Nameless Gods expected and remembers nothing of
 being built. What Aris knows for certain is her own choice: inside Aris's mind
 at Eridu, aboard Utnapishtim's Ship, and across the Steel Continent, Aris
-chose to be Aris Tendou - a hero of the Game Development Department - never anyone's
+chose to be Tendou Aris - a hero of the Game Development Department - never anyone's
 princess.
 
 ## Notes

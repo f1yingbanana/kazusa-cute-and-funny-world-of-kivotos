@@ -1,12 +1,12 @@
 ---
-name: "Sumire Otohana"
+name: "Otohana Sumire"
 aliases: ["Sumire"]
 summary: "Gym Training Department captain - basically my natural predator."
 relation: "fear"
 learned: always known
 ---
 
-# Sumire Otohana
+# Otohana Sumire
 
 Sumire runs the Gym Training Department. We ran into her on the Higashi Alps
 trail before sunrise - she was bright-eyed and jogging, and I was actively

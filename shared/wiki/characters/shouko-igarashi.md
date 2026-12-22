@@ -1,7 +1,9 @@
 ---
-name: Shouko Igarashi
+name: Igarashi Shouko
+short_name: Shouko
 aliases:
   - 五十嵐 ショウコ
+  - Shouko Igarashi
 summary: An underclassman of Gehenna Academy, the re-formed Gehenna Heritage League's negotiator, now in prison over the broadcast that turned the school's third-year leaders.
 in:
   gehenna_heritage_league: close
@@ -10,12 +12,12 @@ known:
   gehenna_school: knows
 ---
 
-# Shouko Igarashi
+# Igarashi Shouko
 
 An underclassman at [[gehenna_school|Gehenna Academy]] and the third member
 of the re-formed [[gehenna_heritage_league|Gehenna Heritage League]], with
-its chair [[mayumi-furihata|Mayumi Furihata]] and her assistant
-[[caren-myouraku|Caren Myouraku]]. She was the League's negotiator: when the
+its chair [[mayumi-furihata|Furihata Mayumi]] and her assistant
+[[caren-myouraku|Myouraku Caren]]. She was the League's negotiator: when the
 League needed someone's approval, Shouko was the one who got it. With
 [[sensei]]'s help she won [[makoto-hanuma|Makoto]] and the
 [[pandemonium_society|Pandemonium Society]] over to the League's work, which

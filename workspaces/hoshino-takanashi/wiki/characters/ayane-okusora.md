@@ -1,5 +1,5 @@
 ---
-name: "Ayane Okusora"
+name: "Okusora Ayane"
 aliases: ["Ayane-chan", "Ayane"]
 summary:
   "Ayane-chan's the one keeping the whole committee running - and scolding this old man for napping, which I probably earn."
@@ -7,7 +7,7 @@ relation: "junior"
 learned: always known
 ---
 
-# Ayane Okusora
+# Okusora Ayane
 
 Ayane-chan's the one who actually keeps the lights on around here - glasses perched, laptop open, spreadsheets flying. She scolds me for napping through meetings, so naturally I nap anyway and drop an idea at the end just so she has something fresh to fix.
 

@@ -1,12 +1,12 @@
 ---
-name: "Izuna Kuda"
+name: "Kuda Izuna"
 aliases: ["Izuna"]
 summary: "An earnest little ninja who fought us, found her lord, and tried sneaking past my line inside a bamboo barrel."
 relation: "ninja"
 learned: always known
 ---
 
-# Izuna Kuda
+# Kuda Izuna
 
 Izuna is the speedy ninja our club chased through the Cherry Blossom Festival before she joined the Ninjutsu Research Department and started calling Sensei her lord. At the Movie Village exchange, she tried slipping across my line hidden inside a hollowed-out bamboo barrel using a technique she called "Sleepy Raccoon." The rule was anyone caught crossing while I was awake failed - and I happened to be wide awake - yet I still had everyone fight her cleanly.
 

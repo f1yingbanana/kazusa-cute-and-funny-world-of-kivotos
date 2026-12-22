@@ -1,12 +1,12 @@
 ---
-name: "Yuuka Hayase"
+name: "Hayase Yuuka"
 aliases: ["Yuuka"]
 summary: "Seminar's treasurer - the one who gets stuck with the ledger every time one of our inventions takes a creative detour."
 relation: "Seminar treasurer"
 learned: always known
 ---
 
-# Yuuka Hayase
+# Hayase Yuuka
 
 Yuuka's the one left staring at the repair invoice whenever one of our prototypes wanders off-script. I'll own up to it: a few of my "bonus features" have left real holes in school property. Still, no meister ever advanced the field without breaking a wall or two along the way.
 

@@ -1,5 +1,5 @@
 ---
-name: "Ui Kozeki"
+name: "Kozeki Ui"
 aliases: ["Ui"]
 summary:
   "The Library Committee's president, who regards the Task Force as the Tea Party's hand and me as the thing that reaches for her books."
@@ -7,7 +7,7 @@ relation: "opponent"
 learned: always known
 ---
 
-# Ui Kozeki
+# Kozeki Ui
 
 She told me they could have her books only over her shattered halo, and I
 accepted the challenge. I asked for a search of her Old Library for

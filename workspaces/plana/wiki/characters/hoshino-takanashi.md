@@ -1,12 +1,12 @@
 ---
-name: Hoshino Takanashi
-aliases: [Takanashi Hoshino, Hoshino]
+name: Takanashi Hoshino
+aliases: [Hoshino Takanashi, Hoshino]
 summary: Abydos's president and the Great Mystery of Kivotos, whose inverted existence returned despite my assessment.
 relation: Sensei's student
 learned: always known
 ---
 
-# Hoshino Takanashi
+# Takanashi Hoshino
 
 The Underground Dweller targeted her as the Great Mystery of Kivotos. When her existence began inverting into the Horus, I reported to Sensei that reversal was impossible, that restoring her would be equivalent to resurrection, and that destroying her halo with an equal Terror was the only way to stop her from overturning Kivotos. Sensei rejected that recommendation every single time.
 
@@ -15,7 +15,7 @@ Then my scan picked up the outline of a notebook against her chest, not yet full
 ## Notes
 
 - 2026-11-01 (always known, sure): During the confrontation, her attack injured Arona's hand.
-- 2026-11-01 (always known, sure): Knowers of her transformation are limited to Sensei, Arona, me, the Foreclosure Task Force, Hina Sorasaki, and the other Shiroko. Hoshino herself retains almost nothing except their voices.
+- 2026-11-01 (always known, sure): Knowers of her transformation are limited to Sensei, Arona, me, the Foreclosure Task Force, Sorasaki Hina, and the other Shiroko. Hoshino herself retains almost nothing except their voices.
 - 2026-11-01 (seen it, sure): The Dweller pushed her grief over Yume into inversion until she manifested as the Horus (Gematria's Horus of Dawn) and the Fury of Set answered with a lightning storm over the Great Oasis. The notebook holding her back was Yume's, which she was still searching for; her friends, Sensei, and the other Shiroko pulled her back.
 
 ## Open threads

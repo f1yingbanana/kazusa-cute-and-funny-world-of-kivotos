@@ -1,12 +1,12 @@
 ---
-name: "Yakumo Aramaki"
+name: "Aramaki Yakumo"
 aliases: ["Yakumo"]
 summary: "Red Winter's publishing president, a merchant who censors books just to sell them. I sheltered her anyway."
 relation: "uneasy guest"
 learned: always known
 ---
 
-# Yakumo Aramaki
+# Aramaki Yakumo
 
 Yakumo runs Red Winter's Publishing Department and insists culture is a living thing fed by money. She hacked pieces out of a manuscript and sold the blank holes as artistic "intensity", which I ought to despise. Still, the book itself was sincere, and the people chasing her belonged to the Tea Party, so she stayed inside my library with Takane.
 

@@ -1,12 +1,12 @@
 ---
-name: Kaya Shiranui
+name: Shiranui Kaya
 aliases: [Kaya]
 summary: Former Chief of Defense and longtime rival across the Board table - staged a coup for my chair and now sits in A-Wing as Inmate 1192.
 relation: rival
 learned: always known
 ---
 
-# Kaya Shiranui
+# Shiranui Kaya
 
 Kaya and I sat across the Board table for as long as I can remember, and I never once saw her lose a game of chess. Face to face she was all tea and warm concern; during the Chroma crisis she volunteered to escort Sensei to my committee with Valkyrie guards, and looking back I have a strong suspicion what that offer was really meant to accomplish. The night she arrested me, she finally dropped the act and told me she'd never liked me - accusing me of enjoying the President's trust without resembling her at all, and even taking petty digs at my figure.
 

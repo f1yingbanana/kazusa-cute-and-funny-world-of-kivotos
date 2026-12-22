@@ -1,12 +1,12 @@
 ---
-name: Erina Niki
+name: Niki Erina
 aliases: [Erina, Vice Representative]
 summary: Our vice representative and chemist. Cooks, sniffles, and wants off this mountain.
 relation: vice representative
 learned: always known
 ---
 
-# Erina Niki
+# Niki Erina
 
 Erina's the vice representative, so she's the one directly above me, and she's
 the most fun person to watch work, because her experiments actually do

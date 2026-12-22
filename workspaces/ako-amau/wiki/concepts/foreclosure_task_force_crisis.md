@@ -38,4 +38,4 @@ against Kaiser's battalion in the desert while Abydos went after their friend.
   SCHALE's weakness. Pure face-saving.
 - 2026-11-01 (told by hina-sorasaki, think so): While I was writing my
   apology, the Head Prefect mentioned the Intelligence Committee used to mark
-  Hoshino Takanashi as a genius and a serious threat. I'd had no clue.
+  Takanashi Hoshino as a genius and a serious threat. I'd had no clue.

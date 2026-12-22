@@ -1,12 +1,12 @@
 ---
-name: "Hasumi Hanekawa"
+name: "Hanekawa Hasumi"
 aliases: ["Hasumi-san", "Hasumi"]
 summary: "The tall Trinity vice president who stepped in to coach our Halo Festival cavalry team - just as tall as me, and she stands completely straight."
 relation: "coach for a day"
 learned: always known
 ---
 
-# Hasumi Hanekawa
+# Hanekawa Hasumi
 
 Right before our Halo Festival cavalry final against Millennium, our team president fainted from bad takoyaki, and Hasumi-san from Trinity's Justice Task Force kindly coached us instead! She taught us to brace our horse like a castle and let Chise-san hunt for hats. When Millennium deployed hologram decoys, I pulled off a substitution swap with a doll to save our hat, and Hyakkiyako actually won!
 

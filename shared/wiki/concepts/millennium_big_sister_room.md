@@ -31,7 +31,7 @@ who has not been back inside.
 
 During the [[millennium_expo_incident|Millennium Expo]], Rio, who was
 officially gone, sent [[seia-yurizono|Seia]] and [[neru-mikamo|Neru]] in for
-her. Waiting in the room was [[mirai-azuma|Mirai Azuma]], the former head of
+her. Waiting in the room was [[mirai-azuma|Azuma Mirai]], the former head of
 the [[pseudoscience_department|Pseudoscience Club]], who had staged the Expo's
 mishaps to draw them to it and meant to sell what it held. [[cleaning_and_clearing|C&C]]
 had already rounded up her hidden helpers, and she was beaten there.

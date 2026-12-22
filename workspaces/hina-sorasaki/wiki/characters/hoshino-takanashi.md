@@ -1,5 +1,5 @@
 ---
-name: "Hoshino Takanashi"
+name: "Takanashi Hoshino"
 aliases: ["Hoshino", "Takanashi"]
 summary:
   "I started out keeping tabs on Hoshino. Somewhere along the line, it turned into genuine respect."
@@ -7,7 +7,7 @@ relation: "someone I respect"
 learned: always known
 ---
 
-# Hoshino Takanashi
+# Takanashi Hoshino
 
 I started out watching Hoshino as a potential threat, and somewhere along the
 line it turned into real respect. She has a kind of toughness that has nothing
@@ -21,14 +21,14 @@ stubbornness more than I've ever told anyone except Sensei.
 
 When I finally fought her, she couldn't read me and bolted; I chased her onto
 a train, across the sand, and pinned her at the dry oasis. There I laid out
-what our committee file proved about Yume Kuchinashi's death - the railway
+what our committee file proved about Kuchinashi Yume's death - the railway
 contract, the bank deposit, the sandstorm, zero water or compass. Nobody's
 fault. Then something twisted inside her that even I couldn't stop, until
 Sensei and her friends talked her back.
 
 ## Notes
 
-- 2026-11-01 (always known, sure): Served as Yume Kuchinashi's vice
+- 2026-11-01 (always known, sure): Served as Kuchinashi Yume's vice
   president; Yume died in the desert two years before the Train Cannon affair,
   and Hoshino was the one who found her and blamed herself ever since.
 - 2026-11-01 (always known, sure): Transformed at the oasis into `"the Horus"`

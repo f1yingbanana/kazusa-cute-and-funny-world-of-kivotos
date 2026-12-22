@@ -1,12 +1,12 @@
 ---
-name: Noa Ushio
+name: Ushio Noa
 aliases: [Noa]
 summary: "Seminar's secretary, who logs every yawn I make down to the second and is far less composed underneath than she lets anyone see."
 relation: student
 learned: always known
 ---
 
-# Noa Ushio
+# Ushio Noa
 
 Noa is Seminar's secretary and my Thursday Student Rep. She memorizes everything she sees in one glance, scribbles down everything else to the exact second, and smiles gracefully through all of it. On our first shift together I told her to act natural, and she promptly logged me yawning, refilling my coffee, and chatting with a stray cat; when I asked her to knock it off, she logged the request too. Trying to turn the tables and record her back fell completely flat, lost me a coffee over a trick question, and somehow I ended up losing a patent argument to her that same week.
 

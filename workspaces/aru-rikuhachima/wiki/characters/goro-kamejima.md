@@ -1,12 +1,12 @@
 ---
-name: "Goro Kamejima"
+name: "Kamejima Goro"
 aliases: ["Goro", "the Daikichiden manager"]
 summary: "Daikichiden's grinning event manager and Kurokame Gang boss, who conned half of Kivotos into free labor."
 relation: "enemy"
 learned: always known
 ---
 
-# Goro Kamejima
+# Kamejima Goro
 
 He bowed and thanked us for hauling the offering box back, then flat-out told
 us the reward was a hoax and bragged that Kivotos is crawling with suckers

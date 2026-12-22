@@ -1,12 +1,12 @@
 ---
-name: "Caren Myouraku"
+name: "Myouraku Caren"
 aliases: ["Caren"]
 summary: "Mayumi's assistant at the Heritage League."
 relation: "acquaintance"
 learned: always known
 ---
 
-# Caren Myouraku
+# Myouraku Caren
 
 Caren's Mayumi's assistant over at the Heritage League. I know she stepped in when thugs were hassling a student, and I know she and Mayumi beat themselves up badly after the broadcast mess. Never asked her for an interview - wouldn't feel fair to either of us.
 

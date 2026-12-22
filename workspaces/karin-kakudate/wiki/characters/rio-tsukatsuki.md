@@ -1,12 +1,12 @@
 ---
-name: "Rio Tsukatsuki"
+name: "Tsukatsuki Rio"
 aliases: ["Rio"]
 summary: "Seminar's president, who sent us into things and vanished without a word."
 relation: "former superior"
 learned: always known
 ---
 
-# Rio Tsukatsuki
+# Tsukatsuki Rio
 
 Rio used to be Seminar's president, and C&C started inside Seminar under her
 orders. I didn't talk to her much myself - orders always came down through Akane.

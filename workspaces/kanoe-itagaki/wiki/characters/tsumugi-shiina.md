@@ -1,12 +1,12 @@
 ---
-name: "Tsumugi Shiina"
+name: "Shiina Tsumugi"
 aliases: ["Tsumugi"]
 summary: "She makes the music and I bring the voices... together, something always answers."
 relation: "fellow artist"
 learned: always known
 ---
 
-# Tsumugi Shiina
+# Shiina Tsumugi
 
 Tsumugi makes the music, and I provide the voices. Whenever the two of us work side by side in the studio... something answers. I'm terribly fond of that feeling.
 

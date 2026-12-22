@@ -1,12 +1,12 @@
 ---
-name: Shinon Kawaru
+name: Kawaru Shinon
 aliases: [Shinon]
 summary: My co-anchor, field reporter, and the other half of the Kronos Channel.
 relation: co-anchor
 learned: always known
 ---
 
-# Shinon Kawaru
+# Kawaru Shinon
 
 Shinon charges straight toward the explosion while I stay at the desk and turn it into prime-time television. That's our whole act, and nobody in Kivotos does it better. She's louder than me, way braver about flying bullets, and way worse at reading people, and she'll keep holding a mic up through anything short of a direct missile strike. I'm the one who has to call the retreat when things get too hot. At the Cathedral of Communion I told her we were pulling out and she actually listened, which is how I know she trusts my instincts.
 

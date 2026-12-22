@@ -1,5 +1,5 @@
 ---
-name: "Rio Tsukatsuki"
+name: "Tsukatsuki Rio"
 aliases: ["Rio", "sewage water", "Big Sister"]
 summary:
   "Everything I stand for, flipped inside out: cold logic, total control, and not an ounce of humor."
@@ -7,7 +7,7 @@ relation: "rival"
 learned: always known
 ---
 
-# Rio Tsukatsuki
+# Tsukatsuki Rio
 
 Big Sister wants to control every variable, and I want everyone free - it's
 physically impossible for us to get along. Technically she's the one who put

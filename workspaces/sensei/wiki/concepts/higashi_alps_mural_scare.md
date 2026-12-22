@@ -38,7 +38,7 @@ part Kivotos remembers is that cave.
 - 2026-11-01 (seen it, sure): Low cloud threatened to sock in the summit, and
   all three voted to keep climbing anyway; the sky broke open just in time for
   sunrise.
-- 2026-11-01 (seen it, sure): Back at base camp [[mai-kazamaki|Mai Kazamaki]]
+- 2026-11-01 (seen it, sure): Back at base camp [[mai-kazamaki|Kazamaki Mai]]
   from Kronos was already broadcasting live about an "apocalypse prophecy"
   inside the cave because Maki had forgotten to scrub her mural off. The two
   of us did an interview to talk everyone down, though cover-up rumours kept

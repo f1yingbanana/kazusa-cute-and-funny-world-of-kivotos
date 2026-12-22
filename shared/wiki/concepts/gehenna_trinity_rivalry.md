@@ -38,11 +38,11 @@ long ago, taught its students to hate both schools.
 
 The treaty was a non-aggression pact. It was proposed and named by the
 General Student Council's President before she disappeared and revived by
-Trinity's [[nagisa-kirifuji|Nagisa Kirifuji]], and it would have created a
+Trinity's [[nagisa-kirifuji|Kirifuji Nagisa]], and it would have created a
 neutral Eden Treaty Organization of leaders from both schools to step in
 automatically whenever they fought, with authority split equally between the
 Tea Party and the [[pandemonium_society|Pandemonium Society]].
-[[hina-sorasaki|Hina Sorasaki]] pushed Gehenna to accept it, and Gehenna
+[[hina-sorasaki|Sorasaki Hina]] pushed Gehenna to accept it, and Gehenna
 proposed the signing site, the Cathedral of Communion. The signing was
 bombed, and on the day [[sensei]], standing in for the President, declared
 those who stood together against the attack the true Eden Treaty Organization

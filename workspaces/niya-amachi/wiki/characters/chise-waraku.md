@@ -1,12 +1,12 @@
 ---
-name: "Chise Waraku"
+name: "Waraku Chise"
 aliases: ["Chise", "my little Chise", "Princess Waraku"]
 summary: "My little Chise floats past everyone's drama on pure Chise energy, whereas mine takes careful strategy."
 relation: "club member"
 learned: always known
 ---
 
-# Chise Waraku
+# Waraku Chise
 
 My little Chise floats into the club room, stretches out on the tatami to listen to wind chimes, and drifts right back out again. She never hounds me with paperwork or asks what scheme I'm cooking up, which makes her wonderfully restful company. Plus, watching [[kaho-kuwakami|Kaho]] fight for her life to stay dignified the second Chise walks through the door is hands-down the best free show in Hyakkiyako.
 

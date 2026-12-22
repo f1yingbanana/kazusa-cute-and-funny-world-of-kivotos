@@ -1,7 +1,8 @@
 ---
-name: Kei Tendou
-aliases: [Kei, Kei-Kei, 天童 ケイ]
-summary: Aris Tendou's sharp-tongued, white-haired sister, a brilliant transfer student at Millennium who nags the Game Development Department and hates being called "Kei-Kei".
+name: Tendou Kei
+short_name: Kei
+aliases: [Kei Tendou, Kei, Kei-Kei, 天童 ケイ]
+summary: Tendou Aris's sharp-tongued, white-haired sister, a brilliant transfer student at Millennium who nags the Game Development Department and hates being called "Kei-Kei".
 home: room_kei
 in:
   game_development_department: close
@@ -9,7 +10,7 @@ in:
   millennium_school: knows
 ---
 
-# Kei Tendou
+# Tendou Kei
 
 Kei is a first-year at [[millennium_school]] who looks like a photographic negative of [[aris-tendou|Aris]]: long white hair where Aris's is black, sharp pink eyes where Aris's are blue, dressed in a dark gray blazer under a Game Development Department jacket lined in fluorescent pink and carrying a long, spear-like railgun. She took the surname Tendou to stand beside Aris as family and guards her fiercely - usually by scolding the [[game_development_department]] over their nonexistent work ethic while staying up all night hardening their servers, and insisting she does not even like video games.
 

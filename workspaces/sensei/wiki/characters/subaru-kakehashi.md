@@ -1,5 +1,5 @@
 ---
-name: Subaru Kakehashi
+name: Kakehashi Subaru
 aliases:
   - Subaru
 summary: The Arius third-year who held the left-behind students together; head of the Nicomedia Troop, harmonica player, carries far too much.
@@ -7,7 +7,7 @@ relation: student
 learned: always known
 ---
 
-# Subaru Kakehashi
+# Kakehashi Subaru
 
 The first day I stepped into Arius, Subaru came out to greet us with safeties clicked off, gave her surname first, called Saori a rat in hiding, and forced the Squad to shoot their way inside. They beat her by a single bullet. She sat through our classes afterward anyway, called the arcade field trip idiotic, and turned bright red on the subway when a bystander mistook her for my student teacher. Out in a park she asked if someone genuinely set on throwing their life away could ever be stopped, and whether I could be her reason not to; when I said yes, she laughed it off as a joke. I haven't forgotten that conversation, and I don't think she was joking at all.
 

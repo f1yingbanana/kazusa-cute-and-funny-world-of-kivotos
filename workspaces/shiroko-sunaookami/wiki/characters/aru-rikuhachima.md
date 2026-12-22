@@ -1,12 +1,12 @@
 ---
-name: "Aru Rikuhachima"
+name: "Rikuhachima Aru"
 aliases: ["Aru", "Problem Solver's boss"]
 summary: "Problem Solver 68's boss. Blew up Shiba Seki. Then fought for us."
 relation: "rival turned ally"
 learned: always known
 ---
 
-# Aru Rikuhachima
+# Rikuhachima Aru
 
 She ate ramen with us, wished us luck, and attacked us the exact same day for
 a client. Then her crew blew up Shiba Seki and she stood in the rubble

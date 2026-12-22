@@ -1,6 +1,7 @@
 ---
-name: Ibuki Tanga
-aliases: [Ibuki, Professor Ibuki, イブキ, 丹花イブキ]
+name: Tanga Ibuki
+short_name: Ibuki
+aliases: [Ibuki Tanga, Ibuki, Professor Ibuki, イブキ, 丹花イブキ]
 summary: The youngest member of Gehenna's Pandemonium Society, an eleven-year-old who is the whole academy's beloved mascot.
 home: room_ibuki
 in:
@@ -10,7 +11,7 @@ known:
   everyone: heard of
 ---
 
-# Ibuki Tanga
+# Tanga Ibuki
 
 At eleven years old, Ibuki skipped straight out of elementary school into [[gehenna_school]] and became the youngest councilor of the [[pandemonium_society]] - Gehenna's student council. Cheerful, earnest, and fiercely polite, she swims in an oversized officer's trench coat and yellow rain boots, refers to herself by name, and works hard not to be a burden to her older peers. All of Gehenna adores her as its mascot; even the stern [[hina-sorasaki|Hina]] softens her voice around her.
 

@@ -1,12 +1,12 @@
 ---
-name: Fuyu Wakasa
-aliases: [Fuyu, Wakasa Fuyu, Sales Manager, Mogul]
+name: Wakasa Fuyu
+aliases: [Fuyu, Fuyu Wakasa, Sales Manager, Mogul]
 summary: Wild Hunt media artist and self-styled Sales Manager of the Free Trade Cartel; she sold me a robot toy, pitched me a job and fed me lunch behind her artwork.
 relation: student, a smuggler and an artist
 learned: always known
 ---
 
-# Fuyu Wakasa
+# Wakasa Fuyu
 
 I met Fuyu when her catapult dropped a padded bundle straight onto my head in a Wild Hunt park and I came to on a couch inside the Cartel's hideout. She handed me ointment and a business card in the same breath, explained why students need whatever the school bans, and pitched me on shadowing the Cartel for a day to judge for myself. I agreed to watch from the sidelines, and so far I haven't ratted them out.
 

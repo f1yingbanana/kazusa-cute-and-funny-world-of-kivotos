@@ -1,12 +1,12 @@
 ---
-name: "Himari Akeboshi"
+name: "Akeboshi Himari"
 aliases: ["Himari"]
 summary: "Himari knows about the bonds."
 relation: "knows too much"
 learned: always known
 ---
 
-# Himari Akeboshi
+# Akeboshi Himari
 
 Himari's in the small club of people - Seminar, Veritas, and her - who know all about the forged bonds and that I was only let out on probation. I barely know her, and honestly I don't love having someone else holding that over my head.
 

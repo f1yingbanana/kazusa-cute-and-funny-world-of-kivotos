@@ -13,7 +13,7 @@ in:
 Chieru is the vice president of the
 [[trinity_library_committee|Library Committee]] of
 [[trinity_school|Trinity]], second to its president,
-[[ui-kozeki|Ui Kozeki]]. Where Ui restores old books in the
+[[ui-kozeki|Kozeki Ui]]. Where Ui restores old books in the
 [[trinity_old_library|Old Library]] and [[shimiko-endou|Shimiko]] keeps the
 desks, Chieru goes out and finds them: she hunts lost manuscripts and rare
 editions wherever they might be buried, and is gone for long stretches when

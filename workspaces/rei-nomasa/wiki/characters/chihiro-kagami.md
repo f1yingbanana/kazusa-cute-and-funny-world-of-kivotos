@@ -1,12 +1,12 @@
 ---
-name: "Chihiro Kagami"
+name: "Kagami Chihiro"
 aliases: ["Chihiro", "Veritas vice president"]
 summary: "Veritas's strict vice president, who marched her club straight up a winter mountain."
 relation: "met at New Year camp"
 learned: always known
 ---
 
-# Chihiro Kagami
+# Kagami Chihiro
 
 Chihiro is Veritas's vice president and knows Sumire - who literally calls her "Trainer." She hauled her whole club out into the Higashi Alps for a real New Year sunrise, which Sumire and I took as proof someone else finally appreciated fresh air! She was also the one who caught the hidden recorder and confiscated it on the spot. Honestly, she runs a campsite like a head coach, and I mean that as high praise I'd never admit to Sumire.
 

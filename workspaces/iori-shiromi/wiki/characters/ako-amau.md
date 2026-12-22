@@ -1,5 +1,5 @@
 ---
-name: "Ako Amau"
+name: "Amau Ako"
 aliases: ["Ako"]
 summary:
   "Ako dumps all the legwork on me and steals my days off. We fight like cats and dogs."
@@ -7,7 +7,7 @@ relation: "colleague"
 learned: always known
 ---
 
-# Ako Amau
+# Amau Ako
 
 Ako sits behind her desk and ships me out to do every scrap of running around on the schedule. And she cancelled my leave. Again. ...Annoying part is, her plans usually work. Not that I'm ever giving her the satisfaction of hearing me say it.
 

@@ -1,12 +1,12 @@
 ---
-name: "Makoto Hanuma"
+name: "Hanuma Makoto"
 aliases: ["Makoto", "the chairman"]
 summary: "The Pandemonium Society chairman. She hired us to dig a bath, and then she complained about the mess."
 relation: "client"
 learned: always known
 ---
 
-# Makoto Hanuma
+# Hanuma Makoto
 
 Makoto's the Pandemonium Society chairman and easily Gehenna's loudest talker! She hired us to dig a hot spring behind the Society's brand-new hall - only we followed the president's nose instead of her blueprints, and the whole hall got wrecked. Oops!
 

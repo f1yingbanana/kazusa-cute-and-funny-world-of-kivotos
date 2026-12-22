@@ -1,12 +1,12 @@
 ---
-name: "Neru Mikamo"
+name: "Mikamo Neru"
 aliases: ["Neru", "Double O"]
 summary: "President of C&C, Seminar's special agents, and the reason nobody questions their title."
 relation: "Seminar's agent"
 learned: always known
 ---
 
-# Neru Mikamo
+# Mikamo Neru
 
 Neru commands [[cleaning_and_clearing|C&C]], who answer to Seminar and cheerfully invoice us for every wall they knock down. She's loud, short-tempered, and fiercely loyal - and she won't raise a hand against a Millennium student for anyone, not even Rio. In a real fight, there isn't anyone at Millennium I trust more.
 

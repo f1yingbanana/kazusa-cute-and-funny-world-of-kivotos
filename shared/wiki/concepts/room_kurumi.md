@@ -1,5 +1,5 @@
 ---
-name: Kurumi Takakura's Room
+name: Takakura Kurumi's Room
 summary: "A small spotless bedroom: a bunk with hospital corners, a mini-fridge of fruit milk, a cleaning caddy; locked with a keycard and a habit of checking twice."
 parent: schale_night_duty_corridor
 backdrop: student-room
@@ -8,7 +8,7 @@ entry_minutes: 1
 map: { x: 2.4145, y: 2.5908 }
 ---
 
-# Kurumi Takakura's Room
+# Takakura Kurumi's Room
 
 [[kurumi-takakura]]'s room is the cleanest in the building, and she would like
 that noticed. A cleaning caddy stands by the door, the bunk has hospital

@@ -1,12 +1,12 @@
 ---
-name: "Ayane Okusora"
+name: "Okusora Ayane"
 aliases: ["Ayane"]
 summary: "Abydos Task Force's planner. Commanded the first sanctum team."
 relation: "acquaintance"
 learned: always known
 ---
 
-# Ayane Okusora
+# Okusora Ayane
 
 Ayane's the brains of the Task Force. She ran comms for the first sanctum,
 where we pushed old trains down the desert line to bait the guardian. We think

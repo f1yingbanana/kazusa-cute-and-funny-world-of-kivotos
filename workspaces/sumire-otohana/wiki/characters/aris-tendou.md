@@ -1,12 +1,12 @@
 ---
-name: "Aris Tendou"
+name: "Tendou Aris"
 aliases: ["Aris"]
 summary: "My daily workout buddy at Millennium. She calls our morning runs a random encounter event!"
 relation: "workout buddy"
 learned: always known
 ---
 
-# Aris Tendou
+# Tendou Aris
 
 Aris and I meet on the campus grounds every morning to jog together, and she always calls it a "random encounter event" - I can't help smiling every time. She's cheerful, treats every drill like a quest, and never complains about the mileage. Honestly, I think she's got way more stamina than even she realizes.
 

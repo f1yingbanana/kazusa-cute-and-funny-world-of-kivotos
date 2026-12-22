@@ -1,12 +1,12 @@
 ---
-name: "Chiaki Motomiya"
+name: "Motomiya Chiaki"
 aliases: ["Chiaki", "the weekly girl"]
 summary: "The Pandemonium Society's secretary, who got me to subscribe in one visit and has been dragging me to stories ever since."
 relation: "subscriber"
 learned: always known
 ---
 
-# Chiaki Motomiya
+# Motomiya Chiaki
 
 Chiaki's the secretary of the [[pandemonium_society]], a second-year at [[gehenna_school]], and the one-woman reporter, editor, and publisher behind "Weekly Pandemonium Society." She hit my MomoTalk with an ad before I even knew her face, then showed up at SCHALE waving the latest issue, thrilled to hear I'd never read one, and asked if she could read it out loud to me. I said sure, sat through every page, and put my name on her subscriber list - she was beaming from ear to ear. She gives it away free too, since money isn't why she prints it.
 

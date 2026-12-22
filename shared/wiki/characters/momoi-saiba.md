@@ -1,6 +1,7 @@
 ---
-name: Momoi Saiba
-aliases: [Saiba Momoi, 才羽 モモイ, Peach_Fighter, Noisy-Moi]
+name: Saiba Momoi
+short_name: Momoi
+aliases: [Momoi Saiba, 才羽 モモイ, Peach_Fighter, Noisy-Moi]
 home: room_saiba_twins
 summary: The louder Saiba twin, scenario writer, and button-mashing hardcore gamer of Millennium's Game Development Department.
 in:
@@ -8,7 +9,7 @@ in:
   millennium_school: knows
 ---
 
-# Momoi Saiba
+# Saiba Momoi
 
 You can usually hear Momoi coming down a [[millennium_school]] hallway before
 you see the neon-pink cat-eared headset, the frilled hoodie sliding off her

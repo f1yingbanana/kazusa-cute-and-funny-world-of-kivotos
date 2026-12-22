@@ -1,12 +1,12 @@
 ---
-name: "Ibuki Tanga"
+name: "Tanga Ibuki"
 aliases: ["Ibuki"]
 summary: "Ibuki's far too sweet for this place - and I intend to keep her safe from all of it."
 relation: "little one"
 learned: always known
 ---
 
-# Ibuki Tanga
+# Tanga Ibuki
 
 Ibuki has the kind of genuine sweetness you can't fake. I'll confess I briefly wondered if she'd make an adorable secret weapon... and dropped the thought five seconds later. Some people you just don't use like that.
 

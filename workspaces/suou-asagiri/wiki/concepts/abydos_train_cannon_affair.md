@@ -39,7 +39,7 @@ waking to daylight beside the ruined track.
 - 2026-11-01 (always known, sure): I held Nonomi locked in a District Office
   cell until the creditors' meeting convened.
 - 2026-11-01 (always known, sure): The cannon was deeply unstable, and the twins
-  report that Hina Sorasaki and her Gehenna forces demolished everything tied to
+  report that Sorasaki Hina and her Gehenna forces demolished everything tied to
   the Tyrant Emperor at the Valley afterward.
 - 2026-11-01 (always known, think so): Something Takanashi Hoshino did near the
   oasis rattled even the twins, though they describe it poorly and I was

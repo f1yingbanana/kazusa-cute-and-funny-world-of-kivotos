@@ -1,5 +1,5 @@
 ---
-name: Youko Utou
+name: Utou Youko
 aliases: [Youko]
 summary: "One of my two Peeps, giggling ufufufu with her grenade launcher and always asking what's next."
 relation: gang, best friend

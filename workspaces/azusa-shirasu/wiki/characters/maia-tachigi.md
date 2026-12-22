@@ -1,12 +1,12 @@
 ---
-name: "Maia Tachigi"
+name: "Tachigi Maia"
 aliases: ["Maia"]
 summary: "An old acquaintance from Arius - honestly, I felt glad seeing her again."
 relation: "old acquaintance"
 learned: always known
 ---
 
-# Maia Tachigi
+# Tachigi Maia
 
 Maia's an Arius first-year I knew from back there. When our club went to tutor the Arius students in Trinity's old building, she was sitting in the room - and I told her plainly that right then, I felt happy to see her. Accurate statement. She immediately asked if I'd take her exam for her, and of course I refused; that'd defeat the entire mission.
 

@@ -1,12 +1,12 @@
 ---
-name: Himari Akeboshi
+name: Akeboshi Himari
 aliases: [Himari]
 summary: Millennium's self-proclaimed delicate genius hacker, who charted our path into the Ark and trusted me with the final shot.
 relation: crewmate
 learned: always known
 ---
 
-# Himari Akeboshi
+# Akeboshi Himari
 
 She introduces herself as a delicate genius and is, irritatingly enough, half right. She tracked down the sanctum guardians, calculated our breach through the Ark's barrier, and as the structure began breaking apart she placed the ship's final weapon in my hands and left the shot to me. Earlier I'd overheard her tearing into Rio over Toki - I agreed with every word she said and kept my silence.
 

@@ -1,12 +1,12 @@
 ---
-name: "Rena Kinui"
+name: "Kinui Rena"
 aliases: ["Rena", "Gurumin", "sweet child"]
 summary: "My online buddy from Wild Hunt's Occult Research Society - the louder she insists ghosts aren't real, the more obvious it is she's terrified!"
 relation: "online friend"
 learned: always known
 ---
 
-# Rena Kinui
+# Kinui Rena
 
 We traded posts online forever before meeting once in person, and I never dreamed we'd wind up surviving a whole chaotic mountain week together! Online she's "Gurumin", and to me she's "sweet child". She only came up to Mt. Shirakawa to debunk the Tsuchinoko so her roommates would finally take her seriously, and she got genuinely upset halfway through before I caught on. I gave her a big hug and told her the real Tsuchinoko was the friends we made along the way - she yelped "Shyaah!" and seemed to cheer right up!
 

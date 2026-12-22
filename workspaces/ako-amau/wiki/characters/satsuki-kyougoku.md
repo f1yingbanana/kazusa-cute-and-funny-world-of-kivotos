@@ -1,12 +1,12 @@
 ---
-name: "Satsuki Kyougoku"
+name: "Kyougoku Satsuki"
 aliases: ["Satsuki", "the Intelligence Committee Director"]
 summary: "The Pandemonium Society's intelligence director, with a coin on a string and too many secrets."
 relation: "distrusted"
 learned: always known
 ---
 
-# Satsuki Kyougoku
+# Kyougoku Satsuki
 
 She runs the Pandemonium Society's Intelligence Committee and insists on
 calling a coin dangling from a string "science." During the red-sky crisis, she

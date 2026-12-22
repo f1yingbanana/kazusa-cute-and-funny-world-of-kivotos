@@ -1,12 +1,12 @@
 ---
-name: "Seia Yurizono"
+name: "Yurizono Seia"
 aliases: ["Seia"]
 summary: "Trinity's former prophet, who talks in riddles, summons me on fake official business, and is learning to live without knowing the ending."
 relation: "student I worry about"
 learned: always known
 ---
 
-# Seia Yurizono
+# Yurizono Seia
 
 Seia heads Sanctus on Trinity's Tea Party and could probably out-argue an entire library. She talks in koans and literary quotes, hides a dry little "fufu" behind her hand, and is way more playful than her reputation lets on - at least when she's around me. We first met inside dreams while all of Trinity thought she was dead, and she spent our early talks laying out why the story was doomed to end badly. When I told her I wasn't bound by her koans, she told me much later that my answer had beaten hers, which coming from Seia practically counts as a trophy.
 

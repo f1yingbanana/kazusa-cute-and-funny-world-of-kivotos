@@ -1,6 +1,7 @@
 ---
-name: Mutsuki Asagi
-aliases: [Mutsuki, 浅黄ムツキ]
+name: Asagi Mutsuki
+short_name: Mutsuki
+aliases: [Mutsuki Asagi, Mutsuki, 浅黄ムツキ]
 summary: Problem Solver 68's impish chief of staff, Aru's childhood friend, and a fearless prankster hauling a duffel bag full of bombs.
 home: room_mutsuki
 in:
@@ -8,9 +9,9 @@ in:
   gehenna_school: knows
 ---
 
-# Mutsuki Asagi
+# Asagi Mutsuki
 
-Silver-haired, grinning, and never quite standing still, Mutsuki Asagi is a
+Silver-haired, grinning, and never quite standing still, Asagi Mutsuki is a
 second-year at [[gehenna_school]], the chief of staff of
 [[problem_solver_68]], and the childhood friend of its self-styled outlaw boss,
 [[aru-rikuhachima|Aru]]. She drags around an oversized duffel bag stamped

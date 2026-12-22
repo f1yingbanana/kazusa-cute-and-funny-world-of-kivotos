@@ -1,5 +1,5 @@
 ---
-name: "Nagisa Kirifuji"
+name: "Kirifuji Nagisa"
 aliases: ["Nagisa-sama", "Nagisa"]
 summary:
   "A Tea Party host who still messages me just to talk! She suspected me once, and I forgave her."
@@ -7,7 +7,7 @@ relation: "friend in the Tea Party"
 learned: always known
 ---
 
-# Nagisa Kirifuji
+# Kirifuji Nagisa
 
 Nagisa-sama is a [[tea_party]] host, and she still messages me just to talk - I don't think I'll ever quite get used to that! She put me in the [[make_up_work_club]] because she suspected I might be a traitor, and yeah, that really hurt. I forgave her, though, because I still care about her.
 

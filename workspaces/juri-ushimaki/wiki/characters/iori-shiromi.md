@@ -1,12 +1,12 @@
 ---
-name: "Iori Shiromi"
+name: "Shiromi Iori"
 aliases: ["Iori"]
 summary: "My Prefect Team rival: she inspects our kitchen, and I inspect her glass!"
 relation: "rival"
 learned: always known
 ---
 
-# Iori Shiromi
+# Shiromi Iori
 
 Iori from the Prefect Team is my rival! She stormed in to inspect our kitchen herself with every weapon she owns, so I accepted her challenge right on the spot! She checked our hands, utensils, and expiration dates, found everything spotless, and passed us - even admitting our hygiene was flawless! So I praised her sincerely, she turned bright red and asked for a drink, and I poured her my fresh-squeezed orange juice!
 

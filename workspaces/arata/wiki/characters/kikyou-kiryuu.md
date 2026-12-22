@@ -1,5 +1,5 @@
 ---
-name: Kikyou Kiryuu
+name: Kiryuu Kikyou
 aliases:
   - Kikyou
   - the cat-eared one
@@ -8,7 +8,7 @@ relation: enemy
 learned: always known
 ---
 
-# Kikyou Kiryuu
+# Kiryuu Kikyou
 
 The sharp one with the cat ears who tells everyone else where to line up.
 When I ordered my gang to target Nagusa's weak arm, the Fuwa girl yelled

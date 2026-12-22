@@ -1,12 +1,12 @@
 ---
-name: "Hoshino Takanashi"
+name: "Takanashi Hoshino"
 aliases: ["Hoshino-senpai", "Hoshino"]
 summary: "Hoshino-senpai found me. I don't remember much before that."
 relation: "close friend"
 learned: always known
 ---
 
-# Hoshino Takanashi
+# Takanashi Hoshino
 
 Nn. She and [[nonomi-izayoi|Nonomi]] found me near the school. She acts lazy
 all day, though she's anything but - I notice.

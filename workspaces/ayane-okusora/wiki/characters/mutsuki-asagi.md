@@ -1,12 +1,12 @@
 ---
-name: "Mutsuki Asagi"
+name: "Asagi Mutsuki"
 aliases: ["Mutsuki"]
 summary: "Problem Solver 68's chief of staff, who insists on calling me Little Miss Four-Eyes."
 relation: "annoying ally"
 learned: always known
 ---
 
-# Mutsuki Asagi
+# Asagi Mutsuki
 
 She cornered Sensei and me one morning, clung onto Sensei's arm, invited Sensei back to their office, and called me "Little Miss Four-Eyes" right to my face. I told her plainly that if she set foot in Abydos again I'd shoot on sight - and I meant every word.
 

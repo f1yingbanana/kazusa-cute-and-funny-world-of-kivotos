@@ -29,6 +29,6 @@ Investigators and night patrols look in now and then.
 ## The rescue
 
 During the [[arius_rescue|rescue at the Basilica]],
-[[mika-misono|Mika Misono]] of Trinity stopped here, worn out, before her last
+[[mika-misono|Misono Mika]] of Trinity stopped here, worn out, before her last
 stand at the Basilica, where she held off the old regime's forces until dawn so
 that the others could reach [[atsuko-hakari|Atsuko]].

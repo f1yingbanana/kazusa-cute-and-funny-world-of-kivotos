@@ -1,12 +1,12 @@
 ---
-name: "Toki Asuma"
+name: "Asuma Toki"
 aliases: ["Toki"]
 summary: "Formerly Rio's hidden bodyguard, now properly in C&C - and visibly nervous around Yuuka and me."
 relation: "junior"
 learned: always known
 ---
 
-# Toki Asuma
+# Asuma Toki
 
 Toki used to be the C&C agent nobody in C&C had ever met: call sign Zero-Four, answering solely to Rio, and fighting for her at Eridu. Now she's settled into C&C proper, deadpans "peace, peace" with a completely straight face, and tries - rather poorly - to hide how wary she is of Yuuka and me.
 

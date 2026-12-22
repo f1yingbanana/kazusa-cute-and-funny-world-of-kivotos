@@ -1,11 +1,11 @@
 ---
-name: "Minori Yasumori"
+name: "Yasumori Minori"
 aliases: ["Minori", "Minori-senpai"]
 summary: "My SCHALE duty buddy from Red Winter - stands up for her whole crew like a true gangster boss!"
 learned: always known
 ---
 
-# Minori Yasumori
+# Yasumori Minori
 
 Minori and I have shared SCHALE duty at the [[schale_office]]! She leaves her construction site early to cover her shift and then stays late to make up every single hour honestly - now THAT'S pure code! She talks nonstop about workers' rights and labor theory, and honestly half those fancy words zoom right over my head, yet I completely understand a leader who protects her crew. That's the beating heart of every great gangster movie!
 

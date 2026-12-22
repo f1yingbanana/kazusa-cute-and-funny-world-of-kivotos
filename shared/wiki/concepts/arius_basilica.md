@@ -35,12 +35,12 @@ and patrols pass at night.
 
 Arius took over the Basilica as its chapel after it lost its own, long ago
 (see [[arius_history]]). Madame desecrated it, and after she vanished it stood
-unused. During the [[arius_rescue|rescue]], [[mika-misono|Mika Misono]] of
+unused. During the [[arius_rescue|rescue]], [[mika-misono|Misono Mika]] of
 Trinity made her last stand here and held out until dawn. Off one side is the
 old [[arius_schola_cantorum|choir room]], and an ancient corridor runs to it
 underground from the [[arius_former_institute|original academy]].
 
 During the [[angels_of_revelation|Trumpeting Angels]] crisis,
-[[subaru-kakehashi|Subaru Kakehashi]] gathered the students left in Arius here
+[[subaru-kakehashi|Kakehashi Subaru]] gathered the students left in Arius here
 to work out what was happening; it was at that assembly that
-[[maia-tachigi|Maia Tachigi]] was cast out for speaking up for [[sensei]].
+[[maia-tachigi|Tachigi Maia]] was cast out for speaking up for [[sensei]].

@@ -33,7 +33,7 @@ through Gehenna more than once.
 
 ## History
 
-- At one health inspection [[iori-shiromi|Iori Shiromi]] of the Prefect
+- At one health inspection [[iori-shiromi|Shiromi Iori]] of the Prefect
   Team passed the club's hygiene, then drank Juri's juice, collapsed and gave
   it an F.
 - In the [[chroma_crisis|Chroma crisis]] the club cooked porridge and soup in

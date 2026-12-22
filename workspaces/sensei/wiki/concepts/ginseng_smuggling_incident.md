@@ -40,7 +40,7 @@ gave us a grace period to sort it out. Somewhere in the middle I called
 - 2026-11-01 (seen it, sure): The seller turned out to be the junior Genryumon
   officer who'd tried arresting us, gunning for Mina's spot by moving ginseng
   in spare Promenade crates. Saya identified the buyer straight off:
-  [[kai-shintani|Kai Shintani]], her club's former president and one of the
+  [[kai-shintani|Shintani Kai]], her club's former president and one of the
   [[seven_prisoners|Seven Prisoners]].
 - 2026-11-01 (seen it, sure): Kisaki bowed on Genryumon's behalf and paid the
   Promenade to feed all of Shanhaijing, myself included, while Rumi teased her

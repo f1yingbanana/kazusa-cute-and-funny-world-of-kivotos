@@ -1,5 +1,5 @@
 ---
-name: "Rei Nomasa"
+name: "Nomasa Rei"
 aliases: ["Rei"]
 summary:
   "A Millennium first-year who loves baseball enough to lecture anyone within earshot, and crushed a grand slam the inning I called her number."
@@ -7,7 +7,7 @@ relation: "student"
 learned: always known
 ---
 
-# Rei Nomasa
+# Nomasa Rei
 
 Rei is a Millennium first-year, cleanup hitter for the Millennium Baseball Club, and a very reluctant trial recruit in Sumire's Athletics Training Club. She dragged me out to the club field before I even knew what sport I was signing up for, spouting sabermetrics and pure love of the game in the same breath, apologizing for rambling, and diving right back in ten seconds later. She never skips a high-five - up high or down low - and turned pink all the way to her ears the day I told her she actually had a sharp theory.
 

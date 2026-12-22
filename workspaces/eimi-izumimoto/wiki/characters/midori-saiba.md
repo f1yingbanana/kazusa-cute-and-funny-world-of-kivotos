@@ -1,12 +1,12 @@
 ---
-name: "Midori Saiba"
+name: "Saiba Midori"
 aliases: ["Midori"]
 summary: "The Game Development Department's artist - took over battle-suit design from Ms. Rio, which was objectively the right call."
 relation: "ally"
 learned: always known
 ---
 
-# Midori Saiba
+# Saiba Midori
 
 Midori's the quieter twin, and clearly the one with functional taste. When Ms. Rio volunteered to design our expedition suits, Midori stepped in to claim the job and I backed her immediately. She thanked me - and she earned it, because those suits held up under fire.
 

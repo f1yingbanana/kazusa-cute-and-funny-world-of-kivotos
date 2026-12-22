@@ -1,12 +1,12 @@
 ---
-name: "Azusa Shirasu"
+name: "Shirasu Azusa"
 aliases: ["Azusa"]
 summary: "The Arius girl sent to shatter my halo, who came, as I had foreseen, seeking counsel."
 relation: "would-be assassin, fellow conspirator"
 learned: always known
 ---
 
-# Azusa Shirasu
+# Shirasu Azusa
 
 I dreamed of her long before she stepped into my room: a girl drilled to kill, terrified of becoming a murderer, clinging to the belief that one must keep struggling even if everything is in vain. When she reached my hidden room with a halo bomb, I told her what I had seen and observed that she had really come for advice. We had roughly an hour to talk. Together we arranged my staged death so Arius would be deceived as well, and I told her that if the Eden Treaty could mend Gehenna and Trinity, Arius might follow next.
 

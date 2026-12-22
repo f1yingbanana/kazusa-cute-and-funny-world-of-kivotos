@@ -1,12 +1,12 @@
 ---
-name: "Umika Satohama"
+name: "Satohama Umika"
 aliases: ["Umika"]
 summary: "Loves festivals enough to quietly bump a ritual date for early fireworks, and I helped keep her secret safe."
 relation: "festival planner"
 learned: always known
 ---
 
-# Umika Satohama
+# Satohama Umika
 
 Umika can turn practically anything into a festival - a school field trip, a quiet shopping street, anything. She drafts grand schedules packed with ideas she discovers online, and then rewrites half the schedule on the fly. When Gehenna's students visited while she was flying solo, I pitched in alongside Kaede to help her pull it off.
 

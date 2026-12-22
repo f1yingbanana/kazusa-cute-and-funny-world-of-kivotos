@@ -1,6 +1,7 @@
 ---
-name: Hina Sorasaki
-aliases: [Sorasaki Hina, 空崎 ヒナ]
+name: Sorasaki Hina
+short_name: Hina
+aliases: [Hina Sorasaki, 空崎 ヒナ]
 summary: The small, formidable chairwoman of Gehenna's Prefect Team - feared as a one-woman army across Kivotos, and quietly exhausted behind the armband.
 home: hina_office
 in:
@@ -13,9 +14,9 @@ known:
   tea_party: knows
 ---
 
-# Hina Sorasaki
+# Sorasaki Hina
 
-On paper, Hina Sorasaki is barely 142 cm tall - a slight third-year swallowed by
+On paper, Sorasaki Hina is barely 142 cm tall - a slight third-year swallowed by
 knee-length white hair, black horns cracked with violet light, and an oversized
 military coat. In practice, troublemakers across [[gehenna_school]] scatter the
 second her silhouette clears a doorway. As chairwoman of the [[prefect_team]],
@@ -31,7 +32,7 @@ efficient, and scrupulously out of school politics, bowing personally whenever
 her officers cross a line and drilling straight A's between patrols.
 
 Everyone in Gehenna knows her long-running cold war with
-[[makoto-hanuma|Makoto Hanuma]] and the [[pandemonium_society]], who hold the
+[[makoto-hanuma|Hanuma Makoto]] and the [[pandemonium_society]], who hold the
 budget and blame the prefects for everything. Outside Gehenna, Kivotos knows
 her as the prefect who backed the [[eden_treaty]], fought through the missile
 strike at its signing, and stunned an entire Gehenna Special Party by opening

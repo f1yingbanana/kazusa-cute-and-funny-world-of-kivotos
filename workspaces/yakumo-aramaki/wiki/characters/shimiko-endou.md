@@ -1,12 +1,12 @@
 ---
-name: "Shimiko Endou"
+name: "Endou Shimiko"
 aliases: ["Shimiko"]
 summary: "Library Committee. Gave the verdict in the Old Library."
 relation: "Trinity Library Committee"
 learned: always known
 ---
 
-# Shimiko Endou
+# Endou Shimiko
 
 Shimiko is bookish and kind, and she decided the matter in the Old Library's
 favour. She thanked us afterwards for raising reading at Trinity.

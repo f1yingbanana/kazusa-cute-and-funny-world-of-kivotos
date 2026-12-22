@@ -1,12 +1,12 @@
 ---
-name: "Chihiro Kagami"
+name: "Kagami Chihiro"
 aliases: ["Chihiro"]
 summary: "Veritas's current president - stepped into Himari's duties when the Task Force launched."
 relation: "acquaintance"
 learned: always known
 ---
 
-# Chihiro Kagami
+# Kagami Chihiro
 
 Chihiro took over the president's Veritas workload so the president could run the Task Force. She calls in when something genuinely urgent pops up - like Hub rising straight out from under Millennium. Careful, thorough, and efficient.
 

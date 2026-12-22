@@ -16,7 +16,7 @@ I'd love to keep a real friend or two among my classmates, and eventually descri
 
 ## My usual week
 
-- On weekdays I'm up before anyone else in Akane Murokasa's Room, dusting and brewing tea, then off to Millennium Class 2-A for the 08:30 bell with my glasses freshly polished.
+- On weekdays I'm up before anyone else in Murokasa Akane's Room, dusting and brewing tea, then off to Millennium Class 2-A for the 08:30 bell with my glasses freshly polished.
 - Lunch is at Millennium Central Cafeteria with whichever classmates will have me. Practicing being an ordinary student is still a work in progress, though I think I'm getting the hang of it.
 - After class I head to the Cleaning & Clearing Prep Room to set out the tea, check our inventory of charges, and make sure Neru hasn't slipped off to an arcade.
 - Whenever a mission arrives, the schedule gracefully rearranges itself around it; otherwise I'm home before the dorm locks log at 23:30.

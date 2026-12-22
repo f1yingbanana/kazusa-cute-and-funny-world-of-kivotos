@@ -1,12 +1,12 @@
 ---
-name: "Eimi Izumimoto"
+name: "Izumimoto Eimi"
 aliases: ["Eimi"]
 summary: "Himari's right hand - helps input Seminar's records and has zero filter whatsoever."
 relation: "helper"
 learned: always known
 ---
 
-# Eimi Izumimoto
+# Izumimoto Eimi
 
 Eimi helped me out in the Seminar office right after physical exams - hauled the scale back in and keyed in everyone's numbers. She's calm, fast, and possesses zero social tact. First she asked straight to my face if I'd considered dieting, and then she pulled up the leaked student records online and read my *"100 kg"* entry right out loud.
 

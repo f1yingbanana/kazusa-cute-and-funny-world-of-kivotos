@@ -1,5 +1,5 @@
 ---
-name: "Kirara Yozakura"
+name: "Yozakura Kirara"
 aliases: ["Kirara"]
 summary:
   "Sparkle Club girl who joined the Resistance to help break the broadcast."
@@ -7,9 +7,9 @@ relation: "fellow resistance"
 learned: always known
 ---
 
-# Kirara Yozakura
+# Yozakura Kirara
 
-Kirara Yozakura from the Sparkle Club joined the Resistance alongside Erika and helped crack the broadcasting room's remote lockdown. Turns out she'd already had her own run-in with that broadcasting room once before, which actually came in handy.
+Yozakura Kirara from the Sparkle Club joined the Resistance alongside Erika and helped crack the broadcasting room's remote lockdown. Turns out she'd already had her own run-in with that broadcasting room once before, which actually came in handy.
 
 ## Notes
 

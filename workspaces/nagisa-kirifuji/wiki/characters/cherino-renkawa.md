@@ -1,12 +1,12 @@
 ---
-name: "Cherino Renkawa"
+name: "Renkawa Cherino"
 aliases: ["Cherino", "the Red Winter president"]
 summary: "Red Winter's president, with whom I signed a cultural exchange; I do not trust a single yawn of hers."
 relation: "foreign counterpart"
 learned: always known
 ---
 
-# Cherino Renkawa
+# Renkawa Cherino
 
 When Red Winter's books spread through Trinity, it was Cherino I faced across
 the terrace to sign a cultural exchange agreement: no books or culture

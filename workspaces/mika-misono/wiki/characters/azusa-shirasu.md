@@ -1,12 +1,12 @@
 ---
-name: "Azusa Shirasu"
+name: "Shirasu Azusa"
 aliases: ["Azusa-chan", "Azusa"]
 summary: "I'm the one who brought her into Trinity - for way too many messy reasons."
 relation: "the transfer I brought in"
 learned: always known
 ---
 
-# Azusa Shirasu
+# Shirasu Azusa
 
 I'm the one who got Azusa-chan enrolled at Trinity! Why did I do it? Um... honestly, I had a bunch of reasons, and depending on the day I'm still not sure which one was the real one.
 

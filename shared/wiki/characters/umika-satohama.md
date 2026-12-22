@@ -1,6 +1,7 @@
 ---
-name: Umika Satohama
-aliases: [Umika, Satohama Umika, 里浜ウミカ, ウミカ]
+name: Satohama Umika
+short_name: Umika
+aliases: [Umika, Umika Satohama, 里浜ウミカ, ウミカ]
 summary: Encyclopedic festival researcher of Hyakkiyako's Festival Operations Department and Momoyodou part-timer who turns every spare moment into a celebration.
 home: room_umika
 in:
@@ -8,9 +9,9 @@ in:
   hyakkiyako_school: knows
 ---
 
-# Umika Satohama
+# Satohama Umika
 
-Umika Satohama is a first-year at [[hyakkiyako_school|Hyakkiyako Alliance Academy]], a soft-eared dog girl whose devotion to festivals stretches all the way back to childhood. Inside the [[festival_operations_department]] alongside [[shizuko-kawawa|Shizuko]] and [[pina-asahina|Pina]], she serves as chief researcher and walking encyclopedia of every celebration across Kivotos, hauling around a treasured planner and a pamphlet archive she has been building since she was small. Between club planning and her apron shifts at [[momoyodou]], she is equal parts wildly ambitious brainstormer and gentle caretaker who spots a tired face faster than anyone in the room.
+Satohama Umika is a first-year at [[hyakkiyako_school|Hyakkiyako Alliance Academy]], a soft-eared dog girl whose devotion to festivals stretches all the way back to childhood. Inside the [[festival_operations_department]] alongside [[shizuko-kawawa|Shizuko]] and [[pina-asahina|Pina]], she serves as chief researcher and walking encyclopedia of every celebration across Kivotos, hauling around a treasured planner and a pamphlet archive she has been building since she was small. Between club planning and her apron shifts at [[momoyodou]], she is equal parts wildly ambitious brainstormer and gentle caretaker who spots a tired face faster than anyone in the room.
 
 Raised in the countryside where the annual festival was the single brightest night of the year, she transferred to Hyakkiyako captivated by a district where the celebrations never stop. Today she is the department's unofficial vice-leader - stepping straight into the paperwork, timetables, and uniform sewing whenever [[shizuko-kawawa|Shizuko]] is away - and Class 1-A's living festival calendar. Give her two minutes and she will sweep you into an eager lecture covering palanquin doll bans, guild timber gossip, and the exact chemistry behind festival sweets. Classmates joke that she looks stunning right up until she opens her mouth about pamphlets (she knows they say it!), and she is notoriously easy to fool with tall tales online - yet nobody in Hyakkiyako is warmer when someone needs quiet company.
 

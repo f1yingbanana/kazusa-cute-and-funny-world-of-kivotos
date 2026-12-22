@@ -1,12 +1,12 @@
 ---
-name: "Renge Fuwa"
+name: "Fuwa Renge"
 aliases: ["Renge-san", "Renge"]
 summary: "Renge-san spent a lively trial week in our club bowing hard enough to rattle the tea table, and I grew very fond of her."
 relation: "classmate"
 learned: always known
 ---
 
-# Renge Fuwa
+# Fuwa Renge
 
 Renge-san of the Hyakkaryouran sits in Class 2-A with me and once joined the [[etiquette_training_society]] for a trial week. She poured her whole fierce heart into etiquette just like combat drills - performing tea ceremony at full volume and bowing deep enough to make the floorboards creak! Even after her trial ended, she still quietly asks me for posture tips whenever she thinks nobody's listening. I think she was searching for a gentler breath of air, and I truly hope she found a bit of comfort with us.
 

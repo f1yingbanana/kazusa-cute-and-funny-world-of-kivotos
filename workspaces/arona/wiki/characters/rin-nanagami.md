@@ -1,12 +1,12 @@
 ---
-name: Rin Nanagami
+name: Nanagami Rin
 aliases: [Rin]
 summary: The council's Chief Officer whose urgent emails I read out to Sensei - a little scary, always on our side.
 relation: council contact
 learned: always known
 ---
 
-# Rin Nanagami
+# Nanagami Rin
 
 Rin handed Sensei the Chest on day one without having a clue I live inside
 it - as far as she knows, the tablet just powered on and Sanctum Tower woke

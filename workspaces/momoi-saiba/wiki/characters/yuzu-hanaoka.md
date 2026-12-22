@@ -1,5 +1,5 @@
 ---
-name: "Yuzu Hanaoka"
+name: "Hanaoka Yuzu"
 aliases: ["Yuzu", "UZ", "UZQueen"]
 summary:
   "Tales Saga Chronicles is a masterpiece and I'll fight anybody who disagrees - including Yuzu herself!"
@@ -7,7 +7,7 @@ relation: "club president"
 learned: always known
 ---
 
-# Yuzu Hanaoka
+# Hanaoka Yuzu
 
 Everyone trashed Yuzu's game as the worst release of the year, yet I loved it enough to join her club on the spot - first recruit ever! No way was I letting her quit dev work!
 

@@ -1,5 +1,5 @@
 ---
-name: Tsubaki Kasuga
+name: Kasuga Tsubaki
 aliases:
   - Tsubaki
 summary: The sleepy president of the Inner Discipline patrol; hands out pillows and fire buckets.
@@ -7,7 +7,7 @@ relation: patrol
 learned: always known
 ---
 
-# Tsubaki Kasuga
+# Kasuga Tsubaki
 
 Lookin' half-asleep every single time I run into her. She just blinked
 blankly at me durin' my big fireworks speech like everybody else - though her

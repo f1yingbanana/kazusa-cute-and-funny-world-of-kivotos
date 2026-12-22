@@ -1,12 +1,12 @@
 ---
-name: "Tsurugi Kenzaki"
+name: "Kenzaki Tsurugi"
 aliases: ["Tsurugi-senpai", "the President", "Tsurugi"]
 summary: "Keeping her from breaking loose is technically my job - results are, uh, limited! Haha."
 relation: "president"
 learned: always known
 ---
 
-# Tsurugi Kenzaki
+# Kenzaki Tsurugi
 
 Keeping Tsurugi-senpai from tearing loose is officially my job, though results are pretty limited once she's already busted through the first wall! Haha. Still, better me trailing her than someone who'd get flattened trying.
 

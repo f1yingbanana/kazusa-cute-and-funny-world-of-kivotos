@@ -69,7 +69,7 @@ every festival; the [[hyakkiyako_merchant_guild]] of the shopping district;
 the [[hyakkiyako_rickshaw_club]], who pull tourists around at festivals; and
 the [[kadenokouji_family]], one of the oldest households, which keeps the
 district's rites. The notorious Fox of Calamity,
-[[wakamo-kosaka|Wakamo Kosaka]], is a suspended Hyakkiyako student and at large
+[[wakamo-kosaka|Kosaka Wakamo]], is a suspended Hyakkiyako student and at large
 ([[seven_prisoners]]).
 
 ## Lately

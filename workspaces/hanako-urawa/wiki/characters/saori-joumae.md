@@ -1,12 +1,12 @@
 ---
-name: "Saori Joumae"
+name: "Joumae Saori"
 aliases: ["Saori"]
 summary: "Arius Squad's leader: Azusa's former mentor, the shooter who wounded Sensei, and someone I let watch my back."
 relation: "former enemy"
 learned: always known
 ---
 
-# Saori Joumae
+# Joumae Saori
 
 I first spotted Saori from the shadows the night before our third exam, meeting Azusa in a ruined hallway and ordering her to shatter Nagisa's halo the way she'd "finished" Seia's. Days later she put a bullet in Sensei. Nobody could fault me for holding a grudge.
 

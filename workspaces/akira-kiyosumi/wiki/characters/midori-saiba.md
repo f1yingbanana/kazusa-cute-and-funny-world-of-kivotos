@@ -1,12 +1,12 @@
 ---
-name: Midori Saiba
+name: Saiba Midori
 aliases: [Midori, the strategist]
 summary: "The sharp twin among the fake Millennium maids - the one I caught when she tumbled off the stairs."
 relation: girl I saved
 learned: always known
 ---
 
-# Midori Saiba
+# Saiba Midori
 
 The level-headed one among those Millennium girls pretending to be C&C at Meitaro's mansion - their "strategist." She actually noticed things: how Meitaro twitched at *Antikythera*, and the smoke that belonged to me. When Meitaro's guards opened fire on the stairs and she fell, I caught her cleanly. She asked why, and I told them plain and simple: innocent blood spilled in front of real beauty offends my standards. That's the entire reason, and I'd catch her again without thinking.
 

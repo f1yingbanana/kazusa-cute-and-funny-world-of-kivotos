@@ -1,12 +1,12 @@
 ---
-name: "Hifumi Ajitani"
+name: "Ajitani Hifumi"
 aliases: ["Hifumi"]
 summary: "Hifumi showed me a day can be for something besides surviving it."
 relation: "best friend"
 learned: always known
 ---
 
-# Hifumi Ajitani
+# Ajitani Hifumi
 
 Hifumi proved to me that a day can mean something beyond just staying alive until tomorrow. Because of her, I love Skullman; because of me, she got Crusadie-chan. I still don't quite get Peroro - that glasses-wearing hippo - but I'm studying it.
 

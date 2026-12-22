@@ -1,12 +1,12 @@
 ---
-name: "Noa Ushio"
+name: "Ushio Noa"
 aliases: ["Noa"]
 summary: "Seminar's secretary, who greeted me as 'Kei-Kei' on my first day and has not stopped smiling about it."
 relation: "acquaintance"
 learned: always known
 ---
 
-# Noa Ushio
+# Ushio Noa
 
 The first student at Millennium to introduce herself to me as a student was
 Noa, in the Seminar office, the day we came back. She called me "Kei-Kei"

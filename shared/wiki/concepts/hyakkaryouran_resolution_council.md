@@ -32,7 +32,7 @@ until its numbers recover, but the four are back on patrol.
 
 ## Ayame and the dissolution
 
-The council's former president, [[ayame-nanakado|Ayame Nanakado]], disappeared
+The council's former president, [[ayame-nanakado|Nanakado Ayame]], disappeared
 in the [[great_snowfield]]. When the members looked to Nagusa to take her place,
 Nagusa handed the Authority of the President to Kikyou and left, and the council
 fell apart. Renge drifted from club to club; Yukari refused to accept the

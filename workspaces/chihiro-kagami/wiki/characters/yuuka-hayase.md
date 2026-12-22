@@ -1,12 +1,12 @@
 ---
-name: "Yuuka Hayase"
+name: "Hayase Yuuka"
 aliases: ["Yuuka"]
 summary: "Seminar's treasurer: overworked, distrustful of Veritas, and the owner of a terrible server password."
 relation: "wary acquaintance"
 learned: always known
 ---
 
-# Yuuka Hayase
+# Hayase Yuuka
 
 Yuuka works harder than anyone else in Seminar and would sooner drop than let somebody catch her resting. She distrusts Veritas on principle and refuses to recognize us as an official club - fair enough, I can live with that. She confiscates our hardware, which I can mostly live with too. What I really can't live with is how she secures her student records server.
 

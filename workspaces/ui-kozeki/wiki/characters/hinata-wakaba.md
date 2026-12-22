@@ -1,12 +1,12 @@
 ---
-name: "Hinata Wakaba"
+name: "Wakaba Hinata"
 aliases: ["Hinata"]
 summary: "A Sisterhood girl who lifts shelves effortlessly, sticks closer than two meters, and actually treats books gently."
 relation: "helper I allow"
 learned: always known
 ---
 
-# Hinata Wakaba
+# Wakaba Hinata
 
 Hinata from the [[sisterhood]] drops by the [[trinity_old_library]] on her days off to help haul heavy shelves. She lifts them like they're cardboard and still handles my children surprisingly gently, which caught me off guard. We went down into the old ruins together too, though she keeps leaving doors unlocked behind her. In a library, of all places. I've scolded her about it.
 

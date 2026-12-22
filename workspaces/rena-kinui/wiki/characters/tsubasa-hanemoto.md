@@ -1,5 +1,5 @@
 ---
-name: "Tsubasa Hanemoto"
+name: "Hanemoto Tsubasa"
 aliases: ["Tsubasa", "Director Mo", "the Director"]
 summary:
   "A Millennium streamer who insists on being called Director and swears everything's an alien drone. I somehow like her way more than I planned."
@@ -7,7 +7,7 @@ relation: "online friend"
 learned: always known
 ---
 
-# Tsubasa Hanemoto
+# Hanemoto Tsubasa
 
 Director Mo on the lore forums, "Director Tsubasa" in person, and good luck getting her to answer to anything else. She runs a haunted-location streaming channel with barely any viewers, lectures everyone like a university professor, and swears by aliens, drones, and the law of attraction. I end up arguing with her over pretty much everything, and annoyingly enough she always fires back with actual sources.
 

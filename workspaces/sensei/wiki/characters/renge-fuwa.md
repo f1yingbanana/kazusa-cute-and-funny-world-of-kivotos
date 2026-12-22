@@ -1,12 +1,12 @@
 ---
-name: Renge Fuwa
+name: Fuwa Renge
 aliases: [Renge]
 summary: The Hyakkaryouran's assault captain, who appointed me her youth mentor and has been scheduling youth for us ever since.
 relation: student
 learned: always known
 ---
 
-# Renge Fuwa
+# Fuwa Renge
 
 Renge sent me a MomoTalk about the greatest obstacle she'd ever faced and the possible end of everything, so I headed straight over to the Hyakkaryouran. I showed up right in the middle of her morning drill, and she made me freeze where I stood while she knocked out a hundred jumping jacks to air herself out. Then we sat down in the tatami room and she told me she was losing her youth. I understood maybe half of it, said I'd help anyway, and got promoted to Mentor on the spot - a title she hasn't let me live down since.
 

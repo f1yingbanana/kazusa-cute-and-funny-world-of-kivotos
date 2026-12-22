@@ -1,12 +1,12 @@
 ---
-name: Suzumi Morizuki
+name: Morizuki Suzumi
 aliases: [Suzumi]
 summary: Trinity's stern, gentle Vigilante Crew member, who walks me home and throws too many flash grenades.
 relation: student
 learned: always known
 ---
 
-# Suzumi Morizuki
+# Morizuki Suzumi
 
 Suzumi was one of the four students who helped me retake the SCHALE building on my very first day. She barely said two words and just gave me a nod by the gate, and she's been quietly keeping watch over me ever since.
 

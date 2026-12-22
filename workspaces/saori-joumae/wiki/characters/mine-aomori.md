@@ -1,12 +1,12 @@
 ---
-name: "Mine Aomori"
+name: "Aomori Mine"
 aliases: ["Mine", "Aomori"]
 summary: "The Remedial Knights' captain, who stepped in front of a blow meant for Atsuko."
 relation: "someone I owe"
 learned: always known
 ---
 
-# Mine Aomori
+# Aomori Mine
 
 Mine marched into Arius with two of her Knights answering a call for help, and at Sensei's request called them an "Anonymous Community Service Club" to run a tent infirmary. When the angels attacked, she took a hit meant for Atsuko, pushed herself back up shouting that she'd protect everyone, and collapsed. We cleared a path so her unit could carry her out, and before passing out she asked Sensei to protect our juniors' ordinary lives.
 

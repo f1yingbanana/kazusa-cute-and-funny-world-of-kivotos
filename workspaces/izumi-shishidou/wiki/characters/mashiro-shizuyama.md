@@ -1,12 +1,12 @@
 ---
-name: "Mashiro Shizuyama"
+name: "Shizuyama Mashiro"
 aliases: ["Mashiro"]
 summary: "Mashiro, the Justice Task Force sniper who shot my watermelon!"
 relation: "beach acquaintance"
 learned: always known
 ---
 
-# Mashiro Shizuyama
+# Shizuyama Mashiro
 
 Mashiro's the Justice Task Force sniper who got sent to the beach on vacation! She and Azusa sniped at a watermelon from five hundred meters blindfolded, and neither one would admit who lost! Seeing good fruit wasted like that made me mad enough to charge straight at them - okay, I lost and got hauled back to the shack, ehehe.
 

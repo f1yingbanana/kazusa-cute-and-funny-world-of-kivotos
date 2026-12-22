@@ -1,12 +1,12 @@
 ---
-name: "Ako Amau"
+name: "Amau Ako"
 aliases: ["Ako"]
 summary: "Prefect Team, Hina's shadow. We keep polite tabs on each other and trust nothing."
 relation: "wary rival"
 learned: always known
 ---
 
-# Ako Amau
+# Amau Ako
 
 Hina's right hand keeps a sharp, tidy eye on the Pandemonium Society - and on me in particular - so naturally I keep one right back on her. We're perfectly polite in the way two people are when both are positive the other is hiding contraband. Word is she's also surprisingly fond of filming things she claims to disapprove of.
 

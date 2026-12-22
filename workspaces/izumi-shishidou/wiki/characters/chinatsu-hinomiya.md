@@ -1,12 +1,12 @@
 ---
-name: "Chinatsu Hinomiya"
+name: "Hinomiya Chinatsu"
 aliases: ["Chinatsu"]
 summary: "Chinatsu down the hall! She's always got medicine ready for whatever I eat."
 relation: "neighbor"
 learned: always known
 ---
 
-# Chinatsu Hinomiya
+# Hinomiya Chinatsu
 
 Chinatsu lives right down my hall, and she's always my first stop whenever an experiment fights back! She sighs, hands me stomach medicine, and tells me not to eat that again - and then I eat it again anyway! She's super patient.
 

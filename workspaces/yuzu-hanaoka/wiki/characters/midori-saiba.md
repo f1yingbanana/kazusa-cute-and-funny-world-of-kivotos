@@ -1,12 +1,12 @@
 ---
-name: "Midori Saiba"
+name: "Saiba Midori"
 aliases: ["Midori"]
 summary: "Midori was super nervous when she joined - and so was I. We were nervous together."
 relation: "clubmate"
 learned: always known
 ---
 
-# Midori Saiba
+# Saiba Midori
 
 Midori first came because [[momoi-saiba|Momoi]] showed her my game. She looked so shy and nervous when she told me she'd enjoyed it... yet hearing that really saved me. I still remember every word she said that day.
 

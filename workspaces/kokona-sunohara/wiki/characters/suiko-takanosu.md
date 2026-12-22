@@ -1,12 +1,12 @@
 ---
-name: "Suiko Takanosu"
+name: "Takanosu Suiko"
 aliases: ["Suiko", "Peeps' leader"]
 summary: "Leader of three kindergarteners who took over the valley and tried to recruit me!"
 relation: "gang kid who likes me"
 learned: always known
 ---
 
-# Suiko Takanosu
+# Takanosu Suiko
 
 Suiko leads the Peeps alongside Nagomi and Youko - three kindergarteners waving real guns around who just want to do whatever they feel like. Out of our whole group, I was the only one they actually liked! They tried recruiting me, so naturally I turned them down and gave them a proper lecture, and then Shun had to discipline all three of them. I don't know if they've forgiven me yet, though honestly, I wouldn't mind if they did.
 

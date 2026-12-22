@@ -1,12 +1,12 @@
 ---
-name: "Azusa Shirasu"
+name: "Shirasu Azusa"
 aliases: ["Azusa-san"]
 summary: "A guarded girl who caught me in her traps and still stood up to bullies."
 relation: "protected student"
 learned: always known
 ---
 
-# Azusa Shirasu
+# Shirasu Azusa
 
 I first met Azusa-san when I climbed up to the boot-camp annex to pass along a
 classmate's thank-you - Azusa-san had stepped in to stop a group of bullies. The

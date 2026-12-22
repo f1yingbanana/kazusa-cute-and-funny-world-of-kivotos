@@ -1,5 +1,5 @@
 ---
-name: "Suzumi Morizuki"
+name: "Morizuki Suzumi"
 aliases: ["Suzumi-senpai"]
 summary:
   "Looks so stern! But I know the book for her: something with lots of cute
@@ -8,7 +8,7 @@ relation: "senior I like"
 learned: always known
 ---
 
-# Suzumi Morizuki
+# Morizuki Suzumi
 
 Suzumi-senpai puts on such a stern face, yet when we dressed up as performers
 at the amusement park she fussed so gently over the costume ribbons! I know

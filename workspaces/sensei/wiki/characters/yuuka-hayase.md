@@ -1,12 +1,12 @@
 ---
-name: Yuuka Hayase
+name: Hayase Yuuka
 aliases: [Yuuka]
 summary: Seminar's treasurer and my self-appointed bookkeeper; she carries Millennium's budget and too much else, and needs reminding that she is allowed to rest.
 relation: student
 learned: always known
 ---
 
-# Yuuka Hayase
+# Hayase Yuuka
 
 Yuuka was one of the four students who fought beside me on my very first day in Kivotos. She'd marched into the council's tower to file a complaint over a busted wind generator, grumbled about getting roped into busywork the entire walk to SCHALE, took a hollow-point round and promptly banned them across Millennium on the spot, and wrapped up the night by telling me I wasn't half bad. Her first text afterward asked whether I remembered her, immediately followed by asking when SCHALE would send over its invoice. I did remember her, and I still haven't sent that invoice.
 

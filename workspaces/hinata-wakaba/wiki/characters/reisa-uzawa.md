@@ -1,5 +1,5 @@
 ---
-name: "Reisa Uzawa"
+name: "Uzawa Reisa"
 aliases: ["Reisa-san"]
 summary:
   "The Vigilante who patrols the paths at night. People look at her funny, so I try to be kind."
@@ -7,7 +7,7 @@ relation: "friend"
 learned: always known
 ---
 
-# Reisa Uzawa
+# Uzawa Reisa
 
 Reisa-san from the [[vigilante_crew]] patrols the paths at night, giving big speeches as the Ace of... something or other. Most people give her strange looks, so I told her I thought her rounds were wonderful - because they really are! Now she says we're rivals in clumsiness, which, um... I think is supposed to be a compliment?
 

@@ -1,12 +1,12 @@
 ---
-name: "Kirino Nakatsukasa"
+name: "Nakatsukasa Kirino"
 aliases: ["Kirino", "Officer Oops"]
 summary: "Valkyrie's walking big red button - every smoke grenade she throws goes off in her own face."
 relation: "entertainment"
 learned: always known
 ---
 
-# Kirino Nakatsukasa
+# Nakatsukasa Kirino
 
 She staffs the police box down by [[kousagi_station]]. Once I watched her
 chuck a smoke grenade and bounce it straight back onto her own boots. She's a

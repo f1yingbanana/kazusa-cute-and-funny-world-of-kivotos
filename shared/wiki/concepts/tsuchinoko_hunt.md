@@ -9,7 +9,7 @@ known:
 
 # The Great Tsuchinoko Hunt
 
-A fortune-telling show promised [[konoka-shima|Konoka Shima]], Deputy Director
+A fortune-telling show promised [[konoka-shima|Shima Konoka]], Deputy Director
 of [[valkyrie_public_peace|Valkyrie's Public Peace Bureau]], the worst day of
 her life in three days. Her answer was to take a week of leave and hunt the
 Tsuchinoko, the lucky cryptid of [[lore_and_urban_legends|online lore]] with a
@@ -18,10 +18,10 @@ knows how far Konoka goes with superstition, asked [[sensei|Sensei]] to go
 with her.
 
 Konoka went to meet two online friends she had met in person before:
-[[rena-kinui|Rena Kinui]] of [[wild_hunt_academy|Wild Hunt]]'s
+[[rena-kinui|Kinui Rena]] of [[wild_hunt_academy|Wild Hunt]]'s
 [[occult_research_society|Occult Research Society]], and the
 [[millennium_school|Millennium]] live-streamer
-[[tsubasa-hanemoto|Tsubasa Hanemoto]]. The four stayed at the
+[[tsubasa-hanemoto|Hanemoto Tsubasa]]. The four stayed at the
 [[mt_shirakawa_lodge|Mt. Shirakawa Lodge]] and called themselves Expedition
 Team X. No Tsuchinoko was found. The recent sightings had been made up by
 masked thugs with a grudge against Konoka, who had hoped to lure the
@@ -108,7 +108,7 @@ Tsubasa led an alien-calling chant on the bridge, with Rena joining in loudly.
 
 The masked thugs turned themselves in at the Public Peace Bureau after "a
 talk" with Konoka, and Kanna had them held and questioned. That day Kanna met
-[[misuzu-kanbara|Misuzu Kanbara]], Director of the
+[[misuzu-kanbara|Kanbara Misuzu]], Director of the
 [[corrections_bureau|Corrections Bureau]], in Valkyrie's General Meeting Room
 2, where the two compared workloads and Misuzu praised Konoka for working even
 on holiday. Konoka came back

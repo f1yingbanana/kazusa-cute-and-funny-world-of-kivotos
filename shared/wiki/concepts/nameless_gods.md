@@ -24,7 +24,7 @@ of theirs lie in the [[millennium_ruins|ruins]] beyond Millennium. The
 [[ark_of_atrahasis|Ark of Atrahasis]], the Multidimensional Barrier that
 shielded it, and the False Sanctums of the [[chroma_crisis|Chroma crisis]],
 which were reversed Sanctum Towers older than this world, all came from it, and
-so did part of [[rio-tsukatsuki|Rio Tsukatsuki]]'s [[abi_eshuh|Abi-Eshuh]].
+so did part of [[rio-tsukatsuki|Tsukatsuki Rio]]'s [[abi_eshuh|Abi-Eshuh]].
 Their enemies built [[utnapishtim_ship|Utnapishtim's Ship]] to destroy them.
 Rio, [[himari-akeboshi|Himari]] and the [[paranormal_affairs_department|Super
 Phenomenon Task Force]] know more about this technology than anyone else at

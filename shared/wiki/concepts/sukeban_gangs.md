@@ -17,7 +17,7 @@ ambushes (see [[mercenary_work]]).
 
 ## The Legendary Sukeban
 
-The most famous sukeban of all is [[akemi-kurihama|Akemi Kurihama]], one of the
+The most famous sukeban of all is [[akemi-kurihama|Kurihama Akemi]], one of the
 [[seven_prisoners]]. Her own thugs call her Big Sis and stay loyal to her
 through her time in prison; they boast that they make sad children cry and are
 easily rallied for a fight. She fights with a cannon she has named, and once

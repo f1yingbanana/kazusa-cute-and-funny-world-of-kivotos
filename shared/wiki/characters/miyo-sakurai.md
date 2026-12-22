@@ -1,6 +1,7 @@
 ---
-name: Miyo Sakurai
-aliases: [Miyo, 桜井 ミヨ]
+name: Sakurai Miyo
+short_name: Miyo
+aliases: [Miyo Sakurai, Miyo, 桜井 ミヨ]
 summary: A quiet, proper literature student at Wild Hunt who collects vintage typewriters.
 home: wildhunt_room402
 in:
@@ -8,7 +9,7 @@ in:
   wild_hunt_academy: knows
 ---
 
-# Miyo Sakurai
+# Sakurai Miyo
 
 Miyo is a second-year in the small Literature department at [[wild_hunt_academy|Wild Hunt]]: quiet, polite, and perpetually a little anxious, usually hugging stacks of books and rolled documents strapped together with leather belts. With long wavy silver hair tied near the end with a large white ribbon and soft golden eyes that always look faintly worried, she is the picture of the academy's most proper, rule-abiding student.
 

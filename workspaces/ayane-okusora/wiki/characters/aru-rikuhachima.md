@@ -1,12 +1,12 @@
 ---
-name: "Aru Rikuhachima"
+name: "Rikuhachima Aru"
 aliases: ["Aru", "the president of Problem Solver 68"]
 summary: "Problem Solver 68's boss: hired to wreck us, blew up Shiba Seki, then came back to lecture me into fighting."
 relation: "complicated"
 learned: always known
 ---
 
-# Aru Rikuhachima
+# Rikuhachima Aru
 
 We actually shared ramen with her before we had any idea she'd been hired to run us out of business. Then she blew up Master Shiba's shop with him still inside and stood over the rubble bragging about being an outlaw. I can't pretend I've gotten over that, not when Master Shiba means so much to us.
 

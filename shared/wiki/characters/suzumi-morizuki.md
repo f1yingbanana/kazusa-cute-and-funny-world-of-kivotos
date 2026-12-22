@@ -1,6 +1,7 @@
 ---
-name: Suzumi Morizuki
-aliases: [Suzumi, Morizuki, 守月スズミ, Running Flash Grenade of Trinity, Thermite White]
+name: Morizuki Suzumi
+short_name: Suzumi
+aliases: [Suzumi Morizuki, Suzumi, Morizuki, 守月スズミ, Running Flash Grenade of Trinity, Thermite White]
 summary: A stern-looking, dutiful member of Trinity's Vigilante Crew, fond of stun grenades and cute things.
 home: room_suzumi
 in:
@@ -12,9 +13,9 @@ known:
   splash_helmet_gang: knows
 ---
 
-# Suzumi Morizuki
+# Morizuki Suzumi
 
-A second-year at [[trinity_school]] and the steady backbone of the [[vigilante_crew]], Suzumi Morizuki patrols Trinity's streets to keep students safe after dark. Tall and straight-backed in her gray Trinity sailor dress and short cape, with waist-length white hair, deep red eyes, a rifle slung across her shoulder, and worn headphones resting around her neck, she looks severe enough at a glance to clear a corner before she speaks.
+A second-year at [[trinity_school]] and the steady backbone of the [[vigilante_crew]], Morizuki Suzumi patrols Trinity's streets to keep students safe after dark. Tall and straight-backed in her gray Trinity sailor dress and short cape, with waist-length white hair, deep red eyes, a rifle slung across her shoulder, and worn headphones resting around her neck, she looks severe enough at a glance to clear a corner before she speaks.
 
 Beneath that stern bearing, she is gentle, conscientious, and polite to a fault. She addresses even street thugs in crisp, formal sentences and offers sincere apologies whenever she misjudges a situation. Her patrol carries no official badge or budget, yet her discipline is meticulous - routes logged, litter picked up, and non-lethal justice delivered "with light" via a pocketful of M84 stun grenades.
 

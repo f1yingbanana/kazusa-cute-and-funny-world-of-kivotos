@@ -1,5 +1,5 @@
 ---
-name: "Megu Shimokura"
+name: "Shimokura Megu"
 aliases: ["Megu"]
 summary:
   "Megu digs, I scheme! Wahaha! Greatest hot spring crew Kivotos has ever
@@ -8,7 +8,7 @@ relation: "partner"
 learned: always known
 ---
 
-# Megu Shimokura
+# Shimokura Megu
 
 Megu can carve a hot spring out of solid bedrock with her bare hands. She
 pulled me out of the snow once when I was freezing, so I took the president's

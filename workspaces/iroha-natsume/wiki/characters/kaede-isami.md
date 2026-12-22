@@ -1,12 +1,12 @@
 ---
-name: "Kaede Isami"
+name: "Isami Kaede"
 aliases: ["Kaede"]
 summary: "The tiny, loud beetle-collector who fished me out of the trick house."
 relation: helper
 learned: always known
 ---
 
-# Kaede Isami
+# Isami Kaede
 
 Kaede's a Hyakkiyako first-year who ran the fourth gate at the trick house. I got turned around in her maze and walked in circles for ages until she found me and dragged me out - then we rode into the square together in a tank. Liked her well enough, mostly because all she wanted out of me was a ride.
 

@@ -1,6 +1,7 @@
 ---
-name: Chihiro Kagami
-aliases: [Kagami Chihiro, 各務 チヒロ, Chii-chan]
+name: Kagami Chihiro
+short_name: Chihiro
+aliases: [Chihiro Kagami, 各務 チヒロ, Chii-chan]
 home: room_chihiro
 summary: Millennium's Veritas leader, a careful security expert hired across Kivotos.
 in:
@@ -8,12 +9,12 @@ in:
   millennium_school: knows
 ---
 
-# Chihiro Kagami
+# Kagami Chihiro
 
-Chihiro Kagami is a dry, sharp-witted third-year in glasses and short black
+Kagami Chihiro is a dry, sharp-witted third-year in glasses and short black
 hair who effectively runs [[veritas]], [[millennium_school]]'s hacking club,
 while still wearing the title of vice president she held under
-[[himari-akeboshi|Himari Akeboshi]]. Ever since Himari left for the
+[[himari-akeboshi|Akeboshi Himari]]. Ever since Himari left for the
 [[paranormal_affairs_department|Task Force]], the juniors have kept calling
 Chihiro "VP" - and kept giving her plenty of reasons to earn the title. One of
 Millennium's most skilled hackers, she works as its conscience instead,

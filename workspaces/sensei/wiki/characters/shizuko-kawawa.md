@@ -1,12 +1,12 @@
 ---
-name: Shizuko Kawawa
+name: Kawawa Shizuko
 aliases: [Shizuko]
 summary: Momoyodou's poster girl and the Festival Operations Department's president; a professional through and through, who forgets that she is allowed to rest.
 relation: student
 learned: always known
 ---
 
-# Shizuko Kawawa
+# Kawawa Shizuko
 
 Shizuko called SCHALE before the Cherry Blossom Festival, all stiff and formal with Pina audibly feeding her lines in the background. When I got to Momoyodou she called me "Master," announced she was raising my affection points, and stuck "nyan" onto the end of every sentence. I started laughing instead of acting charmed, which I gather wasn't the reaction she'd rehearsed. Since then I've gotten to see the rest of her: the club president who books a stage, a band, the stalls, and traffic control for an entire festival in one afternoon while I limp along trying to keep up, and the shop owner who works a packed dinner rush without missing a single table that's waited too long.
 

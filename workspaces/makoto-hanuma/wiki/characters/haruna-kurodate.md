@@ -1,12 +1,12 @@
 ---
-name: "Haruna Kurodate"
+name: "Kurodate Haruna"
 aliases: ["Haruna Kurodate"]
 summary: "A fellow lover of explosions, living under my very roof. Kihehe!"
 relation: "useful neighbor"
 learned: always known
 ---
 
-# Haruna Kurodate
+# Kurodate Haruna
 
 Haruna of the [[gourmet_research_society]] lives right in my dormitory, and she
 blows up restaurants like it's a hobby! Every blast means another migraine for

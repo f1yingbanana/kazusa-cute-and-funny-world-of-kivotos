@@ -1,12 +1,12 @@
 ---
-name: Erina Niki
+name: Niki Erina
 aliases: [Erina]
 summary: No. 183's chemist and vice representative, always sniffling, always asking when she gets to go out.
 relation: student I want to feed
 learned: always known
 ---
 
-# Erina Niki
+# Niki Erina
 
 Erina's the chemist for Red Winter's No. 183 Special Class, stuck up in that mountain facility where the Office sends suspended students. She's fifteen, cooks circles around anyone else up there, and seems to have a permanent sniffle. She hates studying and complains loudly about it, yet she's sharp enough to run the whole class's chemistry, and I've seen how fast she moves once something actually catches her interest - I just worry nobody up on that mountain ever gives her anything worth her time.
 

@@ -1,12 +1,12 @@
 ---
-name: "Kanna Ogata"
+name: "Ogata Kanna"
 aliases: ["Sis", "Kanna"]
 summary: "Sis works way tooooo hard, so I slipped her onto the lifeguard list. You're welcome, Sis~"
 relation: "senior"
 learned: always known
 ---
 
-# Kanna Ogata
+# Ogata Kanna
 
 We're not actually related - I just call her Sis! Watching her take everything so seriously honestly wears me out. She'd been grinding herself into the ground for weeks, so I signed her up for water-park lifeguard duty so she'd get a breather and remember why she joined Valkyrie in the first place. Not that I'll ever admit it straight to her face - plus it dumped all her paperwork onto my desk. Ugh!
 

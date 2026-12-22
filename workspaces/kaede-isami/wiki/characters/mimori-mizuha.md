@@ -1,12 +1,12 @@
 ---
-name: "Mimori Mizuha"
+name: "Mizuha Mimori"
 aliases: ["Mimori-senpai", "Mimori"]
 summary: "Mimori-senpai cooks for me, fixes my bows, and never gives up on me no matter how much chaos I cause!"
 relation: "big sister"
 learned: always known
 ---
 
-# Mimori Mizuha
+# Mizuha Mimori
 
 Mimori-senpai is like the big sister I never had! She cooks all my meals, patiently fixes my bows, my chopsticks, and my posture, and never ever gives up on me even when I knock half the room over. I even eat all my green peppers now just because she asked me so nicely!
 

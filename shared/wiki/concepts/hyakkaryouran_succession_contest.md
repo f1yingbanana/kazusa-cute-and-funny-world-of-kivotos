@@ -37,7 +37,7 @@ approving SCHALE, as a special exception, to stand as the outside witness.
   [[nagusa-goryou|Nagusa]], with Sensei officiating, and lost at once, happily:
   it was the ending she wanted ([[hyakkaryouran_crisis]]).
 - Later Nagusa called a contest against the former president,
-  [[ayame-nanakado|Ayame Nanakado]], on the
+  [[ayame-nanakado|Nanakado Ayame]], on the
   [[hyakkiyako_tenshukaku_lookout|Tenshukaku Lookout]], charging her with
   abandoning her duties. Sensei stood as outside witness and Kikyou certified
   it. After hundreds of defeats by Ayame over the years, Nagusa won, and Ayame

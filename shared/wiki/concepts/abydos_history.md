@@ -72,7 +72,7 @@ hastened the end. When Nephthys left, the town's schools emptied one after
 another; the [[abydos_closed_middle_school|old middle school]] still stands
 behind a chained gate. With the outsiders and the slums came a nickname
 other districts still use: the trash can of Kivotos. By the time
-[[yume-kuchinashi|Yume Kuchinashi]] was
+[[yume-kuchinashi|Kuchinashi Yume]] was
 president, she was the council's only member; when the school moved again
 and the last other students left, only she and
 [[hoshino-takanashi|Hoshino]] remained. The rest of that story is on

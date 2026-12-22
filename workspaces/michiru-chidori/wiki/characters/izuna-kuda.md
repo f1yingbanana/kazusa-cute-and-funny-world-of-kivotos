@@ -1,12 +1,12 @@
 ---
-name: "Izuna Kuda"
+name: "Kuda Izuna"
 aliases: ["Izuna"]
 summary: "My ninja brain yelled 'troll!' at first, and then she totally out-ninja'd me - best underclassman and comrade ever! Wahaha!"
 relation: "ninja comrade"
 learned: always known
 ---
 
-# Izuna Kuda
+# Kuda Izuna
 
 When Izuna first knocked on our door asking to join, my ninja brain immediately screamed: troll! Then I saw how dead serious her passion and actual skills were - honestly she runs circles around me at half this stuff, and you know what? That's awesome! We brainstorm club schemes and Michiruchi shoots together, and she has never once snickered at even my wildest ideas.
 

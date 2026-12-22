@@ -1,12 +1,12 @@
 ---
-name: "Chise Waraku"
+name: "Waraku Chise"
 aliases: ["Chise", "Princess Waraku"]
 summary: "The Yin-Yang Club's haiku-speaking idol and Izuna's super-fast friendly rival from the Water Festival!"
 relation: "friendly rival"
 learned: always known
 ---
 
-# Chise Waraku
+# Waraku Chise
 
 Chise speaks in haiku and moves unbelievably fast, since karuta and card battles trained her hands! At the Water Festival we had a long, fierce knock-out bout on the floating platform while she recited haiku nonstop, even making one up about losing. Izuna won that round and became joint champion with Renge! Chise had won the year before, so beating her felt like a real shinobi triumph.
 

@@ -1,12 +1,12 @@
 ---
-name: Yukino Shichido
+name: Shichido Yukino
 aliases: [Yukino, FOX 1]
 summary: FOX Squad's leader; once Kaya's weapon, now running the President's Lore mission under me.
 relation: student in my charge
 learned: always known
 ---
 
-# Yukino Shichido
+# Shichido Yukino
 
 The first time I ran into Yukino, she thanked me on SRT's behalf for cleaning up after the President, told me to leave SRT business to her, and called me the most aggravating kind of adult. A few weeks later she was standing in a control room beneath Kousagi Station gripping a warhead detonator, ready to take everyone's punishment by making sure nobody was left to take any. Miyako beat her, I pried the detonator loose, and I told her dying for it was just running away - until she's grown up, the people around her are going to help shoulder the weight. She called me as weird as they come and surrendered.
 

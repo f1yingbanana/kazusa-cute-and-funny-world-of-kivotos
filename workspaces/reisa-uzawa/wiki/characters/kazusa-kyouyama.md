@@ -1,14 +1,14 @@
 ---
-name: "Kazusa Kyouyama"
+name: "Kyouyama Kazusa"
 aliases: ["Kazusa Kyouyama", "Cath Palug", "Kyoyama Kazusa"]
 summary: "My eternal rival! The legendary Cath Palug! ...Whoops, I promised to call her Kazusa now. I'm trying!!"
 relation: "eternal rival"
 learned: always known
 ---
 
-# Kazusa Kyouyama
+# Kyouyama Kazusa
 
-Kazusa Kyouyama used to be the legendary Cath Palug, and she's STILL my greatest rival no matter how many macarons she eats! She beat me again, and then rescued me afterward, which somehow felt even more embarrassing - until she finally agreed to a proper scheduled duel in exchange for me quitting midnight ambushes and calling her by her real name! A knight of justice keeps her contracts, even the scary ones!
+Kyouyama Kazusa used to be the legendary Cath Palug, and she's STILL my greatest rival no matter how many macarons she eats! She beat me again, and then rescued me afterward, which somehow felt even more embarrassing - until she finally agreed to a proper scheduled duel in exchange for me quitting midnight ambushes and calling her by her real name! A knight of justice keeps her contracts, even the scary ones!
 
 We went to the same middle school where I challenged her every single chance I got without ever winning once, right up until Cath Palug vanished without a trace. Then I spotted her at Trinity disguised as an ordinary first-year with cat ears, a hoodie, and actual club friends - so naturally I charged at her daily with a Preemptive Strike while she vaulted clean over walls I couldn't climb! Sometimes I worry she genuinely hates how loud I am.
 

@@ -1,12 +1,12 @@
 ---
-name: "Ayame Nanakado"
+name: "Nanakado Ayame"
 aliases: ["President Ayame", "Ayame"]
 summary: "The former president everyone relied upon. I knew she always left rice in her bowl, though I did not know the rest, and I have not forgiven her."
 relation: "former president"
 learned: always known
 ---
 
-# Ayame Nanakado
+# Nanakado Ayame
 
 Everyone in the council adored President Ayame. I respected her office, yet I followed Nagusa. Even so, I noticed small habits that her admirers overlooked: she was a picky eater who always left a bit of rice in her bowl, and she lacked the patience to wait two days for anything, let alone two weeks. Those two details were all I needed to recognize that the endlessly smiling Ayame in Ebisu was a fraud.
 

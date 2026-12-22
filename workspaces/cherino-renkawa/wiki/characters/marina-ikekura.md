@@ -1,5 +1,5 @@
 ---
-name: "Marina Ikekura"
+name: "Ikekura Marina"
 aliases: ["Marina", "Security Chair Marina"]
 summary:
   "She breaks statues, she breaks rules, then she stages a coup and loses."
@@ -7,7 +7,7 @@ relation: "troublesome subordinate"
 learned: always known
 ---
 
-# Marina Ikekura
+# Ikekura Marina
 
 Marina broke my statue! She breaks rules, she breaks doors, then she stages a coup and gets knocked out of my chair by lunchtime! Straight to the washrooms with her - she'll never take my spot!
 

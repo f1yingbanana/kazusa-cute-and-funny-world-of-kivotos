@@ -1,12 +1,12 @@
 ---
-name: "Caren Myouraku"
+name: "Myouraku Caren"
 aliases: ["Caren"]
 summary: "Mayumi's assistant. Practical, and didn't flinch at Makoto."
 relation: earnest stranger
 learned: always known
 ---
 
-# Caren Myouraku
+# Myouraku Caren
 
 Caren's Mayumi's assistant in the Heritage League - the one keeping their feet on the ground. She actually stepped in when thugs were harassing a student, which is way more effort than I'd spend. When Makoto refused to listen to reason, Caren stood right there in the room and didn't blink.
 

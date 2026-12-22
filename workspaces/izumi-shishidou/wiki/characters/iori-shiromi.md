@@ -1,5 +1,5 @@
 ---
-name: "Iori Shiromi"
+name: "Shiromi Iori"
 aliases: ["Iori"]
 summary:
   "Iori from my class and my floor! Arrests us all the time, though the cells serve dinner!"
@@ -7,7 +7,7 @@ relation: "classmate"
 learned: always known
 ---
 
-# Iori Shiromi
+# Shiromi Iori
 
 Iori sits in 2-D and lives right on my floor, and she's always tearing after the Society after one of [[haruna-kurodate|Haruna]]'s reviews! Super fast, too! Honestly, I don't even mind getting caught - Prefect cell dinner's pretty tasty, and I'm still trying to guess what's in the stew!
 

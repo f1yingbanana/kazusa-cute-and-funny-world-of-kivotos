@@ -28,5 +28,5 @@ After the [[foreclosure_task_force]] and Sensei brought
 [[foreclosure_task_force_crisis|Foreclosure Task Force Crisis]], she rested
 here, and Sensei looked in on her that night. After the
 [[abydos_train_cannon_affair|Train Cannon Affair]],
-[[hina-sorasaki|Hina Sorasaki]] of Gehenna was treated here before she went
+[[hina-sorasaki|Sorasaki Hina]] of Gehenna was treated here before she went
 home, and [[hoshino-takanashi|Hoshino]] fell asleep leaning against her.

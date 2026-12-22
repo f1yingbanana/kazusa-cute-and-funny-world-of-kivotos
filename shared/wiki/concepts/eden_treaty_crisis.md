@@ -22,7 +22,7 @@ It began weeks before the signing, when the [[tea_party|Tea Party]] put four
 failing students into a provisional [[make_up_work_club|Make-Up Work Club]]
 under Sensei. Days before the ceremony armed Arius students got into Trinity at
 night, the campus was put under martial law, and
-[[mika-misono|Mika Misono]] of the Tea Party was arrested for plotting a coup
+[[mika-misono|Misono Mika]] of the Tea Party was arrested for plotting a coup
 with Arius and confined.
 
 The signing at the [[trinity_old_cathedral|Cathedral of Communion]] was
@@ -40,19 +40,19 @@ ghost soldiers faded. The legendary [[masked_swimsuit_gang|Masked Swimsuit
 Gang]] and its leader "Faust" were seen on the field.
 
 Afterwards the [[sisterhood|Sisterhood]] gave up its old rule of staying out of
-Trinity politics, and [[azusa-shirasu|Azusa Shirasu]] was confirmed as a Trinity
+Trinity politics, and [[azusa-shirasu|Shirasu Azusa]] was confirmed as a Trinity
 student with the Sisterhood vouching for her.
 
 ## The Make-Up Work Club
 
 The [[make_up_work_club]] was formed while [[nagisa-kirifuji|Nagisa]] feared an
-infiltrator would sabotage the treaty. Nagisa Kirifuji, hosting the Tea Party
+infiltrator would sabotage the treaty. Kirifuji Nagisa, hosting the Tea Party
 while [[seia-yurizono|Seia]] was said to be away ill, asked Sensei to run it;
 SCHALE's authority let the Tea Party set up a club that could expel its members
-without Trinity's long procedure. Hifumi Ajitani was made temporary president;
+without Trinity's long procedure. Ajitani Hifumi was made temporary president;
 the others were Azusa, a recent transfer arrested after a three-hour fight with
-the [[justice_task_force|Justice Task Force]], Koharu Shimoe of the Task Force,
-and Hanako Urawa. Each had to score 60 on one of three special exams. Nagisa was
+the [[justice_task_force|Justice Task Force]], Shimoe Koharu of the Task Force,
+and Urawa Hanako. Each had to score 60 on one of three special exams. Nagisa was
 sure the traitor was one of the four, and failing all three exams meant the
 whole club would be expelled.
 

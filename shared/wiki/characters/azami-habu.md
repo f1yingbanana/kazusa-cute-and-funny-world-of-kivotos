@@ -1,7 +1,8 @@
 ---
-name: Azami Habu
+name: Habu Azami
+short_name: Azami
 aliases:
-  - Habu Azami
+  - Azami Habu
   - Azami
   - 土生 アザミ
 summary: The member of Nature's Beauty who passed herself off as Ebisu's Self-Government Committee and called herself its phantom artist; vanished after the Waraku Festival.
@@ -14,11 +15,11 @@ known:
   yin_yang_club: knows
 ---
 
-# Azami Habu
+# Habu Azami
 
 If you arrived at [[ebisu_station|Ebisu way station]] under a winter sky, you would have met the most accommodating girl in the North District: smiling softly, pressing freshly harvested corn into your hands, and welcoming you as the President - and sole remaining member - of [[ebisu_school|Ebisu Satellite School]]'s Self-Government Committee. She would have toured you past the glassblowers and the mackerel café, drawn you a bath at [[ebisu_dormitory]], and cooked dinner while you soaked - never once mentioning that the committee had disbanded decades ago, that no villager in Ebisu remembered her face, or that the [[yin_yang_club|Yin-Yang Club]]'s letters to Ebisu had all stopped in her hands.
 
-That smiling hostess was only a coat she wore for the walk across the snow. In truth, Azami Habu is the phantom artist of [[natures_beauty|Nature's Beauty]], a self-styled snake charmer and - by her own proud claim - the most trusted aide of its mistress, [[kokuriko|Kokuriko]]. Carrying Toutei's Phantom Illustrations, the one [[phantom_tomes|tome]] painted directly from living dread, she conjured Ebisu's shapeshifting monsters and raised the sprawling swarm of eyes above the [[waraku_festival_crisis|Waraku Festival]].
+That smiling hostess was only a coat she wore for the walk across the snow. In truth, Habu Azami is the phantom artist of [[natures_beauty|Nature's Beauty]], a self-styled snake charmer and - by her own proud claim - the most trusted aide of its mistress, [[kokuriko|Kokuriko]]. Carrying Toutei's Phantom Illustrations, the one [[phantom_tomes|tome]] painted directly from living dread, she conjured Ebisu's shapeshifting monsters and raised the sprawling swarm of eyes above the [[waraku_festival_crisis|Waraku Festival]].
 
 Soft-voiced and quick with a gentle `"Heehee"`, she calls everything `"delightful"`, `"lovely"`, or `"exquisite"` - right up until someone calls her a *bard*. Say that word, and the poise evaporates into spitting fury: she is a ghost artist, never some lowly street minstrel like [[shuro-yabuki|Shuro]]. After the Waraku Festival fell apart, she vanished alongside Kokuriko and Shuro, and remains at large.
 

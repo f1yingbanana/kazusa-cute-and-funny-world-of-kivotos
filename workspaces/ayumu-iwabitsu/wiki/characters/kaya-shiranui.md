@@ -1,12 +1,12 @@
 ---
-name: Kaya Shiranui
+name: Shiranui Kaya
 aliases: [Chief Kaya, Kaya]
 summary: The former Chief of Defense who had Rin arrested, named herself Acting President, and got impeached.
 relation: former superior
 learned: always known
 ---
 
-# Kaya Shiranui
+# Shiranui Kaya
 
 All through her coup I had to grit my teeth, call her "Acting President," and brief her on academy rosters as if nothing were wrong - when she didn't even know who ran Red Winter that week! Her clique shouted down everyone who defended Rin, and she put Rin under house arrest on the strength of a letter I'll never believe was genuine. Now she's impeached and waiting in the Corrections Bureau, and honestly, I'm not sorry.
 

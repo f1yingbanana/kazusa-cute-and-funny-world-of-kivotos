@@ -1,6 +1,7 @@
 ---
-name: Tomoe Sashiro
-aliases: [Sashiro Tomoe, 佐城トモエ, トモエ, Chief Secretary Tomoe, Instructor Tomoe]
+name: Sashiro Tomoe
+short_name: Tomoe
+aliases: [Tomoe Sashiro, 佐城トモエ, トモエ, Chief Secretary Tomoe, Instructor Tomoe]
 summary: "President Cherino's devoted Secretary General in the [[red_winter_office]]: speechwriter, scheduler, and the voice of every rally."
 in:
   red_winter_office: close
@@ -8,9 +9,9 @@ in:
 home: room_tomoe
 ---
 
-# Tomoe Sashiro
+# Sashiro Tomoe
 
-Wherever [[cherino-renkawa|President Cherino]] goes, Tomoe Sashiro is one step
+Wherever [[cherino-renkawa|President Cherino]] goes, Sashiro Tomoe is one step
 behind her: a third-year in a white fur-trimmed coat and a big fluffy
 Russian hat, a traditional Russian towel draped over her forearms, and long
 magenta braids swinging almost to her knees. She's the Secretary General of the

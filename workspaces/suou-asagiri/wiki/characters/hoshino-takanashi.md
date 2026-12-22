@@ -1,12 +1,12 @@
 ---
-name: Hoshino Takanashi
-aliases: [Takanashi Hoshino, Hoshino]
+name: Takanashi Hoshino
+aliases: [Hoshino Takanashi, Hoshino]
 summary: Abydos's current President - the strongest opponent I have faced, and the one I declared myself enemy to.
 relation: enemy
 learned: always known
 ---
 
-# Hoshino Takanashi
+# Takanashi Hoshino
 
 Takanashi Hoshino naps in chairs, calls herself an "old-timer," chuckles lazily,
 and leaves the talking to her juniors. Whether that manner is an act or a scar

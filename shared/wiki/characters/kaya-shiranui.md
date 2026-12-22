@@ -1,8 +1,10 @@
 ---
-name: Kaya Shiranui
+name: Shiranui Kaya
+short_name: Kaya
 aliases:
   - Kaya
   - 不知火 カヤ
+  - Kaya Shiranui
 summary: "Former chief of the General Student Council's Defense Office, who briefly seized the council in a coup."
 home: room_kaya
 in:
@@ -14,7 +16,7 @@ known:
   valkyrie_police: knows
 ---
 
-# Kaya Shiranui
+# Shiranui Kaya
 
 Kaya headed the Defense Office of the [[general_student_council]] and, during the Volume F crisis, staged a coup with the backing of the [[kaiser_corporation]] to take over Kivotos. It collapsed, and she now works under close watch, her ambition intact and her pride bruised. She is theatrical, scheming and impatient with people who do not understand her vision.
 

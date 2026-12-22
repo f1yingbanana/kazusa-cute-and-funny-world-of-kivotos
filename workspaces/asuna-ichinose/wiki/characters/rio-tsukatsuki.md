@@ -1,12 +1,12 @@
 ---
-name: "Rio Tsukatsuki"
+name: "Tsukatsuki Rio"
 aliases: ["Rio", "Seminar's president"]
 summary: "Seminar's president - smart, scary, and I never have a clue what she's planning!"
 relation: "client"
 learned: always known
 ---
 
-# Rio Tsukatsuki
+# Tsukatsuki Rio
 
 Rio runs Seminar, so ultimately she's who C&C works for. I still vaguely
 remember back when it was just Neru, Rio, and me as a three-person team, and

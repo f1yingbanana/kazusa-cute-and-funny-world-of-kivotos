@@ -1,6 +1,7 @@
 ---
-name: Chise Waraku
-aliases: [Chise, Waraku Chise, 和楽 チセ, Princess Waraku]
+name: Waraku Chise
+short_name: Chise
+aliases: [Chise, Chise Waraku, 和楽 チセ, Princess Waraku]
 summary: A dreamy Yin-Yang Club member at Hyakkiyako who writes haiku and has fans she never seems to notice. Onstage she is the idol Princess Waraku.
 home: room_chise
 in:
@@ -13,7 +14,7 @@ known:
   ninjutsu_research_department: knows
 ---
 
-# Chise Waraku
+# Waraku Chise
 
 Chise is a second-year at [[hyakkiyako_school|Hyakkiyako Alliance Academy]] and the quiet third member of the [[yin_yang_club]], drawn there by her love of traditional culture and haiku. She drifts through the academy at her own unhurried pace, trailing clouds, crouching in the grass with stray cats, and trading remarks with riverbank frogs. She speaks little and slightly sideways, often landing on something disarmingly warm or unexpectedly sharp before anyone else catches up.
 

@@ -1,12 +1,12 @@
 ---
-name: "Kirino Nakatsukasa"
+name: "Nakatsukasa Kirino"
 aliases: ["Kirino", "the Valkyrie at the police box"]
 summary: "The Valkyrie officer at Kousagi police box. Knows her procedures, couldn't hit a barn."
 relation: "local cop"
 learned: always known
 ---
 
-# Kirino Nakatsukasa
+# Nakatsukasa Kirino
 
 She mans the police box outside [[kousagi_station]], so I run into her on
 markdown-bento nights. She actually knows her procedures by heart, which

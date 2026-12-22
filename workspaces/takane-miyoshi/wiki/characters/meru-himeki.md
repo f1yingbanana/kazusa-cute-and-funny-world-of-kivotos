@@ -1,5 +1,5 @@
 ---
-name: "Meru Himeki"
+name: "Himeki Meru"
 aliases: ["Meru", "Meruly", "Meruri"]
 summary:
   "Doodles in the margins of Class 2-7 and has the nerve to critique my
@@ -8,7 +8,7 @@ relation: "rival"
 learned: always known
 ---
 
-# Meru Himeki
+# Himeki Meru
 
 Meru, or Meruly as her covers insist, sits in Class 2-7 sketching across the
 margins of every notebook within reach, including, I strongly suspect, the

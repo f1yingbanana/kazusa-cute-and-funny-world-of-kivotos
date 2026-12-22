@@ -33,7 +33,7 @@ and I was buying breakfast for six.
 - 2026-11-01 (seen it, sure): [[ako-amau|Ako]] pieced the whole hustle
   together: the shrine was laundering dirty money inside legit offerings, and
   the "keep whatever's inside" stunt turned half of Kivotos into unpaid grunt
-  labour, which event manager and gang boss [[goro-kamejima|Goro Kamejima]]
+  labour, which event manager and gang boss [[goro-kamejima|Kamejima Goro]]
   practically bragged about.
 - 2026-11-01 (seen it, sure): Serika's crew showed up after spotting the
   shrine on TV, with [[shiroko-sunaookami|Shiroko]] doing a terrible job hiding

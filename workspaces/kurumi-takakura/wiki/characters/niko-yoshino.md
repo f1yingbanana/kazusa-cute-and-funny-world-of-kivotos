@@ -1,12 +1,12 @@
 ---
-name: "Niko Yoshino"
+name: "Yoshino Niko"
 aliases: ["Niko"]
 summary: "Her inarizushi is the only ceasefire Otogi and I have ever actually respected."
 relation: "squadmate"
 learned: always known
 ---
 
-# Niko Yoshino
+# Yoshino Niko
 
 Niko spots someone about to crack before they even realize it themselves, and somehow a box of inarizushi is already sitting in front of them. No clue how she pulls that off. The salmon roe ones are mine - she knows it, and she packs them anyway.
 

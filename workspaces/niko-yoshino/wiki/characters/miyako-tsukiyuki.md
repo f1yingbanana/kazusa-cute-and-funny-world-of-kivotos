@@ -1,12 +1,12 @@
 ---
-name: "Miyako Tsukiyuki"
+name: "Tsukiyuki Miyako"
 aliases: ["Miyako", "RABBIT 1", "Squad Leader Tsukiyuki"]
 summary: "My pen pal - beat us fair and square, then sent a box of inarizushi to our cell."
 relation: "junior, pen pal"
 learned: always known
 ---
 
-# Miyako Tsukiyuki
+# Tsukiyuki Miyako
 
 I still picture her standing wide-eyed in front of a TV screen looking up at FOX. RABBIT's leader is earnest, straight-laced, and far too hard on herself, and down in the silo she beat us fairly with a fake flashbang call and the exact headbutt Yukino taught her. Honestly, it gave me a wave of relief I still don't know how to explain to the others - she refused to believe Yukino would really kill the juniors who admired her, and she proved right.
 

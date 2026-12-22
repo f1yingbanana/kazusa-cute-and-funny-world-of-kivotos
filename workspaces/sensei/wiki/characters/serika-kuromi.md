@@ -1,12 +1,12 @@
 ---
-name: Serika Kuromi
+name: Kuromi Serika
 aliases: [Serika]
 summary: Abydos's first-year treasurer, who works every part-time job in the district for the debt and drags me along to half of them.
 relation: student
 learned: always known
 ---
 
-# Serika Kuromi
+# Kuromi Serika
 
 The very first thing Serika ever did around me was storm out of the room. I was an outsider and an adult, and she didn't want either anywhere near Abydos's debt. On the street the next day she accused me of stalking her just for walking the same direction. Then the Helmet Gang grabbed her on her way home from Shiba Seki, and after we hauled her out of that truck in the desert she thanked me very quietly from the infirmary bed and called me Sensei for the first time - adding right after that Abydos would pay off its own debt. She meant every word of both.
 

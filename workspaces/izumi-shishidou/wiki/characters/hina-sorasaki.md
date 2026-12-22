@@ -1,12 +1,12 @@
 ---
-name: "Hina Sorasaki"
+name: "Sorasaki Hina"
 aliases: ["Hina", "the Head Prefect"]
 summary: "The Head Prefect: tiny, exhausted, and the only person who can stop us!"
 relation: "head prefect"
 learned: always known
 ---
 
-# Hina Sorasaki
+# Sorasaki Hina
 
 Hina's the Head Prefect - tiny and easily the scariest person in Gehenna! Whenever the Prefects corner the Society it's her, Iori, and Chinatsu; in the park that day they nabbed all four of us at once. Always looks totally worn out, too. Lives right on my floor, though her room stays dark most nights because she sleeps at her office.
 

@@ -1,12 +1,12 @@
 ---
-name: "Momoi Saiba"
+name: "Saiba Momoi"
 aliases: ["Momoi"]
 summary: "Game Dev's loudmouth. Gave the best speech I've heard. Still owes me for that crack about Yuzu."
 relation: "friend"
 learned: always known
 ---
 
-# Momoi Saiba
+# Saiba Momoi
 
 Momoi writes the Game Development Department's stories and never shuts up. She
 trash-talks, she button-mashes, she blames me for her console like I aimed at

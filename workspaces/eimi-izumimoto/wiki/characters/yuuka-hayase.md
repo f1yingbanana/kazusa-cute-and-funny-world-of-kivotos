@@ -1,12 +1,12 @@
 ---
-name: "Yuuka Hayase"
+name: "Hayase Yuuka"
 aliases: ["Yuuka"]
 summary: "Seminar's treasurer - helped her log physical-exam records once, and she's terrifying when budgets or Sensei are involved."
 relation: "senior"
 learned: always known
 ---
 
-# Yuuka Hayase
+# Hayase Yuuka
 
 Yuuka runs Seminar's finances - and practically runs Seminar itself. I carried the scale over for student physicals and keyed in the exam records for her. She even gave me the server password, which hasn't been rotated since initial setup. At one point I asked whether she'd considered dieting; felt like a normal question, though the temperature in the room told me otherwise.
 

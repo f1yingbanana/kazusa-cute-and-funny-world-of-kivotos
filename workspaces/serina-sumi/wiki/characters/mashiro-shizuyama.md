@@ -1,5 +1,5 @@
 ---
-name: "Mashiro Shizuyama"
+name: "Shizuyama Mashiro"
 aliases: ["Mashiro", "Mashiro-san"]
 summary:
   "A Justice Task Force sniper who stands guard on principle."
@@ -7,7 +7,7 @@ relation: "Task Force member"
 learned: always known
 ---
 
-# Mashiro Shizuyama
+# Shizuyama Mashiro
 
 Mashiro-san is the Task Force's sniper. On Christmas night she stood guard
 outside the cafe purely on principle until Tsurugi-san relieved her, and she

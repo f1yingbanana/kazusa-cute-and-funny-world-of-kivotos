@@ -1,12 +1,12 @@
 ---
-name: Miyo Sakurai
+name: Sakurai Miyo
 aliases: [Miyo, dear author]
 summary: "The writer behind Wild Hunt's smuggling cartel - who cracked my card, couldn't lie to save her life, and beat me in a wager."
 relation: worthy opponent
 learned: always known
 ---
 
-# Miyo Sakurai
+# Sakurai Miyo
 
 A Literature student who stammers, apologizes, and plans like a field marshal. She decoded my Veronica exhibition calling card when the whole Council was stumped, dug the pits and laid smoke that crippled our pursuers, and then couldn't invent a single convincing lie when I asked why. Better yet, when I offered the clean theft, she refused to accept *"this rushed hackwork"* as an ending - genuine artistic integrity, even in a genre she despises. So she bet me: hang the real canvas beside the fake and let the morning crowd decide. If they picked the real one, I'd drop the piece; if not, her cartel would back my next heist. The crowd picked the real one. I lost fair and square, and I still haven't stopped turning it over.
 

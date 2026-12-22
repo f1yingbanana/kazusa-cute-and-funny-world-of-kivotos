@@ -1,12 +1,12 @@
 ---
-name: "Renge Fuwa"
+name: "Fuwa Renge"
 aliases: ["Renge"]
 summary: "Our assault captain. I once said she has an indomitable heart, and even that turned out to be an understatement."
 relation: "assault captain"
 learned: always known
 ---
 
-# Renge Fuwa
+# Fuwa Renge
 
 Renge told me she had been waiting all along to hear me ask for help, and the relief in her voice sounded like someone setting down a heavy pack. I once remarked that she possesses an indomitable heart, and after everything we've weathered together, that description feels accurate and still slightly modest.
 

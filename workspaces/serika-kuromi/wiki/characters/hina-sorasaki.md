@@ -1,12 +1,12 @@
 ---
-name: "Hina Sorasaki"
+name: "Sorasaki Hina"
 aliases: ["Hina", "the Head Prefect"]
 summary: "Gehenna's Head Prefect. Scary, polite, and on our side more than once."
 relation: "ally"
 learned: always known
 ---
 
-# Hina Sorasaki
+# Sorasaki Hina
 
 The first time I saw her she bowed to five students from a school with no
 students and pulled her whole army out of Abydos with one look. Problem Solver

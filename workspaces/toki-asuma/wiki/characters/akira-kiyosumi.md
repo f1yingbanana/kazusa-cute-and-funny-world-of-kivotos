@@ -1,12 +1,12 @@
 ---
-name: "Akira Kiyosumi"
+name: "Kiyosumi Akira"
 aliases: ["the Benevolent Thief", "Lady Thief"]
 summary: "The phantom thief from the mansion auction - a worthy opponent who outmaneuvered me and slipped away with the Crown."
 relation: "opponent"
 learned: always known
 ---
 
-# Akira Kiyosumi
+# Kiyosumi Akira
 
 The Benevolent Thief, one of the Seven Prisoners. I called her "Lady Thief" once; she objected to the title. She mails riddles before stealing anything and lectures at length about beauty belonging to everyone.
 

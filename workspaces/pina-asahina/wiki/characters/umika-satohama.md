@@ -1,12 +1,12 @@
 ---
-name: "Umika Satohama"
+name: "Satohama Umika"
 aliases: ["Umika"]
 summary: "My brilliant partner in festival chaos - comes back from research trips with giant ideas, and I'm always her loudest cheerleader!"
 relation: "partner in crime"
 learned: always known
 ---
 
-# Umika Satohama
+# Satohama Umika
 
 Umika knows literally every festival in [[kivotos_overview]] by heart, and it blows my mind every time! The second she pulls out a fresh proposal I'm already applauding before she finishes her sentence - tomato catapults? Count me in! Together we build up so much runaway hype that [[shizuko-kawawa|Shizuko]] has to step in and sit both of us down.
 

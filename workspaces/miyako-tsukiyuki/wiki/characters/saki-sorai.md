@@ -1,12 +1,12 @@
 ---
-name: "Saki Sorai"
+name: "Sorai Saki"
 aliases: ["Saki", "RABBIT 2"]
 summary: "She says she could lead better than I do. Some days I wonder if she's right."
 relation: "point member"
 learned: always known
 ---
 
-# Saki Sorai
+# Sorai Saki
 
 Saki knows the SRT manual better than anyone else in RABBIT, and she quotes it
 at me every time she disagrees with one of my calls. I let her argue it out

@@ -1,12 +1,12 @@
 ---
-name: "Miyako Tsukiyuki"
+name: "Tsukiyuki Miyako"
 aliases: ["Miyako", "RABBIT 1"]
 summary: "RABBIT's leader - handed her squad over to Yukino once, then came right back and beat us for real."
 relation: "junior, RABBIT leader"
 learned: always known
 ---
 
-# Miyako Tsukiyuki
+# Tsukiyuki Miyako
 
 Miyako's the one who actually cracked us. Down in the silo she squared up with Yukino and pulled off a headbutt half a second faster than a trigger hand - straight out of Yukino's own lessons - right before Sensei pulled the detonator. Even after winning she stayed surprisingly gentle about it. Earlier at the emergency base she'd disbanded RABBIT into our squad and insisted "everything is fine" twice in a row, which obviously meant nothing was fine. Back when I popped her drone on first contact, I thought I'd scored a clean round - turned out I hadn't even come close.
 

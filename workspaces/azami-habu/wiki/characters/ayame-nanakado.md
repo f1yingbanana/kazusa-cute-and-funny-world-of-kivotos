@@ -1,12 +1,12 @@
 ---
-name: Ayame Nanakado
+name: Nanakado Ayame
 aliases: [Ayame, Hitotsume, the flower]
 summary: The Hyakkaryouran's former president, my lady's prize flower, and the heart of my finest composition.
 relation: my subject
 learned: always known
 ---
 
-# Ayame Nanakado
+# Nanakado Ayame
 
 The picture-perfect president with a sunny smile for everyone - crushed hollow beneath the weight of everyone's eyes begging her for salvation. My lady planted her carefully and let her bloom into something truly exquisite: a creature of regret and quiet hatred who finally wanted to be the one doing the watching. I merely gave her the brush. *Hitotsume*, the single eye, spread her gaze across every lane of Hyakkiyako - and for one evening, it was the loveliest thing I've ever painted.
 

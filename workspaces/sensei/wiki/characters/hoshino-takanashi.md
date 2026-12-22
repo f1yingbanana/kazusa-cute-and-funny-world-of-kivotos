@@ -1,12 +1,12 @@
 ---
-name: Hoshino Takanashi
+name: Takanashi Hoshino
 aliases: [Hoshino, Hero of Abydos]
 summary: Abydos's sleepy third-year and now its Student Council President, who naps in plain sight and carries more than anyone lets her.
 relation: student
 learned: always known
 ---
 
-# Hoshino Takanashi
+# Takanashi Hoshino
 
 When I first got to Abydos, Hoshino yawned at me, called herself an old man,
 declared I was "one of us" and let me pick up the ramen tab. I bought the lazy

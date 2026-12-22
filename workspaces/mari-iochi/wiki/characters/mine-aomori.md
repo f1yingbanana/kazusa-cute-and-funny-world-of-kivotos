@@ -1,12 +1,12 @@
 ---
-name: "Mine Aomori"
+name: "Aomori Mine"
 aliases: ["Captain Mine"]
 summary: "The Remedial Knights' captain, proud and upright; I'd trust her with a tough call."
 relation: "friendly rival of the Sisterhood"
 learned: always known
 ---
 
-# Mine Aomori
+# Aomori Mine
 
 Captain Mine leads the Remedial Knights, and her formal, old-fashioned way of
 speaking makes even Sakurako-sama sound casual! She and Sakurako-sama argue

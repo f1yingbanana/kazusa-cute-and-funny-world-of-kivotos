@@ -1,12 +1,12 @@
 ---
-name: Kaguya Urushibara
+name: Urushibara Kaguya
 aliases: [Kaguya, Peking Opera Club President]
 summary: President of the Peking Opera Club, a stubborn traditionalist who remembered me when Shanhaijing forgot, and the spark I used to stir the pot.
 relation: useful acquaintance
 learned: always known
 ---
 
-# Kaguya Urushibara
+# Urushibara Kaguya
 
 Keh heh... Kaguya never changes. A die-hard traditionalist, an incorrigible goody-two-shoes, all fierce loyalty and proper procedure, and she still remembered my name when the rest of Shanhaijing let it vanish. The mere fact that she climbed that mountain at night chasing a rumor told me she'd already soured on Kisaki. Being trotted out to entertain Red Winter's guests humiliated her; she refused to admit it aloud, of course, and a refusal to answer is always its own answer. All I had to do was suggest an opera with fresher material, and she went straight onto stage and denounced Kisaki by name all on her own.
 

@@ -1,12 +1,12 @@
 ---
-name: "Atsuko Hakari"
-aliases: ["Hakari Atsuko", "Atsuko"]
+name: "Hakari Atsuko"
+aliases: ["Atsuko Hakari", "Atsuko"]
 summary: "The royal blood of Arius: crafty, polite, holding secrets I'll never see, and the one who used them to haul me back."
 relation: "council president"
 learned: always known
 ---
 
-# Atsuko Hakari
+# Hakari Atsuko
 
 We all grew up bowing our heads to Hakari Atsuko as Arius's royal blood, while Madame treated her like a doll kept on a shelf for sacrifice. Nowadays she leaves her mask off most of the time and teases people like someone who has finally decided to enjoy being alive. Still, back in Arius she put three rounds into a student who insulted Sensei - two to the chest, one to the head - and reminded everyone she's still from Arius too, so clearly that side of her hasn't gone anywhere.
 

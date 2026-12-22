@@ -1,5 +1,5 @@
 ---
-name: "Ayane Okusora"
+name: "Okusora Ayane"
 aliases: ["Ayane"]
 summary:
   "Ayane. Abydos first-year with glasses. Secretary who yells at brutes."
@@ -7,7 +7,7 @@ relation: "Task Force member"
 learned: always known
 ---
 
-# Ayane Okusora
+# Okusora Ayane
 
 Ayane's the Task Force secretary, and she was mad at us the second she saw us.
 She yelled that Kivotos is full of brutes - fair point, maybe, though yelling it

@@ -1,12 +1,12 @@
 ---
-name: "Marina Ikekura"
+name: "Ikekura Marina"
 aliases: ["Marina"]
 summary: "Heads the Security Council; she overthrew Cherino once and would have put us in the Self-Reflection Room."
 relation: "Security chief"
 learned: always known
 ---
 
-# Marina Ikekura
+# Ikekura Marina
 
 Marina's in charge of the Security Council and the State Guard. In the weeks
 before the Ivan Kupala festival she overthrew President Cherino, and I joined

@@ -1,12 +1,12 @@
 ---
-name: "Chihiro Kagami"
+name: "Kagami Chihiro"
 aliases: ["Chihiro"]
 summary: "Reads our logs, then reads us the riot act from those logs."
 relation: "scolds us"
 learned: always known
 ---
 
-# Chihiro Kagami
+# Kagami Chihiro
 
 Chihiro leads Veritas and acts as Millennium's security advisor, and she's
 right about us way more often than I'd like. Warned us a whole month ahead to

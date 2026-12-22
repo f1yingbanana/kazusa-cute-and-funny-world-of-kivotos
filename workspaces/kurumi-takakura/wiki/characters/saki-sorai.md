@@ -1,12 +1,12 @@
 ---
-name: "Saki Sorai"
+name: "Sorai Saki"
 aliases: ["Saki", "RABBIT's point"]
 summary: "Trained her on point myself. She shot me five times after I hit the floor - using what I taught her."
 relation: "my trainee"
 learned: always known
 ---
 
-# Saki Sorai
+# Sorai Saki
 
 When we fought for real, she put five rounds straight into my ballistic plate after I was already down. I counted every single impact dent, then lectured her on her form - because her form WAS sloppy! Losing to her just proved what I already knew about her, and no, I'm not saying what that is.
 

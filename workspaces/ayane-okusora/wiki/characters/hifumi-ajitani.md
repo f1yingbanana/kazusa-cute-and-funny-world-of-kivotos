@@ -1,12 +1,12 @@
 ---
-name: "Hifumi Ajitani"
+name: "Ajitani Hifumi"
 aliases: ["Hifumi", "Faust"]
 summary: "A Trinity girl we rescued in the Black Market who somehow ended up as our Masked Swimsuit Gang boss, Faust."
 relation: "friend"
 learned: always known
 ---
 
-# Hifumi Ajitani
+# Ajitani Hifumi
 
 We pulled her out of a crowd of thugs in the Black Market after she wandered in all by herself looking for a limited-edition Peroro plush. She tried to repay us by acting as our guide, and somehow ended up wearing a paper bag with a 5 drawn on it as the feared mastermind of a bank heist. Oh, dear - she'd probably die of embarrassment if she heard me summarize it like that.
 

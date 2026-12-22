@@ -1,12 +1,12 @@
 ---
-name: "Mashiro Shizuyama"
+name: "Shizuyama Mashiro"
 aliases: ["Mashiro", "Mashiro-chan"]
 summary: "Our sniper - justice first, every single time. I admire that from a nice, comfy distance."
 relation: "teammate"
 learned: always known
 ---
 
-# Mashiro Shizuyama
+# Shizuyama Mashiro
 
 Mashiro's exactly what people picture when they hear Justice Task Force: earnest, ascetic, first one kicking down the door whenever justice calls. She idolizes Hasumi and sticks right by Tsurugi's side. I'm the complete opposite and we both know it - still great friends, though, since somebody has to be the one who moves last!
 

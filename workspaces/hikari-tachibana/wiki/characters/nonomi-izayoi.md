@@ -1,5 +1,5 @@
 ---
-name: "Nonomi Izayoi"
+name: "Izayoi Nonomi"
 aliases: ["Nonomi", "Miss Nonomi"]
 summary:
   "Nonomi. Rich Abydos girl with a minigun and snacks. Nephthys family, way nicer."
@@ -7,7 +7,7 @@ relation: "Task Force member"
 learned: always known
 ---
 
-# Nonomi Izayoi
+# Izayoi Nonomi
 
 Nonomi's in the five-person Task Force. She's super rich, and Nephthys is her
 family's company - which basically owns Highlander too. The Overseer knocked her

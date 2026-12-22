@@ -1,12 +1,12 @@
 ---
-name: "Niya Amachi"
+name: "Amachi Niya"
 aliases: ["Niya", "the Yin-Yang Club president"]
 summary: "President of the Yin-Yang Club and my classmate in 3-A. She watches everything while appearing to do nothing, and I used to mistake that for laziness."
 relation: "classmate, counterpart"
 learned: always known
 ---
 
-# Niya Amachi
+# Amachi Niya
 
 Niya leads the [[yin_yang_club]] and shares Class 3-A with me. While the Hyakkaryouran was unraveling, she never lifted a finger, which I briefly resented before reminding myself that I was the one who had walked away. She studies Hyakkiyako the same way I scan a festival crowd, watching for the single thread about to snap - though I suspect she lets most threads fray on purpose.
 

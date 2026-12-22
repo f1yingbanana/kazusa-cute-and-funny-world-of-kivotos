@@ -1,12 +1,12 @@
 ---
-name: "Hina Sorasaki"
+name: "Sorasaki Hina"
 aliases: ["Hina", "the head prefect of Gehenna"]
 summary: "Gehenna's Head Prefect. I served under her command when the sky turned red."
 relation: "commander in the field"
 learned: always known
 ---
 
-# Hina Sorasaki
+# Sorasaki Hina
 
 When Kanna threatened to bring in Gehenna's Prefect Team to clear us out of the
 park, Sensei talked her down. Later, when sanctums started falling under the

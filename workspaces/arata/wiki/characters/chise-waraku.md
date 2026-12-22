@@ -1,5 +1,5 @@
 ---
-name: Chise Waraku
+name: Waraku Chise
 aliases:
   - Chise
   - Princess Waraku
@@ -8,7 +8,7 @@ relation: rival, sort of
 learned: always known
 ---
 
-# Chise Waraku
+# Waraku Chise
 
 Everybody loves Chise, includin' my own gang - on the field trip they wanted
 to bail on sabotage just to watch her do the offerin'! Then she beat me in

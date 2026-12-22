@@ -1,12 +1,12 @@
 ---
-name: "Kanna Ogata"
+name: "Ogata Kanna"
 aliases: ["Kanna", "the Feral Hound"]
 summary: "Valkyrie's Public Peace director. She interrogated me once, then scaled ten storeys after us."
 relation: "Valkyrie officer"
 learned: always known
 ---
 
-# Kanna Ogata
+# Ogata Kanna
 
 The Feral Hound. She interrogated me in Valkyrie's basement after we lost the
 park, and I gave her an earful about a school whose students change into

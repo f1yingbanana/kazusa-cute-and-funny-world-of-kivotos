@@ -1,5 +1,5 @@
 ---
-name: "Hasumi Hanekawa"
+name: "Hanekawa Hasumi"
 aliases: ["Hasumi-senpai", "the Vice President"]
 summary:
   "The one I look up to most. I confess I do not share all of her justice."
@@ -7,7 +7,7 @@ relation: "senior I admire most"
 learned: always known
 ---
 
-# Hasumi Hanekawa
+# Hanekawa Hasumi
 
 Hasumi-senpai is the senior I admire most, both in combat and in her devotion to justice. Her vision is sharp and unyielding, even if I must admit I cannot share every part of it - I don't hate Gehenna nearly as purely as she does. Still, she is an exemplary vice president and a true friend.
 

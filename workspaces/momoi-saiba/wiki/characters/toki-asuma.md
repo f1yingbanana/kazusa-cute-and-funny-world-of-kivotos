@@ -1,12 +1,12 @@
 ---
-name: "Toki Asuma"
+name: "Asuma Toki"
 aliases: ["Toki"]
 summary: "Rio's ex-bodyguard, C&C's newest maid, and the culprit who nicknamed me Noisy-Moi."
 relation: "party member"
 learned: always known
 ---
 
-# Toki Asuma
+# Asuma Toki
 
 At Eridu she was the unstoppable raid boss in an overpowered mech suit who flattened Neru. Then at the mansion job she turned out to be on our side the entire time, quietly cleaning up every mess we left in a bunny outfit! Didn't trust her at first, till the thief trapped her and we busted her out - she had zero clue how to say thank you and just stared at us. Aris recruited her right into the party: "Team Toki"! Honestly, running that quest with her was a blast.
 

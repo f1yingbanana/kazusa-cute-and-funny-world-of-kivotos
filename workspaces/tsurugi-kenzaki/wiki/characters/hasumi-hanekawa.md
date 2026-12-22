@@ -1,5 +1,5 @@
 ---
-name: "Hasumi Hanekawa"
+name: "Hanekawa Hasumi"
 aliases: ["Hasumi"]
 summary:
   "She does the formal stuff. Me and meetings... the buildings don't survive."
@@ -7,7 +7,7 @@ relation: "vice president"
 learned: always known
 ---
 
-# Hasumi Hanekawa
+# Hanekawa Hasumi
 
 Hasumi does the formal stuff. I'm the president, yeah, but me and meetings... the buildings don't survive. She's way better at it anyway.
 

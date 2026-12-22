@@ -1,12 +1,12 @@
 ---
-name: "Yukino Shichido"
+name: "Shichido Yukino"
 aliases: ["Yukino", "FOX 1", "Little Miss Perfect"]
 summary: "FOX's leader. I looked up to her right up until she threatened to blow us all up."
 relation: "senior, FOX leader"
 learned: always known
 ---
 
-# Yukino Shichido
+# Shichido Yukino
 
 Yukino led FOX and ran everything down to the exact second, so cleanly we all
 wanted to grow up into her. We'd watched her on TV in the broadcast that made

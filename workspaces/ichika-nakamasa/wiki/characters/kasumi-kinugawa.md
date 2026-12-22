@@ -1,12 +1,12 @@
 ---
-name: "Kasumi Kinugawa"
+name: "Kinugawa Kasumi"
 aliases: ["Kasumi", "the Hot Springs president"]
 summary: "Gehenna's most wanted hot-spring terrorist. I shot her once - and then had to ask her for help."
 relation: "rival I can't shake"
 learned: always known
 ---
 
-# Kasumi Kinugawa
+# Kinugawa Kasumi
 
 President of Gehenna's [[hot_spring_development_department]] and wanted all over Gehenna - I knew her name off wanted posters long before we met. She laughs like a cartoon supervillain, treats every crisis like a movie scene, and insists on calling me "Miss Cutie Pie," "Nika," and, worst of all, "Ichi-bud." Claims we're two peas in a pod when we're complete opposites! She's literally the one person in Kivotos who gets under my skin on purpose and loves every second of it.
 

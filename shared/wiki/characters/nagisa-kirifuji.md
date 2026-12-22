@@ -1,6 +1,7 @@
 ---
-name: Nagisa Kirifuji
-aliases: [Kirifuji Nagisa, Nagi, 桐藤ナギサ]
+name: Kirifuji Nagisa
+short_name: Nagisa
+aliases: [Nagisa Kirifuji, Nagi, 桐藤ナギサ]
 summary: The composed host of Trinity's Tea Party, politically razor-sharp, fiercely loyal beneath the porcelain manners, and devoted to fine black tea.
 home: room_nagisa
 known:
@@ -13,10 +14,10 @@ in:
   trinity_school: close
 ---
 
-# Nagisa Kirifuji
+# Kirifuji Nagisa
 
 Seated behind fine porcelain on an elevated terrace, ash-blonde hair braided
-with flowers and angel wings folded cleanly at her waist, Nagisa Kirifuji is a
+with flowers and angel wings folded cleanly at her waist, Kirifuji Nagisa is a
 third-year at [[trinity_school]] and the acting host of the [[tea_party]],
 Trinity's student council. She leads the Filius faction, one of the three seats
 sharing Trinity's highest office, and in practice she is the academy's public
@@ -32,7 +33,7 @@ what she is thinking. She was also a driving force behind the
 [[eden_treaty_crisis]], leaving lingering distrust among students who remember
 how far her suspicions reached. Everyone at Trinity knows two things beyond
 politics: she is deeply particular about how black tea is brewed, and she and
-[[mika-misono|Mika Misono]] have been childhood friends for over a decade - with
+[[mika-misono|Misono Mika]] have been childhood friends for over a decade - with
 roll cakes usually caught in the crossfire.
 
 ## Profile

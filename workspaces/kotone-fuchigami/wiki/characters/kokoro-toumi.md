@@ -1,5 +1,5 @@
 ---
-name: "Kokoro Toumi"
+name: "Toumi Kokoro"
 aliases: ["Kokoro", "our president"]
 summary:
   "Our club president. Nobody steps into the water until she's checked everything twice, and she's nearly always right."
@@ -7,7 +7,7 @@ relation: "club president"
 learned: always known
 ---
 
-# Kokoro Toumi
+# Toumi Kokoro
 
 Kokoro prepares for every possible snag, and I've learned that all her worrying is simply how she cares. Down in murky water I guide by ear and she trusts me completely; back on the pier she checks every strap twice and I happily let her. We fit together easily, and honestly I think we could be more than just club officers to each other. On quiet evenings I hear her singing out at the end of the pier when she thinks nobody's listening, and I've never let on that the radio room window was open.
 

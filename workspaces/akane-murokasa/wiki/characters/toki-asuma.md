@@ -1,5 +1,5 @@
 ---
-name: "Toki Asuma"
+name: "Asuma Toki"
 aliases: ["Toki", "Zero-Four"]
 summary:
   "She stood against us once. Now she's ours, and she badly needs looking after."
@@ -7,7 +7,7 @@ relation: "new teammate"
 learned: always known
 ---
 
-# Toki Asuma
+# Asuma Toki
 
 We clashed with Toki not long ago, though that's all behind us now - she's one of C&C. She still doesn't quite know how to live like an ordinary girl, so I'm gently teaching her the basics: good tea, actual rest, a proper day off.
 

@@ -1,12 +1,12 @@
 ---
-name: "Minori Yasumori"
+name: "Yasumori Minori"
 aliases: ["Minori", "that megaphone girl"]
 summary: "Every week a strike, every week a protest. Equal pudding! Ridiculous."
 relation: "agitator"
 learned: always known
 ---
 
-# Minori Yasumori
+# Yasumori Minori
 
 Minori and that megaphone of hers! Every week it's a strike, every week another protest whining about my "unfair rules." Equal pudding? The President's pudding is a matter of state security!
 

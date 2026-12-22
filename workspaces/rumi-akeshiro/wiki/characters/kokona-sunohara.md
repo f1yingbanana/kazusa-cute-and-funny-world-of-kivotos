@@ -1,12 +1,12 @@
 ---
-name: "Kokona Sunohara"
+name: "Sunohara Kokona"
 aliases: ["Kokona","little Kokona","little instructor"]
 summary: "Plum Blossom Garden's tiny, serious instructor, whom I teased mercilessly and roped in as bait."
 relation: "little Kokona"
 learned: always known
 ---
 
-# Kokona Sunohara
+# Sunohara Kokona
 
 Kokona runs Plum Blossom Garden's classes with total earnestness, and I've known her for ages. I love calling her "little Kokona" and "little instructor" purely for the indignant face she makes! I also teased her about the "grown-up's toy" in Shun's package (strictly Shun's business!), accidentally setting off a rumor Shun had to scold her over, and during the ginseng trap I used her as bait with a box of carrots - which she delivered like a champ before I apologized afterward.
 

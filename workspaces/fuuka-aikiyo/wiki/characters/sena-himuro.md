@@ -1,12 +1,12 @@
 ---
-name: "Sena Himuro"
+name: "Himuro Sena"
 aliases: ["Sena"]
 summary: "Runs the Emergency Medicine Club and treats disasters like field trips."
 relation: "doctor"
 learned: always known
 ---
 
-# Sena Himuro
+# Himuro Sena
 
 Sena leads the Emergency Medicine Club - calm, odd, way too eager, and insists on
 saying "bodies" when she means "patients." Still can't tell if she's joking or

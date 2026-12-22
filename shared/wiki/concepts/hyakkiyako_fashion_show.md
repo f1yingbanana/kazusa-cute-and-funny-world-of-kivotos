@@ -1,7 +1,7 @@
 ---
 name: The Hyakkiyako Fashion Shows
 aliases: [Fashion Show Security Detail]
-summary: The Hyakkiyako fashion show where a couture dress was stolen and a tall student, Tsukuyo Oono, walked out as a new model.
+summary: The Hyakkiyako fashion show where a couture dress was stolen and a tall student, Oono Tsukuyo, walked out as a new model.
 known:
   everyone: heard of
   hyakkiyako_school: knows
@@ -15,7 +15,7 @@ At a fashion show in [[hyakkiyako_school|Hyakkiyako]] for the designer
 [[shinecat|Shinecat]], the most famous in Kivotos, a one-of-a-kind dress was
 stolen backstage and his star model was hurt. The dress was recovered, and in
 her place a first-time student walked the runway in it:
-[[tsukuyo-oono|Tsukuyo Oono]] of the
+[[tsukuyo-oono|Oono Tsukuyo]] of the
 [[ninjutsu_research_department|Ninjutsu Research Club]], very tall and very
 shy. Magazines praised her from [[trinity_school|Trinity]] to
 [[millennium_school|Millennium]], Shinecat's agency signed her, and on a

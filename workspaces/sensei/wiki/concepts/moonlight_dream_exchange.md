@@ -64,7 +64,7 @@ away, and keep quiet.
 - Kisaki blamed herself for the whole mess and insisted carrying it is just
   the president's job, though I still think she was wrong to shoulder it
   alone.
-- [[kai-shintani|Kai Shintani]], the student she expelled, turned up right
+- [[kai-shintani|Shintani Kai]], the student she expelled, turned up right
   after claiming she's the one who made Kisaki sick - leading straight into
   [[tyke_syndrome_outbreak|the next affair]]. Kai's back in the Corrections
   Bureau now, and the illness and its cause stay locked between Kisaki, Saya,

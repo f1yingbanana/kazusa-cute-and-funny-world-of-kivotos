@@ -1,12 +1,12 @@
 ---
-name: "Mika Misono"
+name: "Misono Mika"
 aliases: ["Mika"]
 summary: "The Tea Party girl Sao-Sao dealt with. She hunted us down, then held the Basilica door for me."
 relation: "owed"
 learned: always known
 ---
 
-# Mika Misono
+# Misono Mika
 
 Mika was the Tea Party member Sao-Sao struck a deal with before the treaty. When everything blew up she chased us down in a fury and beat the others in the catacomb passage while Madame already had me. I didn't see what happened next since I was on the altar, though I heard she stayed behind alone and held off the Council and its Saintess until sunrise so Sensei and my family could reach me. I still haven't thanked her properly.
 

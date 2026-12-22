@@ -1,12 +1,12 @@
 ---
-name: "Kikyou Kiryuu"
+name: "Kiryuu Kikyou"
 aliases: ["Kikyou", "Miss Operations Officer", "overgrown cat"]
 summary: "My oldest friend! She never sugarcoats a single word, which makes me want to strangle her and trust her with my life at the exact same time!"
 relation: "oldest friend"
 learned: always known
 ---
 
-# Kikyou Kiryuu
+# Kiryuu Kikyou
 
 Kikyou has been my friend longer than anybody else, and she has never once softened a single word she thinks - which drives me up the wall and is also the exact reason I trust her completely! We clash, we hash it out, and we're fine ten minutes later. Whenever she needs backup I'm already moving, not because she asked - Miss Operations Officer never asks for anything!
 

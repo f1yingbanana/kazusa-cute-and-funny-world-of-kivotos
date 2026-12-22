@@ -1,12 +1,12 @@
 ---
-name: "Megu Shimokura"
+name: "Shimokura Megu"
 aliases: ["Megu"]
 summary: "Kasumi's vice president - strong enough to toss me across a room, and somehow convinced we're besties."
 relation: "Kasumi's vice president"
 learned: always known
 ---
 
-# Megu Shimokura
+# Shimokura Megu
 
 Megu's the [[hot_spring_development_department]]'s vice president: cheerful, simple, obeys whatever Kasumi says, and terrifyingly strong! She tossed Hasumi, me, and Mika one right after another in the shower room on the Tea Party's beach - and then turned around and helped rebuild the villa for free just as happily as she'd tried blowing it up!
 

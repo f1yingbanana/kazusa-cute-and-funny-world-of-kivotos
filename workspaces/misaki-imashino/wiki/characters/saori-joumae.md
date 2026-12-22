@@ -1,12 +1,12 @@
 ---
-name: "Saori Joumae"
+name: "Joumae Saori"
 aliases: ["leader", "Saori", "Leader"]
 summary: "Leader. Risked her neck to stop me, then whittled me a stupid little bear I still keep."
 relation: "leader"
 learned: always known
 ---
 
-# Saori Joumae
+# Joumae Saori
 
 Leader risked her own life to stop me from ending mine, then carved me a tiny wooden bear with a pocketknife. Dumb trinket, and yet I still keep it. She always finds me before anyone else does.
 

@@ -1,12 +1,12 @@
 ---
-name: "Subaru Kakehashi"
+name: "Kakehashi Subaru"
 aliases: ["Subaru"]
 summary: "Leader of the holdout Arius students - she called the Remedial Knights' captain a blockhead right to my face."
 relation: "patient I respect"
 learned: always known
 ---
 
-# Subaru Kakehashi
+# Kakehashi Subaru
 
 Subaru saw straight through our "Anonymous Community Service Club" disguise on day one and let us stay anyway on condition of silence. Then, having no idea who I actually was, she called the Remedial Knights' captain a "militant bulldozer" and an "ignorant blockhead" right in front of me - forcing me to defend the captain's honor firmly without blowing my cover, which took tremendous self-control.
 

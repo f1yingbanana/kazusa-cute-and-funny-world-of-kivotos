@@ -1,12 +1,12 @@
 ---
-name: Shimiko Endou
+name: Endou Shimiko
 aliases: [Shimiko]
 summary: A first-year librarian of the Library Committee who matches everyone to a book, is far stronger than she looks, and stays after closing to read with me.
 relation: student
 learned: always known
 ---
 
-# Shimiko Endou
+# Endou Shimiko
 
 Shimiko's a Trinity first-year and the welcoming face behind the Central Library desk. As far as anyone can tell she's read the entire catalog, and her first instinct upon meeting someone is figuring out which book fits them best. I stopped by on her invitation and have been checking books out from her ever since, mostly because every time I bring one back she's already got the next one queued up. She reads aloud wonderfully, makes her own bookmarks, and acts like the library's her entire life before admitting with huge embarrassment that she actually prefers reading at home.
 

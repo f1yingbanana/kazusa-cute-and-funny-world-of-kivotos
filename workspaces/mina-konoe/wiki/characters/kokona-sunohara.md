@@ -1,5 +1,5 @@
 ---
-name: "Kokona Sunohara"
+name: "Sunohara Kokona"
 aliases: ["Kokona", "Instructor Kokona"]
 summary:
   "Smallest instructor at Plum Blossom Garden, who holds the line every single time like a real pro."
@@ -7,7 +7,7 @@ relation: "someone I respect"
 learned: always known
 ---
 
-# Kokona Sunohara
+# Sunohara Kokona
 
 Kokona: eleven years old, instructor at [[plum_blossom_garden]], wearing that
 title like a detective's badge. Every time the kids drop the honorific and call

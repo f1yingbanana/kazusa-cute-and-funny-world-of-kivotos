@@ -1,12 +1,12 @@
 ---
-name: "Tsubasa Hanemoto"
+name: "Hanemoto Tsubasa"
 aliases: ["Tsubasa", "Director Mo", "Director"]
 summary: "Millennium's one-woman paranormal channel and my online buddy! Calling her 'Director' makes her beam every time."
 relation: "online friend"
 learned: always known
 ---
 
-# Tsubasa Hanemoto
+# Hanemoto Tsubasa
 
 "Director Mo" runs the Mo Paranormal Research Institute totally solo, and I call her Director because she pours her whole heart into it. She was dead convinced the Tsuchinoko was an alien camouflage drone! Still, she held my hand and treated me with way more respect than half the officers at Valkyrie ever do.
 

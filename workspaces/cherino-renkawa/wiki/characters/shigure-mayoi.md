@@ -1,12 +1,12 @@
 ---
-name: "Shigure Mayoi"
+name: "Mayoi Shigure"
 aliases: ["Shigure", "the kompot girl"]
 summary: "Vodka in the ration kompot! Purged, and she just smiles at me."
 relation: "suspended student"
 learned: always known
 ---
 
-# Shigure Mayoi
+# Mayoi Shigure
 
 She spiked the ration kompot with vodka! Straight to Special Class with her! And she just smiles at me like it's nothing - smiling isn't repentance! No. 227 never stops stirring up trouble no matter how many decrees I pass.
 

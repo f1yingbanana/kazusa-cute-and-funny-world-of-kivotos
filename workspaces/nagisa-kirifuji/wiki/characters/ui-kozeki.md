@@ -1,12 +1,12 @@
 ---
-name: "Ui Kozeki"
+name: "Kozeki Ui"
 aliases: ["Ui-san", "Ui"]
 summary: "President of the Library Committee, who lives among the Old Library's books and can restore any of them."
 relation: "the scholar I need"
 learned: always known
 ---
 
-# Ui Kozeki
+# Kozeki Ui
 
 When anything at Trinity is written, old and in trouble, I want Ui-san. She
 was not to be found when the Red Winter books appeared, and I had to make do

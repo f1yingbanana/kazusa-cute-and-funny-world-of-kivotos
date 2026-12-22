@@ -1,12 +1,12 @@
 ---
-name: "Rio Tsukatsuki"
+name: "Tsukatsuki Rio"
 aliases: ["Rio-san", "Rio", "the president"]
 summary: "Seminar's president, who built a hidden fortress city and cut Veritas off the air."
 relation: "Seminar president"
 learned: always known
 ---
 
-# Rio Tsukatsuki
+# Tsukatsuki Rio
 
 Rio-san was Seminar's president and the architect behind Eridu, the Fortress
 City - and its anti-eavesdropping password system, which I honestly took a

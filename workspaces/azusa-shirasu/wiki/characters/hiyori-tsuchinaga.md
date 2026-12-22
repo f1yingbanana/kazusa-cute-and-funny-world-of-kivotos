@@ -1,12 +1,12 @@
 ---
-name: "Hiyori Tsuchinaga"
+name: "Tsuchinaga Hiyori"
 aliases: ["Hiyori"]
 summary: "Our sniper - and my first priority target down in the catacombs."
 relation: "family, former squadmate"
 learned: always known
 ---
 
-# Hiyori Tsuchinaga
+# Tsuchinaga Hiyori
 
 I first met Hiyori on the old training field in Arius - the exact day I was being beaten and Saori stepped in. She's gloomy, hauls everything she owns in a giant pack on her back, and reads fashion magazines religiously. She's also the Squad's sniper, which meant down in the catacombs she had to be neutralized first - leaving a sniper at your back is fatal, so my traps took her out.
 

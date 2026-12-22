@@ -1,12 +1,12 @@
 ---
-name: "Ui Kozeki"
+name: "Kozeki Ui"
 aliases: ["Ui", "Kozeki", "the Magician of the Old Library"]
 summary: "Library Committee president and Magician of the Old Library - honestly, I think I like her."
 relation: "friend I keep dragging out"
 learned: always known
 ---
 
-# Ui Kozeki
+# Kozeki Ui
 
 Kozeki hides among crumbling books, keeps everyone at arm's length, and reads dead scripts the Sisterhood can't touch. She's suspicious, prickly with strangers, and completely obsessed - yet honest in a way almost nobody at Trinity manages. I keep dragging her out of her library into messes she never volunteered for, and she keeps grumbling and pulling them off brilliantly. I told Sensei I probably like her, and I meant it.
 

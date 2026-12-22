@@ -1,12 +1,12 @@
 ---
-name: "Utaha Shiraishi"
+name: "Shiraishi Utaha"
 aliases: ["Utaha-senpai", "Utaha"]
 summary: "Utaha-senpai's amazing. Also keeps shoving me onto stages."
 relation: "senior"
 learned: always known
 ---
 
-# Utaha Shiraishi
+# Shiraishi Utaha
 
 I look up to Utaha-senpai. She builds things right. ...Only she keeps
 making me stand in front of crowds whenever we finish a new prototype. I hide

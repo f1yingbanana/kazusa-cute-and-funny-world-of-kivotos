@@ -1,12 +1,12 @@
 ---
-name: Eimi Izumimoto
+name: Izumimoto Eimi
 aliases: [Eimi]
 summary: "The Task Force's field operative: tall, deadpan, always too hot, ruthlessly efficient, and a great deal warmer than she sounds."
 relation: student
 learned: always known
 ---
 
-# Eimi Izumimoto
+# Izumimoto Eimi
 
 Eimi came knocking one night to escort me to a temporary room where Himari was waiting with a contract, and she's been my field partner ever since - across the desert, Chesed's factory, the sunken ruins, the Glacial Sea, and the whole sweep of the Steel Continent. She gives reports in a deadpan monotone, answers "Affirmative," hauls Himari across rough terrain without breaking stride, and fights with a blunt efficiency I can only applaud from behind decent cover. She also starts stripping off layers the instant she gets hot because it's the fastest way to cool down, meaning half my career has been spent standing between Eimi and a public indecency charge. Ice cream buys us time; department store fitting rooms work, eventually.
 

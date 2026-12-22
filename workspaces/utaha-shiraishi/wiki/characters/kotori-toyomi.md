@@ -1,12 +1,12 @@
 ---
-name: "Kotori Toyomi"
+name: "Toyomi Kotori"
 aliases: ["Kotori"]
 summary: "Kotori talks to crowds like breathing. Between the two of us, Hibiki never escapes a stage."
 relation: "junior"
 learned: always known
 ---
 
-# Kotori Toyomi
+# Toyomi Kotori
 
 Kotori's every bit as extroverted as I am, and when the two of us team up, [[hibiki-nekozuka|Hibiki]] doesn't have a prayer of ducking out of a live demo. Kotori can lecture on a single hex bolt for an hour straight without coming up for air. I genuinely respect that kind of stamina - I just make sure never to mention anything confidential within earshot of her.
 

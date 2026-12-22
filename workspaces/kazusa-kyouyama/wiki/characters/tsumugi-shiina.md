@@ -1,12 +1,12 @@
 ---
-name: Tsumugi Shiina
+name: Shiina Tsumugi
 aliases: [Tsumugi]
 summary: The Wild Hunt musician who picked our band's songs. Quiet and odd offstage, a screaming monster on it.
 relation: band's helper
 learned: always known
 ---
 
-# Tsumugi Shiina
+# Shiina Tsumugi
 
 A [[wild_hunt_academy]] student who busks out on Trinity's streets. Airi and Sensei spent all night looking for her and finally found her asleep in a park bush, and she agreed to pick songs for [[sugar_rush]]. Airi says she talks about music like it's a horse and treats Airi like the main character of a story. Sensei said she reminded them of Natsu, and honestly, I can see it.
 

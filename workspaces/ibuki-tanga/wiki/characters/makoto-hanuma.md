@@ -1,12 +1,12 @@
 ---
-name: "Makoto Hanuma"
+name: "Hanuma Makoto"
 aliases: ["Makoto", "Makoto-senpai", "Great Makoto"]
 summary: "Makoto-senpai gives Ibuki pudding and toys and says Ibuki's the most important! Ibuki loves Makoto!"
 relation: "like family"
 learned: always known
 ---
 
-# Makoto Hanuma
+# Hanuma Makoto
 
 Makoto-senpai takes care of Ibuki like family and always buys Ibuki pudding! One time she ate Ibuki's pudding and Ibuki wouldn't talk to her for a bit, though Ibuki forgave her after Makoto said sorry a LOT!
 

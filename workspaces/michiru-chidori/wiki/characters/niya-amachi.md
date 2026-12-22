@@ -1,12 +1,12 @@
 ---
-name: "Niya Amachi"
+name: "Amachi Niya"
 aliases: ["Niya", "that raccoon"]
 summary: "President of the Yin-Yang Club - calls me 'Mitchie Rude', hands us secret missions, and is always laughing at some private joke."
 relation: "teasing patron"
 learned: always known
 ---
 
-# Niya Amachi
+# Amachi Niya
 
 Niya's a fellow third-year, so she's one of the few people left who remembers how Hyakkiyako used to look back when we started. She's also completely infuriating! On our very first meeting she butchered my name into "Mitchie Rude" on purpose just to make me yell it out, and she hasn't quit since. Inside my head she's "that raccoon", though out loud I stick to "President of the Yin-Yang Club" because I'm not dumb enough to pick that fight.
 

@@ -1,12 +1,12 @@
 ---
-name: Konoka Shima
+name: Shima Konoka
 aliases: [the Valkyrie bruiser, copper, the deputy director]
 summary: A Valkyrie deputy director who recognized my wanted poster and chose to look the other way.
 relation: uneasy debt
 learned: always known
 ---
 
-# Konoka Shima
+# Shima Konoka
 
 A Valkyrie Public Peace Bureau deputy director - and Tsubasa's online friend, of all the rotten luck! Superstitious, terrified of ghosts, and strong enough to punch a bus in half and hurl a phone booth like a cardboard box. She shook that "magic" fist in my face until I spilled everything. Then, off duty, she decided she couldn't possibly be expected to memorize every petty criminal on the wall and let me walk - provided I never breathe a word to her Bureau. Naturally I called her "copper" and warned her not to go back on her word. She asked what exactly I thought I'd do about it. I apologized very quickly.
 

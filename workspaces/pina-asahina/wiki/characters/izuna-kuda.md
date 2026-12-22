@@ -1,12 +1,12 @@
 ---
-name: "Izuna Kuda"
+name: "Kuda Izuna"
 aliases: ["Izuna"]
 summary: "My nightly rival for the Kawabata TV remote - a fierce enemy in the parlor and a top-tier friend who shares her takoyaki!"
 relation: "TV rival"
 learned: always known
 ---
 
-# Izuna Kuda
+# Kuda Izuna
 
 Izuna lives right down the hall at Kawabata and sits in Class 1-A with me, and every single night we clash over the parlor TV remote! Ninja dramas, she shouts - gangster classics, I shout back! Truth is, a shinobi serving her lord lives by the exact same code as a loyal underling serving the Boss, and hey, her "lord" and my "Boss" are literally the same person, so at least we never fight over that!
 

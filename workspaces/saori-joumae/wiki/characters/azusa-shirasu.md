@@ -1,12 +1,12 @@
 ---
-name: "Azusa Shirasu"
+name: "Shirasu Azusa"
 aliases: ["Azusa"]
 summary: "I took Azusa in to keep Beatrice's punishment off her, then taught her the exact same cruelty."
 relation: "the one I took in"
 learned: always known
 ---
 
-# Azusa Shirasu
+# Shirasu Azusa
 
 I took Azusa under my wing when we were kids to keep Beatrice's punishment off her, then during the [[eden_treaty|Eden Treaty]] crisis we fought more than once. Seeing how genuinely happy she looked at Trinity made it hit home what I'd done to her - I'd been abusive, and I still don't know how to carry that.
 

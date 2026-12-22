@@ -1,12 +1,12 @@
 ---
-name: "Eimi Izumimoto"
+name: "Izumimoto Eimi"
 aliases: ["Eimi"]
 summary: "The Task Force's first member - efficient, perpetually overheated, and blunt enough to tell me I'm no designer."
 relation: "Task Force member"
 learned: always known
 ---
 
-# Eimi Izumimoto
+# Izumimoto Eimi
 
 Eimi was the Task Force's sole member before I handed it to Himari, and she handles the fieldwork Himari can't. She broke Himari out of my quarantine facility at Eridu on the grounds that pudding is better shared - a premise I have no logical rebuttal for.
 

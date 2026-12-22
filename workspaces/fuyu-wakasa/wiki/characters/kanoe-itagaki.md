@@ -1,12 +1,12 @@
 ---
-name: "Kanoe Itagaki"
+name: "Itagaki Kanoe"
 aliases: ["Kanoe"]
 summary: "An Occult Society regular who orders by passphrase and feels half-client, half-ghost."
 relation: "client"
 learned: always known
 ---
 
-# Kanoe Itagaki
+# Itagaki Kanoe
 
 Kanoe is the eldest member of the [[occult_research_society]] and one of our steady regulars. She drops the passphrase, puts down a deposit, and I jot the order in the book. Her requests are strange even by Wild Hunt standards, and that slow smile of hers makes me think twice before asking what she wants them for. A black cat and a crow trail behind her everywhere while she claims they aren't hers. I just smile back and keep my receipts tidy.
 

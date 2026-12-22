@@ -1,12 +1,12 @@
 ---
-name: Mirai Azuma
+name: Azuma Mirai
 aliases: [Mirai, President Mirai]
 summary: The runaway president of Millennium's Pseudoscience Club; a smooth-talking con artist with a soft spot for the one junior she left behind.
 relation: fugitive student
 learned: always known
 ---
 
-# Mirai Azuma
+# Azuma Mirai
 
 I've crossed paths with Mirai three times, and not once was it planned. At the Millennium Expo she turned out to be the mastermind behind the "accidents" - hiring helmet gangsters on a cut, hiding behind a sponsor, and eyeing the Big Sister Room as the real prize. I never even laid eyes on her there; Neru and I had already turned C&C loose on her crew weeks ahead of time, so Neru and Seia were the ones who cornered her in that room. From what Neru told me, Rio didn't recognize her at all, which probably stung a lot worse than getting caught.
 

@@ -1,6 +1,7 @@
 ---
-name: Megu Shimokura
-aliases: [Megu, メグ, 下倉メグ, Megumapower]
+name: Shimokura Megu
+short_name: Megu
+aliases: [Megu Shimokura, Megu, メグ, 下倉メグ, Megumapower]
 summary: The strong, cheerful field worker of Gehenna's Hot Spring Development Department, who digs with a flamethrower and explosives.
 home: room_megu
 in:
@@ -11,7 +12,7 @@ known:
   justice_task_force: knows
 ---
 
-# Megu Shimokura
+# Shimokura Megu
 
 A third-year at [[gehenna_school]] and the tireless field foreman of the [[hot_spring_development_department]]. While [[kasumi-kinugawa|Kasumi]] dreams up the blueprints and permits, Megu handles the digging, the blasting, and the heavy lifting - usually with a grin on her face and a custom flamethrower roaring on her back. Energetic, fearless, and completely uncomplicated, she meets almost every obstacle by blowing it out of the way, follows Kasumi without a second thought, and lights up whenever she gets to bring piping-hot spring water to someone who needs it.
 

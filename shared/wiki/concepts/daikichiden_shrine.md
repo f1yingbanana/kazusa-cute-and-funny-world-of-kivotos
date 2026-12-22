@@ -49,7 +49,7 @@ It became famous through a New Year event made viral on social media under the
 slogan "If you wish it, you'll get it": crowds packed the grounds at night,
 part-time miko worked the stalls, and underworld bosses came to show off their
 offerings to one another. Kronos covered it live, interviewing the event
-manager, [[goro-kamejima|Goro Kamejima]].
+manager, [[goro-kamejima|Kamejima Goro]].
 
 That night the [[kaitengers|Kaitengers]] burst out of the offering box and
 stole it on live broadcast, and the manager announced that whoever brought it

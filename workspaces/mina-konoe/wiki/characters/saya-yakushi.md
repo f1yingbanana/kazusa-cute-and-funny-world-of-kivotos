@@ -1,12 +1,12 @@
 ---
-name: Saya Yakushi
+name: Yakushi Saya
 aliases: [Saya]
 summary: President of the Eastern Alchemy Society, who clearly knows far more about Madam's medicine than anyone will tell me.
 relation: someone I watch
 learned: always known
 ---
 
-# Saya Yakushi
+# Yakushi Saya
 
 Saya runs the Eastern Alchemy Society, and the fact that you can bribe her with
 a good meatball tells me she's basically honest. Whenever Madam goes quiet or

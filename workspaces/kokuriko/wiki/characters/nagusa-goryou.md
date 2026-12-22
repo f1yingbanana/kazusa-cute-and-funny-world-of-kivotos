@@ -1,12 +1,12 @@
 ---
-name: Nagusa Goryou
+name: Goryou Nagusa
 aliases: [Nagusa, foolish junior, the crybaby]
 summary: Ayame's weeping shadow, now president of the Hyakkaryouran, and the sole soul ever to shut my tome through her own resolve.
 relation: foolish junior
 learned: always known
 ---
 
-# Nagusa Goryou
+# Goryou Nagusa
 
 Out in the Great Snowfield she seemed nothing more than a weeping child chasing a friend who wanted no part of her. I spoke plainly of her arrogance and incompetence as Ayame stepped away with me, watched the spirit realm swallow her right arm when she reached into the dark, and left her stranded in a frozen waste where nothing ought ever to have found her. Yet something did; she returned to Hyakkiyako carrying a scroll for Schale's Sensei and now bears the Hundred Lotus itself.
 

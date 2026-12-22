@@ -1,12 +1,12 @@
 ---
-name: Aris Tendou
+name: Tendou Aris
 aliases: [Aris, the Princess]
 summary: The princess of the Nameless Gods who refused to remain merely that; she bested me in the sky and carried me to safety.
 relation: former enemy
 learned: always known
 ---
 
-# Aris Tendou
+# Tendou Aris
 
 My sisters knew her as the princess of the Nameless Gods, AL-1S. She names herself Aris, calls herself an apprentice hero, and speaks of grave trials as though they belonged inside a game. When we clashed high above the Steel Continent, I spoke to her of what I then held as truth: that to live is to suffer, that not even our own names belong to us, and that no living creature can answer why it clings to existence. Yet she answered me without hesitation - declaring that she had chosen a new name, as had Kei, that Sensei had called meeting them the greatest happiness of their life, and that she herself was happy despite every trial. Then a brilliance engulfed the sky, and I fell in defeat.
 

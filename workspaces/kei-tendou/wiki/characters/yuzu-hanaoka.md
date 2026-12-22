@@ -1,12 +1,12 @@
 ---
-name: "Yuzu Hanaoka"
+name: "Hanaoka Yuzu"
 aliases: ["Yuzu"]
 summary: "Our club president, who hides in a locker and is the only one of them I never blame."
 relation: "clubmate"
 learned: always known
 ---
 
-# Yuzu Hanaoka
+# Hanaoka Yuzu
 
 Yuzu is the club's president and programmer, and the best player among them.
 She no longer hides all the time, which is progress, but she is always either

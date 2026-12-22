@@ -1,5 +1,5 @@
 ---
-name: "Kotama Otose"
+name: "Otose Kotama"
 aliases: ["Kotama-senpai", "Kotama"]
 summary:
   "Kotama-senpai's the best mischief partner ever! I pitch it, she's already in."
@@ -7,7 +7,7 @@ relation: "partner in crime"
 learned: always known
 ---
 
-# Kotama Otose
+# Otose Kotama
 
 Me and Kotama-senpai are the official troublemakers of [[veritas]] and proud of
 it! Whenever I cook up a prank, she's on board right away just because it sounds

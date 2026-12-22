@@ -1,12 +1,12 @@
 ---
-name: "Chihiro Kagami"
+name: "Kagami Chihiro"
 aliases: ["Chihiro"]
 summary: "Veritas's leader, who used Himari's Mirror to lock me out of my own city. We used to share the same priorities."
 relation: "former collaborator"
 learned: always known
 ---
 
-# Chihiro Kagami
+# Kagami Chihiro
 
 Chihiro and I used to work toward the same ends alongside Himari, though we aren't close now. At Eridu she took control of my encrypted network using Himari's Mirror, shut the Avant-Garde down cold, and locked me out of every system I'd built. I cut off Veritas's communications and dismissed them as Himari's juniors - which, technically, they are - but her execution was impressive.
 

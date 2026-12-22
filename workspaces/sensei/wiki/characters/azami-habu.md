@@ -1,12 +1,12 @@
 ---
-name: Azami Habu
-aliases: [Azami, Habu Azami]
+name: Habu Azami
+aliases: [Azami, Azami Habu]
 summary: Nature's Beauty's phantom artist, who met us in Ebisu as a kind committee president and led us into a trap.
 relation: adversary
 learned: always known
 ---
 
-# Azami Habu
+# Habu Azami
 
 She met us out at the Ebisu way station introducing herself as the President - and sole remaining member - of the Ebisu Self-Government Committee, and honestly she charmed me right away. She'd already heard every rumor circulating about me, right down to the one about sprinting across a field, and teased me about them effortlessly. She gave us a guided tour, pointed us toward the best grilled mackerel up north, put us up at the dorm, and even cooked dinner. None of it was real: the committee had folded decades ago, nobody in the village had ever heard of her, and she was the one conjuring Ebisu's monsters out of Toutei's Phantom Illustrations.
 

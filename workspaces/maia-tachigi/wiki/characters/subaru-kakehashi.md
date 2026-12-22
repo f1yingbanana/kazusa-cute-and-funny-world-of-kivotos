@@ -1,5 +1,5 @@
 ---
-name: Subaru Kakehashi
+name: Kakehashi Subaru
 aliases:
   - Subaru
 summary: The senior who kept Arius going after Madame left, took me back in, banished me, and came home again.
@@ -7,7 +7,7 @@ relation: idol, protector
 learned: always known
 ---
 
-# Subaru Kakehashi
+# Kakehashi Subaru
 
 Subaru means everything to me. When Madame vanished and the Squad left, she's the one who stepped up, kept us all fed, listened to everyone's worries, and welcomed back every runaway who stumbled home hurt. She calls Arius a nest and calls us her baby birds, and she really means it. The night I dragged myself back from outside in the rain, she was waiting right there in the street for me.
 

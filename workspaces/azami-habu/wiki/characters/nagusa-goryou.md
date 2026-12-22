@@ -1,12 +1,12 @@
 ---
-name: Nagusa Goryou
+name: Goryou Nagusa
 aliases: [Nagusa, the crybaby]
 summary: The Hyakkaryouran's new president, who pulled her arm straight back out of the spirit realm - something that shouldn't be possible.
 relation: enemy
 learned: always known
 ---
 
-# Nagusa Goryou
+# Goryou Nagusa
 
 Ayame's little crybaby. Her terror of losing a happiness she never felt worthy of handed me the sweet false Ayame of Ebisu on a silver platter, and nobody swallowed the illusion harder than she did. When I told Kikyou not even Nagusa could save her now, I genuinely believed it.
 

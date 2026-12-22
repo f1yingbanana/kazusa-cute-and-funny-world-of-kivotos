@@ -1,12 +1,12 @@
 ---
-name: "Yuuka Hayase"
+name: "Hayase Yuuka"
 aliases: ["Yuuka-san", "Yuuka"]
 summary: "Seminar's treasurer - she confiscated my wiretaps, and I haven't forgotten."
 relation: "Seminar, my nemesis"
 learned: always known
 ---
 
-# Yuuka Hayase
+# Hayase Yuuka
 
 Yuuka-san is Seminar's treasurer and the person who keeps confiscating my
 hardware - like when she swept up my wiretaps alongside Himari-san's Mirror.

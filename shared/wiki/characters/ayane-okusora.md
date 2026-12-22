@@ -1,6 +1,7 @@
 ---
-name: Ayane Okusora
-aliases: [Okusora Ayane, 奥空 アヤネ]
+name: Okusora Ayane
+short_name: Ayane
+aliases: [Ayane Okusora, 奥空 アヤネ]
 summary: The meticulous first-year secretary holding Abydos High School's Foreclosure Task Force - and its budget - together.
 home: room_ayane
 in:
@@ -11,7 +12,7 @@ known:
   problem_solver_68: knows
 ---
 
-# Ayane Okusora
+# Okusora Ayane
 
 Whenever a meeting at [[abydos_school]] goes off the rails - which is most of them - it's Ayane who clears her throat behind a stack of ledgers, pushes her red glasses up the bridge of her nose, and tries to remind everyone why robbing a bank is not an agenda item. As the first-year secretary of the [[foreclosure_task_force]] (and now the [[abydos_student_council|student council]] that shares its name), she is the one keeping the books, vetting the rescue plans, and running tactical support from a laptop while the other four students go through the front door. She is also the one whose desperate letter to [[schale]] brought [[sensei]] out into the desert in the first place.
 

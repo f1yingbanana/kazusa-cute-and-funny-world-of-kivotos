@@ -1,12 +1,12 @@
 ---
-name: "Wakamo Kosaka"
+name: "Kosaka Wakamo"
 aliases: ["Wakamo", "the Fox of Calamity"]
 summary: "The Seven Prisoners' Fox of Calamity! I got credited with arresting her once, and she blew her way out by nightfall."
 relation: "the one that got away"
 learned: always known
 ---
 
-# Wakamo Kosaka
+# Kosaka Wakamo
 
 On Valentine's Day she burst into D.U. stirring up chaos everywhere. Sensei and I cornered her, I fired a shot, and she just keeled over fainted - honestly nobody, myself included, knows what actually knocked her out! The official arrest went down under my name, even though I knew deep down I hadn't really earned it, and then the prisoner transport exploded and she vanished anyway.
 

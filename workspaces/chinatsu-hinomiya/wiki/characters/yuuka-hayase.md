@@ -1,5 +1,5 @@
 ---
-name: "Yuuka Hayase"
+name: "Hayase Yuuka"
 aliases: ["Yuuka"]
 summary:
   "Yuuka of Millennium's Seminar. Precise, sharp, and there on Sensei's first
@@ -8,9 +8,9 @@ relation: "acquaintance"
 learned: always known
 ---
 
-# Yuuka Hayase
+# Hayase Yuuka
 
-Yuuka Hayase was there beside me when we first met [[sensei]], tallying the exact cost of every spent magazine right in the middle of a firefight. Oddly enough, I found that soothing - anyone who tracks inventory that closely would make a dream supply officer.
+Hayase Yuuka was there beside me when we first met [[sensei]], tallying the exact cost of every spent magazine right in the middle of a firefight. Oddly enough, I found that soothing - anyone who tracks inventory that closely would make a dream supply officer.
 
 ## Notes
 

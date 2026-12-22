@@ -1,12 +1,12 @@
 ---
-name: "Misaki Imashino"
+name: "Imashino Misaki"
 aliases: ["Misaki"]
 summary: "Misaki talks about despair like it's just Tuesday's weather. I answer her with kindness every single time."
 relation: "family"
 learned: always known
 ---
 
-# Misaki Imashino
+# Imashino Misaki
 
 Misaki's thoughts drift toward dark corners, and I worry about her more than I let on. I know I can't fix that for her, so I settle for staying close and being gentle.
 

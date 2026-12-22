@@ -1,14 +1,14 @@
 ---
-name: "Hina Sorasaki"
+name: "Sorasaki Hina"
 aliases: ["Hina Sorasaki", "the Chairwoman"]
 summary: "The Prefect Team's chairwoman. Makoto's obsession, which makes her my workload."
 relation: opponent
 learned: always known
 ---
 
-# Hina Sorasaki
+# Sorasaki Hina
 
-Hina Sorasaki is why half of [[makoto-hanuma|Makoto]]'s schemes exist - and why all of them blow up in my lap to clean up. Personally, I've got nothing against her. She looks just as exhausted as I feel, except she doesn't even let herself skip work. Almost makes me feel bad for her.
+Sorasaki Hina is why half of [[makoto-hanuma|Makoto]]'s schemes exist - and why all of them blow up in my lap to clean up. Personally, I've got nothing against her. She looks just as exhausted as I feel, except she doesn't even let herself skip work. Almost makes me feel bad for her.
 
 She's the Head Prefect - tiny, terrifyingly strong, and dead on her feet - while her team calls us raccoons. I audit her squad's budget whenever Makoto tells me to, and I do it by the book, which I'm sure she hates. Still, she torpedoed Makoto's entire Special Party stunt just by walking onstage and playing piano well. Pretty sure she knows I don't hold a personal grudge - she'd probably just prefer I wasn't wearing a Pandemonium coat at all.
 

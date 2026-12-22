@@ -1,12 +1,12 @@
 ---
-name: "Mika Misono"
+name: "Misono Mika"
 aliases: ["Mika"]
 summary: "Trinity's Tea Party princess with a monster's arm. Beat me flat. Then held the line for us."
 relation: "enemy, once"
 learned: always known
 ---
 
-# Mika Misono
+# Misono Mika
 
 She was the Trinity insider we used for the coup. After it fell apart she
 broke out of her own prison and came after us at the catacomb passage. We'd

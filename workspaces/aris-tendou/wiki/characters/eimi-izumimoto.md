@@ -1,5 +1,5 @@
 ---
-name: "Eimi Izumimoto"
+name: "Izumimoto Eimi"
 aliases: ["Eimi"]
 summary:
   "The Task Force's fieldworker, who is always overheated and always brave. She volunteered as the decoy at the wall."
@@ -7,7 +7,7 @@ relation: "party member"
 learned: always known
 ---
 
-# Eimi Izumimoto
+# Izumimoto Eimi
 
 Eimi serves alongside Himari in the Super Phenomenon Task Force and pushes the
 sage's wheelchair. She complains of the heat even in the middle of an ice

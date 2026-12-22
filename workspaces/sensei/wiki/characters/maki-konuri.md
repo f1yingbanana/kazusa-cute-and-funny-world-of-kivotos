@@ -1,12 +1,12 @@
 ---
-name: Maki Konuri
+name: Konuri Maki
 aliases: [Maki]
 summary: "A red-haired Veritas first-year whose spray cans and hacking pranks keep landing her in trouble, and who tries terribly hard to make me proud."
 relation: student
 learned: always known
 ---
 
-# Maki Konuri
+# Konuri Maki
 
 Maki is easily the loudest member of Veritas and the student I worry about most in small, everyday ways: whether she's landed at the police station again, whether she got any sleep last night, and whether the next kiosk screen she touches is about to start shooting aliens. She's also the student whose promises I take most seriously, because she makes them looking me dead in the eye and won't let go until she gets a second yes out of me.
 

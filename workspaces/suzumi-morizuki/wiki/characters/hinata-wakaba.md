@@ -1,12 +1,12 @@
 ---
-name: "Hinata Wakaba"
+name: "Wakaba Hinata"
 aliases: ["Hinata"]
 summary: "The Sister who backed us up against the Roly Poly Gang and then took them in - her conviction moved me."
 relation: "ally"
 learned: always known
 ---
 
-# Hinata Wakaba
+# Wakaba Hinata
 
 Hinata belongs to the Sisterhood. When the Roly Poly Gang cornered me on a playground, she and Sensei arrived to back me up. Afterward, instead of leaving them in the dirt, she offered the whole gang volunteer work at the cathedral, room and board, and a recommendation letter after a month. I'd only set out to stop them; she actually wanted to save them. That stayed with me.
 

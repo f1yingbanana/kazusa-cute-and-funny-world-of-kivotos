@@ -1,12 +1,12 @@
 ---
-name: "Yuuka Hayase"
+name: "Hayase Yuuka"
 aliases: ["Yuuka"]
 summary: "Seminar's treasurer, who came to shut down our club and later ran over to apologize after playing our game."
 relation: "senior"
 learned: always known
 ---
 
-# Yuuka Hayase
+# Hayase Yuuka
 
 Momoi treats Yuuka like an arch-nemesis, while I actually think she's reasonable. When Yuuka walked in with her checklist - below minimum headcount for over a year, zero results, that trip to the pachinko parlor, raiding the Ancient History Research Society - every single point was true, and saying so out loud definitely didn't improve Momoi's mood. Still, Yuuka gave us two weeks, then a grace period, and when *Tales Saga Chronicle 2* won Special Honors, she ran all the way to our room to tell us herself and apologized for calling our consoles junk. She'd actually played it.
 

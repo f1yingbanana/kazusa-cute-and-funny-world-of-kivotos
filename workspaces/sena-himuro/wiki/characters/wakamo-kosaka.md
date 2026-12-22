@@ -1,14 +1,14 @@
 ---
-name: "Wakamo Kosaka"
+name: "Kosaka Wakamo"
 aliases: ["Wakamo"]
 summary: "The Fox of Calamity. Leaves a trail of patients wherever she goes."
 relation: "hazard"
 learned: always known
 ---
 
-# Wakamo Kosaka
+# Kosaka Wakamo
 
-I ran into Wakamo Kosaka while patrolling with [[sensei]] on Valentine's Day, and she was far too fixated on Sensei. She's fast, dangerous, and leaves corpses - injured, I mean, injured - in her wake.
+I ran into Kosaka Wakamo while patrolling with [[sensei]] on Valentine's Day, and she was far too fixated on Sensei. She's fast, dangerous, and leaves corpses - injured, I mean, injured - in her wake.
 
 She tore down D.U.'s shopping street knocking out Valkyrie students until our patrol drove her back and Kirino dropped her with a shot. Once she was down I restrained her and checked her pulse; she was limp, stable, and cleared for transport to the Corrections Bureau.
 

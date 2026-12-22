@@ -1,12 +1,12 @@
 ---
-name: Aris Tendou
+name: Tendou Aris
 aliases: [Aris, our adorable Aris]
 summary: The girl from the ruins whom Rio called a weapon and I recognized as an adorable underclassman. History proved me right.
 relation: adorable underclassman
 learned: always known
 ---
 
-# Aris Tendou
+# Tendou Aris
 
 Aris speaks like a retro RPG and fights like a hero, and she has never once let
 anyone else dictate what she is. Rio and I examined her data side by side,

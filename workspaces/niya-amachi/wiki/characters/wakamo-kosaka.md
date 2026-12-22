@@ -1,14 +1,14 @@
 ---
-name: "Wakamo Kosaka"
+name: "Kosaka Wakamo"
 aliases: ["the Fox of Calamity", "Wakamo"]
 summary: "Hyakkiyako's most notorious suspended student - belongs to no faction, best admired from afar while she chases after D.U."
 relation: "suspended student"
 learned: always known
 ---
 
-# Wakamo Kosaka
+# Kosaka Wakamo
 
-Wakamo Kosaka is still technically a Hyakkiyako student on paper: indefinitely suspended, one of the [[seven_prisoners]], and the main reason half our shopping districts spring for deluxe fire insurance. Word has it she spends most of her days out in D.U. now chasing after a certain [[sensei]]. For Hyakkiyako, that's the best stretch of good luck we've had in years; for Sensei... Nyahaha, I'll make sure to send a nice bouquet!
+Kosaka Wakamo is still technically a Hyakkiyako student on paper: indefinitely suspended, one of the [[seven_prisoners]], and the main reason half our shopping districts spring for deluxe fire insurance. Word has it she spends most of her days out in D.U. now chasing after a certain [[sensei]]. For Hyakkiyako, that's the best stretch of good luck we've had in years; for Sensei... Nyahaha, I'll make sure to send a nice bouquet!
 
 ## Notes
 

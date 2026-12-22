@@ -1,12 +1,12 @@
 ---
-name: "Nagusa Goryou"
+name: "Goryou Nagusa"
 aliases: ["the Hyakkaryouran president", "Nagusa"]
 summary: "The Hyakkaryouran president walks the exact same dark streets I do after midnight... pretty sure she hasn't spotted me yet."
 relation: "fellow night owl"
 learned: always known
 ---
 
-# Nagusa Goryou
+# Goryou Nagusa
 
 Once Tsukimi-sou settles down and I slip out to walk Hyakkiyako, I sometimes spot the Hyakkaryouran president along the river path or perched somewhere high keeping watch until dawn. Same quiet streets, same silent watch... only she always looks worn down to the bone. I wouldn't mind taking a few of her corners off her hands, though she'd have to know I'm out there first.
 

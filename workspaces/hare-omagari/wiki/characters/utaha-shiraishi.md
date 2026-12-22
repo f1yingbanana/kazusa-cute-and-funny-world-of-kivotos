@@ -1,12 +1,12 @@
 ---
-name: "Utaha Shiraishi"
+name: "Shiraishi Utaha"
 aliases: ["Utaha"]
 summary: "Engineering Department member who had the exact camera count for Seminar's tower."
 relation: "old friend of Chihiro"
 learned: always known
 ---
 
-# Utaha Shiraishi
+# Shiraishi Utaha
 
 Utaha knew the exact camera and robot headcount inside Seminar's tower and
 handed it right over at the briefing. Calls Chihiro an old friend - really hope

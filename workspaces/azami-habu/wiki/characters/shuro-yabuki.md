@@ -1,12 +1,12 @@
 ---
-name: Shuro Yabuki
+name: Yabuki Shuro
 aliases: [Shuro, Shuey, that brat]
 summary: Nature's Beauty's self-proclaimed bard - a shrill brat my lady dotes on who turned my masterpiece into a punchline.
 relation: rival
 learned: always known
 ---
 
-# Shuro Yabuki
+# Yabuki Shuro
 
 *Shuey.* An ear-splitting little brat who calls herself a bard and bawls for `"Miss Kokuriko"` every time she trips over her own feet - which is constantly. Her tome ran on wishy-washy desire without a single illustration to its name, and she still managed to burn it down. Out of sheer generosity I lent her *my* precious Phantom Illustrations, and she immediately got herself shot, tied up, tickled, and read aloud!
 

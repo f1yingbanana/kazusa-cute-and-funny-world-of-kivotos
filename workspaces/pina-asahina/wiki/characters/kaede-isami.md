@@ -1,12 +1,12 @@
 ---
-name: "Kaede Isami"
+name: "Isami Kaede"
 aliases: ["Kaede", "Battler Kaede"]
 summary: "My favorite partner in schemes and Mushiqueen from the Inner Discipline Club - tiny, loud, and a genuine battler!"
 relation: "partner in schemes"
 learned: always known
 ---
 
-# Kaede Isami
+# Isami Kaede
 
 Kaede's my absolute favorite ally outside our department! She's tiny, loud as a firecracker, loves striking big poses, and whenever we need reliable fighters she's the very first person I call - I call her and her clubmates "battlers", the highest honor in my book! She's working hard to become a refined lady and I back her 100%, even if I've never once seen her stay quiet for sixty straight seconds. We plot wild schemes over card games and tea, and she even handed me a compliment sticker (collect ten and she sings you a birthday song - I've got one saved up so far!).
 

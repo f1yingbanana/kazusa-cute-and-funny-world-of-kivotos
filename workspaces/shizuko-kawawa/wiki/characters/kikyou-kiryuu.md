@@ -1,12 +1,12 @@
 ---
-name: "Kikyou Kiryuu"
+name: "Kiryuu Kikyou"
 aliases: ["Kikyou"]
 summary: "The Hyakkaryouran's cool, sharp-tongued strategist - sees right through my act, yet can't resist free Momoyodou samples!"
 relation: "favourite to tease"
 learned: always known
 ---
 
-# Kikyou Kiryuu
+# Kiryuu Kikyou
 
 I was sitting inside the Hyakkaryouran clubroom asking Kikyou about finding a Kadenokouji miko for the Lantern Festival when Yukari walked in and Kikyou revealed who she was - then promptly beat Yukari in a contest and sent her home claiming it was "for her own good." When Sensei told her that lying to protect someone is still a lie, I backed that up out loud on the spot, and I'd say it again!
 

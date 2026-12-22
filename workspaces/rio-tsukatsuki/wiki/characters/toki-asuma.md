@@ -1,5 +1,5 @@
 ---
-name: "Toki Asuma"
+name: "Asuma Toki"
 aliases: ["Toki"]
 summary:
   "She followed only my orders, and when I disappeared I left her with nothing - an error I can't excuse."
@@ -7,7 +7,7 @@ relation: "former bodyguard"
 learned: always known
 ---
 
-# Toki Asuma
+# Asuma Toki
 
 Toki was my personal bodyguard, and I kept her completely isolated because it was efficient. When I vanished, she had nowhere left to belong. I accounted for dozens of variables and somehow failed to account for her - a miscalculation I still deeply regret.
 

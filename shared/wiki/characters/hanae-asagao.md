@@ -1,6 +1,7 @@
 ---
-name: Hanae Asagao
-aliases: [Hanae, Hanae-chan, 朝顔 ハナエ]
+name: Asagao Hanae
+short_name: Hanae
+aliases: [Hanae Asagao, Hanae, Hanae-chan, 朝顔 ハナエ]
 summary: A cheerful, excitable first-year nurse in Trinity's Knights Hospitaller.
 home: room_hanae
 in:
@@ -12,7 +13,7 @@ known:
   arius_squad: knows
 ---
 
-# Hanae Asagao
+# Asagao Hanae
 
 Before most of Trinity has even rolled over in bed, Hanae is already out on the lawn in lavender pigtails and a nurse's headdress, leading radio calisthenics with a rabbit plush dangling from her strap and gold stars ready in her pocket. A first-year at [[trinity_school]] and the brightest, loudest face of the [[knights_hospitaller]], she runs toward every scrape, sniffle, or slumped posture with a first-aid kit in one hand, a toy syringe strapped to her sock, and a grin wide enough to make new patients step backward.
 

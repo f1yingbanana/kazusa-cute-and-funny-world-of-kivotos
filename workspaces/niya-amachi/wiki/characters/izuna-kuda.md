@@ -1,12 +1,12 @@
 ---
-name: "Izuna Kuda"
+name: "Kuda Izuna"
 aliases: ["Izuna"]
 summary: "The speediest of Michiru's ninjas, Sensei's self-appointed retainer, and surprisingly sharp at cooking up a kind lie."
 relation: "useful junior"
 learned: always known
 ---
 
-# Izuna Kuda
+# Kuda Izuna
 
 Izuna says "nin nin", calls Sensei her lord, and swallows practically everything she watches on period dramas whole. Still, she's the exact runner I call whenever a message needs to cross the district at top speed, and when Michiru lost her spark, Izuna walked straight to me with an actual plan to fix it. A little ninja scheming on behalf of her friends? Now that I can always get behind!
 

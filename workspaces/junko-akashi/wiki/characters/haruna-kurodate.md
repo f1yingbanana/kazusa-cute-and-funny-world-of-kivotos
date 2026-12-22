@@ -1,5 +1,5 @@
 ---
-name: "Haruna Kurodate"
+name: "Kurodate Haruna"
 aliases: ["Haruna"]
 summary:
   "Haruna drags me into every explosive mess she plans - and I keep tagging along because the food's good."
@@ -7,7 +7,7 @@ relation: "club president"
 learned: always known
 ---
 
-# Haruna Kurodate
+# Kurodate Haruna
 
 I've told Haruna a hundred times that I just want to eat in peace! She drags me into her explosive little "research trips" anyway! ...Okay, the food's usually incredible. That still does NOT make it okay!
 

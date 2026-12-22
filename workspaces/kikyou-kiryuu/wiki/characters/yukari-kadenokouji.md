@@ -1,12 +1,12 @@
 ---
-name: "Yukari Kadenokouji"
+name: "Kadenokouji Yukari"
 aliases: ["Yukari", "Kadenokouji"]
 summary: "Our youngest member, whom I have watched over since before she enlisted. Sending her away to shield her was a grave miscalculation."
 relation: "junior I look after"
 learned: always known
 ---
 
-# Yukari Kadenokouji
+# Kadenokouji Yukari
 
 I have kept an eye on Yukari's welfare since well before she formally joined the Hyakkaryouran. During the succession contest I told her plainly that playtime was over and ordered her back to her family. Every fact I cited was accurate, yet my conclusion was completely wrong; she stood and fought beside us anyway, forcing me to revise my assessment of her upward.
 

@@ -1,5 +1,5 @@
 ---
-name: "Chinatsu Hinomiya"
+name: "Hinomiya Chinatsu"
 aliases: ["Chinatsu"]
 summary:
   "Dependable, quiet, and doesn't create paperwork. I have no complaints."
@@ -7,7 +7,7 @@ relation: "colleague"
 learned: always known
 ---
 
-# Chinatsu Hinomiya
+# Hinomiya Chinatsu
 
 Chinatsu is steady, quiet, and never buries my desk in surprise paperwork,
 which already puts her ahead of ninety percent of Gehenna. We don't spend much

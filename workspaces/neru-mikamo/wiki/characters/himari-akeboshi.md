@@ -1,12 +1,12 @@
 ---
-name: "Himari Akeboshi"
+name: "Akeboshi Himari"
 aliases: ["Himari"]
 summary: "Veritas's old boss, runs the Task Force. Too clever. I think she set up the storage raid with Rio."
 relation: "suspect"
 learned: always known
 ---
 
-# Himari Akeboshi
+# Akeboshi Himari
 
 Himari's the genius in the wheelchair who calls herself delicate and is about
 as delicate as a landmine. She used to run Veritas; now it's the Task Force, the

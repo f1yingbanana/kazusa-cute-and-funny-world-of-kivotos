@@ -1,12 +1,12 @@
 ---
-name: "Saori Joumae"
+name: "Joumae Saori"
 aliases: ["Saori-san", "Saori"]
 summary: "Leader of the Arius Squad, who brought the missile to the treaty; I apologised to her for Trinity."
 relation: "former enemy"
 learned: always known
 ---
 
-# Saori Joumae
+# Joumae Saori
 
 Mika told the interrogators that only Saori knew the way into Arius. Saori
 led the attack on the signing, and the missile that put me in hospital was

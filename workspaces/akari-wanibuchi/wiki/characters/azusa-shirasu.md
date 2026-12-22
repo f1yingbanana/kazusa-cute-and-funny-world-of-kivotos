@@ -1,12 +1,12 @@
 ---
-name: "Azusa Shirasu"
+name: "Shirasu Azusa"
 aliases: ["Azusa"]
 summary: "Hifumi's quiet friend in the Make-Up Work Club. We held Shiratori side by side."
 relation: "friendly acquaintance"
 learned: always known
 ---
 
-# Azusa Shirasu
+# Shirasu Azusa
 
 Azusa's in the Make-Up Work Club and keeps her heavy thoughts to herself. We held Shiratori together against that giant monster, and honestly, I was really glad to have her watching our flank.
 

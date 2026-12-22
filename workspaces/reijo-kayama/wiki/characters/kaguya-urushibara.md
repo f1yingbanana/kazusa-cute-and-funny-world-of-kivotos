@@ -1,12 +1,12 @@
 ---
-name: "Kaguya Urushibara"
+name: "Urushibara Kaguya"
 aliases: ["Kaguya"]
 summary: "President of the Peking Opera Club, who tries to claim every graceful movement for opera."
 relation: "rival"
 learned: always known
 ---
 
-# Kaguya Urushibara
+# Urushibara Kaguya
 
 Kaguya leads the Peking Opera Club and treats every fluid stance in Shanhaijing as her club's private property. We stand on opposite sides: I back the Martial Arts Research Club, so whenever we cross paths we end up debating which art a movement truly belongs to. She's a rigid traditionalist, yet undeniably sincere about her craft - and frankly, it irritates me how well I understand that.
 

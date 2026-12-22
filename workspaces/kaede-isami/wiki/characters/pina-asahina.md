@@ -1,12 +1,12 @@
 ---
-name: "Pina Asahina"
+name: "Asahina Pina"
 aliases: ["Pina"]
 summary: "Pina from the Festival Operations Department is my ultimate scheme partner and the sharpest Mushiqueen battler I know!"
 relation: "scheme partner"
 learned: always known
 ---
 
-# Pina Asahina
+# Asahina Pina
 
 Pina works in the Festival Operations Department, and she's easily my favorite person over there! She's obsessed with vigilante movies, kicks off every meeting with a booming ritual greeting, and backs practically any wild plan I pitch! Plus she's a legit Mushiqueen expert, so whenever we duel I go all-out. I already gave her a compliment sticker, which puts her officially on my birthday-song VIP list!
 

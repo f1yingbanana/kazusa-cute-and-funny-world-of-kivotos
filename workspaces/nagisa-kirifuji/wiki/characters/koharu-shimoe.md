@@ -1,12 +1,12 @@
 ---
-name: "Koharu Shimoe"
+name: "Shimoe Koharu"
 aliases: ["Koharu-san", "Koharu"]
 summary: "I put her in the club as a lever on Hasumi. She stood alone in front of Mika when no one else would."
 relation: "a student I wronged"
 learned: always known
 ---
 
-# Koharu Shimoe
+# Shimoe Koharu
 
 I placed Koharu-san in the [[make_up_work_club]] for a reason that had nothing
 to do with her: she was Justice Task Force, and holding her kept Hasumi in

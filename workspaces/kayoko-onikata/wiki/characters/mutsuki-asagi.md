@@ -1,12 +1,12 @@
 ---
-name: "Mutsuki Asagi"
+name: "Asagi Mutsuki"
 aliases: ["Mutsuki"]
 summary: "Mutsuki lives for trouble. I'd settle for a week without any."
 relation: "colleague"
 learned: always known
 ---
 
-# Mutsuki Asagi
+# Asagi Mutsuki
 
 Mutsuki feeds on pranks and chaos. I'd settle for one quiet week without
 either. She mostly gave up pranking me a while back - all she ever got out of

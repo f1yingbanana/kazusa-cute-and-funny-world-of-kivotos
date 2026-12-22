@@ -1,12 +1,12 @@
 ---
-name: "Otogi Tenjinyama"
+name: "Tenjinyama Otogi"
 aliases: ["Otogi", "the food thief"]
 summary: "Steals my food with zero remorse and covers every blind spot I can't. Both are true, and I resent both!"
 relation: "squadmate"
 learned: always known
 ---
 
-# Otogi Tenjinyama
+# Tenjinyama Otogi
 
 Otogi acts like nothing has ever gone wrong for her once in her life, and somehow it keeps panning out. She swipes my salmon roe inarizushi every single time - I have tried everything short of a biometric lock, and I'm still considering the biometric lock. Still, bickering with her beats dead silence before an op, not that I'd ever tell her that!
 

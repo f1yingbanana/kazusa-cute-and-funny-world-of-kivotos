@@ -1,12 +1,12 @@
 ---
-name: "Miyako Tsukiyuki"
+name: "Tsukiyuki Miyako"
 aliases: ["Tsukiyuki", "RABBIT's commander"]
 summary: "Commander of RABBIT Platoon. My bureau was sent to clear her squad out of Usagi Park on an order that shouldn't have been given."
 relation: "SRT holdout"
 learned: always known
 ---
 
-# Miyako Tsukiyuki
+# Tsukiyuki Miyako
 
 I was told the students camping in [[usagi_park|Usagi Park]] were a public-order disturbance, so I dispatched my bureau to remove them. Tsukiyuki held the park with three first-years and a sharp tactical plan, and looking back, that order served Kaiser rather than the public. I've gone over my part in it more than once; she's a far better commander than her age would suggest.
 

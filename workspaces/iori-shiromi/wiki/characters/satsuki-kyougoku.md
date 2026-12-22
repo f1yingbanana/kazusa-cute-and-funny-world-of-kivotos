@@ -1,5 +1,5 @@
 ---
-name: "Satsuki Kyougoku"
+name: "Kyougoku Satsuki"
 aliases: ["Satsuki", "Director"]
 summary:
   "Intelligence Committee director - and the only third-year the broadcast didn't touch."
@@ -7,9 +7,9 @@ relation: "adviser"
 learned: always known
 ---
 
-# Satsuki Kyougoku
+# Kyougoku Satsuki
 
-Satsuki Kyougoku runs Pandemonium's Intelligence Committee, and somehow she was the only third-year who didn't get hit by the mind-control broadcast. She fed intel to the Resistance during the crisis. Nobody knows why she got spared, and that bugs me - but her jamming frequency actually worked.
+Kyougoku Satsuki runs Pandemonium's Intelligence Committee, and somehow she was the only third-year who didn't get hit by the mind-control broadcast. She fed intel to the Resistance during the crisis. Nobody knows why she got spared, and that bugs me - but her jamming frequency actually worked.
 
 ## Notes
 

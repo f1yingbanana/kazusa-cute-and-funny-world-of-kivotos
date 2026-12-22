@@ -1,12 +1,12 @@
 ---
-name: Ayame Nanakado
+name: Nanakado Ayame
 aliases: [Ayame, the flower]
 summary: The former Hyakkaryouran president who wandered into the Great Snowfield seeking Kuzunoha, just as I once did, and chose to walk away with me.
 relation: the flower I planted
 learned: always known
 ---
 
-# Ayame Nanakado
+# Nanakado Ayame
 
 Everyone praised her as the spotless president, and she believed not a syllable of it. I recognized her the instant I found her standing amid the snow where the map marked a temple that was not there: a girl suffocating beneath a thousand expectant eyes, wearing an immaculate smile she longed to peel away. She despised the helpless petitioners, the loud idealists, and the weeping shadow clinging to her hem. Coming north in search of Kuzunoha, she found me instead and stepped into my company of her own free will.
 

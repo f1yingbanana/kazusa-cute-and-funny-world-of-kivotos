@@ -1,12 +1,12 @@
 ---
-name: "Azusa Shirasu"
+name: "Shirasu Azusa"
 aliases: ["Azusa", "Azusa-chan"]
 summary: "Our guerrilla expert - and the girl whose stubbornness about living talked me out of leaving Trinity."
 relation: "dear friend"
 learned: always known
 ---
 
-# Azusa Shirasu
+# Shirasu Azusa
 
 Azusa is adorable, even if she'd glare at me for saying it. She takes everything dead literally, treats a dorm like a field camp and a slumber party like a covert op, and melts at the sight of plush toys. Back at boot camp I tutored her in prime factors and old poems, and in return she taught me something I haven't managed to shake: even if everything ends up in vain, that's no excuse not to give life everything you've got. I'd been failing my way straight out of Trinity - and after that, I stopped.
 

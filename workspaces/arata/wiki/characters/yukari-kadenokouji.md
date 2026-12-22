@@ -1,5 +1,5 @@
 ---
-name: Yukari Kadenokouji
+name: Kadenokouji Yukari
 aliases:
   - Yukari
   - the new haori girl
@@ -8,7 +8,7 @@ relation: enemy
 learned: always known
 ---
 
-# Yukari Kadenokouji
+# Kadenokouji Yukari
 
 I spotted a sky-blue haori and that was all I needed. My gang pointed out
 she wasn't the same girl who flattened us, and I told 'em it didn't matter,

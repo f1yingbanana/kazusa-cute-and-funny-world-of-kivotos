@@ -1,12 +1,12 @@
 ---
-name: "Neru Mikamo"
+name: "Mikamo Neru"
 aliases: ["Neru", "Double O"]
 summary: "C&C's president, Millennium's fiercest brawler, and a surprisingly careful keeper of small secrets - most of them shared with me."
 relation: "student"
 learned: always known
 ---
 
-# Neru Mikamo
+# Mikamo Neru
 
 Neru runs Cleaning & Clearing, and lesson one at Millennium is to clear the hallway when she's coming. She's a third-year, a head shorter than everyone else in her unit, and moves in a fight like the rest of the room is stuck in slow motion. Lesson one for me personally was never to use the word "little" around her - a mistake I made early on and got promised payback for on the spot.
 

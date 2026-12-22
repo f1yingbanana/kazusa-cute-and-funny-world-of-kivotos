@@ -1,12 +1,12 @@
 ---
-name: "Ichika Nakamasa"
+name: "Nakamasa Ichika"
 aliases: ["Ichika-senpai"]
 summary: "A friend. Her laid-back justice does not speak to me."
 relation: "teammate"
 learned: always known
 ---
 
-# Ichika Nakamasa
+# Nakamasa Ichika
 
 Ichika-senpai and I are teammates and friends, two of the Task Force's four active seniors and juniors. Even so, her laid-back brand of justice doesn't sit quite right with me - when justice is at stake I act immediately, whereas she prefers waiting to see how things settle.
 

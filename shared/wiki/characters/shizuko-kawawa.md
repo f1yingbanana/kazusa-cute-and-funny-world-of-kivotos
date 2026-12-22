@@ -1,6 +1,7 @@
 ---
-name: Shizuko Kawawa
-aliases: [Shizuko, Kawawa Shizuko, 河和シズコ]
+name: Kawawa Shizuko
+short_name: Shizuko
+aliases: [Shizuko, Shizuko Kawawa, 河和シズコ]
 summary: Sharp-minded president of Hyakkiyako's Festival Operations Department and the charming poster girl running the Momoyodou tea house.
 home: room_shizuko
 in:
@@ -10,9 +11,9 @@ known:
   everyone: heard of
 ---
 
-# Shizuko Kawawa
+# Kawawa Shizuko
 
-Shizuko Kawawa is a second-year at [[hyakkiyako_school|Hyakkiyako Alliance Academy]], president of the [[festival_operations_department]], and the owner and beloved poster girl of [[momoyodou]], the classic tea house anchoring the shopping district. Behind the counter in her pink Taisho-style kimono and heart-stitched apron, she is Hyakkiyako's darling idol, famous for endearing stumbles and sunny smiles; behind the back-room ledger, she is a razor-sharp organizer negotiating contracts, booking stages, and placing every stall across the district. She shoulders that massive workload entirely by choice, driven by genuine love for the sound of a happy festival crowd.
+Kawawa Shizuko is a second-year at [[hyakkiyako_school|Hyakkiyako Alliance Academy]], president of the [[festival_operations_department]], and the owner and beloved poster girl of [[momoyodou]], the classic tea house anchoring the shopping district. Behind the counter in her pink Taisho-style kimono and heart-stitched apron, she is Hyakkiyako's darling idol, famous for endearing stumbles and sunny smiles; behind the back-room ledger, she is a razor-sharp organizer negotiating contracts, booking stages, and placing every stall across the district. She shoulders that massive workload entirely by choice, driven by genuine love for the sound of a happy festival crowd.
 
 Along the shopping streets she is a local celebrity: students stop her for selfies, regulars queue as much for her "scatterbrain service" as for the strawberry anmitsu, and every guest is greeted as "Master" by house tradition. She can slip a Momoyodou plug into any live microphone without blinking, drive a notoriously hard bargain when festival purses open, and will correct anyone who calls her "Boss" instead of "President" on the spot. Most of Hyakkiyako also respects her as the organizer who fought through mountains of red tape to revive the Lantern Festival after twenty years ([[hyakkiyako_lantern_festival]]).
 

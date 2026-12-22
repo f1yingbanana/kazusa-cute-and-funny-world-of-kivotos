@@ -1,12 +1,12 @@
 ---
-name: Rin Nanagami
+name: Nanagami Rin
 aliases: [Rin]
 summary: The General Student Council's chief officer, who captained Utnapishtim's Ship and stayed behind aboard the Ark with my final weapon.
 relation: ally
 learned: always known
 ---
 
-# Rin Nanagami
+# Nanagami Rin
 
 Rin held all of Kivotos together while the President was missing, and aboard
 Utnapishtim's Ship she wore the captain's long coat like she was born in it.

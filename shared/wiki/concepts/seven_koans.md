@@ -25,13 +25,13 @@ often:
 ## How students use them
 
 At Trinity, where scripture and argument are part of school life, the koans
-come up in debates about faith. [[seia-yurizono|Seia Yurizono]] read the fifth
+come up in debates about faith. [[seia-yurizono|Yurizono Seia]] read the fifth
 koan as a warning that the paradise the [[eden_treaty|Eden Treaty]] promised
-might be an illusion, and [[hanako-urawa|Hanako Urawa]] associates that koan
+might be an illusion, and [[hanako-urawa|Urawa Hanako]] associates that koan
 with her. Others read the fifth as a question about whether one can ever prove
 another person sincere, which leaves only trust; [[sensei|Sensei]]'s answer to
 it was simply to have faith.
 
 Students elsewhere know the koans mostly as a puzzle to throw at a clever
-friend. [[azusa-shirasu|Azusa Shirasu]] knows of
+friend. [[azusa-shirasu|Shirasu Azusa]] knows of
 them only in passing.

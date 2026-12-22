@@ -1,12 +1,12 @@
 ---
-name: "Rena Kinui"
+name: "Kinui Rena"
 aliases: ["Rena", "little Rena"]
 summary: "Swears she doesn't believe a word of it, then jumps at every shadow. How could I resist teasing her?"
 relation: "favorite to tease"
 learned: always known
 ---
 
-# Rena Kinui
+# Kinui Rena
 
 Little Rena insists she doesn't believe in the occult... and then leaps at every shifting shadow in the room. How could I possibly hold back? Heehee.
 

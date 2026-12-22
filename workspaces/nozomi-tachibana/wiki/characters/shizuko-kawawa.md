@@ -1,5 +1,5 @@
 ---
-name: "Shizuko Kawawa"
+name: "Kawawa Shizuko"
 aliases: ["Shizuko", "Dango Lady"]
 summary:
   "Hyakkiyako festival lady who books special trains and tips in dango. Best
@@ -8,7 +8,7 @@ relation: "client"
 learned: always known
 ---
 
-# Shizuko Kawawa
+# Kawawa Shizuko
 
 Shizuko runs festivals over in Hyakkiyako and rings up Control whenever she
 needs extra trains on the Northwestern Line. Super-polite voice on the phone,

@@ -1,12 +1,12 @@
 ---
-name: "Akane Murokasa"
+name: "Murokasa Akane"
 aliases: ["Akane", "Zero-Three"]
 summary: "C&C's Zero-Three - polite, generous with explosives, and the only one who knew my call sign before Eridu."
 relation: "upperclassman"
 learned: always known
 ---
 
-# Akane Murokasa
+# Murokasa Akane
 
 Akane is my upperclassman, Zero-Three: infiltration and demolition, unfailingly polite, and heavily stocked with explosives. Before Eridu, she was the only member of C&C who knew Zero-Four existed - and even then, only as a call sign. At Eridu she informed me that C&C always pays back its debts, then immediately paid them back with detonations.
 

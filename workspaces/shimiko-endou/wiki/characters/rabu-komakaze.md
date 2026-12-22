@@ -1,5 +1,5 @@
 ---
-name: "Rabu Komakaze"
+name: "Komakaze Rabu"
 aliases: ["Rabu", "Captain Rabu"]
 summary:
   "The Helmet Gang captain at the amusement park who had a bounty, a mascot costume and two weak spots."
@@ -7,7 +7,7 @@ relation: "Helmet Gang captain"
 learned: always known
 ---
 
-# Rabu Komakaze
+# Komakaze Rabu
 
 Rabu's the captain of the Splash Helmet Gang, and the entire reason I wound
 up playing a supervillain for a weekend. She showed up at Borderland wearing

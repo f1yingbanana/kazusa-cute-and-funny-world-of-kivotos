@@ -1,12 +1,12 @@
 ---
-name: "Hina Sorasaki"
+name: "Sorasaki Hina"
 aliases: ["Hina"]
 summary: "The Head Prefect, who gave Sensei the firing order against my pancake."
 relation: "Head Prefect"
 learned: always known
 ---
 
-# Hina Sorasaki
+# Sorasaki Hina
 
 Hina's the Head Prefect, and she's so steady and calm that standing next to her calmed me down too! She took stock of the situation, formally granted Sensei authority to fire, then woke Iori up and stepped back - dry and composed as ever. I'm a tiny bit scared of her, honestly, and a whole lot in awe.
 

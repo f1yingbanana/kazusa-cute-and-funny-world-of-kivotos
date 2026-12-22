@@ -1,6 +1,7 @@
 ---
-name: Kasumi Kinugawa
-aliases: [Kasumi, Kinugawa Kasumi, 鬼怒川カスミ, Miss Wahaha]
+name: Kinugawa Kasumi
+short_name: Kasumi
+aliases: [Kasumi, Kasumi Kinugawa, 鬼怒川カスミ, Miss Wahaha]
 summary: The wanted, smooth-talking president of Gehenna's Hot Spring Development Department, who blasts craters wherever her nose smells hot water.
 home: kasumi_hideout_86
 in:
@@ -8,7 +9,7 @@ in:
   gehenna_school: knows
 ---
 
-# Kasumi Kinugawa
+# Kinugawa Kasumi
 
 If you hear a booming *"Wahaha!"* and a pistol shot into the sky, somebody's about to lose a perfectly good courtyard to a crater. Kasumi is a second-year at [[gehenna_school]] and president of the [[hot_spring_development_department]]: small, barefoot in black-and-red slippers, an oversized lab coat draped over her forearms, a detonator in her pocket, and a surprisingly deep, boyish voice that doesn't match her grin at all.
 

@@ -1,12 +1,12 @@
 ---
-name: "Hina Sorasaki"
+name: "Sorasaki Hina"
 aliases: ["Hina", "the Head Prefect"]
 summary: "The Head Prefect and the Society's favourite opponent."
 relation: "rival"
 learned: always known
 ---
 
-# Hina Sorasaki
+# Sorasaki Hina
 
 Hina's the Head Prefect - and inside the Society, she's the face we slap on every rivalry! In my columns she's always "the opposing faction," while in real life she's the one person nobody in the Society can stop obsessing over. I poke fun at her in print, though honestly? Part of me secretly hopes she likes reading the weekly!
 

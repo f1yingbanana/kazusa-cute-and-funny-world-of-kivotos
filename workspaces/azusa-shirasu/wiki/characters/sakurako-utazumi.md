@@ -1,12 +1,12 @@
 ---
-name: "Sakurako Utazumi"
+name: "Utazumi Sakurako"
 aliases: ["Sakurako"]
 summary: "She vouched for me. I am a Trinity student because she said so."
 relation: "guarantor"
 learned: always known
 ---
 
-# Sakurako Utazumi
+# Utazumi Sakurako
 
 Head of the Sisterhood. After the crisis she took my statement, ruled that I'd transferred to protect Nagisa, validated my papers, and stood as my guarantor. People find her smile intimidating, though it doesn't bother me - I owe her my spot at Trinity.
 

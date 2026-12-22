@@ -1,12 +1,12 @@
 ---
-name: Serika Kuromi
+name: Kuromi Serika
 aliases: [Serika]
 summary: The loud one working at the ramen shop; in my world she disappeared.
 relation: old friend
 learned: always known
 ---
 
-# Serika Kuromi
+# Kuromi Serika
 
 In my world Serika vanished without a trace and nobody ever found her. Here she still scolds everyone, works the counter at Shiba Seki Ramen, and even promised an idol debut to bring Hoshino back. She called for reinforcements and got me.
 

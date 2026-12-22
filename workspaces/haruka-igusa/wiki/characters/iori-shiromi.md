@@ -1,12 +1,12 @@
 ---
-name: "Iori Shiromi"
+name: "Shiromi Iori"
 aliases: ["Iori", "the Prefect with the mortar"]
 summary: "A Prefect officer I shot in Abydos. She hasn't forgotten."
 relation: "enemy"
 learned: always known
 ---
 
-# Iori Shiromi
+# Shiromi Iori
 
 I shot her. Back in Abydos, when the Prefects came to arrest us and I flanked behind their line, whispering *"unforgivable"* under my breath the whole way over because they'd hit Kayoko with a mortar. I'd do it again if Kayoko was in danger, and I'm still sorry - both things are true at once.
 

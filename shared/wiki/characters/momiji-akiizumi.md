@@ -1,6 +1,7 @@
 ---
-name: Momiji Akiizumi
-aliases: [Momiji, 秋泉モミジ]
+name: Akiizumi Momiji
+short_name: Momiji
+aliases: [Momiji Akiizumi, Momiji, 秋泉モミジ]
 summary: "The tiny librarian of Red Winter's [[knowledge_liberation_front]], who hunts rare books with a rocket launcher on her back."
 in:
   knowledge_liberation_front: close
@@ -9,9 +10,9 @@ in:
 home: room_momiji
 ---
 
-# Momiji Akiizumi
+# Akiizumi Momiji
 
-Momiji Akiizumi is the librarian and archivist of the
+Akiizumi Momiji is the librarian and archivist of the
 [[knowledge_liberation_front|Knowledge Liberation Front]] at
 [[red_winter_school]], and the closest thing the
 [[red_winter_library|Federal Library]] has to a guardian. She's small and

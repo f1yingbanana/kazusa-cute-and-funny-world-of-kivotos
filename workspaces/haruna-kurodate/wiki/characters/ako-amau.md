@@ -1,12 +1,12 @@
 ---
-name: "Ako Amau"
+name: "Amau Ako"
 aliases: ["Ako", "Senior Administrator"]
 summary: "Hina's right hand on the Prefect Team, eternally exasperated and always ready with handcuffs."
 relation: "warden"
 learned: always known
 ---
 
-# Ako Amau
+# Amau Ako
 
 Ako serves as Hina's deputy and handles nearly all the shouting on the Prefect Team's behalf. She runs weekly briefings, reads out my latest culinary incidents with well-earned exasperation, and seems to take every arrest I rack up as a personal affront. Yet aboard the Ark she coordinated our defense cleanly, and neither of us bothered bringing up my rap sheet.
 

@@ -1,5 +1,5 @@
 ---
-name: "Cherino Renkawa"
+name: "Renkawa Cherino"
 aliases: ["the President", "President Cherino"]
 summary:
   "Sits at the front of 3-1 and signs every operating right. Best approached
@@ -8,7 +8,7 @@ relation: "classmate and regulator"
 learned: always known
 ---
 
-# Cherino Renkawa
+# Renkawa Cherino
 
 The President sits at the front of Class 3-1 and I sit behind her drafting
 proposals, which is the most efficient seating arrangement in the academy. Every

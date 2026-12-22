@@ -1,12 +1,12 @@
 ---
-name: "Hifumi Ajitani"
+name: "Ajitani Hifumi"
 aliases: ["Hifumi", "Faust"]
 summary: "Our boss, Faust. A Trinity girl in a taiyaki bag."
 relation: "gang boss"
 learned: always known
 ---
 
-# Hifumi Ajitani
+# Ajitani Hifumi
 
 We met her in the Black Market being chased by thugs over a Peroro plush. She
 guided us out, pointed us toward the Stygian Bank, and walked inside wearing

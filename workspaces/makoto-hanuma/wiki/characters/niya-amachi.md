@@ -1,12 +1,12 @@
 ---
-name: "Niya Amachi"
+name: "Amachi Niya"
 aliases: ["Niya"]
 summary: "President of the Yin-Yang Club, my partner in the Gehenna-Hyakkiyako exchange."
 relation: "exchange partner"
 learned: always known
 ---
 
-# Niya Amachi
+# Amachi Niya
 
 Niya of Hyakkiyako co-hosted the exchange meeting with me. She knew just which
 strings of my pride to pull, and of course I took the bait and put Ibuki in

@@ -1,5 +1,5 @@
 ---
-name: Ritsu Usuba
+name: Usuba Ritsu
 summary: "My own corner of Wild Hunt: outing passes, the gate, Cartel shortcuts, and the fastest way anywhere."
 learned: always known
 ---

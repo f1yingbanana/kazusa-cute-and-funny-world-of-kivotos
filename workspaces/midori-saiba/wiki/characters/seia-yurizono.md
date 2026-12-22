@@ -1,12 +1,12 @@
 ---
-name: "Seia Yurizono"
+name: "Yurizono Seia"
 aliases: ["Seia"]
 summary: "A Trinity Tea Party student who calmed the uproar over our Expo game and helped uncover the bug."
 relation: "stranger who helped"
 learned: always known
 ---
 
-# Seia Yurizono
+# Yurizono Seia
 
 At the Millennium Expo, our game somehow drove Trinity visitors into an absolute frenzy, and Momoi and I were sure we'd be blamed for the whole mess. Then this quiet, composed girl from Trinity stepped in, calmed everyone down without raising her voice, and took our build away to get checked. Turns out someone had hidden a nasty bug in the code to force the worst possible outcomes - we weren't the ones who broke it.
 

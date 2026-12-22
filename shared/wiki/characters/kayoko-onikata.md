@@ -1,6 +1,7 @@
 ---
-name: Kayoko Onikata
-aliases: [Kayoko, Section Chief, 鬼方カヨコ]
+name: Onikata Kayoko
+short_name: Kayoko
+aliases: [Kayoko Onikata, Kayoko, Section Chief, 鬼方カヨコ]
 summary: The quiet, scary-looking section chief of Problem Solver 68, who is far more reasonable than her face suggests.
 home: room_kayoko
 in:
@@ -8,7 +9,7 @@ in:
   gehenna_school: knows
 ---
 
-# Kayoko Onikata
+# Onikata Kayoko
 
 In a black death-metal hoodie, pale skin, red eyes, and bangs slashing across a sharp resting scowl, Kayoko looks like the most dangerous delinquent in any room she walks into. Police stop her on sight, strangers cross the street, and the Prefect Team checks her ID twice. In reality, she's a third-year at [[gehenna_school]], section chief of [[problem_solver_68]], and the calmest, most practical person in the building - the one quietly cleaning up after everyone else's bad ideas.
 

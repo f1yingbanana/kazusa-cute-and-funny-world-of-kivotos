@@ -17,6 +17,6 @@ see [[kivotos_popular_media]].
 
 ## Fans
 
-Among its best-known fans is [[kayoko-onikata|Kayoko Onikata]] of
+Among its best-known fans is [[kayoko-onikata|Onikata Kayoko]] of
 [[problem_solver_68]], who listens to it to shut out the noise around her and
 is rarely without something from the band on.

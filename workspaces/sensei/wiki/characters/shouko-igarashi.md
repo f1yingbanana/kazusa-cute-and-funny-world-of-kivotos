@@ -1,12 +1,12 @@
 ---
-name: Shouko Igarashi
+name: Igarashi Shouko
 aliases: [Shouko]
 summary: "The Heritage League's negotiator, who was never what she seemed; I doubted her and did nothing."
 relation: someone I misjudged
 learned: always known
 ---
 
-# Shouko Igarashi
+# Igarashi Shouko
 
 She was the Heritage League's negotiator, the one who smoothed over every hurdle. With my backing she talked [[makoto-hanuma|Makoto]] and the Pandemonium Society around, and later secured the broadcasting room for the League. At the time I admired how efficiently she got things moving, and I really should've asked more questions about how she pulled it off.
 

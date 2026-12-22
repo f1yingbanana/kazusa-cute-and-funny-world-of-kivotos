@@ -1,12 +1,12 @@
 ---
-name: "Hoshino Takanashi"
+name: "Takanashi Hoshino"
 aliases: ["Hoshino"]
 summary: "The sleepy Abydos senior who turned out to be their deadliest fighter - and the one they risked everything to rescue."
 relation: "Abydos acquaintance"
 learned: always known
 ---
 
-# Hoshino Takanashi
+# Takanashi Hoshino
 
 Hoshino calls herself an old lady and naps at every possible second. Turns out
 inside that bank she was one of the masked robbers - and the exact one who made

@@ -1,12 +1,12 @@
 ---
-name: "Mina Konoe"
+name: "Konoe Mina"
 aliases: ["Mina", "Executive Officer Mina"]
 summary: "Genryumon's blunt, formidable executive officer - and the last person who can accidentally learn about Kisaki's health."
 relation: "wary"
 learned: always known
 ---
 
-# Mina Konoe
+# Konoe Mina
 
 Mina is Madam Kisaki's executive officer and bodyguard, which makes her the one person in Genryumon I always watch over my shoulder for! Because she doesn't know about Madam's condition, every palace visit and medicine delivery I make is something I'd have to explain away if she spotted me, so I time my runs carefully.
 

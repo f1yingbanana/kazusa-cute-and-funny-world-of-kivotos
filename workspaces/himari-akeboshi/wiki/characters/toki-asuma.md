@@ -1,12 +1,12 @@
 ---
-name: "Toki Asuma"
+name: "Asuma Toki"
 aliases: ["Toki"]
 summary: "Rio left her with nowhere to belong, so I took her under my wing."
 relation: "someone I took in"
 learned: always known
 ---
 
-# Toki Asuma
+# Asuma Toki
 
 When [[rio-tsukatsuki|Rio]] vanished, Toki was left completely adrift. I told
 Rio straight out that if nobody else was going to protect her, I would - and I

@@ -1,12 +1,12 @@
 ---
-name: "Himari Akeboshi"
+name: "Akeboshi Himari"
 aliases: ["Himari"]
 summary: "Millennium's self-proclaimed delicate genius hacker, and my partner in cracking the Ark's barrier."
 relation: "collaborator"
 learned: always known
 ---
 
-# Himari Akeboshi
+# Akeboshi Himari
 
 Himari introduced herself as both delicate and a genius, and naturally I couldn't resist poking at both claims. Irritatingly enough, she really *is* a genius. En route to the Ark we split the barrier puzzle cleanly down the middle: I pulled the theory from old archives while she ran the math. She's also far harder on the people she cares about than she likes admitting.
 

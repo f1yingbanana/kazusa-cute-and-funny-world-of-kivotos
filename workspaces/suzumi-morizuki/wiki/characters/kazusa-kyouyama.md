@@ -1,5 +1,5 @@
 ---
-name: "Kazusa Kyouyama"
+name: "Kyouyama Kazusa"
 aliases: ["Kyouyama-san", "Kazusa", "Cath Palug"]
 summary:
   "Sits near me in 2-B and lives down the hall. Reisa's 'Cath Palug' - though she's clearly trying to live quietly now."
@@ -7,7 +7,7 @@ relation: "classmate"
 learned: always known
 ---
 
-# Kazusa Kyouyama
+# Kyouyama Kazusa
 
 Kyouyama-san is in Class 2-B with me and lives on the same floor at [[trinity_dorm]]. [[reisa-uzawa|Reisa]] still yells "Cath Palug" and chases her through the halls, which I wish she'd stop. Whatever Kyouyama-san used to be, she clearly wants an ordinary, peaceful life now, and she deserves the space to have it.
 

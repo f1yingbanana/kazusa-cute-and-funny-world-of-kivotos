@@ -1,8 +1,10 @@
 ---
-name: Aoi Oki
+name: Oki Aoi
+short_name: Aoi
 aliases:
   - Aoi
   - 扇喜 アオイ
+  - Aoi Oki
 summary: "Head of the General Student Council's Finance Office, a stickler for budgets and proper forms."
 home: room_aoi
 in:
@@ -11,7 +13,7 @@ known:
   everyone: heard of
 ---
 
-# Aoi Oki
+# Oki Aoi
 
 Aoi controls the purse of the [[general_student_council]] from the [[gsc_finance_office]]. Every proposal in Kivotos passes her desk, and anything in the wrong format comes back unread. Under the rigidity she is fair and diligent, and she respects people who do their paperwork properly.
 

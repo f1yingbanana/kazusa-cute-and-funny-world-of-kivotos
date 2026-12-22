@@ -1,12 +1,12 @@
 ---
-name: "Izuna Kuda"
+name: "Kuda Izuna"
 aliases: ["Izuna", "ninja sister"]
 summary: "Izuna is one of the ninja sisters! She's quiet and super fast and helped catch Ibuki!"
 relation: "ninja sister"
 learned: always known
 ---
 
-# Izuna Kuda
+# Kuda Izuna
 
 Izuna is one of the ninja sisters who came to rescue Ibuki at Movie Village! She helped haul Ibuki up from that high lookout. Ibuki thinks Izuna is quiet, crazy fast, and loyal to Sensei in a way Ibuki totally gets! Ibuki would love to learn how to hide like a real ninja too!
 

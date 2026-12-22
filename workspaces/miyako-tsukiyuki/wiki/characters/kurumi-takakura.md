@@ -1,12 +1,12 @@
 ---
-name: "Kurumi Takakura"
+name: "Takakura Kurumi"
 aliases: ["Kurumi", "FOX 3"]
 summary: "FOX's shield-bearing point woman; Saki's teacher first, then her opponent."
 relation: "senior"
 learned: always known
 ---
 
-# Kurumi Takakura
+# Takakura Kurumi
 
 Kurumi breaches every doorway first behind her shield and once stripped an
 enemy's gun bare-handed when her own jammed. At FOX's "welcome party" she

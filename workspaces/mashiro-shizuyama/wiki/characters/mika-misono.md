@@ -1,5 +1,5 @@
 ---
-name: "Mika Misono"
+name: "Misono Mika"
 aliases: ["Mika"]
 summary:
   "The Tea Party's Pater, called the traitor in the streets."
@@ -7,7 +7,7 @@ relation: "someone I do not understand"
 learned: always known
 ---
 
-# Mika Misono
+# Misono Mika
 
 I was on duty with the Task Force when she was exposed and the riots broke out, and everything moved too fast for us to contain. Later, when I found Koharu cornered in the ruins and Mika tore straight through a wall to rescue her while bystanders shouted "traitor" and "witch," I honestly didn't know what to feel - only that Hasumi-senpai thanked her afterward, as I would have done myself.
 

@@ -1,12 +1,12 @@
 ---
-name: "Airi Kurimura"
+name: "Kurimura Airi"
 aliases: ["Airi"]
 summary: "A girl from the After-School Sweets Club. I think we became friends."
 relation: "acquaintance"
 learned: always known
 ---
 
-# Airi Kurimura
+# Kurimura Airi
 
 Airi was one of the three girls at the Sweets Club meeting I got sent to when the Tea Party shut the Task Force down for a day. She's quiet, and she kept whispering with the others while I sat there. I think she was shy, like me... I really liked that meeting. I'm sure they did too.
 

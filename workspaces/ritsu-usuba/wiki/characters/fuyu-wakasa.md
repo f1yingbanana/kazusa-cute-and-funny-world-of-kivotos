@@ -1,12 +1,12 @@
 ---
-name: "Fuyu Wakasa"
+name: "Wakasa Fuyu"
 aliases: ["Fuyu", "Mogul"]
 summary: "She's got the flair, I've got the legs! Best partner for any sketchy run."
 relation: "partner in crime"
 learned: always known
 ---
 
-# Fuyu Wakasa
+# Wakasa Fuyu
 
 Fuyu's got the flair and I've got the legs! She loves dodging Wild Hunt's strict rules just as much as I love the adrenaline rush. Best partner you could ask for on a sketchy run!
 

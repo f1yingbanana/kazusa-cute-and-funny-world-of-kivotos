@@ -1,12 +1,12 @@
 ---
-name: "Ayame Nanakado"
+name: "Nanakado Ayame"
 aliases: ["Ayame"]
 summary: "My best friend, whether or not she ever thought of me as hers. She sleeps now, and I'm waiting beside her."
 relation: "best friend"
 learned: always known
 ---
 
-# Ayame Nanakado
+# Nanakado Ayame
 
 Ayame was the sun of the Hyakkaryouran, and standing at her right hand from our first year, I always felt like a shadow trying to imitate a real person. I lost every single match we fought until the very last one, usually ending up in tears, and she would always extend her hand and promise she'd pick me back up. I leaned on her for everything without ever noticing she was breaking under the weight.
 

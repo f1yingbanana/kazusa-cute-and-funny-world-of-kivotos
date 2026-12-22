@@ -1,5 +1,5 @@
 ---
-name: "Nagisa Kirifuji"
+name: "Kirifuji Nagisa"
 aliases: ["Nagisa-sama"]
 summary:
   "The Tea Party host. So elegant! I've only ever seen her from across the room."
@@ -7,7 +7,7 @@ relation: "our school's host"
 learned: always known
 ---
 
-# Nagisa Kirifuji
+# Kirifuji Nagisa
 
 Nagisa-sama is the host of the [[tea_party]], so she's kind of in charge of all of Trinity. She's so elegant, and her paintings at the carnival were lovely! I sometimes wonder what tea she'd pair with mint chocolate, though I'd never dare walk up and ask.
 

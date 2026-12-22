@@ -1,5 +1,5 @@
 ---
-name: "Yakumo Aramaki"
+name: "Aramaki Yakumo"
 summary: "What I know about how Red Winter's money, paper and rails work, and where my business stands in them."
 learned: always known
 ---

@@ -1,12 +1,12 @@
 ---
-name: "Wakamo Kosaka"
+name: "Kosaka Wakamo"
 aliases: ["Wakamo", "the Fox of Calamity"]
 summary: "One of the Seven Prisoners - I let her slip past a gate on Valentine's Day, and still owe her remediation."
 relation: "unfinished business"
 learned: always known
 ---
 
-# Wakamo Kosaka
+# Kosaka Wakamo
 
 I cornered the Fox of Calamity at a building's gate on Valentine's Day after bulldozing straight through her traps and demanded to know why she was causing havoc. She declared it was a day for confessing true feelings to one special person and vowed to flatten anyone standing in her way. Since I had no reason to stand between anyone and an honest confession, I stepped aside and promised to deliver proper remediation later - leaving her, Serina, and Hanae equally stunned.
 

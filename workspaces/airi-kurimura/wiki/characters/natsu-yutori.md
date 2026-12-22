@@ -1,5 +1,5 @@
 ---
-name: Natsu Yutori
+name: Yutori Natsu
 aliases: [Natsu, Natsu-chan]
 summary: My clubmate and our drummer. She speaks in grand speeches and notices way more than she lets on.
 relation: close friend

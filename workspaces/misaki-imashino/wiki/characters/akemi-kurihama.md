@@ -1,12 +1,12 @@
 ---
-name: "Akemi Kurihama"
+name: "Kurihama Akemi"
 aliases: ["Akemi"]
 summary: "Escaped convict with a cannon called Elizabeth. Shot at Hime. Saori held her off."
 relation: "enemy"
 learned: always known
 ---
 
-# Akemi Kurihama
+# Kurihama Akemi
 
 One of the Seven Prisoners, out of jail and polite about it, with a cannon she
 calls Elizabeth and a pet flying squirrel. She came to the Helmet Gang festival

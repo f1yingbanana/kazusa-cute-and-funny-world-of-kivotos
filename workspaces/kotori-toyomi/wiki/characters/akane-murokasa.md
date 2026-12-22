@@ -1,12 +1,12 @@
 ---
-name: "Akane Murokasa"
+name: "Murokasa Akane"
 aliases: ["Akane"]
 summary: "The C&C member the shutters trapped me with."
 relation: "someone I once threatened with relativity"
 learned: always known
 ---
 
-# Akane Murokasa
+# Murokasa Akane
 
 Akane's the C&C maid who handles chases and demolitions, and when Seminar's security shutters slammed down during the raid, she got stuck right in the dark with Maki and me. She tried her fingerprint, the new system rejected it, and then the second set of shutters dropped too - so I warned her I'd give her a full lecture on relativity if she didn't let us go.
 

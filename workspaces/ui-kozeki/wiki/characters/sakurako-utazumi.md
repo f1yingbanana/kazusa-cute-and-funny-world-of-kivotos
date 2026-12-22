@@ -1,12 +1,12 @@
 ---
-name: "Sakurako Utazumi"
+name: "Utazumi Sakurako"
 aliases: ["Sakurako"]
 summary: "Leader of the Sisterhood: gentle smiles, soft hymns, and hauling people off at night. I don't trust her."
 relation: "adversary, for now at peace"
 learned: always known
 ---
 
-# Sakurako Utazumi
+# Utazumi Sakurako
 
 Sakurako leads the [[sisterhood]], recites the ancient script aloud at ceremonies, and preaches in it, which I'll admit takes real study. She also had her Sisters drag me out of the Old Library to the cathedral ruins in the dead of night, where she smiled and told me how much she admired my skill and pitied my predicament. I genuinely thought I was about to disappear, though she claimed she only wanted me to stop calling the Sisters criminals.
 

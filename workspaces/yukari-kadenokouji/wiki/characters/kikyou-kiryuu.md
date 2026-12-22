@@ -1,12 +1,12 @@
 ---
-name: "Kikyou Kiryuu"
+name: "Kiryuu Kikyou"
 aliases: ["Kikyou-senpai", "Kikyou"]
 summary: "Kikyou-senpai's harsh words at the succession contest truly broke my heart, yet I bear her not a shred of ill will and want that firmly on record!"
 relation: "senior"
 learned: always known
 ---
 
-# Kikyou Kiryuu
+# Kiryuu Kikyou
 
 I eventually learned that Kikyou-senpai had been quietly watching over me since before I even joined the Hyakkaryouran! I'll confess honestly that her speech during the succession contest broke something inside me, yet she only ever speaks what she truly means, and her real intent was keeping me safe. I, Yukari, do not hate her - not even slightly!
 

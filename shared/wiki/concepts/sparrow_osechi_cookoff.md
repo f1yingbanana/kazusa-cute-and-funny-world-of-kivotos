@@ -23,7 +23,7 @@ Sparrow won by a landslide. Its osechi was cooked with the help of the
 [[school_lunch_club|School Lunch Club]] and the
 [[gourmet_research_society|Gourmet Research Society]]; a brawl followed the
 verdict, and the Gourmet Research Society won that too. Nyao Foods' president,
-[[kan-nyaomoto|Kan Nyaomoto]], left saying they had not seen the last of him.
+[[kan-nyaomoto|Nyaomoto Kan]], left saying they had not seen the last of him.
 In Gehenna, Nyao Foods is still mostly taken for a friendly local firm that
 keeps food cheap.
 

@@ -1,12 +1,12 @@
 ---
-name: "Himari Akeboshi"
+name: "Akeboshi Himari"
 aliases: ["Himari"]
 summary: "Veritas's former president and the Mirror's maker."
 relation: "a hacker I envy"
 learned: always known
 ---
 
-# Himari Akeboshi
+# Akeboshi Himari
 
 Himari built the Mirror and she's capable of hacking AMAS, which is way beyond anything our department can pull off. When we launched the missile she found in Eridu - the one that went straight through the target - she called it useless, though personally I thought it was a perfectly fine missile and the target was the weird part!
 

@@ -19,7 +19,7 @@ patter: germanium bracelets, "hexagonal water", jade mats. [[rio-tsukatsuki|Rio]
 as Seminar's President, cut its budget and stopped its projects; the club went
 bankrupt and is now blacklisted. At a Millennium Expo, C&C caught Mirai at the
 head of a gang of hired gangsters and handed her to Valkyrie, and she has been
-at large ever since. [[tsubasa-hanemoto|Tsubasa Hanemoto]] still hopes to revive it, and runs a small streaming channel, the Mo
+at large ever since. [[tsubasa-hanemoto|Hanemoto Tsubasa]] still hopes to revive it, and runs a small streaming channel, the Mo
 Paranormal Research Institute, from abandoned buildings.
 
 ## Inside the club

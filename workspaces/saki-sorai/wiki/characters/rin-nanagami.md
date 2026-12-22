@@ -1,12 +1,12 @@
 ---
-name: "Rin Nanagami"
+name: "Nanagami Rin"
 aliases: ["Rin", "the Senior Administrator"]
 summary: "The council administrator who shut SRT down. Framed by Kaya, now back at her post."
 relation: "the council"
 learned: always known
 ---
 
-# Rin Nanagami
+# Nanagami Rin
 
 She signed the closure order shutting SRT down and sent Valkyrie into the
 park to arrest us. I held a grudge over that for a long time, and part of me

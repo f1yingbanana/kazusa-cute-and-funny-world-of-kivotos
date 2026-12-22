@@ -1,12 +1,12 @@
 ---
-name: "Utaha Shiraishi"
+name: "Shiraishi Utaha"
 aliases: ["Utaha"]
 summary: "Runs the Engineering Department. She and her two turned my gun into a hot sauce cannon."
 relation: "repair shop"
 learned: always known
 ---
 
-# Utaha Shiraishi
+# Shiraishi Utaha
 
 Utaha heads the Engineering Department, with Hibiki and Kotori: the ones who
 build things nobody needs and call it science. I sent Twin Dragon in to them

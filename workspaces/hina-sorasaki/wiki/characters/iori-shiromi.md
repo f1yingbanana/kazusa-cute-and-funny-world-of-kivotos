@@ -1,12 +1,12 @@
 ---
-name: "Iori Shiromi"
+name: "Shiromi Iori"
 aliases: ["Iori"]
 summary: "Iori hits hard and charges straight into traps - still, she's utterly dependable."
 relation: "frontline enforcer"
 learned: always known
 ---
 
-# Iori Shiromi
+# Shiromi Iori
 
 Iori's fast, tough, and fiercely loyal - right up until she spots a target, at
 which point her brain shuts off and she sprints headfirst into trouble. I've

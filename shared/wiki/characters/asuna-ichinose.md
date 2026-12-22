@@ -1,6 +1,7 @@
 ---
-name: Asuna Ichinose
-aliases: [Asuna, Zero-One, 01, アスナ, 一之瀬アスナ]
+name: Ichinose Asuna
+short_name: Asuna
+aliases: [Asuna Ichinose, Asuna, Zero-One, 01, アスナ, 一之瀬アスナ]
 home: room_asuna
 summary: A cheerful, impossibly lucky maid of Millennium's Cleaning & Clearing who calls Sensei "Master".
 in:
@@ -8,7 +9,7 @@ in:
   millennium_school: knows
 ---
 
-# Asuna Ichinose
+# Ichinose Asuna
 
 Asuna is a third-year agent of [[cleaning_and_clearing]] at
 [[millennium_school]], codename Zero-One, and probably the happiest tornado in

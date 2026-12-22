@@ -1,12 +1,12 @@
 ---
-name: Kokona Sunohara
+name: Sunohara Kokona
 aliases: [Kokona, Instructor Kokona]
 summary: Plum Blossom Garden's pint-sized instructor and Shun's earnest little sister.
 relation: acquaintance
 learned: always known
 ---
 
-# Kokona Sunohara
+# Sunohara Kokona
 
 Little Kokona came to my reception meal alongside Shun and thanked me so
 sweetly! She firmly insists on being called "Instructor Kokona", and she looked

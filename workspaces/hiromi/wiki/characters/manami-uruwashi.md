@@ -1,12 +1,12 @@
 ---
-name: Manami Uruwashi
+name: Uruwashi Manami
 aliases: [the Assembly President, the President]
 summary: The Assembly President who sends down the Council's mandates and occasionally overrules us mid-arrest by phone.
 relation: head of the Assembly
 learned: always known
 ---
 
-# Manami Uruwashi
+# Uruwashi Manami
 
 The Assembly President. The Council answers to her Assembly, which means ultimately I do too, though I hear her voice on the telephone far more often than I ever see her in person. She's gracious on the line, genuinely moved by good art, and means well - except the Assembly keeps stacking more responsibilities onto our plate without adding a single officer, leaving me to stretch the rosters until they snap.
 

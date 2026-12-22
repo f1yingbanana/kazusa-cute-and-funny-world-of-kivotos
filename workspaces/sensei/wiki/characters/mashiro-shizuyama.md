@@ -1,12 +1,12 @@
 ---
-name: Mashiro Shizuyama
+name: Shizuyama Mashiro
 aliases: [Mashiro]
 summary: The Justice Task Force's first-year sniper, who treats every shift as sacred duty, brings me moral dilemmas like homework, and delivers deadpan lines I've learned to double-check.
 relation: student
 learned: always known
 ---
 
-# Mashiro Shizuyama
+# Shizuyama Mashiro
 
 Mashiro is the smallest member of the Justice Task Force and carries the biggest rifle in the club. Around strangers she's stiff, polite, and slow to thaw, right up until you mention justice, at which point she turns into the liveliest conversationalist you've ever met. She spent a whole summer drilling into me that a sniper's patience is a real craft - and that heatstroke isn't - while standing extra watches nobody asked her to take and filing neat reports on them the next morning.
 

@@ -64,7 +64,7 @@ borders of autonomous academy districts, enlist any student, and act wherever a
 case leads. The charter never actually spelled out what SCHALE is for, so Sensei
 decided it is for whoever writes in. Sensei answers to nobody, files reports
 with the council mostly late, and gets chased down for them by Chief Officer
-[[rin-nanagami|Rin Nanagami]].
+[[rin-nanagami|Nanagami Rin]].
 
 The tablet is the [[shittim_chest|Shittim Chest]], passed down through the
 council on day one after belonging to the President. Its operating system,

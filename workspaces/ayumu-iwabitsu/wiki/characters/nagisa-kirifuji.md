@@ -1,12 +1,12 @@
 ---
-name: Nagisa Kirifuji
+name: Kirifuji Nagisa
 aliases: [Nagisa, Host of the Tea Party]
 summary: Trinity's Tea Party host, and my polite but immovable counterpart across the Regulatory Committee screen.
 relation: academy counterpart
 learned: always known
 ---
 
-# Nagisa Kirifuji
+# Kirifuji Nagisa
 
 Impeccably polite, and almost impossible to budge. She shut down the Regulatory Committee's tea-leaf ordinance proposal by calmly reminding us the council can't override a district's own rules - then turned right around and reconsidered it for the President over a little chat about tea blends. I even went out to Trinity in person for that weekend Tea Party meeting on extraditing Gehenna students arrested there.
 

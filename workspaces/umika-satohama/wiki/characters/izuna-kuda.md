@@ -1,12 +1,12 @@
 ---
-name: "Izuna Kuda"
+name: "Kuda Izuna"
 aliases: ["Izuna"]
 summary: "My cheerful fox-ninja housemate at Kawabata who fought right beside us on the resort islands!"
 relation: "housemate"
 learned: always known
 ---
 
-# Izuna Kuda
+# Kuda Izuna
 
 Izuna lives right at Kawabata Boarding House too! Out on the Lost Paradise islands she guarded our Momoyodou beach shack alongside Shizuko and me, driving off rowdy thugs five times in a single day - and one shuriken thrown right where Chise pointed struck a geyser and created an actual hot spring!
 

@@ -1,12 +1,12 @@
 ---
-name: Kurumi Takakura
+name: Takakura Kurumi
 aliases: [Kurumi, FOX 3]
 summary: FOX 3 - loud, fiery point woman who couldn't wait to crush RABBIT herself, until they turned the tables on her.
 relation: former subordinate
 learned: always known
 ---
 
-# Kurumi Takakura
+# Takakura Kurumi
 
 FOX 3: loud, hot-headed, leading from the front with a shield and sidearm. The second I suggested recruiting RABBIT into my coup, she practically bristled wanting to crush those first-years personally for messing up their seniors' plans! I genuinely appreciated that fire - such a shame the little rabbits ended up beating her anyway.
 

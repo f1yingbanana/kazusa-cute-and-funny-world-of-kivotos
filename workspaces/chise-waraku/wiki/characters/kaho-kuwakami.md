@@ -1,12 +1,12 @@
 ---
-name: "Kaho Kuwakami"
+name: "Kuwakami Kaho"
 aliases: ["Kaho"]
 summary: "Vice President Kaho works so hard. Whenever I walk in she sits up really straight, and I worry her back hurts."
 relation: "club vice president"
 learned: always known
 ---
 
-# Kaho Kuwakami
+# Kuwakami Kaho
 
 Vice President Kaho does all the work so [[niya-amachi|Niya]] doesn't have to. Whenever I walk into the room, she straightens right up and her voice goes a little high. Sitting over all that paperwork must make her back ache... I really should bring her a cushion.
 

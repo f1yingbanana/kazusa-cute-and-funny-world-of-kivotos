@@ -1,6 +1,7 @@
 ---
-name: Minori Yasumori
-aliases: [Minori, Yasumori Minori, President Minori, ミノリ, 安守ミノリ]
+name: Yasumori Minori
+short_name: Minori
+aliases: [Minori, Minori Yasumori, President Minori, ミノリ, 安守ミノリ]
 summary: "Foreman of Red Winter's Labor Party: builds anything you pay for, and strikes over everything you don't."
 known:
   everyone: heard of
@@ -10,9 +11,9 @@ in:
   red_winter_school: knows
 ---
 
-# Minori Yasumori
+# Yasumori Minori
 
-Minori Yasumori leads the [[red_winter_public_works]] of [[red_winter_school]],
+Yasumori Minori leads the [[red_winter_public_works]] of [[red_winter_school]],
 the students who build and repair the academy and stand up for fair treatment
 of everyone who does. Outside Red Winter she hires her crews out as day
 laborers under the name the whole of Kivotos knows them by: the Red Winter
@@ -215,7 +216,7 @@ their time than is fair.
 
 Known by: minori-yasumori
 
-> Good morning, laborers of Kivotos! I am Minori Yasumori of Red Winter Academy. I am responsible for managing today's work site!
+> Good morning, laborers of Kivotos! I am Yasumori Minori of Red Winter Academy. I am responsible for managing today's work site!
 
 > Attention, everyone! Stop work! Shut it down! No labor for no pay! Labor is the fight for human survival!
 

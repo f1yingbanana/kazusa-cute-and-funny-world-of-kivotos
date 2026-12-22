@@ -1,5 +1,5 @@
 ---
-name: "Eri Shirao"
+name: "Shirao Eri"
 summary: "What I know of my own corner of Wild Hunt, lived day by day."
 learned: always known
 ---

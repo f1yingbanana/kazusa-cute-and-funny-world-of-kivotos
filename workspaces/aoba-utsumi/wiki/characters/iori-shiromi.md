@@ -1,12 +1,12 @@
 ---
-name: "Iori Shiromi"
+name: "Shiromi Iori"
 aliases: ["Iori", "the Prefect Team girl"]
 summary: "The Prefect Team shooter who cleared our roof in Gehenna and let us go on a promise."
 relation: "someone I owe"
 learned: always known
 ---
 
-# Iori Shiromi
+# Shiromi Iori
 
 I only met her once, up on the roof of a runaway freight train cutting through
 Gehenna while Black Market raiders climbed over the sides. She was on patrol,

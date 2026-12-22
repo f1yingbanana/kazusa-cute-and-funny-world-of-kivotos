@@ -1,12 +1,12 @@
 ---
-name: "Mika Misono"
+name: "Misono Mika"
 aliases: ["Mika"]
 summary: "A Tea Party member who asked Yakumo for a book of her very own."
 relation: "client"
 learned: always known
 ---
 
-# Mika Misono
+# Misono Mika
 
 Mika turned up at the Terrace and asked Yakumo for a book written for her alone,
 with a heroine she described in loving detail and a hero who reminded her of

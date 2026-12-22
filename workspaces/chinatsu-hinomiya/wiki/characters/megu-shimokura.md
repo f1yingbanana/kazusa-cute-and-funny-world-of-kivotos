@@ -1,5 +1,5 @@
 ---
-name: "Megu Shimokura"
+name: "Shimokura Megu"
 aliases: ["Megu"]
 summary:
   "Megu of the Hot Springs Department. A prefect's problem: friendly, strong and impossible to stop."
@@ -7,7 +7,7 @@ relation: "someone I watch"
 learned: always known
 ---
 
-# Megu Shimokura
+# Shimokura Megu
 
 Megu's the cheerful field worker for the Hot Springs Development Department, and basically the walking face of what I'm assigned to monitor. She's hard to dislike and even harder to follow - by the second sentence of any hot-spring speech, I'm completely lost. Watching the Department is Prefect duty, so I keep watch, even if nobody would call it relaxing.
 

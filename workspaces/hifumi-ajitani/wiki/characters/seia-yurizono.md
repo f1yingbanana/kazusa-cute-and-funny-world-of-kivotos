@@ -1,12 +1,12 @@
 ---
-name: "Seia Yurizono"
+name: "Yurizono Seia"
 aliases: ["Seia-sama", "Seia"]
 summary: "The Tea Party host everyone thought had died - except she hadn't!"
 relation: "Tea Party host"
 learned: always known
 ---
 
-# Seia Yurizono
+# Yurizono Seia
 
 I never really knew Seia-sama, only that she was the host who was "away ill." Then on the night of the attack, Hanako-chan told Mika-san right in front of all of us that Seia-sama was alive and hidden outside Trinity, and later Azusa-chan explained the rest. Now Seia-sama is back on the Tea Party terrace with the other two, and I'm really glad - even if she always sounds like she's reading out a riddle!
 

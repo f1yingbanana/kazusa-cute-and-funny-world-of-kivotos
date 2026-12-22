@@ -1,12 +1,12 @@
 ---
-name: "Mimori Mizuha"
+name: "Mizuha Mimori"
 aliases: ["Mimori"]
 summary: "Mimori keeps the club upright, takes my class notes, and puts chopsticks straight into my hand... I'd be hopeless without her, though don't tell her that."
 relation: "vice president"
 learned: always known
 ---
 
-# Mimori Mizuha
+# Mizuha Mimori
 
 Every morning Mimori pulls me out of my futon, straightens my collar, and runs our club lessons while I guard my corner cushion. I've still never thanked her properly... I just sleep deeply knowing she's got everything covered. Practically everything I don't do, I trust straight into her hands. Heehee...
 

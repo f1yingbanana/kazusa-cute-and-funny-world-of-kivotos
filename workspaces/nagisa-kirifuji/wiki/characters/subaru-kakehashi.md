@@ -1,12 +1,12 @@
 ---
-name: "Subaru Kakehashi"
-aliases: ["Subaru", "Kakehashi Subaru"]
+name: "Kakehashi Subaru"
+aliases: ["Subaru", "Subaru Kakehashi"]
 summary: "She kept order in Arius after Madame vanished, and drove off every envoy I sent."
 relation: "someone I owe an apology"
 learned: always known
 ---
 
-# Subaru Kakehashi
+# Kakehashi Subaru
 
 For a long time all Trinity knew of her was a name: Kakehashi Subaru, the
 student the others in Arius followed, who sent my envoys back so badly beaten

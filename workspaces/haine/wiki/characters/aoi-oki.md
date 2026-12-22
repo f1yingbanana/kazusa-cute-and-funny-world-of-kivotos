@@ -1,12 +1,12 @@
 ---
-name: Aoi Oki
+name: Oki Aoi
 aliases: [Aoi, Chief of Finance]
 summary: The Chief of Finance, keeper of the meeting clock and, supposedly, the onigiri.
 relation: colleague
 learned: always known
 ---
 
-# Aoi Oki
+# Oki Aoi
 
 Aoi tracks how long every Board meeting runs down to the exact second, which is always the first thing I whisper to ask her once my stomach starts growling. Eight hours, thirty-two minutes, and fifteen seconds - that was the Kaiser meeting. She told me to just eat my onigiri, except I never got any onigiri! She still insists she passed them out.
 

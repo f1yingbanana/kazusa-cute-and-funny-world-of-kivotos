@@ -1,12 +1,12 @@
 ---
-name: "Ibuki Tanga"
+name: "Tanga Ibuki"
 aliases: ["Ibuki"]
 summary: "Ibuki's the only good part of showing up to the Pandemonium Society."
 relation: like a little sister
 learned: always known
 ---
 
-# Ibuki Tanga
+# Tanga Ibuki
 
 Ibuki's the only reason I still drag myself into [[pandemonium_society]] HQ. She rides inside Toramaru with me, and half the campus assumes we're sisters - I don't bother correcting them. And nobody's teaching her anything stupid while I'm around.
 

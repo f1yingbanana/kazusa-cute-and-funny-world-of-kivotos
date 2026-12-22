@@ -1,5 +1,5 @@
 ---
-name: "Cherino Renkawa"
+name: "Renkawa Cherino"
 aliases: ["President Cherino"]
 summary:
   "Sneaks into my library to nap without asking, though carrying her back out
@@ -8,7 +8,7 @@ relation: "unauthorized napper"
 learned: always known
 ---
 
-# Cherino Renkawa
+# Renkawa Cherino
 
 President Cherino sneaks into the library to nap without asking, so I have to
 escort her back out. Honestly, it isn't very hard given how tiny she is. When a

@@ -1,12 +1,12 @@
 ---
-name: "Tsumugi Shiina"
+name: "Shiina Tsumugi"
 aliases: ["Tsumugi"]
 summary: "Her stage screams could shatter a protective ward - utterly overwhelming, pure raw mana!"
 relation: "club vice president"
 learned: always known
 ---
 
-# Tsumugi Shiina
+# Shiina Tsumugi
 
 When Tsumugi lets loose on stage, her scream could shatter a barrier ward! Overwhelming, incredible - that much sheer force *has* to be pure mana!
 

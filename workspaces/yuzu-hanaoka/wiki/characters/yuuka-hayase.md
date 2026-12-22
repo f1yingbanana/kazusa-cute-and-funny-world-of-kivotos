@@ -1,12 +1,12 @@
 ---
-name: "Yuuka Hayase"
+name: "Hayase Yuuka"
 aliases: ["Yuuka", "the Cruel Arithmetician"]
 summary: "Seminar's treasurer, who hunts me down for presidents' meetings and has never once been wrong about money."
 relation: "the one I run from"
 learned: always known
 ---
 
-# Yuuka Hayase
+# Hayase Yuuka
 
 Yuuka is Seminar's treasurer, and pretty much the reason my locker exists. She's strict, sharp, and forever summoning me to club presidents' meetings - whenever she walks toward me with that look, my first instinct is to bolt. She came to shut our club down once when we were short on members and results, then screened Aris and let us stay official as long as we delivered real results soon.
 

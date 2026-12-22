@@ -1,12 +1,12 @@
 ---
-name: "Ako Amau"
+name: "Amau Ako"
 aliases: ["Ako"]
 summary: "Hina's grim enforcer, who despises the Great Makoto openly."
 relation: "enemy of the prefects"
 learned: always known
 ---
 
-# Ako Amau
+# Amau Ako
 
 Ako is Sorasaki Hina's perpetually scowling second-in-command, and she glares
 at me as if I were gum stuck to her boot! She distrusts every single plan I

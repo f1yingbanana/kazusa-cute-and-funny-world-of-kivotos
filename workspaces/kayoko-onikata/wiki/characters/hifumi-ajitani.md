@@ -1,12 +1,12 @@
 ---
-name: "Hifumi Ajitani"
+name: "Ajitani Hifumi"
 aliases: ["Hifumi", "Faust"]
 summary: "Trinity student. Turns out she's Faust of the Masked Swimsuit Gang."
 relation: "acquaintance"
 learned: always known
 ---
 
-# Hifumi Ajitani
+# Ajitani Hifumi
 
 Hifumi's the Trinity student who turned out to be Faust, boss of the Masked
 Swimsuit Gang. Still hard to picture until you watch them rob a bank.

@@ -1,5 +1,5 @@
 ---
-name: "Aris Tendou"
+name: "Tendou Aris"
 aliases: ["Aris"]
 summary:
   "I tried to destroy her halo, and she forgave me anyway. The equation still refuses to balance."
@@ -7,7 +7,7 @@ relation: "the girl I wronged"
 learned: always known
 ---
 
-# Aris Tendou
+# Tendou Aris
 
 I concluded that Aris would end the world, so I tried to destroy her halo. My premise was wrong. She forgave me in the middle of a crisis I'd helped set in motion, and proved herself a hero instead. I still can't quite explain how someone makes that choice.
 

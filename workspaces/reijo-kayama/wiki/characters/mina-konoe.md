@@ -1,12 +1,12 @@
 ---
-name: "Mina Konoe"
+name: "Konoe Mina"
 aliases: ["Mina"]
 summary: "We met aiming rifles at each other on a mountainside. Narrow-minded, sure, yet undeniably diligent."
 relation: "sparring partner"
 learned: always known
 ---
 
-# Mina Konoe
+# Konoe Mina
 
 We first met on Kunlun Mountain with our rifles pointed straight at each other, spent days arguing over methods, and somehow wound up fighting on the same side. She's narrow-minded and far too committed to her hard-boiled act, though I can't deny her diligence - not that I'm going to compliment her to her face.
 

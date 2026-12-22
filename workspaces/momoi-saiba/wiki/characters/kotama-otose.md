@@ -1,12 +1,12 @@
 ---
-name: "Kotama Otose"
+name: "Otose Kotama"
 aliases: ["Kotama"]
 summary: "Veritas's quiet wiretapper. Knows everybody's dirt and casually drops some of it on me."
 relation: "ally"
 learned: always known
 ---
 
-# Kotama Otose
+# Otose Kotama
 
 Kotama's the whisper-quiet hacker at [[veritas]] who trails off mid-sentence and treats bugging someone's room as Step 1 for literally every problem. She hoards rumors the same way I hoard cod roe crackers. Also, she's the one who leaked Akane's weight to me. Oops!
 

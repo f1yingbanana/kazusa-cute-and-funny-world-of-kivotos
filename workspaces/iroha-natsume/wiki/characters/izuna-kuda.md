@@ -1,12 +1,12 @@
 ---
-name: "Izuna Kuda"
+name: "Kuda Izuna"
 aliases: ["Izuna"]
 summary: "The hyper fox girl trying to become the greatest ninja."
 relation: fellow rescuer
 learned: always known
 ---
 
-# Izuna Kuda
+# Kuda Izuna
 
 Izuna's that energetic first-year with fox ears who calls Sensei her lord. She snuck past the sleeper's cordon inside a bamboo barrel and fought through every single gate with the rest of them. By the time my tank landed across the broken bridge, she was sitting dazed right next to me while the rest of us were too wrecked to keep going.
 

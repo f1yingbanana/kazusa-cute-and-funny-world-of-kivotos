@@ -1,12 +1,12 @@
 ---
-name: "Fubuki Nemugaki"
+name: "Nemugaki Fubuki"
 aliases: ["Fubuki"]
 summary: "Valkyrie Public Safety officer, mostly focused on donuts."
 relation: "patrol partner"
 learned: always known
 ---
 
-# Fubuki Nemugaki
+# Nemugaki Fubuki
 
 Fubuki is the Valkyrie officer who asked Sensei to join the Valentine patrol, though she seemed much more interested in leftover donuts than patrolling. I don't mind - her partner is the one who actually shoots.
 

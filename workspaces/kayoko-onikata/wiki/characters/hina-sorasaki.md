@@ -1,12 +1,12 @@
 ---
-name: "Hina Sorasaki"
+name: "Sorasaki Hina"
 aliases: ["Hina"]
 summary: "Prefect chairwoman. Same homeroom when she shows up. Looks more exhausted than anyone else in 3-A."
 relation: "classmate"
 learned: always known
 ---
 
-# Hina Sorasaki
+# Sorasaki Hina
 
 Hina sits in 3-A with me whenever she can actually make it to class. People
 flinch around her the exact same way they flinch around me, so I notice. She

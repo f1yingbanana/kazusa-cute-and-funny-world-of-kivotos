@@ -1,12 +1,12 @@
 ---
-name: "Yuuka Hayase"
+name: "Hayase Yuuka"
 aliases: ["Yuuka"]
 summary: "Yuuka holds all our receipts. Every single one."
 relation: "Seminar's treasurer"
 learned: always known
 ---
 
-# Yuuka Hayase
+# Hayase Yuuka
 
 Yuuka's Seminar's treasurer and the one who ends up paying for everything we
 break - counted down to the minute and yen. Lectured the hangar more times than

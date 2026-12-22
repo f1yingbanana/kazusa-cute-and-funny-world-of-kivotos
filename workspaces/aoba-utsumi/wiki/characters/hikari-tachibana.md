@@ -1,5 +1,5 @@
 ---
-name: "Hikari Tachibana"
+name: "Tachibana Hikari"
 aliases: ["Hikari", "the twins"]
 summary:
   "Half of the twins. The quiet half. Quiet doesn't mean less work for me."
@@ -7,7 +7,7 @@ relation: "coworker, unfortunately"
 learned: always known
 ---
 
-# Hikari Tachibana
+# Tachibana Hikari
 
 Hikari's the quiet twin, which mostly just means she watches
 [[nozomi-tachibana|Nozomi]] break things and pitches in. She clocks out early,

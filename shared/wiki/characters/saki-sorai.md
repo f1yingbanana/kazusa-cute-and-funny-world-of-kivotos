@@ -1,6 +1,7 @@
 ---
-name: Saki Sorai
-aliases: [空井 サキ, RABBIT 2]
+name: Sorai Saki
+short_name: Saki
+aliases: [Saki Sorai, 空井 サキ, RABBIT 2]
 summary: RABBIT Platoon's loud, manual-quoting point woman who wears her helmet on every shift and forages the hills to keep her squad fed.
 home: room_saki
 in:
@@ -10,7 +11,7 @@ known:
   valkyrie_police: knows
 ---
 
-# Saki Sorai
+# Sorai Saki
 
 Saki is the point woman of [[rabbit_platoon]], living under canvas in
 [[usagi_park]] since [[srt_training_facility]] shut its gates. Fiercely

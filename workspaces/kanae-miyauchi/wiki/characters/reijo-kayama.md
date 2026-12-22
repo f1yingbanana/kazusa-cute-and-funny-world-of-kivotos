@@ -1,12 +1,12 @@
 ---
-name: Reijo Kayama
+name: Kayama Reijo
 aliases: [Reijo]
 summary: Rumi's sharp, no-nonsense deputy at the Promenade, who never misses a chance to bring up the delivery complaints.
 relation: acquaintance
 learned: always known
 ---
 
-# Reijo Kayama
+# Kayama Reijo
 
 Reijo is definitely the grounded, sensible half of the Black Tortoise
 Promenade. Naturally she was in on Rumi's valley scheme too, and on her way out

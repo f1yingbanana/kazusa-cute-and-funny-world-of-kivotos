@@ -1,12 +1,12 @@
 ---
-name: Misuzu Kanbara
+name: Kanbara Misuzu
 aliases: [Director, Corrections Bureau Director]
 summary: Corrections Bureau Director - overly apologetic and unexpectedly courteous toward inmates.
 relation: warden
 learned: always known
 ---
 
-# Misuzu Kanbara
+# Kanbara Misuzu
 
 Regulations require calling inmates by number, yet she still calls me "Miss Yukino" and apologizes every time she interrupts my laps. She clearly admires the President, and she knows where FOX is stationed now.
 

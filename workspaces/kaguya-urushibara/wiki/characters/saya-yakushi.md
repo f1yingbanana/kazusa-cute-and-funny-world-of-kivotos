@@ -1,12 +1,12 @@
 ---
-name: Saya Yakushi
+name: Yakushi Saya
 aliases: [Saya, President Saya]
 summary: President of the Eastern Alchemy Society, Shintani Kai's junior, who sat locked in the school prison while Kai commandeered her lab.
 relation: schoolmate
 learned: always known
 ---
 
-# Saya Yakushi
+# Yakushi Saya
 
 Saya now leads the Eastern Alchemy Society that Shintani Kai once ruled. She
 stood right at Madam's side during our second opera and hurried to guide Madam

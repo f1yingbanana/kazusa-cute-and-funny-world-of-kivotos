@@ -1,12 +1,12 @@
 ---
-name: "Momoi Saiba"
+name: "Saiba Momoi"
 aliases: ["Momo", "Momoi"]
 summary: "Game Development Department's loud half and my gaming buddy Momo."
 relation: "friend"
 learned: always known
 ---
 
-# Momoi Saiba
+# Saiba Momoi
 
 Momo's a hardcore gamer just like me, so we clicked right away! Veritas got
 her into the ruins, and she actually gets all my game slang. She took a pretty

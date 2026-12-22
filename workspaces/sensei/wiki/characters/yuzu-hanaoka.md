@@ -1,12 +1,12 @@
 ---
-name: "Yuzu Hanaoka"
+name: "Hanaoka Yuzu"
 aliases: ["Yuzu", "UZQueen", "the Queen"]
 summary: "The Game Development Department's shy president, who hides in a cabinet, beats me at every game, and still comes out when I knock."
 relation: "gaming partner"
 learned: always known
 ---
 
-# Yuzu Hanaoka
+# Hanaoka Yuzu
 
 Yuzu's the Game Development Department's president and the only student I've ever had to knock on a metal door just to talk to - she practically lives inside a locker in the clubroom, shrieked when I opened it by accident the first time, and wrestled me over the door until her clubmates walked back in. She stammers, apologizes for breathing, and also happens to be the deadliest gamer I've ever met. The second she picks up a fighting-game stick the stammer vanishes completely and she starts running play-by-play commentary on herself - she ten-stocked me straight once and still claimed she was going easy.
 

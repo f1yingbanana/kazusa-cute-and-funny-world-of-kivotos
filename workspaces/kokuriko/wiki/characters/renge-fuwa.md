@@ -1,12 +1,12 @@
 ---
-name: Renge Fuwa
+name: Fuwa Renge
 aliases: [Renge]
 summary: The Hyakkaryouran's noisy assault captain - quick to trust an illusion, quick to fire, and remarkably easy to read.
 relation: enemy
 learned: always known
 ---
 
-# Renge Fuwa
+# Fuwa Renge
 
 Every heroic troupe keeps one loud vanguard clutching a rifle. She embraced the smiling Ayame Azami painted without a moment's hesitation and took the unveiling hard when the canvas tore. Beneath my tome her sorrow proved sweetly ordinary: mourning the bright romance-manga youth she feared she had traded away for gunsmoke and sweat, the sort of ache she will undoubtedly soothe by charging into another firefight.
 

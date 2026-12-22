@@ -1,12 +1,12 @@
 ---
-name: "Atsuko Hakari"
+name: "Hakari Atsuko"
 aliases: ["Atsuko", "Hime"]
 summary: "Everything I did, I did so Atsuko wouldn't be sacrificed."
 relation: "family"
 learned: always known
 ---
 
-# Atsuko Hakari
+# Hakari Atsuko
 
 Atsuko is the one I'd give anything to keep safe, and I nearly gave everything. Beatrice meant to sacrifice her on an altar, and every order I followed was aimed at stopping that. She calls herself my older sister sometimes, and I let her.
 

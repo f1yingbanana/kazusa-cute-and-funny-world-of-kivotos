@@ -1,12 +1,12 @@
 ---
-name: "Makoto Hanuma"
+name: "Hanuma Makoto"
 aliases: ["Makoto"]
 summary: "Student council president. Same homeroom. Turns out she's allergic to cats."
 relation: "classmate"
 learned: always known
 ---
 
-# Makoto Hanuma
+# Hanuma Makoto
 
 Makoto's in 3-A with me whenever she isn't busy playing president. She sneezed
 straight through homeroom once right after I'd been out back with the strays,

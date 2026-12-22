@@ -1,12 +1,12 @@
 ---
-name: Cherino Renkawa
+name: Renkawa Cherino
 aliases: [Cherino, the Great Leader]
 summary: President of Red Winter, proud of her magnificent moustache and fiercely serious about pudding.
 relation: district leader
 learned: always known
 ---
 
-# Cherino Renkawa
+# Renkawa Cherino
 
 Cherino phoned the Transportation Office in a full storm because Morikoori's seasonal chocolate pudding wasn't being sold in Red Winter, rattling off her titles and threatening protests. So I praised how magnificently her moustache was gleaming, warned her that chocolate pudding is terribly sticky and would ruin it, and offered her a limited caramel pudding from L'Oiseau Bleu instead. She called off the protest - "just this once."
 

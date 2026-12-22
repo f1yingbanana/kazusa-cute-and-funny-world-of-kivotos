@@ -1,12 +1,12 @@
 ---
-name: Suzumi Morizuki
+name: Morizuki Suzumi
 aliases: [Suzumi, Suzumi-san]
 summary: A Vigilante Crew member who knows Kazusa's past and keeps it quiet.
 relation: acquaintance
 learned: always known
 ---
 
-# Suzumi Morizuki
+# Morizuki Suzumi
 
 Suzumi-san is polite, formal, and really serious about keeping watch over the alleys. She's in the Vigilante Crew and knows all four of us. I only found out later that she knows about Kazusa's past too, and she hasn't breathed a word of it.
 

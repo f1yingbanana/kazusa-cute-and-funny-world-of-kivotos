@@ -53,7 +53,7 @@ Helmet Gangsters have been hired by [[kaiser_corporation|Kaiser]] and have
 bought the services of [[kaiser_pmc|Kaiser PMC]] mercenaries; they have been
 hired alongside [[problem_solver_68]], and joined Black Market officers in a
 chase. The schools' police bodies treat them as everyday trouble.
-[[akemi-kurihama|Akemi Kurihama]], the Legendary Sukeban of the
+[[akemi-kurihama|Kurihama Akemi]], the Legendary Sukeban of the
 [[seven_prisoners]], wants revenge on the Helmet Gang that informed on her.
 
 ## In the stories

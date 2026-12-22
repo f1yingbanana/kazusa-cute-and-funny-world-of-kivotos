@@ -1,12 +1,12 @@
 ---
-name: "Nodoka Amami"
+name: "Amami Nodoka"
 aliases: ["Nodoka", "the girl with the telescope"]
 summary: "A suspended Red Winter second-year who keeps tabs on me through a telescope, and seems lonelier than she lets on."
 relation: "student"
 learned: always known
 ---
 
-# Nodoka Amami
+# Amami Nodoka
 
 Nodoka is a Red Winter second-year exiled out to the Former Institute with her childhood friend Shigure, spending her days watching the world through a telescope nearly as tall as she is. Whenever she spots something lovely, she gets desperate to share it with someone - and to my mild alarm, I've somehow landed on her list of lovely things, which she keeps blurting out in different ways right before begging me to erase it from my memory.
 

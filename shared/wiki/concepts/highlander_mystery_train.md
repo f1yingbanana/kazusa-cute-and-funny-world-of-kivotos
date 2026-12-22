@@ -18,20 +18,20 @@ One day a [[highlander_railroad_academy|Highlander]] freight train left its
 station with nobody in the cab, and its crew spent the rest of the day
 chasing it. The crew were the
 [[highlander_control_center|Central Control Center]] officers
-[[nozomi-tachibana|Nozomi]] and [[hikari-tachibana|Hikari Tachibana]] and
-their engineer for the run, [[aoba-utsumi|Aoba Utsumi]] of
+[[nozomi-tachibana|Nozomi]] and [[hikari-tachibana|Tachibana Hikari]] and
+their engineer for the run, [[aoba-utsumi|Utsumi Aoba]] of
 [[highlander_freight_logistics|Freight Logistics]], with [[sensei|Sensei]],
 whom Hikari had phoned for help. When Nozomi radioed ahead to have the train
 held, her call went out in the middle of a [[kronos_news_club|Kronos]] live
-stream, and [[shinon-kawaru|Shinon Kawaru]] and
-[[mai-kazamaki|Mai Kazamaki]] told all of Kivotos that the train carried
+stream, and [[shinon-kawaru|Kawaru Shinon]] and
+[[mai-kazamaki|Kazamaki Mai]] told all of Kivotos that the train carried
 something that could change its fortunes.
 
 Half the underworld came after it: the [[vroom_vroom_race_association]],
 street thugs, [[helmet_gang]] members, a modified tank and crews from the
 [[black_market_district|Black Market]], whose rocket hit the Kronos
 helicopter on air. The train crossed the [[gehenna_district|Gehenna
-district]], where [[iori-shiromi|Iori Shiromi]] of the
+district]], where [[iori-shiromi|Shiromi Iori]] of the
 [[prefect_team]] helped clear Black Market raiders off its roof. In the end
 the cargo, a client's consignment and no treasure for the taking, reached the
 delivery station on time and unharmed, though the train and the track were

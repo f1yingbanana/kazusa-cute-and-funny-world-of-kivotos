@@ -1,12 +1,12 @@
 ---
-name: "Maki Konuri"
+name: "Konuri Maki"
 aliases: ["Maki"]
 summary: "Veritas's digital artist, my decoy partner."
 relation: "raid partner"
 learned: always known
 ---
 
-# Maki Konuri
+# Konuri Maki
 
 Maki's Veritas's resident artist and loves electromagnetic pulses as much as we do, so we hit it off right away! She and I ran decoy duty for the Mirror raid - sprinting the route Akane chased while Veritas fed her fake camera footage, then waiting in the dark together once the shutters dropped. She talks super casually and didn't tell me to shut up once while I explained the shutter timers!
 

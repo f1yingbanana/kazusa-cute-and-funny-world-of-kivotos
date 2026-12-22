@@ -1,12 +1,12 @@
 ---
-name: Himari Akeboshi
+name: Akeboshi Himari
 aliases: [Himari]
 summary: "The Task Force's president and Millennium's self-styled delicate genius: brilliant, frail, theatrical, and much more nervous than she lets on."
 relation: student
 learned: always known
 ---
 
-# Himari Akeboshi
+# Akeboshi Himari
 
 Himari introduces herself with a new title every time, each one longer than the
 last, and I've stopped trying to keep count. Under the "flowers on windswept

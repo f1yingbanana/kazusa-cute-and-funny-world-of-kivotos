@@ -1,5 +1,5 @@
 ---
-name: "Haruka Igusa"
+name: "Igusa Haruka"
 aliases: ["Haruka"]
 summary:
   "My classmate Haruka! Quiet, a tiny bit gloomy, and the best gardener I know!"
@@ -7,7 +7,7 @@ relation: "friend"
 learned: always known
 ---
 
-# Haruka Igusa
+# Igusa Haruka
 
 Haruka sits near me in 1-B, and she's got the greenest thumb in all of Gehenna! She helps out in our vegetable garden and keeps apologizing the whole time. Whenever I bring her homemade snacks to say thank you, she says she isn't hungry - maybe the next batch'll be the lucky one!
 

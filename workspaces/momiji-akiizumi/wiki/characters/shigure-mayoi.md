@@ -1,12 +1,12 @@
 ---
-name: "Shigure Mayoi"
+name: "Mayoi Shigure"
 aliases: ["Shigure"]
 summary: "No. 227's quiet second, who helped ambush us for the manuscript."
 relation: "suspended ally"
 learned: always known
 ---
 
-# Shigure Mayoi
+# Mayoi Shigure
 
 Shigure's the other student of No. 227, and the quieter one. She came with
 Nodoka to ambush us in the snowfields, wanting the manuscript sold to President

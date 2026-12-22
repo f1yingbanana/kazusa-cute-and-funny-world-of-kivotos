@@ -1,12 +1,12 @@
 ---
-name: "Tomoe Sashiro"
+name: "Sashiro Tomoe"
 aliases: ["Tomoe"]
 summary: "Secretariat officer who waves medals around and still loses to us in the snow."
 relation: "Secretariat, opponent"
 learned: always known
 ---
 
-# Tomoe Sashiro
+# Sashiro Tomoe
 
 Secretary General of the Secretariat Office, who literally stood out in the
 snowfields trying to bribe me with the President's Mustache Medal so we'd stick

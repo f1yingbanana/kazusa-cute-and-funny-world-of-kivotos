@@ -1,5 +1,5 @@
 ---
-name: "Moe Kazekura"
+name: "Kazekura Moe"
 aliases: ["the fireworks kid", "Moe"]
 summary:
   "Half the calls at the Kousagi box are fireworks over Usagi Park. Know
@@ -8,7 +8,7 @@ relation: "known suspect"
 learned: always known
 ---
 
-# Moe Kazekura
+# Kazekura Moe
 
 Every other complaint hitting the Kousagi box is "fireworks over
 [[usagi_park|Usagi Park]] again." Obviously it's that RABBIT kid with the

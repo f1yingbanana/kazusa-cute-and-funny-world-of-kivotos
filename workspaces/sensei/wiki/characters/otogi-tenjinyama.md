@@ -1,12 +1,12 @@
 ---
-name: Otogi Tenjinyama
+name: Tenjinyama Otogi
 aliases: [Otogi, FOX 4]
 summary: FOX's sniper, who chats up anyone effortlessly while keeping a quiet streak of loneliness well hidden.
 relation: student in my charge
 learned: always known
 ---
 
-# Otogi Tenjinyama
+# Tenjinyama Otogi
 
 Otogi is one of the easiest students in Kivotos to get along with and one of the trickiest to actually read. She'll stroll into a room and walk out with a book from a total stranger, or chat with a shop clerk for ten minutes and come away with free samples and a MomoTalk ID, making all of it look completely natural. It's a real social instinct, and she uses it both to make people like her and to keep everyone at arm's length without anyone spotting the difference.
 

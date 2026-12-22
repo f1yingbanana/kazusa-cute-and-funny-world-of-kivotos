@@ -1,5 +1,5 @@
 ---
-name: "Wakamo Kosaka"
+name: "Kosaka Wakamo"
 aliases: ["Wakamo"]
 summary:
   "The fox from the Seven Prisoners whom we bumped into at a gate on Valentine's Day."
@@ -7,7 +7,7 @@ relation: "someone I met once"
 learned: always known
 ---
 
-# Wakamo Kosaka
+# Kosaka Wakamo
 
 Wakamo's that fox who broke out of the Corrections Bureau. I only met her once at a gate on Valentine's Day, and she wasn't what I expected at all - super nervous and fierce, rushing just to tell one specific person how she felt! Captain Mine let her pass, so I cheered her on too!
 

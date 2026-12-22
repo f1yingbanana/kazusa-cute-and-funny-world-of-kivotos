@@ -1,12 +1,12 @@
 ---
-name: "Sena Himuro"
+name: "Himuro Sena"
 aliases: ["Sena"]
 summary: "President of the Emergency Medicine Club. Calls patients 'bodies,' yet pulled Sensei straight out of the fire."
 relation: "dependable oddity"
 learned: always known
 ---
 
-# Sena Himuro
+# Himuro Sena
 
 Sena runs the [[emergency_medicine_club]], completely outside Gehenna's faction
 games - which is precisely why I rely on her. When Trinity handed over the

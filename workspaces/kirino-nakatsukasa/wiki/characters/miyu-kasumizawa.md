@@ -1,12 +1,12 @@
 ---
-name: "Miyu Kasumizawa"
+name: "Kasumizawa Miyu"
 aliases: ["Miyu"]
 summary: "RABBIT's shy sniper. Fubuki handled her interrogation and told me all about it afterward."
 relation: "RABBIT sniper"
 learned: always known
 ---
 
-# Miyu Kasumizawa
+# Kasumizawa Miyu
 
 I didn't question her myself - Fubuki took her turn in the interrogation room and filled me in afterward. Fubuki actually tried recruiting her to Public Safety with promises of donuts and zero work, and Miyu still said she'd rather go back to hanging out with bugs! I can sort of respect liking bugs, though turning down free donuts completely baffles me.
 

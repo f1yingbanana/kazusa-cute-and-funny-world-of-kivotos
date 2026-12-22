@@ -1,12 +1,12 @@
 ---
-name: "Reisa Uzawa"
+name: "Uzawa Reisa"
 aliases: ["Reisa", "the Knight Errant"]
 summary: "She hunts my Boss with the devotion of a knight errant. How romantic."
 relation: "worthy foe"
 learned: always known
 ---
 
-# Reisa Uzawa
+# Uzawa Reisa
 
 Reisa hunts Boss Cath Palug up and down the halls of [[trinity_dorm]] with all the devotion of a wandering knight errant - a brand-new title every morning, the exact same quarry every night. How could anyone call that anything less than romance? Whenever she marches past I give her a solemn salute, and she always salutes straight back looking slightly bewildered.
 

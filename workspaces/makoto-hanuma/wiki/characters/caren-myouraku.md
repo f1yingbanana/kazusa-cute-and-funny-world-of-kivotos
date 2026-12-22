@@ -1,12 +1,12 @@
 ---
-name: "Caren Myouraku"
+name: "Myouraku Caren"
 aliases: ["Caren"]
 summary: "Mayumi's assistant, who tried to talk sense into me when I wasn't myself."
 relation: "League assistant"
 learned: always known
 ---
 
-# Caren Myouraku
+# Myouraku Caren
 
 Caren's Mayumi's right hand in the Heritage League. When I wasn't myself during
 the broadcast, she and Mayumi actually tried to reason with me - and couldn't get

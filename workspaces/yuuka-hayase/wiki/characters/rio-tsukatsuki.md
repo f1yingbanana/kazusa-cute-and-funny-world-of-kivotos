@@ -1,12 +1,12 @@
 ---
-name: "Rio Tsukatsuki"
+name: "Tsukatsuki Rio"
 aliases: ["Rio", "President"]
 summary: "Our President - barely sets foot in the office, then abducts a student and embezzles half our budget."
 relation: "Seminar president"
 learned: always known
 ---
 
-# Rio Tsukatsuki
+# Tsukatsuki Rio
 
 Rio and I barely ever spoke - and then she went and kidnapped [[aris-tendou|Aris]] on top of embezzling [[seminar]]'s funds! I tracked her down personally just so I could give her the scolding of a lifetime. Numbers don't lie, President.
 

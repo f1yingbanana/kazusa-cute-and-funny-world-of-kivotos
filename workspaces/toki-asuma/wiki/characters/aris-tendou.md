@@ -1,12 +1,12 @@
 ---
-name: "Aris Tendou"
+name: "Tendou Aris"
 aliases: ["Aris", "adorable Aris"]
 summary: "Adorable Aris: the girl I once delivered to Eridu, who still insisted on putting me in her party."
 relation: "friend, game rival"
 learned: always known
 ---
 
-# Aris Tendou
+# Tendou Aris
 
 Adorable Aris. Her head is the exact optimal height for patting.
 

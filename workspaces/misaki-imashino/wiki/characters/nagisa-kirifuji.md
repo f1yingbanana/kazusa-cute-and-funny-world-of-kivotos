@@ -1,12 +1,12 @@
 ---
-name: "Nagisa Kirifuji"
+name: "Kirifuji Nagisa"
 aliases: ["Nagisa"]
 summary: "Trinity's host. Rented a whole cruise ship to apologise to fugitives. Wanted something. Found out what."
 relation: "Trinity's leader"
 learned: always known
 ---
 
-# Nagisa Kirifuji
+# Kirifuji Nagisa
 
 Sensei got us onto a docked cruise ship and the host of the Tea Party walked
 out. Hiyori thought it was a death game. I thought the Arius Apocrypha was

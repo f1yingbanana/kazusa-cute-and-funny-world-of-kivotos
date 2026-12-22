@@ -1,5 +1,5 @@
 ---
-name: "Hinata Wakaba"
+name: "Wakaba Hinata"
 aliases: ["Hinata"]
 summary:
   "A Sister who carried a ruined scripture into my library and trusts me. I told her what I couldn't do, and who could."
@@ -7,7 +7,7 @@ relation: "a Sister who came to me"
 learned: always known
 ---
 
-# Hinata Wakaba
+# Wakaba Hinata
 
 Hinata-san is the Sister who laid a pile of scripture scraps right on my desk
 and asked what on earth to do. She's clumsy and completely earnest, so I

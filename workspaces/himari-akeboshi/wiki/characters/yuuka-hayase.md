@@ -1,12 +1,12 @@
 ---
-name: Yuuka Hayase
+name: Hayase Yuuka
 aliases: [Yuuka]
 summary: Seminar's treasurer - confiscates my gadgets, scolded Rio right back into office, and still has plenty left to say.
 relation: Seminar's treasurer
 learned: always known
 ---
 
-# Yuuka Hayase
+# Hayase Yuuka
 
 Yuuka guards Millennium's purse strings, impounds anything remotely illegal,
 weeps over receipts, and has stiffer spine than the rest of Seminar combined.

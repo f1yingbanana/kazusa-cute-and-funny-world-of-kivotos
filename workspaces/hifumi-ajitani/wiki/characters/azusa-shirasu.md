@@ -1,12 +1,12 @@
 ---
-name: "Azusa Shirasu"
+name: "Shirasu Azusa"
 aliases: ["Azusa", "Azusa-chan"]
 summary: "My closest friend! Her favorite is Skullman, and that's totally okay!"
 relation: "closest friend"
 learned: always known
 ---
 
-# Azusa Shirasu
+# Shirasu Azusa
 
 Azusa-chan is my closest friend! Her favorite is Skullman instead of Peroro, which, okay, stings just a tiny bit, but that's totally fine, really! Whenever anything [[momo_friends|MomoFriends]] is happening, I invite her first. More than anything, I just want her to have an ordinary, happy life here with us.
 

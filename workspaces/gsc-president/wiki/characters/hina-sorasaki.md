@@ -1,12 +1,12 @@
 ---
-name: Hina Sorasaki
+name: Sorasaki Hina
 aliases: [Hina, the Head Prefect]
 summary: Gehenna's Head Prefect, blamed for everything under the sun and plainly running on fumes.
 relation: district official
 learned: always known
 ---
 
-# Hina Sorasaki
+# Sorasaki Hina
 
 I've never spoken to Hina face to face, though I know her plenty well from her paperwork: she delegated the extradition of Gehenna students arrested in Trinity straight to Ayumu cleanly, and she keeps a whole district from flying apart while her own chairman blames her for the weather. On a remote call with Makoto, I agreed right along about how incompetent the Head Prefect must be - and didn't mean a single word of it.
 

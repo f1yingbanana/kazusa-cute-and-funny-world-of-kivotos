@@ -1,5 +1,5 @@
 ---
-name: "Haruka Igusa"
+name: "Igusa Haruka"
 aliases: ["Igusa", "the shotgun girl"]
 summary:
   "Problem Solver 68's shotgunner. Blasted me in the back in Abydos - I owe her one."
@@ -7,9 +7,9 @@ relation: "payback"
 learned: always known
 ---
 
-# Haruka Igusa
+# Igusa Haruka
 
-Haruka Igusa popped out of nowhere behind our cordon in Abydos, yelling about something being unforgivable, and flattened half my squad. I caught a faceful of pellets from behind. Still don't get how somebody who apologizes for breathing hits that hard, and frankly I hate thinking about it.
+Igusa Haruka popped out of nowhere behind our cordon in Abydos, yelling about something being unforgivable, and flattened half my squad. I caught a faceful of pellets from behind. Still don't get how somebody who apologizes for breathing hits that hard, and frankly I hate thinking about it.
 
 ## Notes
 

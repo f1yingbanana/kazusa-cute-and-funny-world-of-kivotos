@@ -1,6 +1,7 @@
 ---
-name: Niya Amachi
-aliases: [Niya, Amachi Niya, 天地 ニヤ, the Non-Working President]
+name: Amachi Niya
+short_name: Niya
+aliases: [Niya, Niya Amachi, 天地 ニヤ, the Non-Working President]
 summary: President of Hyakkiyako's Yin-Yang Club, the laid-back schemer at the center of the academy's politics.
 home: room_niya
 in:
@@ -10,7 +11,7 @@ known:
   everyone: heard of
 ---
 
-# Niya Amachi
+# Amachi Niya
 
 Niya is a third-year at [[hyakkiyako_school|Hyakkiyako Alliance Academy]] and president of the [[yin_yang_club]]. On paper, she holds one of the most delicate seats in the academy: keeping peace across a district built on the uneasy coexistence of dozens of independent clubs and factions. In practice, she offloads nearly all the work onto her vice president, [[kaho-kuwakami|Kaho]], spoils her underclassmen, and spends the rest of her afternoons nudging situations into whatever shape entertains her most. She laughs "Nyahaha!", hides half her expressions behind a folding fan, and delivers dramatic apologies nobody believes for a second.
 

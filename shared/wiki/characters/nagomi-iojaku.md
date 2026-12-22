@@ -1,6 +1,7 @@
 ---
-name: Nagomi Iojaku
-aliases: [五百雀 ナゴミ, Nagomi]
+name: Iojaku Nagomi
+short_name: Nagomi
+aliases: [Nagomi Iojaku, 五百雀 ナゴミ, Nagomi]
 home: peep_syndicate_den
 summary: Kindergartener in the Peep Syndicate, a little gang that bullied a valley resort town outside Shanhaijing; carries a rocket launcher and a grudge against everyone.
 in:
@@ -11,11 +12,11 @@ known:
   xuanwu_merchant_association: heard of
 ---
 
-# Nagomi Iojaku
+# Iojaku Nagomi
 
 One of the three kindergarteners of the [[peep_syndicate|Peep Syndicate]],
-with its leader [[suiko-takanosu|Suiko Takanosu]] and
-[[youko-utou|Youko Utou]]. The gang turned up on its own in the
+with its leader [[suiko-takanosu|Takanosu Suiko]] and
+[[youko-utou|Utou Youko]]. The gang turned up on its own in the
 [[shanhaijing_valley_resort|valley resort town]] just outside Shanhaijing,
 claimed it as a base and bullied its shopping street until a party from
 Shanhaijing helped the merchants drive them off. The three got away and are

@@ -8,4 +8,4 @@ Out-and-out con artists. First they ran the Daikichiden shrine scam that dragged
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): We watched Mutsuki of Problem Solver 68 secretly record Goro Kamejima bragging that Kivotos is full of idiots and upload the clip live.
+- 2026-11-01 (seen it, sure): We watched Mutsuki of Problem Solver 68 secretly record Kamejima Goro bragging that Kivotos is full of idiots and upload the clip live.

@@ -1,12 +1,12 @@
 ---
-name: "Sumire Otohana"
+name: "Otohana Sumire"
 aliases: ["Sumire"]
 summary: "The training-club coach who argued with me all the way up a mountain."
 relation: "acquaintance"
 learned: always known
 ---
 
-# Sumire Otohana
+# Otohana Sumire
 
 Sumire insists the outdoors gives you something a screen never can, while I
 swear a screen gives you way more! We argued about it nonstop until an actual

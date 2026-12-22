@@ -1,8 +1,10 @@
 ---
-name: Kaguya Urushibara
+name: Urushibara Kaguya
+short_name: Kaguya
 aliases:
   - Kaguya
   - 漆原 カグヤ
+  - Kaguya Urushibara
 summary: "Head of Shanhaijing's Peking Opera Club, a devoted keeper of tradition and proper process."
 home: room_kaguya
 in:
@@ -13,7 +15,7 @@ known:
   red_winter_office: heard of
 ---
 
-# Kaguya Urushibara
+# Urushibara Kaguya
 
 Kaguya leads the [[peking_opera_club]] at the [[shanhaijing_opera_house]]. She believes tradition is kept by rules. She once deeply respected [[kisaki-ryuuge]], but began to doubt her when she noticed Kisaki pushing to change tradition. [[kai-shintani]] used her idealism to get a new opera written; Kaguya brought Kai back to Shanhaijing to be re-imprisoned through proper process.
 

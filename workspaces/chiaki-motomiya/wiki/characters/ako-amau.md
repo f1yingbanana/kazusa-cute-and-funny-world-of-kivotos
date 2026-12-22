@@ -1,12 +1,12 @@
 ---
-name: "Ako Amau"
+name: "Amau Ako"
 aliases: ["Ako"]
 summary: "A Prefect Team officer and Hina's closest helper."
 relation: "rival's officer"
 learned: always known
 ---
 
-# Ako Amau
+# Amau Ako
 
 Ako's Hina's right-hand officer on the Prefect Team! Whenever the Society pulls something outrageous, she's one of the first charging onto the scene - so she's accidentally photobombed half my archive by now! We've never really sat down and chatted, though.
 

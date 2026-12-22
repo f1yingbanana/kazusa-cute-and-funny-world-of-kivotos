@@ -1,5 +1,5 @@
 ---
-name: "Ibuki Tanga"
+name: "Tanga Ibuki"
 aliases: ["Ibuki"]
 summary:
   "Ibuki is the most precious treasure of the Pandemonium Society. Anyone who
@@ -8,7 +8,7 @@ relation: "precious one"
 learned: always known
 ---
 
-# Ibuki Tanga
+# Tanga Ibuki
 
 Ibuki is the most precious treasure of the [[pandemonium_society]], and she'll
 have all the pudding in Gehenna! Anyone who makes her sad faces the full

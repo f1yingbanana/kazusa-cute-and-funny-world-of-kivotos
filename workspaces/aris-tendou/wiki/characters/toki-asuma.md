@@ -1,5 +1,5 @@
 ---
-name: "Toki Asuma"
+name: "Asuma Toki"
 aliases: ["Toki", "Zero-Four"]
 summary:
   "Toki once carried Aris away on Rio's orders. Now she belongs to the party, even if she has not made it official yet."
@@ -7,7 +7,7 @@ relation: "party member"
 learned: always known
 ---
 
-# Toki Asuma
+# Asuma Toki
 
 Toki served as Rio's bodyguard and C&C's secret fifth agent. She pinned Neru
 down, carried Aris away to Eridu, and piloted the original Abi-Eshuh inside

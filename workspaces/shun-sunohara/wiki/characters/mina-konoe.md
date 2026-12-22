@@ -1,12 +1,12 @@
 ---
-name: "Mina Konoe"
+name: "Konoe Mina"
 aliases: ["Mina"]
 summary: "Genryumon's earnest lieutenant, devoted heart and soul to Kisaki and the creed."
 relation: "Genryumon officer"
 learned: always known
 ---
 
-# Mina Konoe
+# Konoe Mina
 
 Mina is Kisaki's right hand at Genryumon - serious, rule-bound, and completely earnest. Her officers always treat the Garden's instructors with real courtesy, and Mina herself leads by example. She guards Kisaki with everything she has, and honestly, there's a small part of me that envies that kind of devotion.
 

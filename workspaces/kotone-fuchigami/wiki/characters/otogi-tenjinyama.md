@@ -1,5 +1,5 @@
 ---
-name: "Otogi Tenjinyama"
+name: "Tenjinyama Otogi"
 aliases: ["Otogi", "the bridge voice"]
 summary:
   "A late-night voice on the band with trains passing overhead who talks with me like we've been friends for years."
@@ -7,7 +7,7 @@ relation: "radio friend"
 learned: always known
 ---
 
-# Otogi Tenjinyama
+# Tenjinyama Otogi
 
 Otogi always comes on the air late, with trains rattling overhead and open wind humming underneath, so I'm fairly sure she's transmitting from a bridge somewhere in Kousagi. Her radio rig sounds cleaner than mine because she maintains it herself. Best of all, she asks thoughtful questions and actually pauses to listen to the answer. I still have no idea what she does during the day; she sidesteps that question with real grace.
 

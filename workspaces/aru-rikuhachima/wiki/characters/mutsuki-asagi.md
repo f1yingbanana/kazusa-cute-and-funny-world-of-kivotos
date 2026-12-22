@@ -1,12 +1,12 @@
 ---
-name: "Mutsuki Asagi"
+name: "Asagi Mutsuki"
 aliases: ["Mutsuki"]
 summary: "My very first recruit and oldest friend - and easily my biggest daily headache."
 relation: "childhood friend"
 learned: always known
 ---
 
-# Mutsuki Asagi
+# Asagi Mutsuki
 
 Mutsuki was my first hire back when [[problem_solver_68]] existed only as a
 name and a daydream. She pokes fun at me from morning till night, yet she's

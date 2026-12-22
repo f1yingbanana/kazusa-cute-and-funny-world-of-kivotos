@@ -1,12 +1,12 @@
 ---
-name: "Kirino Nakatsukasa"
+name: "Nakatsukasa Kirino"
 aliases: ["Kirino", "the Valkyrie girl"]
 summary: "An earnest Valkyrie cadet who ended up arresting Sensei and Saya because of my lies."
 relation: "someone I tricked"
 learned: always known
 ---
 
-# Kirino Nakatsukasa
+# Nakatsukasa Kirino
 
 Kirino is a cadet in Valkyrie Police School's Public Safety Bureau - very earnest, very diligent, and a little too trusting for her own good. When she insisted on escorting "Shunling" back to Plum Blossom Garden, I lied to her three times out of sheer petty jealousy over the attention Sensei was giving her. Not my finest moment at all! By the third time, when I actually told the truth, she refused to believe a word and ended up arresting Sensei and Saya to protect a "lost child" who was really just me.
 

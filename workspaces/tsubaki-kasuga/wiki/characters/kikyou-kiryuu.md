@@ -1,12 +1,12 @@
 ---
-name: "Kikyou Kiryuu"
+name: "Kiryuu Kikyou"
 aliases: ["Kikyou"]
 summary: "A sharp Hyakkaryouran officer carrying a heavy weight, whom I stood beside at the Lantern Festival when Nagusa spoke."
 relation: "Hyakkaryouran officer"
 learned: always known
 ---
 
-# Kikyou Kiryuu
+# Kiryuu Kikyou
 
 I don't know Kikyou very well yet. I know she stepped up to fight Shuro during the Lantern Festival and stood right beside us when Nagusa shared her truth and Shuro's tome exposed her secret fear. She's the one who called Renge about the contest too, and she looked like somebody holding back way more exhaustion than she ever lets show.
 

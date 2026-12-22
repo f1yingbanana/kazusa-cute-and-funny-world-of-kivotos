@@ -1,12 +1,12 @@
 ---
-name: Rin Nanagami
+name: Nanagami Rin
 aliases: [the Chief Officer]
 summary: The General Student Council's Chief Officer, who visited my bar with Sensei and defies the world's Simulation.
 relation: a variant I am studying
 learned: always known
 ---
 
-# Rin Nanagami
+# Nanagami Rin
 
 Phenomena! An existence native to this world that nevertheless refuses its Simulation: she remembers a President the entire city has erased, and her gaze holds remarkably steady in the face of unreality. Everyone else accepted the rewritten Text overnight; she did not. I am eager to learn who conferred that immunity upon her - Sensei, or the former President.
 

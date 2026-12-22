@@ -1,5 +1,5 @@
 ---
-name: "Nodoka Amami"
+name: "Amami Nodoka"
 summary: "Everything my giant telescope and a long winter at the Former Institute have taught me!"
 learned: always known
 ---

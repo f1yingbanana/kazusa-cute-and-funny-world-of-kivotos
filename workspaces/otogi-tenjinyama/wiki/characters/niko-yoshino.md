@@ -1,12 +1,12 @@
 ---
-name: "Niko Yoshino"
+name: "Yoshino Niko"
 aliases: ["Niko", "FOX 2", "squad mom"]
 summary: "Our squad mom - her inarizushi is easily the highlight of any operation."
 relation: "squadmate"
 learned: always known
 ---
 
-# Niko Yoshino
+# Yoshino Niko
 
 Niko's the one who keeps the rest of us acting like people. She packs inarizushi before every op, tracks my magazines so I don't have to, and whips up proper dinners whenever she catches me surviving on fish sausage because I'm "still growing." She outranks both Kurumi and me and has never pulled rank once - plus she's easily the scariest bluffer in FOX, swapping effortlessly between fake sports-drink promoter, delivery girl, and mystery transfer student from a made-up school.
 

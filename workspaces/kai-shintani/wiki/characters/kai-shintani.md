@@ -1,5 +1,5 @@
 ---
-name: Kai Shintani
+name: Shintani Kai
 aliases: [me]
 summary: "The truths I carry in my head that Shanhaijing erased: my sudden expulsion, my unfinished potion, and the cure I left behind."
 relation: myself

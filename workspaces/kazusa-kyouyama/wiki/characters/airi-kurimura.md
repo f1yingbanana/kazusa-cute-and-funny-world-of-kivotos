@@ -1,5 +1,5 @@
 ---
-name: Airi Kurimura
+name: Kurimura Airi
 aliases: [Airi]
 summary: The gentlest of us, and honestly the reason the club holds together. Always orders the mint chocolate parfait.
 relation: close friend

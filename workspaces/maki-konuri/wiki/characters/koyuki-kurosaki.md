@@ -1,12 +1,12 @@
 ---
-name: "Koyuki Kurosaki"
+name: "Kurosaki Koyuki"
 aliases: ["Koyuki"]
 summary: "Seminar's infamous escape artist and my partner in mischief."
 relation: "partner in mischief"
 learned: always known
 ---
 
-# Koyuki Kurosaki
+# Kurosaki Koyuki
 
 Koyuki and I are totally cut from the same cloth - everyone in Veritas compares
 us nonstop, and honestly, they're not wrong. She knows every camera blind spot

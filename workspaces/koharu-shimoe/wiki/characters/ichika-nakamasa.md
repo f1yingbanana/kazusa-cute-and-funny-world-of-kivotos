@@ -1,12 +1,12 @@
 ---
-name: "Ichika Nakamasa"
+name: "Nakamasa Ichika"
 aliases: ["Ichika", "Ichika-senpai"]
 summary: "A Task Force senior who smiles a lot and carried my secret package to Mika-sama."
 relation: "Task Force senior"
 learned: always known
 ---
 
-# Ichika Nakamasa
+# Nakamasa Ichika
 
 Ichika-senpai's the one Task Force senior who actually chats with us juniors,
 and the one always stuck stopping President Tsurugi from smashing walls. She

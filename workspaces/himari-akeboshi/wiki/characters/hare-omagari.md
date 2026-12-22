@@ -1,12 +1,12 @@
 ---
-name: Hare Omagari
+name: Omagari Hare
 aliases: [Hare]
 summary: Veritas's resident builder, powered by Frenzy MAX and mastermind of the Seminar storage raid.
 relation: Veritas junior
 learned: always known
 ---
 
-# Hare Omagari
+# Omagari Hare
 
 Hare builds Veritas's gadgets, runs entirely on Frenzy MAX, and orchestrated
 the raid on Seminar's contraband storage to rescue my Mirror. While I was

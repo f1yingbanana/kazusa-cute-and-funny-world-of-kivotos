@@ -1,5 +1,5 @@
 ---
-name: "Serina Sumi"
+name: "Sumi Serina"
 aliases: ["Serina", "Serina-senpai"]
 summary:
   "Serina-senpai's the absolute best ward partner! We always cover each other's backs!"
@@ -7,7 +7,7 @@ relation: "fellow Knight"
 learned: always known
 ---
 
-# Serina Sumi
+# Sumi Serina
 
 Serina-senpai's the best partner on the ward! We run rounds side by side, and whenever things turn chaotic out there we've got each other's backs. She vanishes out of thin air sometimes, though - bet she's sneaking off to check on [[sensei]]'s health again!
 

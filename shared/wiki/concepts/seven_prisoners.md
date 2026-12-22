@@ -33,5 +33,5 @@ ten-thousand-year ginseng ([[ginseng_smuggling_incident]]), and her return to
 Shanhaijing ended with her caught again ([[moonlight_dream_exchange]],
 [[tyke_syndrome_outbreak]]). Akemi came after the Helmet Gang at its Outlaw
 Beach festival and was fought off ([[arius_beach_festival]]). Valkyrie's Konoka
-suspected Kyoko Mitsui of prowling round her lodge during the Tsuchinoko hunt,
+suspected Mitsui Kyoko of prowling round her lodge during the Tsuchinoko hunt,
 without proof ([[tsuchinoko_hunt]]).

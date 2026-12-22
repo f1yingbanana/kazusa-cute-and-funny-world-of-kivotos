@@ -1,5 +1,5 @@
 ---
-name: "Serika Kuromi"
+name: "Kuromi Serika"
 aliases: ["Serika", "Serika-chan"]
 summary:
   "We both care way too much about Abydos's future - Serika-chan just yells louder about it."
@@ -7,7 +7,7 @@ relation: "fellow first-year"
 learned: always known
 ---
 
-# Serika Kuromi
+# Kuromi Serika
 
 Serika-chan works more part-time shifts than is healthy and never once complains about where her paycheck goes. She got mad at me when I brought [[sensei]] in on the debt, though I'd still make the exact same call - we want the same future for Abydos, even when we bicker over how to get there.
 

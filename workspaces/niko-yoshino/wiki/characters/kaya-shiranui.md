@@ -1,12 +1,12 @@
 ---
-name: "Kaya Shiranui"
+name: "Shiranui Kaya"
 aliases: ["Kaya", "the Chief of Defense", "Inmate 1192"]
 summary: "Promised to bring SRT back and used us cleanly. I saw through her smile and went along anyway."
 relation: "the one we worked for"
 learned: always known
 ---
 
-# Kaya Shiranui
+# Shiranui Kaya
 
 Kaya was breezy, theatrical, and always quick to pour tea, handing Yukino the single promise she was starving to hear: that SRT would return. She picked FOX because she knew how desperately we wanted something, and she knew exactly which of us wanted it most. She smiled at Sensei claiming to be RABBIT's ally while plotting to scoop them up, and the truly unsettling part is that I think she genuinely believes only a "superhuman" can save Kivotos.
 

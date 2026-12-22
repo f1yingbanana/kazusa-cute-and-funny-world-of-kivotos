@@ -1,5 +1,5 @@
 ---
-name: "Cherino Renkawa"
+name: "Renkawa Cherino"
 aliases: ["the President", "President Cherino"]
 summary:
   "Her Office signs off our commissions. One day she'll say it was good work."
@@ -7,7 +7,7 @@ relation: "president"
 learned: always known
 ---
 
-# Cherino Renkawa
+# Renkawa Cherino
 
 President Cherino's Office sends our commissions up the mountain, and I carry
 every finished job back down in person. She's the one who hands out medals

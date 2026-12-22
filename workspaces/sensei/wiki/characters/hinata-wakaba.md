@@ -1,12 +1,12 @@
 ---
-name: Hinata Wakaba
+name: Wakaba Hinata
 aliases: [Hinata]
 summary: The Sisterhood's strongest Sister, who manages the cathedral's supplies and never lets anyone else lift a box.
 relation: student
 learned: always known
 ---
 
-# Hinata Wakaba
+# Wakaba Hinata
 
 Hinata is a third-year Sister at Trinity who runs the cathedral's keys,
 crates and storerooms. She's earnest, polite to a fault, and apologises before

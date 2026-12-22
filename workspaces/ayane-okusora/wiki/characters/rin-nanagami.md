@@ -1,12 +1,12 @@
 ---
-name: "Rin Nanagami"
+name: "Nanagami Rin"
 aliases: ["Rin", "Chief Officer"]
 summary: "Chief Officer of the General Student Council, and our captain aboard the Ark expedition."
 relation: "commander I served under"
 learned: always known
 ---
 
-# Rin Nanagami
+# Nanagami Rin
 
 I'd only ever seen her name printed at the top of General Student Council memos. Then during the Chroma crisis she held Kivotos together from SCHALE even with her own authority suspended, and captained Utnapishtim's Ship in that long coat.
 

@@ -1,12 +1,12 @@
 ---
-name: "Seia Yurizono"
+name: "Yurizono Seia"
 aliases: ["Seia"]
 summary: "Trinity's Tea Party lady. Looks fragile. Isn't. Good partner on a job."
 relation: "partner"
 learned: always known
 ---
 
-# Seia Yurizono
+# Yurizono Seia
 
 Seia came to the Expo with Sensei as Trinity's Tea Party rep and went poking
 around where she shouldn't, so I caught her listening in on some gangsters and

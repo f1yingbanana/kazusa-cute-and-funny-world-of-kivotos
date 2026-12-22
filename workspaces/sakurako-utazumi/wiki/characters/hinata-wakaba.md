@@ -1,5 +1,5 @@
 ---
-name: "Hinata Wakaba"
+name: "Wakaba Hinata"
 aliases: ["Hinata", "Sister Hinata"]
 summary:
   "A pillar of the Sisterhood and a gentle friend - though duties keep us from talking nearly as much as I'd like."
@@ -7,7 +7,7 @@ relation: "Sister and friend"
 learned: always known
 ---
 
-# Hinata Wakaba
+# Wakaba Hinata
 
 Hinata is an immense help to the [[sisterhood]] and a genuinely kind friend, even if my schedule keeps us from chatting nearly as often as I'd wish. We also stood side by side against Iridescent Hieronymus.
 

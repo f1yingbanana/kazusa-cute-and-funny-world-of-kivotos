@@ -1,5 +1,5 @@
 ---
-name: "Mimori Mizuha"
+name: "Mizuha Mimori"
 summary: "What I learn from walking Hyakkiyako's streets every week, and the simple truth behind my 'mind reading'."
 learned: always known
 ---

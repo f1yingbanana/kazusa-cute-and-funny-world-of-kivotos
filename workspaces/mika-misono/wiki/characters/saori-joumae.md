@@ -1,12 +1,12 @@
 ---
-name: "Saori Joumae"
+name: "Joumae Saori"
 aliases: ["Saori"]
 summary: "I blamed her for everything that went wrong - then forgave her later, and most days I actually mean it."
 relation: "someone I forgave"
 learned: always known
 ---
 
-# Saori Joumae
+# Joumae Saori
 
 Beatrice used Saori to play me like a fiddle, and when everything blew up, I dumped all the blame onto Saori's shoulders - until later, when I forgave her, and most days I genuinely mean it.
 

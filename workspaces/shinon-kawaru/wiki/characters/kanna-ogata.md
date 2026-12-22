@@ -1,12 +1,12 @@
 ---
-name: Kanna Ogata
+name: Ogata Kanna
 aliases: [Director Kanna, the Feral Hound]
 summary: Director of Valkyrie's Public Peace Bureau, who has snarled at my camera more times than I can count.
 relation: hostile source
 learned: always known
 ---
 
-# Kanna Ogata
+# Ogata Kanna
 
 The Feral Hound herself! First time we crossed paths, a tiny four-girl squad was wiping the floor with her bureau at Kousagi Park and she yelled at us to shut up and get lost. Second time, I marched right up to Valkyrie's front gate with a tip saying her bureau had been working for the Kaiser Group, and she came storming out threatening to snap our cameras in half.
 

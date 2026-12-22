@@ -1,5 +1,5 @@
 ---
-name: "Mirai Azuma"
+name: "Azuma Mirai"
 aliases: ["Mirai", "the pale figure"]
 summary:
   "The pale shape in Tsubasa's photo - turns out she's a wanted con artist who only hiked up there out of worry for a friend. I'm keeping her secret."
@@ -7,7 +7,7 @@ relation: "met once, secret"
 learned: always known
 ---
 
-# Mirai Azuma
+# Azuma Mirai
 
 She was the "Grey" in Tsubasa's snapshot. I know it, Konoka knows it, Sensei knows it, and those masked thugs know it because they saw her too. She used to be president of the club Tsubasa still misses so much, hiked up the mountain purely because she was worried about Tsubasa, and then got stranded with the rest of us for a week once the bridge got cut.
 

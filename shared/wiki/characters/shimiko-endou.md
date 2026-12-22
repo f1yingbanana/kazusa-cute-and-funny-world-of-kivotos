@@ -1,6 +1,7 @@
 ---
-name: Shimiko Endou
-aliases: [Endou Shimiko, 円堂シミコ, シミコ]
+name: Endou Shimiko
+short_name: Shimiko
+aliases: [Shimiko Endou, 円堂シミコ, シミコ]
 summary: A cheerful, bookish first-year of Trinity's Library Committee who recommends books to everyone she meets.
 home: room_shimiko
 in:
@@ -11,7 +12,7 @@ known:
   justice_task_force: knows
 ---
 
-# Shimiko Endou
+# Endou Shimiko
 
 A first-year at [[trinity_school]] and the smiling face of the
 [[trinity_library_committee]], Shimiko has floppy orange ears, leg-length

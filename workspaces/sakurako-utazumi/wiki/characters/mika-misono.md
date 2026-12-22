@@ -1,12 +1,12 @@
 ---
-name: "Mika Misono"
+name: "Misono Mika"
 aliases: ["Mika"]
 summary: "The Tea Party member I had to arrest and fight - even though I never wished to hurt her."
 relation: "someone I arrested"
 learned: always known
 ---
 
-# Mika Misono
+# Misono Mika
 
 Mika belongs to the Tea Party's Pater faction, and I'm the one who arrested her. Once Arius struck and the truth came out, I informed her that the Sisterhood was breaking its custom of non-intervention, and placed her under arrest for instigating and attempting harm against her fellow Tea Party members. She fought me - the first time we'd ever crossed weapons - before finally conceding. I didn't want to hurt her, and there wasn't a shred of satisfaction in it.
 

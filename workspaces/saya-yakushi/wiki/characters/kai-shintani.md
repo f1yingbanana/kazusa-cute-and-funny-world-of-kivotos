@@ -1,12 +1,12 @@
 ---
-name: "Kai Shintani"
-aliases: ["Kai", "Shintani Kai", "the Monkey of the Senses"]
+name: "Shintani Kai"
+aliases: ["Kai", "Kai Shintani", "the Monkey of the Senses"]
 summary: "My former club president - an undeniably gifted brewer, and the exact reason I never trust anyone claiming they know best."
 relation: "rival"
 learned: always known
 ---
 
-# Kai Shintani
+# Shintani Kai
 
 Kai ran the Eastern Alchemy Society before me, back when I was her junior. She still calls me "my dear underclassman" with that velvet-polite tone people use right before they steal everything off your workbench. She's the most skilled brewer this Society has ever produced - I'll admit that straight out, because pretending otherwise would be stupid, and because her skill is precisely what makes her so dangerous. Everything she brews works brilliantly for a while.
 

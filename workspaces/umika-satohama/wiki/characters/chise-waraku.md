@@ -1,12 +1,12 @@
 ---
-name: "Chise Waraku"
+name: "Waraku Chise"
 aliases: ["Chise"]
 summary: "The Yin-Yang Club's dreamy miko and star singer, who calmly stood onstage admiring the flames!"
 relation: "festival regular"
 learned: always known
 ---
 
-# Chise Waraku
+# Waraku Chise
 
 Chise serves as the ceremonial miko for our biggest rites and sings like a dream at our festivals! During Gehenna's field trip she began the offering poem and didn't budge an inch even with fire licking up around the stage, just smiling and calling it pretty! Later her voice carried the closing night of the second Lantern Festival, and she even swooped in to win the Mushiqueen final aboard the Golden Fleece!
 

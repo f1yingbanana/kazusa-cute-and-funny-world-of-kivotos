@@ -1,12 +1,12 @@
 ---
-name: "Nozomi Tachibana"
+name: "Tachibana Nozomi"
 aliases: ["Nozomi", "the twins"]
 summary: "The loud twin. Every mess I clean up starts with her somehow."
 relation: "coworker, unfortunately"
 learned: always known
 ---
 
-# Nozomi Tachibana
+# Tachibana Nozomi
 
 Nozomi treats everything like a game - the timetable, the signals, whole
 freight trains - and then I'm the one staying late to fix it. Worse, she's

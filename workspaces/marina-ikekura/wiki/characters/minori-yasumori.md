@@ -1,12 +1,12 @@
 ---
-name: "Minori Yasumori"
+name: "Yasumori Minori"
 aliases: ["Minori", "the Labor Party chief"]
 summary: "Leader of the Labor Party: marches against whoever sits in the presidential chair, yet holds the flank when it counts!"
 relation: "opponent"
 learned: always known
 ---
 
-# Minori Yasumori
+# Yasumori Minori
 
 Minori commands the Labor Party, which spends half its time striking for rest breaks, fair wages, and two puddings a day, and somehow also doubles as Red Winter's toughest line of defense. During my Ivan Kupala coup she turned her entire crew against me the instant she heard I was sitting in the chair, because she can't stand anyone holding that office! Completely unfair if you ask me, though I have to hand it to her for consistency. And when the Chroma crisis hit, she fought right on my flank without flinching, and there's nobody else I would've rather had beside the State Guard!
 

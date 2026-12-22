@@ -1,12 +1,12 @@
 ---
-name: "Shigure Mayoi"
+name: "Mayoi Shigure"
 aliases: ["Shigure", "the kompot girl"]
 summary: "227's drink-maker. Spiked the ration kompot and handles her bears way better than I do."
 relation: "other special class"
 learned: always known
 ---
 
-# Shigure Mayoi
+# Mayoi Shigure
 
 Fellow suspended brewer, after a fashion: she spiked ration kompot with vodka
 and got shipped to the Former Institute. Rumor says she did it on purpose just

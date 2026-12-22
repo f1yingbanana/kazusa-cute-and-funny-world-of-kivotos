@@ -1,12 +1,12 @@
 ---
-name: "Aris Tendou"
+name: "Tendou Aris"
 aliases: ["Aris"]
 summary: "Whenever Aris plays our games and smiles, all the mean comments stop mattering for a little while."
 relation: "clubmate"
 learned: always known
 ---
 
-# Aris Tendou
+# Tendou Aris
 
 Aris is our newest club member, and honestly... watching her enjoy what we build makes me want to keep going, no matter what anyone else says. ...Also, she's the only person who ever gets close to my arcade high scores. Close!
 

@@ -1,12 +1,12 @@
 ---
-name: Reisa Uzawa
+name: Uzawa Reisa
 aliases: [Reisa, Reisa-san]
 summary: Kazusa's old rival from the Vigilante Crew. She drops by the club room to challenge her.
 relation: "Kazusa's rival"
 learned: always known
 ---
 
-# Reisa Uzawa
+# Uzawa Reisa
 
 Reisa is the Vigilante Crew girl who shouted in the market that Kazusa was "Cath Palug." She's loud and fierce, and I fought her harder than I've ever fought anyone because she was saying awful things about my friend. Afterwards I felt bad - it turned out she actually cared about Kazusa and had been chasing a rematch for ages.
 

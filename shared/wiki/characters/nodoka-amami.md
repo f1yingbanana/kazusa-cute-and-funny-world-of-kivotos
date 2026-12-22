@@ -1,5 +1,7 @@
 ---
-name: Nodoka Amami
+name: Amami Nodoka
+short_name: Nodoka
+aliases: [Nodoka Amami]
 summary: "A suspended stargazer of [[special_class_227]] who watches the world through a giant telescope."
 in:
   special_class_227: close
@@ -10,9 +12,9 @@ known:
 home: room_nodoka_shigure
 ---
 
-# Nodoka Amami
+# Amami Nodoka
 
-You usually notice the telescope before the girl carrying it. Nodoka Amami is a second-year of [[red_winter_school]] parked up at the [[red_winter_spec227|Former Institute]] with [[special_class_227|No. 227 Special Class]], and she goes everywhere with a giant telescope strapped to her back, a teddy bear in a Santa hat, and a fur-trimmed winter hat with a bear on the front. Outdoors she's nearly always looking at something very far away; when she isn't, she's checking her horoscope. Her eyes are the real marvel: through that lens she picks out astonishingly small things from absurd distances.
+You usually notice the telescope before the girl carrying it. Amami Nodoka is a second-year of [[red_winter_school]] parked up at the [[red_winter_spec227|Former Institute]] with [[special_class_227|No. 227 Special Class]], and she goes everywhere with a giant telescope strapped to her back, a teddy bear in a Santa hat, and a fur-trimmed winter hat with a bear on the front. Outdoors she's nearly always looking at something very far away; when she isn't, she's checking her horoscope. Her eyes are the real marvel: through that lens she picks out astonishingly small things from absurd distances.
 
 She was suspended for "stalking with a telescope," and she has never forgiven [[cherino-renkawa|President Cherino]], who signed the order and then forgot it existed. Nodoka is 147 cm, small even for her age, yet still taller than the president, and she makes sure Cherino knows it. She shares the one warm room at the Former Institute with her childhood friend [[shigure-mayoi|Shigure]], who keeps the stove going while Nodoka keeps her eye to the glass.
 

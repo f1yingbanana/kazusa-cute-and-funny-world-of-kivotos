@@ -1,12 +1,12 @@
 ---
-name: "Nagisa Kirifuji"
+name: "Kirifuji Nagisa"
 aliases: ["Nagisa-sama"]
 summary: "The Tea Party host who built our club just to expel us. She apologized, though I'm still a little scared of her."
 relation: "Tea Party host"
 learned: always known
 ---
 
-# Nagisa Kirifuji
+# Kirifuji Nagisa
 
 Nagisa-sama's the Tea Party's host, basically the biggest deal at Trinity.
 Turns out she created the Make-Up Work Club just to get all four of us expelled

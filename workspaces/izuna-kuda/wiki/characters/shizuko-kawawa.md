@@ -1,12 +1,12 @@
 ---
-name: "Shizuko Kawawa"
+name: "Kawawa Shizuko"
 aliases: ["Shizuko"]
 summary: "Momoyodou's sweet-smiling president who punched Izuna's awful old client and later hired Izuna as an escort!"
 relation: "former enemy, employer"
 learned: always known
 ---
 
-# Shizuko Kawawa
+# Kawawa Shizuko
 
 Back at the Cherry Blossom Festival, Shizuko of the [[festival_operations_department]] was on the opposite side, and the Mouryo Izuna fought alongside even attacked her tea house. At the end she landed a clean punch right on Izuna's old client's face, which Izuna honestly had to cheer for!
 

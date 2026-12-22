@@ -1,6 +1,7 @@
 ---
-name: Mine Aomori
-aliases: [Mine, Captain Mine, Aomori Mine, 蒼森ミネ]
+name: Aomori Mine
+short_name: Mine
+aliases: [Mine, Captain Mine, Mine Aomori, 蒼森ミネ]
 summary: The forceful leader of Trinity's Knights Hospitaller, known as the "warrior in white".
 home: room_mine
 known:
@@ -18,7 +19,7 @@ in:
   trinity_school: close
 ---
 
-# Mine Aomori
+# Aomori Mine
 
 A third-year at [[trinity_school]] and captain of the [[knights_hospitaller]], Mine moves through Trinity with light blue hair, pale blue wings, a crisp white varsity jacket, and a heavy riot shield - earning two very different nicknames across campus: the "angel in white" and the "warrior in white." Her rescues are swift, uncompromising, and have a well-documented habit of going straight through brick walls, yet her devotion to tending anyone in pain - regardless of faction or school - is completely genuine.
 

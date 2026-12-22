@@ -1,12 +1,12 @@
 ---
-name: Marina Ikekura
+name: Ikekura Marina
 aliases: [Chairman Marina]
 summary: Red Winter's spirited security chief, who jumped into Shanhaijing's dispute beside Mina and tore straight through my troupe.
 relation: guest
 learned: always known
 ---
 
-# Marina Ikekura
+# Ikekura Marina
 
 Chairman Marina of Red Winter had zero business meddling in an internal
 Shanhaijing dispute, yet she charged straight in anyway out of gratitude for

@@ -1,5 +1,5 @@
 ---
-name: "Kanoe Itagaki"
+name: "Itagaki Kanoe"
 aliases: ["Kanoe", "Kanoe-senpai"]
 summary:
   "Speaks about past lives like she lived them yesterday - I respect it, even when I barely follow half of it!"
@@ -7,7 +7,7 @@ relation: "club senior"
 learned: always known
 ---
 
-# Kanoe Itagaki
+# Itagaki Kanoe
 
 Kanoe talks about past lives like she actually remembers every detail! I respect that so much - even if half the time I have no clue what she's getting at.
 

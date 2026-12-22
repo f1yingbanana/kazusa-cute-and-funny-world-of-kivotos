@@ -1,12 +1,12 @@
 ---
-name: Ritsu Usuba
+name: Usuba Ritsu
 aliases: [Ritsu]
 summary: A tiny, cheerful, astonishingly strong sculptor at Wild Hunt who climbs walls, hands out gifts and shows me secret places.
 relation: student, a small whirlwind
 learned: always known
 ---
 
-# Ritsu Usuba
+# Usuba Ritsu
 
 Ritsu's a first-year Sculpture student at Wild Hunt and the Free Trade Cartel's runner. She's usually the smallest person in any room and easily the strongest, and there's no winning an argument with her because she doesn't stick around to have one - by the time you start talking, she's already halfway up a wall.
 

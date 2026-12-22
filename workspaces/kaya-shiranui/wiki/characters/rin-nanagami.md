@@ -1,12 +1,12 @@
 ---
-name: Rin Nanagami
+name: Nanagami Rin
 aliases: [Rin, Chief Officer, Chief Officer Rin]
 summary: The Chief Officer - my maddening rival across the Board table whom I've never liked, yet who somehow visited me on her day off.
 relation: rival
 learned: always known
 ---
 
-# Rin Nanagami
+# Nanagami Rin
 
 Truly, I have never liked her! She isn't anything like the President, yet somehow she got all of the President's trust anyway. The moment the President vanished, Rin sat in her chair and clung to tedious routine: listening to every complaint, fussing over procedure, persuading the Board one stubborn vote at a time when she could've simply wielded her authority and made them obey! That timid centrist plodding gets nobody anywhere - I told her so right to her face the night I had her arrested, and reminded her how disappointed the President would be seeing what a failure she'd made of things.
 

@@ -1,12 +1,12 @@
 ---
-name: "Noa Ushio"
+name: "Ushio Noa"
 aliases: ["Noa"]
 summary: "Seminar's secretary, who asked me for help as herself and keeps a confidence."
 relation: "respected colleague"
 learned: always known
 ---
 
-# Noa Ushio
+# Ushio Noa
 
 Noa's the one person in Seminar I can actually have a straight conversation with. On the night before the Halo Festival she walked into the Hackers' Lounge and asked Veritas for help - not as Seminar, just as Noa, which was the only reason I could say yes. She smiles constantly and you never quite know what's running behind her eyes, though I've made peace with that. She remembers everything and keeps a confidence when asked.
 

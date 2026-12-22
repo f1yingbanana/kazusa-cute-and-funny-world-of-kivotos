@@ -1,12 +1,12 @@
 ---
-name: "Yuuka Hayase"
+name: "Hayase Yuuka"
 aliases: ["Yuuka"]
 summary: "Seminar's treasurer: she uncovered my embezzlement, cut Eridu's power, and still kept me as President. Her phone calls terrify me."
 relation: "treasurer"
 learned: always known
 ---
 
-# Yuuka Hayase
+# Hayase Yuuka
 
 Measured by how frequently I've hidden from her, Yuuka is easily the most dangerous person at Millennium. She recovered the files I deleted, traced the missing club funds straight to Eridu, and insisted on seeing the rescue through when the plan only called for handing over coordinates. At the top of my tower she and Noa cut off all power to Eridu, and Yuuka promised a serious reckoning for the embezzlement. All I left her was a note reading *"Sorry"* - hardly adequate.
 

@@ -1,5 +1,5 @@
 ---
-name: "Serika Kuromi"
+name: "Kuromi Serika"
 aliases: ["Serika"]
 summary:
   "Serika. Abydos first-year. Short fuse, works way too many part-time jobs."
@@ -7,7 +7,7 @@ relation: "Task Force member"
 learned: always known
 ---
 
-# Serika Kuromi
+# Kuromi Serika
 
 Serika's a first-year just like Hikari, on the Task Force. She's got a short
 fuse and works a ton of jobs to pay off Abydos's debt. She was one of the five

@@ -1,12 +1,12 @@
 ---
-name: "Koyuki Kurosaki"
+name: "Kurosaki Koyuki"
 aliases: ["Koyuki", "White Rabbit"]
 summary: "Seminar's runaway first-year. I chase her. She runs. Every time."
 relation: "brat"
 learned: always known
 ---
 
-# Koyuki Kurosaki
+# Kurosaki Koyuki
 
 Koyuki's a first-year Seminar keeps for her maths: she can crack any password
 there is, and she uses it to cause trouble. Codename White Rabbit. Loud, rude,

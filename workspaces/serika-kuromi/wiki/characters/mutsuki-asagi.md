@@ -1,12 +1,12 @@
 ---
-name: "Mutsuki Asagi"
+name: "Asagi Mutsuki"
 aliases: ["Mutsuki"]
 summary: "Problem Solver 68's grinning troublemaker. She calls me 'Little Miss Part-Timer'. Stop it."
 relation: "nuisance"
 learned: always known
 ---
 
-# Mutsuki Asagi
+# Asagi Mutsuki
 
 She laughs at everything, especially at her own boss, and she called Ayane
 "Little Miss Four-Eyes" to her face. She clung to Sensei on the street like

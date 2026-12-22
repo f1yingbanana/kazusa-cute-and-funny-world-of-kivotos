@@ -1,12 +1,12 @@
 ---
-name: Kotone Fuchigami
+name: Fuchigami Kotone
 aliases: [Kotone]
 summary: Odyssey Diving Club's vice president, who hears everything and tells you about a tenth of it.
 relation: student
 learned: always known
 ---
 
-# Kotone Fuchigami
+# Fuchigami Kotone
 
 Kotone is a second-year at Odyssey and vice president of the Diving Club
 under Kokoro: quiet, courteous, and blessed with better ears than anyone else

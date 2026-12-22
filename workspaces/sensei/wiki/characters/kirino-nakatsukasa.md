@@ -1,5 +1,5 @@
 ---
-name: "Kirino Nakatsukasa"
+name: "Nakatsukasa Kirino"
 aliases: ["Kirino", "Officer Kirino", "Lifeguard Kirino"]
 summary:
   "A first-year Public Safety officer with a huge heart and a famously bad
@@ -8,7 +8,7 @@ relation: "student"
 learned: always known
 ---
 
-# Kirino Nakatsukasa
+# Nakatsukasa Kirino
 
 Kirino greets everyone with "Kirino, at your service!" and means every bit of
 it. She's a Valkyrie first-year in the Public Safety Bureau, partnered with

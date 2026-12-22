@@ -1,12 +1,12 @@
 ---
-name: Suzumi Morizuki
+name: Morizuki Suzumi
 aliases: ["Suzumi"]
 summary: "The vigilante who knows what Sensei did for Kazusa."
 relation: Vigilante Crew
 learned: always known
 ---
 
-# Suzumi Morizuki
+# Morizuki Suzumi
 
 They call her the Flash Grenade of Trinity, which honestly sounds totally made up. Sensei's acquainted with her and filled her in on Kazusa's past, and she handled it way more calmly than I expected. I don't really know her personally - just spotted her around the market with her patrol armband, looking way too serious to ever stand in a cake line.
 

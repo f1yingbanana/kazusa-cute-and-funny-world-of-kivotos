@@ -1,12 +1,12 @@
 ---
-name: Kei Tendou
+name: Tendou Kei
 aliases: [Kei, Kei-Kei]
 summary: Aris's sister, once the Key inside her; she gave herself up for Aris, came back from two kilobytes, and now scolds everyone she loves.
 relation: student
 learned: always known
 ---
 
-# Kei Tendou
+# Tendou Kei
 
 I first ran into Kei wearing Aris's face at the top of Eridu's tower, calling
 her "Princess" and raising an Ark. The next time she spoke to anyone it was

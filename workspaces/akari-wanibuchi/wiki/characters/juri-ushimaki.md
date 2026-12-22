@@ -1,5 +1,5 @@
 ---
-name: "Juri Ushimaki"
+name: "Ushimaki Juri"
 aliases: ["Juri"]
 summary:
   "Fuuka's junior down the hall. Such a sweet girl - just keep anything she cooked away from my plate."
@@ -7,7 +7,7 @@ relation: "neighbor"
 learned: always known
 ---
 
-# Juri Ushimaki
+# Ushimaki Juri
 
 Juri lives on my floor and helps [[fuuka-aikiyo|Fuuka]] run the dining hall counter. She's an absolute sweetheart and tries so hard - which is exactly why our club only ever kidnaps Fuuka. Even a champion has survival instincts, and Juri's cooking is past my limit.
 

@@ -1,12 +1,12 @@
 ---
-name: "Yuzu Hanaoka"
+name: "Hanaoka Yuzu"
 aliases: ["Yuzu"]
 summary: "The Game Development Department's shy leader, who spots the hidden back door in every crisis."
 relation: "ally"
 learned: always known
 ---
 
-# Yuzu Hanaoka
+# Hanaoka Yuzu
 
 Yuzu hides inside lockers and apologizes for breathing, then spots the exact technical flaw everyone else missed - like realizing whatever powered the Steel Continent had to expose a back door. She yelled at us to hit the deck a split second before the container launcher fired, and covered me smoothly as grenadier out on the Continent.
 

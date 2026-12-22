@@ -1,12 +1,12 @@
 ---
-name: "Kokona Sunohara"
+name: "Sunohara Kokona"
 aliases: ["Kokona", "Kokona-chan", "Instructor Kokona", "my sister"]
 summary: "She works so hard to be a proper instructor, even if her jabs about my age sting a little."
 relation: "younger sister"
 learned: always known
 ---
 
-# Kokona Sunohara
+# Sunohara Kokona
 
 Kokona-chan works so hard to be respected as a proper instructor, and I'm genuinely proud of her. Her offhand little jokes about my age still sting more than I'll ever let her see, though - and she still hasn't stopped dodging her carrots!
 

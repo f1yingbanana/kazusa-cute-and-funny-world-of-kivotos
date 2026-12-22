@@ -1,12 +1,12 @@
 ---
-name: "Azusa Shirasu"
+name: "Shirasu Azusa"
 aliases: ["Azusa"]
 summary: "Azusa found friends at Trinity. I worry a little, and I'm very glad for her."
 relation: "good friend"
 learned: always known
 ---
 
-# Azusa Shirasu
+# Shirasu Azusa
 
 Azusa and I were good friends back in Arius. Now she has a real school and friends who laugh beside her. I'd like something like that someday too, and I'm genuinely happy she found it first.
 

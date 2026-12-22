@@ -1,12 +1,12 @@
 ---
-name: Ayumu Iwabitsu
+name: Iwabitsu Ayumu
 aliases: [Ayumu]
 summary: Rin's aide at the council, the Regulatory Committee's anxious workhorse, and my fellow sufferer of deadlines.
 relation: kindred overworker
 learned: always known
 ---
 
-# Ayumu Iwabitsu
+# Iwabitsu Ayumu
 
 Ayumu apologizes before she's even touched anything, stammers whenever someone puts her on the spot, and quietly runs circles around half the council at her actual job. I've crossed paths with her in those hallways enough times to have her coffee order memorized. She's the one who gently tells Rin what an order's really going to cost, and she was the one who suggested calling in SCHALE after RABBIT's sit-in at Kousagi Park stumped two whole Valkyrie bureaus - I'd bet she's nudged Rin toward calling me plenty of times since.
 

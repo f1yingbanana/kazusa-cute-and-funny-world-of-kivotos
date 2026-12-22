@@ -16,10 +16,10 @@ The Intelligence Committee is the [[pandemonium_society|Pandemonium
 Society]]'s intelligence arm at [[gehenna_school|Gehenna Academy]]. It tracks
 notable students in every district of Kivotos and keeps files on them, some of
 them old. It works out of the [[pandemonium_intelligence_room|intelligence room]] in the
-Society's headquarters. [[hina-sorasaki|Hina Sorasaki]] served on it before
+Society's headquarters. [[hina-sorasaki|Sorasaki Hina]] served on it before
 she led the [[prefect_team|Prefect Team]].
 
-[[satsuki-kyougoku|Satsuki Kyougoku]]'s hypnosis research, the coin swung on a red string that she calls
+[[satsuki-kyougoku|Kyougoku Satsuki]]'s hypnosis research, the coin swung on a red string that she calls
 the "NK Ultra Project", is the committee's best-known work, and it almost
 never works. The name is borrowed on purpose: at
 [[makoto-hanuma|Makoto]]'s suggestion it was given the name of one of the
@@ -53,7 +53,7 @@ office. It stays locked when Satsuki is out.
 
 ## History
 
-The committee investigated the death of [[yume-kuchinashi|Yume Kuchinashi]],
+The committee investigated the death of [[yume-kuchinashi|Kuchinashi Yume]],
 the last president of Abydos's student council before Hoshino, at the time Hina
 was serving on it; that is how Hina came to know what Yume died trying to do.
 

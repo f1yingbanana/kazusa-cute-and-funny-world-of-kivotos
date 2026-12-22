@@ -1,12 +1,12 @@
 ---
-name: Kai Shintani
+name: Shintani Kai
 aliases: [Kai, the Monkey of the Senses]
 summary: The expelled former president of Shanhaijing's Eastern Alchemy Society, one of the Seven Prisoners, whom I asked to let me have faith in her.
 relation: student I haven't given up on
 learned: always known
 ---
 
-# Kai Shintani
+# Shintani Kai
 
 I heard her name long before I ever laid eyes on her: the "Monkey of the
 Senses" was the buyer behind the ginseng smuggling that the Promenade and

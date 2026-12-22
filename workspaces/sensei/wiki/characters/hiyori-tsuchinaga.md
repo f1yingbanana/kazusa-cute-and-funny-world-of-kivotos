@@ -1,12 +1,12 @@
 ---
-name: "Hiyori Tsuchinaga"
+name: "Tsuchinaga Hiyori"
 aliases: ["Hiyori"]
 summary: "The Arius Squad's sniper: cries first, apologises second, and has never once let me pay for a gift without panicking."
 relation: "student"
 learned: always known
 ---
 
-# Hiyori Tsuchinaga
+# Tsuchinaga Hiyori
 
 Hiyori was hanging off a utility pole when I first found her, charging her
 phone from a junction box she'd read about in a magazine. She told me about the

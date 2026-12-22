@@ -1,12 +1,12 @@
 ---
-name: "Kaya Shiranui"
+name: "Shiranui Kaya"
 aliases: ["the Chief of Defense", "Kaya"]
 summary: "My former superior. All polite smiles and tea until she explained where people who disappointed her ended up."
 relation: "former superior"
 learned: always known
 ---
 
-# Kaya Shiranui
+# Shiranui Kaya
 
 As Chief of Defense she had command over Valkyrie, which put her directly above me, and I won't pretend I wasn't afraid of her. Out in the open she was all giggles and poured tea for guests; behind closed doors she wanted the Kousagi Town "reconstruction" wrapped up, and when I reported that armed vagrants and an SRT camp were holding it up, she remarked that people she disliked had a habit of ending up just like those SRT students. Then she gave me a neat little lecture about three arrows being harder to break than one, which was plain enough as an order to escalate. Kaiser's weapons arrived shortly after.
 

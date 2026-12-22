@@ -1,6 +1,6 @@
 ---
 name: Trinity’s Hidden Heritage Expedition
-summary: An expedition into old Trinity ruins with the Library Committee's Ui Kozeki and Sensei.
+summary: An expedition into old Trinity ruins with the Library Committee's Kozeki Ui and Sensei.
 known:
   trinity_library_committee: knows
   make_up_work_club: knows

@@ -1,12 +1,12 @@
 ---
-name: "Subaru Kakehashi"
+name: "Kakehashi Subaru"
 aliases: ["Subaru"]
 summary: "Cold to us, and rightly so. She stayed behind to look after everyone we left."
 relation: "a wary senior"
 learned: always known
 ---
 
-# Subaru Kakehashi
+# Kakehashi Subaru
 
 Subaru kept Arius together after Madame disappeared and the four of us bolted. She glares at us like deserters, and honestly she's right. I was scared of her at the gate when she made us fight our way back in, and even more terrified at Porta Pacis when the sky went pitch dark. After she woke up and cried, though, it was the first time she ever looked small. I want to say something nice to her... I just never know what.
 

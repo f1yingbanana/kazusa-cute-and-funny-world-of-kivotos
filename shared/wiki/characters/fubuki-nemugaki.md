@@ -1,6 +1,7 @@
 ---
-name: Fubuki Nemugaki
-aliases: [Fubuki, 合歓垣 フブキ]
+name: Nemugaki Fubuki
+short_name: Fubuki
+aliases: [Fubuki Nemugaki, Fubuki, 合歓垣 フブキ]
 summary: A sleepy Valkyrie Public Safety Bureau officer who prefers a quiet shift, a radio, and a good donut.
 home: room_fubuki
 in:
@@ -11,7 +12,7 @@ known:
   rabbit_platoon: knows
 ---
 
-# Fubuki Nemugaki
+# Nemugaki Fubuki
 
 Fubuki is a Public Safety Bureau officer at [[valkyrie_police_academy|Valkyrie]]
 who signed up hoping for the cushy, low-stress life of a civil servant - and

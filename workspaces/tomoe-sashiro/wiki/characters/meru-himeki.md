@@ -1,5 +1,5 @@
 ---
-name: "Meru Himeki"
+name: "Himeki Meru"
 aliases: ["Meru", "the Front writer"]
 summary:
   "The Knowledge Liberation Front's prickly artist, whose fan books keep colliding with Secretariat orders."
@@ -7,7 +7,7 @@ relation: "nuisance"
 learned: always known
 ---
 
-# Meru Himeki
+# Himeki Meru
 
 Meru is the Knowledge Liberation Front's fiercely stubborn writer and artist, the sort who would much rather pick a fight than accept a courtesy. We've already crossed paths in combat twice.
 

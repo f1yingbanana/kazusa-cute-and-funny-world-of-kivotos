@@ -1,5 +1,5 @@
 ---
-name: "Nagisa Kirifuji"
+name: "Kirifuji Nagisa"
 aliases: ["the Tea Party president", "Nagisa"]
 summary:
   "The Tea Party's president, whose orders I obey and whose gentleness I mistake for pressure."
@@ -7,7 +7,7 @@ relation: "the one who commands us"
 learned: always known
 ---
 
-# Nagisa Kirifuji
+# Kirifuji Nagisa
 
 The Tea Party commands the Task Force directly, and she is its voice. She sent
 a recorded order closing the Task Force for a day after hostages said Tsurugi-

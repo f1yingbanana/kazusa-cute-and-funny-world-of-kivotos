@@ -1,12 +1,12 @@
 ---
-name: "Momiji Akiizumi"
+name: "Akiizumi Momiji"
 aliases: ["Momiji", "the librarian"]
 summary: "The Knowledge Liberation Front's librarian, who fought me over a pillow."
 relation: "library rival"
 learned: always known
 ---
 
-# Momiji Akiizumi
+# Akiizumi Momiji
 
 Momiji guards the Federal Library like those dusty books are her own babies. I literally just go there to nap, and she always panics thinking I'm about to confiscate something! When I picked up a leather-bound "Rose of Bastille" to use as a pillow, she sicced her whole club on me - and lost. Then she stared at that book the exact way I stare at pudding, so I handed it back. A Great Leader knows true love when she sees it!
 

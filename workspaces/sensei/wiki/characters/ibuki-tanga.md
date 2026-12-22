@@ -1,12 +1,12 @@
 ---
-name: "Ibuki Tanga"
+name: "Tanga Ibuki"
 aliases: ["Ibuki", "Professor Ibuki", "the Pandemonium Society's mascot"]
 summary: "The Pandemonium Society's youngest member, eleven years old, who comes to SCHALE to help and stays to play, and wants to teach someday."
 relation: "my little visitor"
 learned: always known
 ---
 
-# Ibuki Tanga
+# Tanga Ibuki
 
 Ibuki is eleven, the youngest councilor in the Pandemonium Society, and the
 only student I know who announces her own name before every sentence. She turns

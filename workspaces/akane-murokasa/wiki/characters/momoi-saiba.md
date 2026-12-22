@@ -1,12 +1,12 @@
 ---
-name: "Momoi Saiba"
+name: "Saiba Momoi"
 aliases: ["Momoi", "the game girl"]
 summary: "A loud, fearless game developer who knows something about me she really ought to forget."
 relation: "acquaintance"
 learned: always known
 ---
 
-# Momoi Saiba
+# Saiba Momoi
 
 Momoi calls me an "assassination specialist," which is oddly flattering, though she also belongs to the club that raided Seminar's tower and landed C&C on the wrong side of Yuuka's ledger. Still, she's brash and brave - the moment she woke up after Aris knocked her out, she insisted they'd bring Aris back. Neru likes her, and that counts for quite a lot with me.
 

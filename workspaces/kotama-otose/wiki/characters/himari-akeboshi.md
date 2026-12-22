@@ -1,12 +1,12 @@
 ---
-name: "Himari Akeboshi"
+name: "Akeboshi Himari"
 aliases: ["Himari-san", "Himari", "President"]
 summary: "Founded Veritas and left it to Chihiro-san. Never once figured out what she hasn't already read."
 relation: "founder of the club"
 learned: always known
 ---
 
-# Himari Akeboshi
+# Akeboshi Himari
 
 Himari-san founded Veritas and built the Mirror - the only hacking tool she
 ever bothered crafting - before leaving for her own Task Force. I barely see her

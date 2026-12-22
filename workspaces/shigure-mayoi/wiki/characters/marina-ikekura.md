@@ -1,12 +1,12 @@
 ---
-name: "Marina Ikekura"
+name: "Ikekura Marina"
 aliases: ["Marina", "the Security chief"]
 summary: "Red Winter's earnest Security chief who panicked over a broken bust, drove a tank at our resort, and accepted my mors."
 relation: "the one who staged the first coup"
 learned: always known
 ---
 
-# Marina Ikekura
+# Ikekura Marina
 
 Marina is the wonderfully earnest officer who accidentally broke a bust of the President, panicked, and seized the entire Secretariat to dodge getting purged. She's sweet and perpetually wound up, and mostly harmless until somebody puts her behind the wheel of a tank. At the hot spring resort she drove the Purginator No. 1 straight through Megu's excavator, and afterward she piled right into our one surviving bath with everyone else and happily drank the glass of mors I handed her.
 

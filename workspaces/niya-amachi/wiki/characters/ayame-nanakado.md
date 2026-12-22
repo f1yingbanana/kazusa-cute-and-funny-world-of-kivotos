@@ -1,12 +1,12 @@
 ---
-name: "Ayame Nanakado"
+name: "Nanakado Ayame"
 aliases: ["Ayame", "President Ayame"]
 summary: "The Hyakkaryouran's once-flawless president. I spotted a crack beneath her smile years ago and let it pass. Officially back, quietly asleep."
 relation: "old acquaintance"
 learned: always known
 ---
 
-# Ayame Nanakado
+# Nanakado Ayame
 
 Ayame and I go way back. Everybody treated her like a once-in-a-generation prodigy, the smiling pillar all of Hyakkiyako leaned on. Reading people's auras is a habit of mine, and hers always carried a hairline fragility beneath the polish, like glass arranged a little too carefully. I noticed it and moved on anyway, telling myself she was Ayame and she'd hold. Then she walked away from the Hundred Lotus with Nagusa and disappeared.
 

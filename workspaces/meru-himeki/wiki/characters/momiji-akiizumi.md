@@ -1,5 +1,5 @@
 ---
-name: "Momiji Akiizumi"
+name: "Akiizumi Momiji"
 aliases: ["Momiji"]
 summary:
   "My junior, my editor, and one of the few people who sees what a smudged old
@@ -8,7 +8,7 @@ relation: "Front comrade"
 learned: always known
 ---
 
-# Momiji Akiizumi
+# Akiizumi Momiji
 
 Momiji gets why some battered, ink-smudged fanzine matters when everybody else
 walks straight past it. Once I gave her my totally honest critique of her

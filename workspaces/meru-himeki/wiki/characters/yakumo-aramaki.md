@@ -1,12 +1,12 @@
 ---
-name: "Yakumo Aramaki"
+name: "Aramaki Yakumo"
 aliases: ["Yakumo", "the crook"]
 summary: "Head of the Publishing Department, and the crook holding my contract over my head."
 relation: "editor and creditor"
 learned: always known
 ---
 
-# Yakumo Aramaki
+# Aramaki Yakumo
 
 She runs the Publishing Department and the Red Bear, and she does this smug
 three-beat laugh whenever she thinks she's cornered somebody. I call her a

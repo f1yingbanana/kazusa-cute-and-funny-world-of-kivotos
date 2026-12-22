@@ -1,12 +1,12 @@
 ---
-name: Suzumi Morizuki
+name: Morizuki Suzumi
 aliases: [Suzumi]
 summary: Reisa's senior in the Vigilante Crew, the one who actually knows how to calm her down.
 relation: acquaintance
 learned: always known
 ---
 
-# Suzumi Morizuki
+# Morizuki Suzumi
 
 Suzumi's the levelheaded one in the [[vigilante_crew]] - white hair, stun grenades, actually thinks before acting. Sensei went to her when Reisa wouldn't lay off me, and she's the one who told Reisa I'm just an ordinary student now. So yeah, she knows about Cath Palug too, though she's never made a big deal out of it, which I appreciate.
 

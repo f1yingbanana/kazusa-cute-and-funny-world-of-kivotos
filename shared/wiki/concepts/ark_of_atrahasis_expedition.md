@@ -24,7 +24,7 @@ ground could touch. The answer was [[utnapishtim_ship|Utnapishtim's Ship]],
 buried under the [[abydos_desert|Abydos desert]]: called a battleship, it was
 really a flying quantum computer with almost no weapons. [[sensei|Sensei]] ran
 it through the [[shittim_chest|Shittim Chest]], and a crew from many schools,
-under Sensei and [[rin-nanagami|Rin Nanagami]] of the
+under Sensei and [[rin-nanagami|Nanagami Rin]] of the
 [[general_student_council|General Student Council]], flew it up at sunrise.
 
 [[aris-tendou|Aris]] broke the Ark's barrier with a giant Sword of Light made

@@ -1,12 +1,12 @@
 ---
-name: "Moe Kazekura"
+name: "Kazekura Moe"
 aliases: ["Moe", "RABBIT 3"]
 summary: "The RABBIT operator I questioned myself. She only cared about candy and explosions, not protecting the peace!"
 relation: "RABBIT's bomb girl"
 learned: always known
 ---
 
-# Moe Kazekura
+# Kazekura Moe
 
 I interrogated her down in the basement room when RABBIT was detained. She flat-out told me she stayed with the squad for SRT's weapons and explosions, wanted candy, and couldn't care less about protecting the peace! I wrote every word down in my notes even though I had zero idea how to respond to that.
 

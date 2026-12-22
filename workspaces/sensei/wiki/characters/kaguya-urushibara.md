@@ -1,12 +1,12 @@
 ---
-name: Kaguya Urushibara
+name: Urushibara Kaguya
 aliases: [Kaguya, President Kaguya]
 summary: President of Shanhaijing's Peking Opera Club, who denounced Kisaki from the stage out of loyalty and later begged her for punishment.
 relation: student to keep an eye on
 learned: always known
 ---
 
-# Kaguya Urushibara
+# Urushibara Kaguya
 
 I first saw Kaguya in her element: playing the lead in the opera Kisaki staged
 for Red Winter, then cheerfully explaining face-changing and spear work to a
@@ -32,7 +32,7 @@ until the Plum Blossom kids started crying and Kisaki scolded them both.
 
 What I make of her is a student who believes loyalty means telling her leader
 when she's wrong, whatever it costs her personally, and means every syllable.
-That's admirable and unnerving at the same time. I know Kai Shintani planted
+That's admirable and unnerving at the same time. I know Shintani Kai planted
 that opera idea in her head, and I'm not sure Kaguya has let herself see how
 cleanly she got used.
 

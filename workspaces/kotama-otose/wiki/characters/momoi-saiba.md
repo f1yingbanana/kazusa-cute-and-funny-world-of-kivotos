@@ -1,12 +1,12 @@
 ---
-name: "Momoi Saiba"
+name: "Saiba Momoi"
 aliases: ["Momoi-san", "Momo"]
 summary: "Writes the Game Development Department's stories - and I passed her one number I never should have."
 relation: "friend in the GDD"
 learned: always known
 ---
 
-# Momoi Saiba
+# Saiba Momoi
 
 Momoi-san writes the Game Development Department's stories and is easily the
 loudest person in their room. Maki-san calls her `"Momo"`. She's also the one

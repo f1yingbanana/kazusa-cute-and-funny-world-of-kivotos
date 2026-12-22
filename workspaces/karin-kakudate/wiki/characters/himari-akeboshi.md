@@ -1,12 +1,12 @@
 ---
-name: "Himari Akeboshi"
+name: "Akeboshi Himari"
 aliases: ["Himari"]
 summary: "Veritas's president, who always knows more than she lets on."
 relation: "acquaintance"
 learned: always known
 ---
 
-# Himari Akeboshi
+# Akeboshi Himari
 
 Himari leads Veritas and knows everything before it happens - or at least acts
 like she does. Yuuka claims Himari tipped her off about the raid on Seminar's

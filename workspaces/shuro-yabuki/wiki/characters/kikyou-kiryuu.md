@@ -1,12 +1,12 @@
 ---
-name: Kikyou Kiryuu
+name: Kiryuu Kikyou
 aliases: [Kikyou, Hyakkaryouran's kitty cat]
 summary: Hyakkaryouran's smug cat-eared strategist; I tricked her into pushing Yukari away, and she paid me back by dropping me through a floor!
 relation: enemy
 learned: always known
 ---
 
-# Kikyou Kiryuu
+# Kiryuu Kikyou
 
 Hyakkaryouran's kitty cat! Cold, stuck-up, and obsessed with her "strength is justice" routine. All it took was one whispered nudge that sending little Kadenokouji home was "for her own good", and she marched right onstage and broke the girl's heart for me - heehee, perfection! Then at the climax she cut off my exit and dropped me straight through the stage floorboards calling it "strategy".
 

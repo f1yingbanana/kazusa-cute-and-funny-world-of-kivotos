@@ -1,6 +1,7 @@
 ---
-name: Shun Sunohara
-aliases: [Shun, Instructor Shun, Miss Shun, Sunohara Shun, シュン]
+name: Sunohara Shun
+short_name: Shun
+aliases: [Shun, Instructor Shun, Miss Shun, Shun Sunohara, シュン]
 summary: The gentle, long-serving senior instructor at Shanhaijing's Plum Blossom Garden whose age is strictly off limits.
 home: room_shun
 in:
@@ -11,7 +12,7 @@ known:
   xuanwu_merchant_association: knows
 ---
 
-# Shun Sunohara
+# Sunohara Shun
 
 Shun is the senior instructor at Shanhaijing's [[plum_blossom_garden]], caring for and teaching the academy's youngest students alongside her younger sister, [[kokona-sunohara]]. Tall, poised, and endlessly patient, she rarely needs to raise her voice; she sings lullabies, stitches puppets for her own shows, collects toys for the playroom, and can hush a stampede of unruly children with three gentle words. Because she has served at the Garden for a very long time, strangers routinely mistake her for faculty until told otherwise - a compliment she greets with a serene smile and a quiet shiver, since her age is a tightly guarded secret.
 

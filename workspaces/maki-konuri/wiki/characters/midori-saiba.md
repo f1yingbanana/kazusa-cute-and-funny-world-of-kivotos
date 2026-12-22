@@ -1,12 +1,12 @@
 ---
-name: "Midori Saiba"
+name: "Saiba Midori"
 aliases: ["Mido", "Midori"]
 summary: "Game Development Department's artist and the one who puts Aris's outfits together."
 relation: "friend"
 learned: always known
 ---
 
-# Midori Saiba
+# Saiba Midori
 
 Mido's the calmer half of the Game Dev twins! She's a great artist, she knows
 every firearm on sight, and she's always first to recommend a solid starter

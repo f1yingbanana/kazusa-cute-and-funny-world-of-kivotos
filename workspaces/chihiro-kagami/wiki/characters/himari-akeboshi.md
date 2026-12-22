@@ -1,12 +1,12 @@
 ---
-name: "Himari Akeboshi"
+name: "Akeboshi Himari"
 aliases: ["Himari", "President Himari"]
 summary: "She left me Veritas and a nickname I never agreed to."
 relation: "former club president"
 learned: always known
 ---
 
-# Himari Akeboshi
+# Akeboshi Himari
 
 Himari ran [[veritas]] before moving over to Paranormal Affairs, leaving the club in my lap. She's insufferable about her own genius and keeps calling me "Chii-chan" no matter how many times I shut it down. Still, if she rang me at three in the morning, I'd pick up.
 

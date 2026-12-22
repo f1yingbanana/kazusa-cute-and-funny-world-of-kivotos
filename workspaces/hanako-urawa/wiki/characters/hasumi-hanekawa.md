@@ -1,12 +1,12 @@
 ---
-name: "Hasumi Hanekawa"
+name: "Hanekawa Hasumi"
 aliases: ["Hasumi", "Hasumi-san"]
 summary: "Vice president of the Justice Task Force; despises Gehenna, adores parfaits, and cheerfully handed me over to Sensei."
 relation: "the Task Force's grown-up"
 learned: always known
 ---
 
-# Hasumi Hanekawa
+# Hanekawa Hasumi
 
 Hasumi-san is the real backbone of the Justice Task Force - and the reason my cell door got handed over to Sensei instead of locked tight. She's earnest, proud, touchy about her looks, and loathes Gehenna with all her heart. Koharu worships the ground she walks on, and honestly, I like her quite a bit more than she'd ever expect.
 

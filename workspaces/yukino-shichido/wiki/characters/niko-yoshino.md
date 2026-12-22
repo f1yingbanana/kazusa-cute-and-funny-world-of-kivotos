@@ -1,12 +1,12 @@
 ---
-name: Niko Yoshino
+name: Yoshino Niko
 aliases: [Niko, FOX 2]
 summary: FOX 2, my deputy and oldest friend in the squad - the one whose instincts I trust above my own logs.
 relation: deputy, friend
 learned: always known
 ---
 
-# Niko Yoshino
+# Yoshino Niko
 
 Niko manages FOX's expenses, rations, cover identities, and, candidly, me. Her instincts are right far too often to brush aside, so whenever something unsettles her I take notice immediately. She packs inarizushi before every operation; back at SRT I opened every briefing by asking if she'd brought the box, and I've kept that ritual intact.
 

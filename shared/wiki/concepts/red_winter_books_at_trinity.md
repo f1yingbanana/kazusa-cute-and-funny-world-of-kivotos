@@ -19,9 +19,9 @@ school for the sellers. It ended with a cultural-exchange agreement between
 Trinity and Red Winter and the [[trinity_library_committee]] authorising the
 books.
 
-The books were bawdy manga by [[meru-himeki|Meru Himeki]] of the
+The books were bawdy manga by [[meru-himeki|Himeki Meru]] of the
 [[knowledge_liberation_front]], cut down and sold by
-[[yakumo-aramaki|Yakumo Aramaki]] and [[takane-miyoshi|Takane Miyoshi]] of the
+[[yakumo-aramaki|Aramaki Yakumo]] and [[takane-miyoshi|Miyoshi Takane]] of the
 [[publishing_department]]. The hunt came to a head in a stand-off at the
 [[trinity_old_library]], where [[ui-kozeki|Ui]] had taken the two sellers in,
 and was settled there on [[sensei|Sensei]]'s suggestion.

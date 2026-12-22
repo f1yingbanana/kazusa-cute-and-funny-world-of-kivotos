@@ -1,12 +1,12 @@
 ---
-name: "Nagisa Kirifuji"
+name: "Kirifuji Nagisa"
 aliases: ["Nagisa", "Nagisa-sama"]
 summary: "Host of the Tea Party - I serve her, debate tea etiquette with her, and quietly swallow orders I resent."
 relation: "Tea Party host"
 learned: always known
 ---
 
-# Nagisa Kirifuji
+# Kirifuji Nagisa
 
 Nagisa hosts the Tea Party, and since formal diplomacy isn't Tsurugi's field, I handle nearly all our business with her. We bonded over black tea right up until we hit the great divide - she's an uncompromising milk-first traditionalist while I pour tea first, and neither of us is budging. I'm sure she views me as a short fuse whenever Gehenna comes up, and she isn't wrong.
 

@@ -1,12 +1,12 @@
 ---
-name: Niya Amachi
+name: Amachi Niya
 aliases: [Niya]
 summary: The Yin-Yang Club's president, who drags me out to Hyakkiyako with fake emergencies and quietly steers half the district behind everyone's back.
 relation: student
 learned: always known
 ---
 
-# Niya Amachi
+# Amachi Niya
 
 Niya's very first MomoTalk message was so stiff and formal I joked back asking if she'd hit her head and lost her memory, which delighted her to no end. Her second announced she was being chased, sending me sprinting straight to Hyakkiyako - only to discover her "pursuers" were her own Yin-Yang Club juniors trying to drag their runaway president back to her desk. We spent the whole festival dodging them anyway: watching kabuki at the plaza, wandering the period-drama street, and ending up at the Tree Observatory at night where she rattled off flower trivia like a tour guide until she caught herself right before getting hauled away by both arms. I've been falling for her fake SOS calls ever since, mostly because every now and then one turns out to be real and I can't risk guessing wrong.
 

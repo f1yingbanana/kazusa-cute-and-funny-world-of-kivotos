@@ -1,12 +1,12 @@
 ---
-name: Tsumugi Shiina
-aliases: [Tsumugi, Shiina Tsumugi, my rabbit]
+name: Shiina Tsumugi
+aliases: [Tsumugi, Tsumugi Shiina, my rabbit]
 summary: A second-year Wild Hunt musician, vice president of the Occult Research Society, and my self-appointed guide through Wonderland.
 relation: student who guides me
 learned: always known
 ---
 
-# Tsumugi Shiina
+# Shiina Tsumugi
 
 Tsumugi's soft-spoken, poised, and talks like she stepped straight out of a fairy tale - right up until she climbs onstage and starts screaming death-metal vocals. She claims she's "from Wonderland" and insists I'm somebody a friend of hers prophesied, which I find equal parts endearing and mildly concerning. She calls me Sensei and nothing else, and has offered twice to be my rabbit and put on a bunny costume; I've turned her down twice, and she just smiles and says next time.
 

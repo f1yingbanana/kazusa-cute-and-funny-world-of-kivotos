@@ -1,12 +1,12 @@
 ---
-name: "Miyako Tsukiyuki"
+name: "Tsukiyuki Miyako"
 aliases: ["Miyako", "the whistle", "wrinkles"]
 summary: "Miyako's whole job is telling me no, and mine is ignoring her. Mostly!"
 relation: "squad leader"
 learned: always known
 ---
 
-# Miyako Tsukiyuki
+# Tsukiyuki Miyako
 
 Rules, curfews, and that whistle at the crack of dawn - Miyako would slap a
 safety latch on the sun if anyone let her. I fall in when things actually

@@ -1,12 +1,12 @@
 ---
-name: "Nodoka Amami"
+name: "Amami Nodoka"
 aliases: ["Nodoka", "the telescope girl"]
 summary: "227's stargazer. Suspended over a telescope - basically a fellow exile."
 relation: "other special class"
 learned: always known
 ---
 
-# Nodoka Amami
+# Amami Nodoka
 
 The telescope girl over in the other special class at the Former Institute.
 Got exiled for stalking with a telescope, and word is she holds a real grudge

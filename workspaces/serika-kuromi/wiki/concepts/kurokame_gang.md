@@ -12,6 +12,6 @@ didn't exist. As a professional scam victim, I'm offended.
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): The clip of Goro Kamejima boasting that
+- 2026-11-01 (seen it, sure): The clip of Kamejima Goro boasting that
   Kivotos is full of fools was filmed in secret and uploaded by Mutsuki. We
   found out when it went up and the crowd turned on him.

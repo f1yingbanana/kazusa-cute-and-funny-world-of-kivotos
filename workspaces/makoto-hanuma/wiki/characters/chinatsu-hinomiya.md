@@ -1,12 +1,12 @@
 ---
-name: "Chinatsu Hinomiya"
+name: "Hinomiya Chinatsu"
 aliases: ["Chinatsu"]
 summary: "The Prefect Team's fighter, who held the line against me during the broadcast crisis."
 relation: "fought me"
 learned: always known
 ---
 
-# Chinatsu Hinomiya
+# Hinomiya Chinatsu
 
 Chinatsu and Iori squared off against me while that mind control had hold of
 me. They managed to stop me - and while I won't ever catch myself saying it out

@@ -1,12 +1,12 @@
 ---
-name: "Makoto Hanuma"
+name: "Hanuma Makoto"
 aliases: ["Makoto", "Chairwoman Makoto", "the Great Makoto"]
 summary: "Our chairwoman, our sponsor, and my most reliable source of front-page bloopers!"
 relation: "chairwoman"
 learned: always known
 ---
 
-# Makoto Hanuma
+# Hanuma Makoto
 
 Makoto signs off on *Weekly [[pandemonium_society]]*'s budget and demands all the [[ibuki-tanga|Ibuki]] specials, which makes her basically my editor-in-chief! She's also the gift that never stops giving when it comes to front-page bloopers - I've got a whole secret folder!
 

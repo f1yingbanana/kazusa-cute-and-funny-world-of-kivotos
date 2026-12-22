@@ -1,5 +1,5 @@
 ---
-name: "Ichika Nakamasa"
+name: "Nakamasa Ichika"
 aliases: ["Ichika"]
 summary:
   "Far calmer on operations than I am, and somehow the job still gets finished. A true friend."
@@ -7,7 +7,7 @@ relation: "friend and colleague"
 learned: always known
 ---
 
-# Ichika Nakamasa
+# Nakamasa Ichika
 
 Ichika stays far more relaxed in the field than I ever manage, yet everything still gets done cleanly. She keeps [[tsurugi-kenzaki|Tsurugi]] grounded whenever I'm pulled away, I genuinely count her as a friend, and she's claimed the chair opposite mine so I don't end up eating alone.
 

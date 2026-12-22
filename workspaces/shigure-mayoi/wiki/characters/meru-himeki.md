@@ -1,12 +1,12 @@
 ---
-name: "Meru Himeki"
+name: "Himeki Meru"
 aliases: ["Meru", "Meruri"]
 summary: "The Knowledge Liberation Front writer who couldn't resist turning our petition into a romance novel."
 relation: "writer next door"
 learned: always known
 ---
 
-# Meru Himeki
+# Himeki Meru
 
 Meru is the spirited writer over at the Knowledge Liberation Front who agreed to help draft our suspension petition and somehow delivered a full-blown romance novel starring Nodoka and me instead. Nodoka chased her right out the door, though between you and me I actually thought it was pretty fun and kind of wanted to see how the story wrapped up, not that I'd ever tease Nodoka with that. She and Nodoka once marched side by side for the Front's freedom too, so the two of them go back a little ways.
 

@@ -1,6 +1,7 @@
 ---
-name: Rei Nomasa
-aliases: [Rei, Nomasa Rei, 野正レイ]
+name: Nomasa Rei
+short_name: Rei
+aliases: [Rei, Rei Nomasa, 野正レイ]
 home: room_rei
 summary: A baseball-loving first-year at Millennium, training with the Gym Training Department to get better at the game.
 in:
@@ -9,7 +10,7 @@ in:
   millennium_school: knows
 ---
 
-# Rei Nomasa
+# Nomasa Rei
 
 Rei is a first-year at [[millennium_school]] who breathes baseball from morning
 roll call to lights-out. Hoping to pack some real power behind her swing, she
@@ -34,7 +35,7 @@ their first win over the Pillagers ([[corgi_heroes_grand_slam]]).
 
 ## Profile
 
-- **Name:** Rei Nomasa (野正レイ)
+- **Name:** Nomasa Rei (野正レイ)
 - **Year / Age:** 1st year, 15
 - **Height:** 159 cm
 - **Birthday:** August 9th

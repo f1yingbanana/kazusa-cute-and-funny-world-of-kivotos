@@ -1,12 +1,12 @@
 ---
-name: "Umika Satohama"
+name: "Satohama Umika"
 aliases: ["Umika"]
 summary: "The Hyakkiyako guide who panics, bounces right back, and turns every disaster into a festival."
 relation: "friend"
 learned: always known
 ---
 
-# Umika Satohama
+# Satohama Umika
 
 Umika's the guide Kirara and I clicked with first. She's tiny, warm, and
 completely overbooked - hyperventilates the second things go sideways, then pops

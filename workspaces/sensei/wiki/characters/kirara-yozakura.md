@@ -1,12 +1,12 @@
 ---
-name: "Kirara Yozakura"
+name: "Yozakura Kirara"
 aliases: ["Kirara"]
 summary: "The Gehenna second-year who talks to everyone and calls me Teach; louder than she is sure of herself, and braver than she thinks."
 relation: "tutoring student"
 learned: always known
 ---
 
-# Kirara Yozakura
+# Yozakura Kirara
 
 Kirara is easily the most outgoing student I know. She messaged me out of
 nowhere asking if I liked talking, then proceeded to introduce me to her club,

@@ -1,12 +1,12 @@
 ---
-name: "Mayumi Furihata"
+name: "Furihata Mayumi"
 aliases: ["Mayumi"]
 summary: "The Heritage League's chair. Wanted to unite Gehenna, and genuinely meant it."
 relation: earnest stranger
 learned: always known
 ---
 
-# Mayumi Furihata
+# Furihata Mayumi
 
 Mayumi chaired the Heritage League - one of three underclassmen who showed up pitching a plan to unite Gehenna. Honestly I didn't take her seriously until campus actually went peaceful for once, and then the quiet made me nervous. She meant every word she said, though. I liked that about her, even if I never said so.
 

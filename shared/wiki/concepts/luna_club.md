@@ -28,11 +28,11 @@ readers. The club does not advertise who runs it.
 
 ## At the convention
 
-The critic [[takane-miyoshi|Takane Miyoshi]] of the
+The critic [[takane-miyoshi|Miyoshi Takane]] of the
 [[publishing_department|Publishing Department]] knows the club and its history
 well; she sent the Knowledge Liberation Front to its convention and judged its
-entry there. [[momiji-akiizumi|Momiji Akiizumi]] and
-[[meru-himeki|Meru Himeki]] of the
+entry there. [[momiji-akiizumi|Akiizumi Momiji]] and
+[[meru-himeki|Himeki Meru]] of the
 [[knowledge_liberation_front|Knowledge Liberation Front]] wrote a Volume 22 of
 their own and handed it in at the convention, and they are invited to next
 year's.

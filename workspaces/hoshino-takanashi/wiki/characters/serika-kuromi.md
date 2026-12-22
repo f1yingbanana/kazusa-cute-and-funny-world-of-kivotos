@@ -1,5 +1,5 @@
 ---
-name: "Serika Kuromi"
+name: "Kuromi Serika"
 aliases: ["Serika-chan", "Serika"]
 summary:
   "Serika-chan yells at me between part-time shifts - works way too hard for her own good, that kiddo."
@@ -7,7 +7,7 @@ relation: "junior"
 learned: always known
 ---
 
-# Serika Kuromi
+# Kuromi Serika
 
 Serika-chan hollers at me for slacking and then sprints off to her next shift! She'd rather die than admit how much she loves this dump, and neither would I, so we get along great.
 

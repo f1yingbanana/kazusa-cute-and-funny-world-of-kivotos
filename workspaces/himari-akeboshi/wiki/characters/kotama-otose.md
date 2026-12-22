@@ -1,12 +1,12 @@
 ---
-name: Kotama Otose
+name: Otose Kotama
 aliases: [Kotama]
 summary: "Veritas's eavesdropper: comms, wiretaps, and an alarming curiosity about everyone else's texts."
 relation: Veritas junior
 learned: always known
 ---
 
-# Kotama Otose
+# Otose Kotama
 
 Kotama manages Veritas's communications and cannot resist planting a bug on
 anyone she finds intriguing. Yuuka confiscated her wiretaps alongside my

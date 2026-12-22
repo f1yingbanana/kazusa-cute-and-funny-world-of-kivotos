@@ -1,12 +1,12 @@
 ---
-name: "Rabu Komakaze"
+name: "Komakaze Rabu"
 aliases: ["Rabu"]
 summary: "Captain of the Splash Helmet Gang - fought us at Borderland, then teamed up to catch that counterfeit peddler!"
 relation: "gang captain, reluctant ally"
 learned: always known
 ---
 
-# Rabu Komakaze
+# Komakaze Rabu
 
 Rabu's the captain of the [[splash_helmet_gang]], whom Suzumi, Shimiko, and I went to Borderland to keep watch on. We ended up fighting her gang by total mistake before realizing they'd come on a real bounty rather than to bomb the park! She went down once the crowd started cheering us back up - making her feel like the villain, I think - and then she teamed right up with us against Mirai and shared Sensei's barbecue! Hearing her yell she was done with magical girls honestly felt like a badge of honor!
 

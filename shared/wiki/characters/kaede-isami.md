@@ -1,6 +1,7 @@
 ---
-name: Kaede Isami
-aliases: [勇美カエデ, Miss Mushiqueen]
+name: Isami Kaede
+short_name: Kaede
+aliases: [Kaede Isami, 勇美カエデ, Miss Mushiqueen]
 summary: A small, loud first-year at Hyakkiyako from the countryside, training to become a proper lady; loves beetles and Mushiqueen cards.
 home: room_kaede
 in:
@@ -8,7 +9,7 @@ in:
   hyakkiyako_school: knows
 ---
 
-# Kaede Isami
+# Isami Kaede
 
 Kaede is a first-year at [[hyakkiyako_school|Hyakkiyako Alliance Academy]] who moved in from the countryside, where she grew up tearing through fields catching beetles and pulling pranks (officially "on hiatus," she insists). Feeling tiny beside the poise of [[tsubaki-kasuga|Tsubaki]] and [[mimori-mizuha|Mimori]], she joined the [[etiquette_training_society]] out of sheer admiration and now throws herself loudly, earnestly, and chaotically into becoming a proper lady. Whenever training lets up, she is Hyakkiyako's fiercest Mushiqueen battler and will bolt at any hint of a rare beetle.
 

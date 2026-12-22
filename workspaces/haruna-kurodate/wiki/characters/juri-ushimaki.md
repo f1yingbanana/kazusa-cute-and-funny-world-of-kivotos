@@ -1,12 +1,12 @@
 ---
-name: "Juri Ushimaki"
+name: "Ushimaki Juri"
 aliases: ["Juri"]
 summary: "Fuuka's earnest junior, whom we politely keep far away from any stove."
 relation: "friend"
 learned: always known
 ---
 
-# Juri Ushimaki
+# Ushimaki Juri
 
 Juri is the School Lunch Club's second member - warm, eager, and possessed of a cooking style none of us dare sample twice. We never ask her near a burner. Still, she's sharper than people realize: she immediately guessed where Fuuka had gone to rest, and she spotted Nyao Foods' scheme of buying up local produce and returning damaged stock.
 

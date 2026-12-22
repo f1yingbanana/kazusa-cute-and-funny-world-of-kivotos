@@ -1,12 +1,12 @@
 ---
-name: "Kaho Kuwakami"
+name: "Kuwakami Kaho"
 aliases: ["Kaho"]
 summary: "The Yin-Yang Club's tireless vice president - she rallied the defense at Castle Square, and I stood right beside her."
 relation: "Yin-Yang vice president"
 learned: always known
 ---
 
-# Kaho Kuwakami
+# Kuwakami Kaho
 
 Kaho is steady, composed, and naturally steps into command whenever things turn serious. When those towers fell on Kivotos, she organized the defense down at Castle Square, and I stepped up beside her, Chise, and Pina with my riot shield to announce the Inner Discipline Club was at Hyakkiyako's service.
 

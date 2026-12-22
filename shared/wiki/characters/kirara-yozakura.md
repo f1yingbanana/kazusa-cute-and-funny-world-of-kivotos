@@ -1,6 +1,7 @@
 ---
-name: Kirara Yozakura
-aliases: [Kirara, キララ, 夜桜 キララ]
+name: Yozakura Kirara
+short_name: Kirara
+aliases: [Kirara Yozakura, Kirara, キララ, 夜桜 キララ]
 summary: A bubbly, trend-chasing Gehenna second-year who founded the Sparkle Club and will chat with anyone.
 home: room_kirara
 in:
@@ -10,7 +11,7 @@ known:
   festival_operations_department: knows
 ---
 
-# Kirara Yozakura
+# Yozakura Kirara
 
 Kirara is a second-year at [[gehenna_school]] who co-founded the
 [[sparkle_club]] - her "totally heart-pounding, super twinkling club" - with her
@@ -31,7 +32,7 @@ and a new friend.
 
 ## Profile
 
-- **JP Name:** 夜桜 キララ (Kirara Yozakura)
+- **JP Name:** 夜桜 キララ (Yozakura Kirara)
 - **Year & Class:** 2nd year, age 16, [[gehenna_class_2d|Class 2-D]]
 - **Height:** 159 cm
 - **Birthday:** February 24

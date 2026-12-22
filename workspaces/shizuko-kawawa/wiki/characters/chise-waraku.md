@@ -1,12 +1,12 @@
 ---
-name: "Chise Waraku"
+name: "Waraku Chise"
 aliases: ["Chise"]
 summary: "The Yin-Yang Club's dreamy princess, who speaks in riddles, calls me a raccoon, and somehow won our Golden Fleece final!"
 relation: "puzzling ally"
 learned: always known
 ---
 
-# Chise Waraku
+# Waraku Chise
 
 I barely understand half of what comes out of Chise's mouth, and the half I do catch is usually her calling me a "little raccoon" - I am NOT a raccoon! She just tilts her head and drifts right back into haiku, making it weirdly impossible to stay mad at her, which feels deeply suspicious.
 

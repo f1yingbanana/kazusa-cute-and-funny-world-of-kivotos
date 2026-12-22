@@ -1,12 +1,12 @@
 ---
-name: "Mine Aomori"
-aliases: ["Mine", "Aomori Mine"]
+name: "Aomori Mine"
+aliases: ["Mine", "Mine Aomori"]
 summary: "Captain of the Remedial Knights. I called her an ignorant blockhead right to her face, and then she held four angels down alone."
 relation: "someone I owe"
 learned: always known
 ---
 
-# Mine Aomori
+# Aomori Mine
 
 Before we ever crossed paths, I knew the Remedial Knights' captain strictly by reputation: a militant bulldozer and an ignorant blockhead. I went ahead and said as much right to a polite volunteer named "Mine" from an "Anonymous Community Service Club," who defended the captain with suspiciously firm dignity. Then the angels struck, she threw herself in front of a blow meant for Atsuko, got back on her feet declaring that the Remedial Knights would protect everyone, and collapsed. A few of my students recognized her from the day Madame disappeared and practically trembled at the sight of her, though I let the Knights carry her home without a fuss.
 

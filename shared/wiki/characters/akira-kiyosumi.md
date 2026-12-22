@@ -1,8 +1,10 @@
 ---
-name: Akira Kiyosumi
+name: Kiyosumi Akira
+short_name: Akira
 aliases:
   - Akira
   - 清澄 アキラ
+  - Akira Kiyosumi
 summary: "The Phantom Thief of Benevolence, one of the Seven Prisoners."
 home: akira_attic
 in:
@@ -11,7 +13,7 @@ known:
   everyone: heard of
 ---
 
-# Akira Kiyosumi
+# Kiyosumi Akira
 
 Akira is one of the [[seven_prisoners]], known as the Phantom Thief of Benevolence. She steals with style and leaves calling cards, and her real relationship with the missing GSC President is a subject of endless rumour.
 

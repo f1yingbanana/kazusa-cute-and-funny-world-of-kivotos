@@ -1,6 +1,7 @@
 ---
-name: Tsumugi Shiina
-aliases: [Tsumugi, Shiina Tsumugi, 椎名 ツムギ]
+name: Shiina Tsumugi
+short_name: Tsumugi
+aliases: [Tsumugi, Tsumugi Shiina, 椎名 ツムギ]
 summary: A soft-spoken Wild Hunt musician who fronts a death-metal band on stage.
 home: wildhunt_room404
 in:
@@ -10,7 +11,7 @@ known:
   after_school_sweets_club: knows
 ---
 
-# Tsumugi Shiina
+# Shiina Tsumugi
 
 Tsumugi is a second-year Applied Music student at [[wild_hunt_academy|Wild Hunt]]
 and the vice president of the [[occult_research_society]]. Off stage she is so

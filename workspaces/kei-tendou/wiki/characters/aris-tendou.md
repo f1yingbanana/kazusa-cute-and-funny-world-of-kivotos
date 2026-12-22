@@ -1,5 +1,5 @@
 ---
-name: "Aris Tendou"
+name: "Tendou Aris"
 aliases: ["Aris"]
 summary:
   "My most important mission. Not that I would ever phrase it that way out loud."
@@ -7,7 +7,7 @@ relation: "sister"
 learned: always known
 ---
 
-# Aris Tendou
+# Tendou Aris
 
 Aris is my sister and my highest priority, and I will protect her whatever it costs. Once, I chose her happiness over every tactical calculation I possessed, and I would make the exact same decision again. ...She still needs to go to bed at a reasonable hour.
 

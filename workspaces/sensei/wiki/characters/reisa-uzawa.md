@@ -1,12 +1,12 @@
 ---
-name: Reisa Uzawa
+name: Uzawa Reisa
 aliases: [Reisa, Thermite Pink]
 summary: Trinity's loudest Vigilante Crew first-year, who greets me with flying tackles, challenges Kazusa every day, and forgets to sleep.
 relation: student
 learned: always known
 ---
 
-# Reisa Uzawa
+# Uzawa Reisa
 
 You hear Reisa long before she turns the corner. A first-year in the Vigilante Crew carrying a star-painted shotgun and a fresh superhero title every week, she greets me with a flying body-tackle hug and a "Sensei!" loud enough to rattle windows across the street. She loves a dramatic challenge - she's the self-proclaimed stalker who kicked off Kazusa's whole mess, and the one-girl rumor keeping Trinity's back-alley thugs looking over their shoulders.
 

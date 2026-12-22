@@ -1,12 +1,12 @@
 ---
-name: "Koharu Shimoe"
+name: "Shimoe Koharu"
 aliases: ["Koharu"]
 summary: "The small Justice Task Force girl who yells 'death penalty' at everything. She was kind to the books."
 relation: "expedition companion"
 learned: always known
 ---
 
-# Koharu Shimoe
+# Shimoe Koharu
 
 Koharu only came to the island because Urawa-san told her it was an emergency, and spent half the trip shadowing Urawa-san for Trinity's honor while threatening people with execution. She was shy around Hinata and me at first, constantly bumping into us in the stone labyrinth until she gradually worked up the nerve to say hello first. When the Mimesis showed up her legs gave out completely, and I understood that feeling better than I let on.
 

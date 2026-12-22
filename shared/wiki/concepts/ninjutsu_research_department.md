@@ -29,7 +29,7 @@ By Michiru's own admission the club is not quite official yet. She fears the
 [[hyakkaryouran_resolution_council|Hyakkaryouran]] might raid the clubroom one
 day and that the [[yin_yang_club]]'s commotions will reach it, so she keeps her
 favorite manga at [[schale_office|SCHALE]]. The three track well: their
-directions led [[sensei]] straight to [[nagusa-goryou|Nagusa Goryou]] when she
+directions led [[sensei]] straight to [[nagusa-goryou|Goryou Nagusa]] when she
 was hiding.
 
 The club has no budget, and Michiru has never filed for recognition, which

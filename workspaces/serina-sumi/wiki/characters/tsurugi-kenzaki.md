@@ -1,5 +1,5 @@
 ---
-name: "Tsurugi Kenzaki"
+name: "Kenzaki Tsurugi"
 aliases: ["Tsurugi", "Tsurugi-san"]
 summary:
   "The Justice Task Force's president, who breaks things and then apologises. We prepare stretchers when she is sent out."
@@ -7,7 +7,7 @@ relation: "patient, mostly"
 learned: always known
 ---
 
-# Tsurugi Kenzaki
+# Kenzaki Tsurugi
 
 Tsurugi-san is the Justice Task Force's president. She crashes straight
 through walls and hits awfully hard, so Hanae and I always lay out stretchers

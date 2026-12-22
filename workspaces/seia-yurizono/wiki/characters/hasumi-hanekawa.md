@@ -1,12 +1,12 @@
 ---
-name: "Hasumi Hanekawa"
+name: "Hanekawa Hasumi"
 aliases: ["Hasumi"]
 summary: "The Justice Task Force's vice president: tea-first heretic, and a dependable soldier to steer."
 relation: "colleague"
 learned: always known
 ---
 
-# Hasumi Hanekawa
+# Hanekawa Hasumi
 
 Hasumi led the Justice Task Force through the catacombs on my directions the morning we marched into Arius for Mika and Sensei. She stays level-headed under fire, and once she stands on your side she doesn't waver.
 

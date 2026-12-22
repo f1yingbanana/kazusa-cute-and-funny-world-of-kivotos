@@ -1,12 +1,12 @@
 ---
-name: Natsuki Asakusa
+name: Asakusa Natsuki
 aliases: [the rickshaw puller]
 summary: Hyakkiyako rickshaw puller whose tip cracked the kunekune investigation open.
 relation: witness
 learned: always known
 ---
 
-# Natsuki Asakusa
+# Asakusa Natsuki
 
 Found her pulling runs across the KV Highway overpass in blistering heat where pedestrians aren't even allowed. She identified the white scarecrow as the kunekune, a rural Hyakkiyako legend that rickshaw pullers read as heat haze warning everyone indoors on dangerous afternoons - the exact break our case needed. She also mentioned we looked familiar.
 

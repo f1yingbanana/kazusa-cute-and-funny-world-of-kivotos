@@ -1,12 +1,12 @@
 ---
-name: "Nodoka Amami"
+name: "Amami Nodoka"
 aliases: ["Nodoka"]
 summary: "No. 227 Special Class. Once my comrade, now a rival and a blackmailer."
 relation: "old comrade, rival"
 learned: always known
 ---
 
-# Nodoka Amami
+# Amami Nodoka
 
 We fought side by side once, in one of Red Winter's revolts, for the freedom of
 everybody who wants a book. These days she fights me instead. She steals

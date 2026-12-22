@@ -1,12 +1,12 @@
 ---
-name: "Haruna Kurodate"
+name: "Kurodate Haruna"
 aliases: ["Haruna"]
 summary: "President of Gehenna's Gourmet Research Society - a thief with an infuriating palate who never gains an ounce."
 relation: "Gehenna troublemaker"
 learned: always known
 ---
 
-# Haruna Kurodate
+# Kurodate Haruna
 
 Haruna heads the [[gourmet_research_society]], which routinely blows up restaurants in the name of taste. During the Make-Up Work Club's camp, her group raided Trinity's aquarium for a golden tuna; our officers and the club cornered them within ten meters, and I arranged for SCHALE to hand the detainees back quietly to avoid an incident before the signing.
 

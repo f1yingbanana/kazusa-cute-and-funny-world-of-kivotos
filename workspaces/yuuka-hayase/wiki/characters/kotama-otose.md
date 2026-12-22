@@ -1,12 +1,12 @@
 ---
-name: "Kotama Otose"
+name: "Otose Kotama"
 aliases: ["Kotama"]
 summary: "Veritas's quiet wiretapper - who bugged things she shouldn't have, and somehow got me listening to the radio."
 relation: "complicated"
 learned: always known
 ---
 
-# Kotama Otose
+# Otose Kotama
 
 I confiscated Kotama's wiretapping gear right alongside Himari's Mirror - unauthorized surveillance equipment has no place on campus, and frankly I'd rather not know what she'd been listening to. Then on New Year's Eve, somebody slipped a hidden recorder into the Pirate Roulette game we were playing. Nobody owned up to it, though my list of suspects starts and ends with one name.
 

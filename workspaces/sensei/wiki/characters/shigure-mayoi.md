@@ -1,12 +1,12 @@
 ---
-name: "Shigure Mayoi"
+name: "Mayoi Shigure"
 aliases: ["Shigure", "the girl with the flask"]
 summary: "A suspended Red Winter second-year with a stoat's tail, a flask of kompot and a talent for getting me to say no."
 relation: "student"
 learned: always known
 ---
 
-# Shigure Mayoi
+# Mayoi Shigure
 
 Shigure's a second-year at Red Winter, exiled out to the Former Institute with her childhood friend Nodoka, and easily the calmest person around in a school where calm barely exists. She smiles easily, teases without an ounce of cruelty, and clocks whatever I'm doing before I've noticed it myself. She's always carrying a flask of kompot, brews drinks as a hobby, and loves handing me a glass that turns out not to be what she claimed - I've learned to ask before taking a sip.
 

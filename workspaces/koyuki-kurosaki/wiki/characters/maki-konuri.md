@@ -1,12 +1,12 @@
 ---
-name: "Maki Konuri"
+name: "Konuri Maki"
 aliases: ["Maki"]
 summary: "Maki's my partner in mischief, mostly when she is not blaming me."
 relation: "partner in mischief"
 learned: always known
 ---
 
-# Maki Konuri
+# Konuri Maki
 
 Maki's Veritas's graffiti artist and my partner in crime - mostly until we get caught and she pins everything on me! On New Year's Eve we mixed Frenzy MAX with every other soda we could find into one glowing purple potion, and the second Chihiro walked in she pointed straight at me. Typical!
 

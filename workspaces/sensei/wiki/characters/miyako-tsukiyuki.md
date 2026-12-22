@@ -1,12 +1,12 @@
 ---
-name: Miyako Tsukiyuki
+name: Tsukiyuki Miyako
 aliases: [Miyako, RABBIT 1]
 summary: RABBIT's leader; once told me I was the exact kind of adult she despised most, and now accidentally sends me 06:00 status reports.
 relation: student in my charge
 learned: always known
 ---
 
-# Miyako Tsukiyuki
+# Tsukiyuki Miyako
 
 My first real talk with Miyako happened across a table in Valkyrie's interrogation room. Sitting there in handcuffs, she told me flatly that grown-ups like me were everything she hated, then calmly acknowledged that I'd outmaneuvered her, owned up to failing to keep her squad together, and swore she'd keep fighting for SRT even with zero hope left. I haven't met many people that tough on themselves and that unbendable at the exact same time.
 

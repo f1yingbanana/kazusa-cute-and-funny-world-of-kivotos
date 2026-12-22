@@ -1,5 +1,5 @@
 ---
-name: Izuna Kuda
+name: Kuda Izuna
 aliases:
   - Izuna
   - the ninja kid
@@ -8,7 +8,7 @@ relation: annoyance
 learned: always known
 ---
 
-# Izuna Kuda
+# Kuda Izuna
 
 That ninja kid! At the Water Festival she popped outta nowhere yellin' "nin
 nin" to bail out the Hyakkaryouran right when we had 'em on the ropes,

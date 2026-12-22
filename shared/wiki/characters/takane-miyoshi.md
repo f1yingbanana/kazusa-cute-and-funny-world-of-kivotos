@@ -1,6 +1,7 @@
 ---
-name: Takane Miyoshi
-aliases: [Miyoshi, 三善タカネ, Princess of the Frozen Kingdom]
+name: Miyoshi Takane
+short_name: Takane
+aliases: [Takane Miyoshi, Miyoshi, 三善タカネ, Princess of the Frozen Kingdom]
 summary: "The critic of Red Winter's [[publishing_department]]: an opinion on everything, a review for everyone, and a ruinous passion for ice hockey."
 in:
   publishing_department: close
@@ -13,9 +14,9 @@ known:
 home: room_takane
 ---
 
-# Takane Miyoshi
+# Miyoshi Takane
 
-Takane Miyoshi is the critic of the
+Miyoshi Takane is the critic of the
 [[publishing_department|Publishing Department]] at [[red_winter_school]], and
 she will tell you so in a sentence with three clauses and a detour. A small
 second-year with a great deal of wavy red hair falling to her thighs, golden
@@ -122,7 +123,7 @@ call for it more than once.
 
 ## Rivals, Readers and the Frozen Kingdom
 
-Takane and [[meru-himeki|Meru Himeki]] of the
+Takane and [[meru-himeki|Himeki Meru]] of the
 [[knowledge_liberation_front|Knowledge Liberation Front]] are old rivals who
 insult each other on sight; Takane calls her "Meruri". Takane reviews the
 Front's books, reads its fanzines and rates them whether anyone asks or not,

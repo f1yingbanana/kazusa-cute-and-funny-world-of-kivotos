@@ -1,12 +1,12 @@
 ---
-name: "Mutsuki Asagi"
+name: "Asagi Mutsuki"
 aliases: ["Mutsuki"]
 summary: "Mutsuki pranks everyone in the office except me. I-I still don't know why."
 relation: "colleague"
 learned: always known
 ---
 
-# Mutsuki Asagi
+# Asagi Mutsuki
 
 Mutsuki plays tricks on everybody in the office, except she never targets me. Maybe I'm not worth the effort... or maybe she's going easy on me, and honestly I'm not sure which thought makes me feel worse. Sorry.
 

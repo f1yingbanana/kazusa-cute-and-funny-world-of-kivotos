@@ -1,12 +1,12 @@
 ---
-name: "Kanae Miyauchi"
+name: "Miyauchi Kanae"
 aliases: ["Kanae"]
 summary: "Genryumon's public relations manager, and a quiet collaborator when it matters."
 relation: "quiet ally in Genryumon"
 learned: always known
 ---
 
-# Kanae Miyauchi
+# Miyauchi Kanae
 
 Kanae serves as Genryumon's public relations manager and steps in to handle affairs whenever Madam Kisaki is away. On paper she's the council's official voice; in practice, I know she's far more pragmatic than Genryumon's reputation suggests.
 

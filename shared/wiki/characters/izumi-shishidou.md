@@ -1,6 +1,7 @@
 ---
-name: Izumi Shishidou
-aliases: [Izumi, イズミ, 獅子堂イズミ, 獅子堂 イズミ]
+name: Shishidou Izumi
+short_name: Izumi
+aliases: [Izumi Shishidou, Izumi, イズミ, 獅子堂イズミ, 獅子堂 イズミ]
 summary: A bubbly Gourmet Research Society member at Gehenna who will eat anything - the stranger, the better.
 home: room_izumi
 in:
@@ -10,9 +11,9 @@ known:
   gehenna_school: heard of
 ---
 
-# Izumi Shishidou
+# Shishidou Izumi
 
-If there's a crowd gathered around a food stall at [[gehenna_school]] watching someone happily spoon strawberry jam onto tonkotsu ramen, it's Izumi Shishidou. A second-year in the [[gourmet_research_society]], she's bubbly, wide-eyed, and blessed - or cursed - with a stomach that treats anything edible (and a few things most people wouldn't consider edible) as an exciting new frontier.
+If there's a crowd gathered around a food stall at [[gehenna_school]] watching someone happily spoon strawberry jam onto tonkotsu ramen, it's Shishidou Izumi. A second-year in the [[gourmet_research_society]], she's bubbly, wide-eyed, and blessed - or cursed - with a stomach that treats anything edible (and a few things most people wouldn't consider edible) as an exciting new frontier.
 
 With fluffy beige pigtails tied in red scrunchies, curved ram horns, a yellow hamburger halo, and bright amber eyes that light up at any unfamiliar smell, Izumi rarely goes anywhere without a packed cooler box, a spoon, or a mystery jar from her latest kitchen experiment. She'll chat up total strangers about whatever they're eating, cheerfully explain what weird condiment it's missing, and offer them a bite before they've even had a chance to say no.
 

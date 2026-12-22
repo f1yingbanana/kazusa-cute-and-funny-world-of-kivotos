@@ -1,12 +1,12 @@
 ---
-name: Rumi Akeshiro
+name: Akeshiro Rumi
 aliases: [Rumi]
 summary: My oldest acquaintance and rival president, who insists on fussing over me like a younger sister whenever nobody is watching.
 relation: old friend, rival
 learned: always known
 ---
 
-# Rumi Akeshiro
+# Akeshiro Rumi
 
 Rumi and I go back far enough that she knows exactly how to irritate me in the
 particular way only an old acquaintance can. In public she is the president of

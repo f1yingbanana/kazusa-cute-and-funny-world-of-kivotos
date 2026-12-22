@@ -1,12 +1,12 @@
 ---
-name: "Shinon Kawaru"
+name: "Kawaru Shinon"
 aliases: ["Shinon", "the Kronos reporter"]
 summary: "The Kronos reporter whose helicopter turned our run into the mystery train."
 relation: "reporter I blame"
 learned: always known
 ---
 
-# Shinon Kawaru
+# Kawaru Shinon
 
 She and Mai hovered overhead in a Kronos chopper broadcasting live like all
 of Kivotos had a front-row ticket. They didn't know a thing about us, yet

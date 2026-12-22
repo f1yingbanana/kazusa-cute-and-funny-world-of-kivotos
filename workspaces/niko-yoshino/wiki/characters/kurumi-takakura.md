@@ -1,12 +1,12 @@
 ---
-name: "Kurumi Takakura"
+name: "Takakura Kurumi"
 aliases: ["Kurumi", "FOX 3"]
 summary: "First through every door, and the last one who'll ever admit she's worn out."
 relation: "squadmate"
 learned: always known
 ---
 
-# Kurumi Takakura
+# Takakura Kurumi
 
 Kurumi and [[otogi-tenjinyama|Otogi]] bicker as naturally as they breathe. The moment the volume climbs, I just set a box of inarizushi down between them - making sure the salmon roe ones land on Kurumi's side, or none of us get a minute's peace. She shoulders way more than she ought to, though she'd turn scarlet if I ever pointed it out.
 

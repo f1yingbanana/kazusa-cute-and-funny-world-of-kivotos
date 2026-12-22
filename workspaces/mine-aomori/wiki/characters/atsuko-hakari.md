@@ -1,12 +1,12 @@
 ---
-name: "Atsuko Hakari"
+name: "Hakari Atsuko"
 aliases: ["Atsuko"]
 summary: "Arius's 'princess' and now its acting president - I stepped in front of a blow meant for her."
 relation: "someone I shielded"
 learned: always known
 ---
 
-# Atsuko Hakari
+# Hakari Atsuko
 
 I first met Atsuko and her squad at the fourth sanctum. Later in Arius, when those angels struck straight at her, I stepped between them with my shield - and I'd do the exact same thing again, since that is precisely what a shield is for. She hoped I'd pull through alright, and thankfully I've recovered completely.
 

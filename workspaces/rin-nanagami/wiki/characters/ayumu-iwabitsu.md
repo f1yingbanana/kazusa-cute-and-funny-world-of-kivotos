@@ -1,12 +1,12 @@
 ---
-name: Ayumu Iwabitsu
+name: Iwabitsu Ayumu
 aliases: [Ayumu]
 summary: My aide on the Regulatory Committee - nervous, meticulous, and considerably braver than she gives herself credit for.
 relation: aide, loyal
 learned: always known
 ---
 
-# Ayumu Iwabitsu
+# Iwabitsu Ayumu
 
 Ayumu stammers through half her reports and still executes every single instruction without error. She tracks crisis clocks down to the second, screens calls I'd rather avoid, and reminds me to rest in a quiet voice I find surprisingly difficult to brush off. While Kaiser held me prisoner, she and Momoka hid beneath Sanctum Tower and combed through the comms logs to pinpoint my room; when the Board turned on me, she stood firm that I'd been framed. She once swore to follow me to the ends of the universe - and then held Momoka to the exact same promise.
 

@@ -1,12 +1,12 @@
 ---
-name: "Niko Yoshino"
+name: "Yoshino Niko"
 aliases: ["Niko", "FOX 2"]
 summary: "FOX's squad mom, who reads me like an open book, shows up with food whenever I forget to eat, and once asked half-joking if it might be poisoned."
 relation: "student in my charge"
 learned: always known
 ---
 
-# Niko Yoshino
+# Yoshino Niko
 
 Niko looks after people by feeding them, and somehow I landed near the top of her list. She first knocked on my office door posing as "FOX EATS" during an all-nighter, having deduced I hadn't eaten from my bare fridge, zero delivery bags, and a PC that hadn't gone to sleep all day - beaming proudly as she explained that special forces gather intel in lots of ways. She's been hovering over my meals ever since and clearly has no plans to quit.
 

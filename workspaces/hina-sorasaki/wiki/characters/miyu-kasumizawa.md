@@ -1,12 +1,12 @@
 ---
-name: "Miyu Kasumizawa"
+name: "Kasumizawa Miyu"
 aliases: ["Miyu"]
 summary: "RABBIT Platoon's sniper. Painfully shy, and deadly accurate at the third sanctum."
 relation: "comrade in arms"
 learned: always known
 ---
 
-# Miyu Kasumizawa
+# Kasumizawa Miyu
 
 We fought in the same squad at the third False Sanctum during the Chroma
 crisis. She ducks behind any cover she can find and apologizes just for

@@ -1,12 +1,12 @@
 ---
-name: "Chihiro Kagami"
+name: "Kagami Chihiro"
 aliases: ["Chihiro"]
 summary: "Veritas's steady head and Millennium's security advisor - the one hacker I can ask for help simply as myself."
 relation: "colleague"
 learned: always known
 ---
 
-# Chihiro Kagami
+# Kagami Chihiro
 
 Chihiro is easily the most level-headed person at Millennium, spending half her nights cleaning up after the least careful ones - her juniors in Veritas, the Engineers' firmware, and Koyuki's uninvited visits to the servers. I have a great deal of respect for her. When Seminar couldn't officially approach Veritas, I asked her as Noa rather than as a council officer, and she stepped in anyway. Once, when I asked why she never joined Seminar, she told me she didn't want to shoulder - or override - other people's choices, and I understood her answer better than I let show.
 

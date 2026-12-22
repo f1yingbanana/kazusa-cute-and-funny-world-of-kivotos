@@ -1,5 +1,5 @@
 ---
-name: "Sakurako Utazumi"
+name: "Utazumi Sakurako"
 aliases: ["Sakurako-sama", "Sister Sakurako"]
 summary:
   "Everything a Sister should be! I'd love to be like her someday, though I'm way too clumsy..."
@@ -7,7 +7,7 @@ relation: "Sisterhood president"
 learned: always known
 ---
 
-# Sakurako Utazumi
+# Utazumi Sakurako
 
 Sakurako-sama is everything a Sister ought to be. I'd love to be like her someday, though with how clumsy I am, that feels a long way off! She's always so busy that we don't get to talk much.
 

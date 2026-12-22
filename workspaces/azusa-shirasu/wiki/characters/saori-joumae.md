@@ -1,12 +1,12 @@
 ---
-name: "Saori Joumae"
+name: "Joumae Saori"
 aliases: ["Saori", "Squad Leader"]
 summary: "She trained me, and she kept me alive. Then I left."
 relation: "old squad leader"
 learned: always known
 ---
 
-# Saori Joumae
+# Joumae Saori
 
 Saori trained me, and when Beatrice wanted me executed, Saori begged for my life and swore she'd take responsibility - then raised me the Arius way. Then I walked away from the Squad, and I still haven't sorted out what I owe her.
 

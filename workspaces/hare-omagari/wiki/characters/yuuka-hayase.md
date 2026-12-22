@@ -1,12 +1,12 @@
 ---
-name: "Yuuka Hayase"
+name: "Hayase Yuuka"
 aliases: ["Yuuka"]
 summary: "Seminar's treasurer - still hunting for whoever leaked her weight."
 relation: "wary of her"
 learned: always known
 ---
 
-# Yuuka Hayase
+# Hayase Yuuka
 
 Yuuka's Seminar's treasurer, and she's the one holding the confiscated Mirror
 and Kotama's wiretaps. She's sensible enough, which is exactly why I avoid

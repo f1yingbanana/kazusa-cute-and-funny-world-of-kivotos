@@ -1,12 +1,12 @@
 ---
-name: "Otogi Tenjinyama"
+name: "Tenjinyama Otogi"
 aliases: ["Otogi", "FOX 4"]
 summary: "The FOX sniper I knocked down from behind... I still feel terrible about it."
 relation: "senior, FOX sniper"
 learned: always known
 ---
 
-# Otogi Tenjinyama
+# Tenjinyama Otogi
 
 Otogi is a FOX senior and a sniper like me, except louder and bolder in every
 single way I'm not. She got super curious about how I hide so well - so

@@ -1,12 +1,12 @@
 ---
-name: "Niya Amachi"
+name: "Amachi Niya"
 aliases: ["Niya"]
 summary: "Yin-Yang Club president who set up the show with Makoto and narrated from a blimp."
 relation: distant acquaintance
 learned: always known
 ---
 
-# Niya Amachi
+# Amachi Niya
 
 Niya runs Hyakkiyako's Yin-Yang Club and cooked up the exchange meeting alongside Makoto. She was the one who suggested Ibuki play the princess - then broadcast play-by-play from a blimp while Ibuki was actually kidnapped, spinning it as a staged rescue so outsiders wouldn't catch on. Don't trust her a bit, though I can see why she played it that way.
 

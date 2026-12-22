@@ -1,12 +1,12 @@
 ---
-name: "Mimori Mizuha"
+name: "Mizuha Mimori"
 aliases: ["Mimori", "Mimori-senpai"]
 summary: "The Inner Discipline Club's gentle anchor - feeds everybody like a pro and somehow reads people's minds!"
 relation: "ally"
 learned: always known
 ---
 
-# Mimori Mizuha
+# Mizuha Mimori
 
 Mimori's the calm backbone holding the Inner Discipline Club together, and she's kinder than anybody has any right to be! She keeps Boss and me well-fed and looks after everyone with a warm, motherly smile. She waited right alongside me at the SCHALE gate when I was panicking during the resort mess, and aboard the Golden Fleece she spotted the tournament loophole that kept us from getting tossed overboard! At the Movie Village she even read the ninjas like open books - no clue how she pulls that off!
 

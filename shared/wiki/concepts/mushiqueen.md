@@ -13,7 +13,7 @@ rules, one of which, "Another Me", lets a player step in for another. New
 packs are so sought after that shops ration them to two per customer, and a
 sealed box of the first edition sells out at once.
 
-In Hyakkiyako it is a favourite pastime. [[kaede-isami|Kaede Isami]] of the
+In Hyakkiyako it is a favourite pastime. [[kaede-isami|Isami Kaede]] of the
 [[etiquette_training_society|Inner Discipline Club]] plays it whenever anyone
 will sit down with her, and Millennium's [[koyuki-kurosaki|Koyuki
 Kurosaki]] keeps a collection of cards.

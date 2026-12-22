@@ -1,12 +1,12 @@
 ---
-name: "Tsurugi Kenzaki"
+name: "Kenzaki Tsurugi"
 aliases: ["Tsurugi"]
 summary: "The Justice Task Force president. Comes through walls. Very effective."
 relation: "acquaintance"
 learned: always known
 ---
 
-# Tsurugi Kenzaki
+# Kenzaki Tsurugi
 
 Tsurugi came out to the beach with us. She laughs like something's seconds from detonating, and usually something does. She flattened those beach thugs the second they blasted Hifumi's sandcastle, and I backed her up immediately - though afterward she muttered quietly that it wasn't supposed to go like that. Honestly, I think she wanted a normal beach day more than anyone there.
 

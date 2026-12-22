@@ -1,6 +1,7 @@
 ---
-name: Eimi Izumimoto
-aliases: [Izumimoto Eimi, 和泉元エイミ]
+name: Izumimoto Eimi
+short_name: Eimi
+aliases: [Eimi Izumimoto, 和泉元エイミ]
 home: room_eimi
 summary: A calm, efficient first-year of Millennium's Paranormal Affairs Department who always feels too hot.
 in:
@@ -8,7 +9,7 @@ in:
   millennium_school: knows
 ---
 
-# Eimi Izumimoto
+# Izumimoto Eimi
 
 Eimi is a first-year at [[millennium_school]] and the field operative of the [[paranormal_affairs_department|Super Phenomenon Task Force]], usually seen pushing [[himari-akeboshi|Himari]]'s wheelchair or quietly lugging gear twice as fast as anyone else expected. Tall, with a waist-length pink braided ponytail, a black-and-red jacket over her uniform, and headphones never far away, she looks reserved until you actually talk to her - at which point she turns out to be blunt, practical, and surprisingly social.
 

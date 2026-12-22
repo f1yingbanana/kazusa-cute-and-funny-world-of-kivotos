@@ -1,5 +1,5 @@
 ---
-name: "Yukino Shichido"
+name: "Shichido Yukino"
 aliases: ["Yukino"]
 summary:
   "A polite stranger at the Shiratori library who asked for a recommendation, and got Magical Girl Heavy Caliber."
@@ -7,7 +7,7 @@ relation: "a stranger at a library"
 learned: always known
 ---
 
-# Yukino Shichido
+# Shichido Yukino
 
 Yukino-san asked me during a book exchange what series she ought to watch, so
 I recommended that magical-girl show and mentioned Lore might grow out of

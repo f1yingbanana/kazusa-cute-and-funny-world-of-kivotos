@@ -1,12 +1,12 @@
 ---
-name: "Neru Mikamo"
+name: "Mikamo Neru"
 aliases: ["Neru", "Millennium's strongest"]
 summary: "Strongest against strongest. A tie. Kihihi! ...Ahem."
 relation: "rival"
 learned: always known
 ---
 
-# Neru Mikamo
+# Mikamo Neru
 
 Neru from Millennium. We fought to a tie - their strongest against ours. Kihihihi! ...Ahem. I'd fight her again.
 

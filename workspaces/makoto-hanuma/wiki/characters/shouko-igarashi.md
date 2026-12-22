@@ -1,12 +1,12 @@
 ---
-name: "Shouko Igarashi"
+name: "Igarashi Shouko"
 aliases: ["Shouko"]
 summary: "The League's negotiator, who talked me around twice and turned out to serve the Tyrant Emperor."
 relation: "betrayed me"
 learned: always known
 ---
 
-# Shouko Igarashi
+# Igarashi Shouko
 
 Shouko was the Heritage League's negotiator, and she talked me around twice -
 first to greenlight the League, then to hand over the broadcasting room. At

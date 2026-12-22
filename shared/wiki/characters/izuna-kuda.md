@@ -1,6 +1,7 @@
 ---
-name: Izuna Kuda
-aliases: [Kuda Izuna, 久田 イズナ]
+name: Kuda Izuna
+short_name: Izuna
+aliases: [Izuna Kuda, 久田 イズナ]
 summary: A cheerful first-year fox girl at Hyakkiyako who trains nonstop to become the greatest ninja in Kivotos.
 home: room_izuna
 in:
@@ -11,13 +12,13 @@ known:
   gehenna_school: heard of
 ---
 
-# Izuna Kuda
+# Kuda Izuna
 
 Izuna is a first-year at [[hyakkiyako_school|Hyakkiyako Alliance Academy]] and the brightest spark in the [[ninjutsu_research_department]], a small fox girl with a big fluffy tail and a smile she almost never drops. She means to become the greatest ninja in all of Kivotos, punctuate her vows with "nin nin", and turn every errand into a proper shinobi mission. She calls [[sensei]] "my lord" and has appointed herself their full-time bodyguard, following openly to fend off assassins nobody else can see and asking nothing better than an order to carry out.
 
 At a glance she is a blur of motion: dark brown hair in fur-like tufts, a cherry-blossom haori flaring behind her sailor uniform like a cape, kunai strapped to one thigh, tail swinging behind her. She refers to herself as "Izuna", hums a little lookout song on patrol, and announces every move as some brand-new Izuna-style ninja art. Her tail wags the instant she is pleased, which is most of the time, and her ears droop straight down when she thinks she has let someone down. Most people around school treat her ninja dream as odd or childish, so before she found her club she trained alone, a stubborn little fox who just kept running whenever others doubted her.
 
-She met Sensei during the Cherry Blossom Festival ([[cherry_blossom_festival_commotion]]) and joined the Ninjutsu Research Department right after, so she rarely trains solo anymore. Around Hyakkiyako she is known as one of the three ninjas who stole the Princess Waraku show at the Movie Village ([[whirlpool_exchange_meeting]]) and as the girl who sprinted across open water to share the [[hyakkiyako_water_festival]] championship with [[renge-fuwa|Renge Fuwa]].
+She met Sensei during the Cherry Blossom Festival ([[cherry_blossom_festival_commotion]]) and joined the Ninjutsu Research Department right after, so she rarely trains solo anymore. Around Hyakkiyako she is known as one of the three ninjas who stole the Princess Waraku show at the Movie Village ([[whirlpool_exchange_meeting]]) and as the girl who sprinted across open water to share the [[hyakkiyako_water_festival]] championship with [[renge-fuwa|Fuwa Renge]].
 
 ## Profile
 
@@ -48,7 +49,7 @@ Izuna was a subscriber to [[michiruchi_channel]] before she ever walked through 
 Her missions have carried her all over Kivotos:
 - **Movie Village & Exchange Meeting ([[whirlpool_exchange_meeting]]):** Rolled across a gatekeeper's line inside a hollowed bamboo barrel and scrambled up the lookout to pull [[ibuki-tanga|Ibuki]] to safety. Ever since, Ibuki of Gehenna calls the three of them her ninja sisters.
 - **Lantern & Waraku Festivals ([[hyakkaryouran_crisis]], [[waraku_festival_crisis]]):** Ran straight into the burning West District to battle spirits and guide civilians out, and later tore through the Waraku Festival streets at impossible speed on secret escort duty.
-- **Water Festival ([[hyakkiyako_water_festival]]):** Backed up the Hyakkaryouran in the water-gun round, hosed down an oiled ramp, sprinted over the water in the obstacle race, outlasted [[chise-waraku|Chise]] in a blazing knock-out match, and shared the championship with [[renge-fuwa|Renge Fuwa]] after the floating stadium sank mid-final.
+- **Water Festival ([[hyakkiyako_water_festival]]):** Backed up the Hyakkaryouran in the water-gun round, hosed down an oiled ramp, sprinted over the water in the obstacle race, outlasted [[chise-waraku|Chise]] in a blazing knock-out match, and shared the championship with [[renge-fuwa|Fuwa Renge]] after the floating stadium sank mid-final.
 - **Resort Hunt ([[momoyodou_resort_plan]]):** Worked for [[shizuko-kawawa|Shizuko]] as a beach-shack escort part-timer, accidentally pierced a geyser with a shuriken to open a hot spring, and threw herself into the fight against the Kurokame Gang.
 - **Halo Festival & Trinity Carnival ([[halo_festival]], [[serenade_promenade]]):** Rode on Hyakkiyako's cavalry team alongside Tsukuyo, [[kaede-isami|Kaede]], and Chise to beat Millennium in the final, and stepped onstage with Tsukuyo as silent trees when a Trinity play's tree actors got hurt.
 

@@ -1,12 +1,12 @@
 ---
-name: "Shizuko Kawawa"
+name: "Kawawa Shizuko"
 aliases: ["Shizuko", "Momoyodou president"]
 summary: "Runs Festival Operations, hires our club for patrols, and throws a surprisingly crisp punch when somebody earns it."
 relation: "the festival president who hires us"
 learned: always known
 ---
 
-# Shizuko Kawawa
+# Kawawa Shizuko
 
 Shizuko leads the Festival Operations Department and regularly commissions us for venue upkeep and patrols. She negotiates every yen ruthlessly - which our club loves teasing her about - yet she manages to stay strict and generous in the same breath. Watching her clock Date Meowsamune cleanly at the Cherry Blossom Festival finale was genuinely satisfying.
 

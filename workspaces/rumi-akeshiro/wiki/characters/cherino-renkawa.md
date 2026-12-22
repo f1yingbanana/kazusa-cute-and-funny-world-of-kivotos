@@ -1,12 +1,12 @@
 ---
-name: "Cherino Renkawa"
+name: "Renkawa Cherino"
 aliases: ["Cherino","Great Leader"]
 summary: "Red Winter's sleepy little president, who bravely ate every single course I put in front of her."
 relation: "guest I fed"
 learned: always known
 ---
 
-# Cherino Renkawa
+# Renkawa Cherino
 
 Cherino visited during Red Winter's exchange and let me put her through a full banquet - abalone porridge, two kinds of duck, and everything after - right up until she begged for an antacid. She rose to the challenge without backing down, which earns real respect in my kitchen! I teased her to keep eating if she wanted to add a few inches, and she took it dead seriously as a strategy. She also wears a fake mustache that the Garden kids ran off with. Honestly, I like her better than half the council presidents in Kivotos.
 

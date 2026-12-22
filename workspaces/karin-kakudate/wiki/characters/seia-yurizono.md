@@ -1,12 +1,12 @@
 ---
-name: "Seia Yurizono"
+name: "Yurizono Seia"
 aliases: ["Seia"]
 summary: "A Trinity guest I guided at the Expo. She actually bowed to me."
 relation: "guest"
 learned: always known
 ---
 
-# Seia Yurizono
+# Yurizono Seia
 
 Asuna and I guided and guarded Seia of the Tea Party at the Expo on Seminar's
 orders. She told us to drop the formality, which isn't easy for me. I asked her

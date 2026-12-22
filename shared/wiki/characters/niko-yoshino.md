@@ -1,6 +1,7 @@
 ---
-name: Niko Yoshino
-aliases: [Niko, FOX 2, 吉野 ニコ]
+name: Yoshino Niko
+short_name: Niko
+aliases: [Niko Yoshino, Niko, FOX 2, 吉野 ニコ]
 summary: FOX Platoon's platoon sergeant, a calm SRT third-year who keeps her squad counted, covered, and fed on homemade inarizushi.
 home: room_niko
 in:
@@ -13,7 +14,7 @@ known:
   corrections_bureau: knows
 ---
 
-# Niko Yoshino
+# Yoshino Niko
 
 Niko is the platoon sergeant and deputy leader of [[fox_platoon]], the senior squad of the closed [[srt_training_facility]]; as far as the public is told, FOX is still sitting in Valkyrie's [[corrections_bureau]]. Unhurried, talkative, and endlessly perceptive, she is the one who catches a crack in someone's composure before they feel it themselves - and almost always has a neatly packed box of homemade inarizushi ready to slide across the table.
 

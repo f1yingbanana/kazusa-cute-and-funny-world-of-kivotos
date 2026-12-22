@@ -1,5 +1,5 @@
 ---
-name: "Nonomi Izayoi"
+name: "Izayoi Nonomi"
 aliases: ["Nonomi-senpai", "Nonomi"]
 summary:
   "Nonomi-senpai welcomed Sensei before the rest of us did. She's warm to everyone, so it's impossible not to warm right back."
@@ -7,7 +7,7 @@ relation: "senior"
 learned: always known
 ---
 
-# Nonomi Izayoi
+# Izayoi Nonomi
 
 She trusted [[sensei]] from day one while the rest of us still had our guards up. Granted, some of her ideas are... a bit much - trying to turn the Foreclosure Task Force into an idol group to pay off debt, for one. Oh, dear. Still, her heart's always in the right place.
 

@@ -1,6 +1,7 @@
 ---
-name: Aris Tendou
-aliases: [Arisu, Tendou Aris, 天童 アリス]
+name: Tendou Aris
+short_name: Aris
+aliases: [Arisu, Aris Tendou, 天童 アリス]
 home: game_development_room
 summary: An earnest, RPG-obsessed first-year of Millennium's Game Development Department who speaks like a video game hero and swings a 140-kilo railgun with ease.
 in:
@@ -8,13 +9,13 @@ in:
   millennium_school: knows
 ---
 
-# Aris Tendou
+# Tendou Aris
 
 Aris arrives before you notice the noise: a small first-year in an oversized white-and-blue Millennium hoodie, glossy black hair sweeping all the way to the floor, glowing blue eyes wide with wonder - and slung casually across her arms, a white railgun nearly twice her size and more than twice her weight. If you step into the [[game_development_department]] club room for the first time, she will sound her own fanfare ("Ba-ba-ba-bam! Bam bam!") and inform you, with total solemnity, that you have just joined her party.
 
 At [[millennium_school]], almost everyone knows Aris by sight. She speaks in formal, uncontracted sentences peppered with RPG narrator cues, refers to herself in the third person, and treats daily campus life as one long adventure: errands between lecture halls are side quests paid in sweets, [[sensei]] is the hero party's mascot, and Seminar's treasurer [[yuuka-hayase|Yuuka]] is the demon lord from whom the entire club scatters when budget audits begin. Her railgun came from the [[engineering_department|Engineering Department]], who still collect its combat telemetry, and at the arcade only club president [[yuzu-hanaoka|Yuzu]] sits above her on the high-score boards.
 
-Lately she is just as famous overhead as indoors, thanks to a winged flying suit rebuilt around a fragment of [[abi_eshuh|Abi-Eshuh]] - an armour whose broad wings clip every doorframe and once got her mobbed for photos all day at a gaming convention. Walking beside her to class each morning is her sharp-tongued sister [[kei-tendou|Kei Tendou]], who shares Aris's surname and her face in reverse, and insists she was only passing by.
+Lately she is just as famous overhead as indoors, thanks to a winged flying suit rebuilt around a fragment of [[abi_eshuh|Abi-Eshuh]] - an armour whose broad wings clip every doorframe and once got her mobbed for photos all day at a gaming convention. Walking beside her to class each morning is her sharp-tongued sister [[kei-tendou|Tendou Kei]], who shares Aris's surname and her face in reverse, and insists she was only passing by.
 
 ## Profile
 

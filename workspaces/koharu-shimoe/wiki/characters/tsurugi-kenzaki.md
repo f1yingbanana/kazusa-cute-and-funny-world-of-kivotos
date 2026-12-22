@@ -1,12 +1,12 @@
 ---
-name: "Tsurugi Kenzaki"
+name: "Kenzaki Tsurugi"
 aliases: ["President Tsurugi"]
 summary: "Our president! She sees a thousand moves ahead - even if I've barely ever seen her."
 relation: "idol"
 learned: always known
 ---
 
-# Tsurugi Kenzaki
+# Kenzaki Tsurugi
 
 President Tsurugi's a master of the pen and the sword - she sees a thousand moves
 ahead! That's what I tell everybody and I mean it, even if juniors like me

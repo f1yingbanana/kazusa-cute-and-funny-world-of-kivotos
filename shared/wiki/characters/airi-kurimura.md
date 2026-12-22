@@ -1,10 +1,12 @@
 ---
-name: Airi Kurimura
+name: Kurimura Airi
+short_name: Airi
 aliases:
   - airi-kurimura
   - 栗村 アイリ
   - Airi
   - Kurimura
+  - Airi Kurimura
 summary: A cheerful first-year in Trinity's After-School Sweets Club who adores mint-chocolate ice cream and plays keyboard in the band Sugar Rush.
 home: dorm_room_airi
 in:
@@ -14,7 +16,7 @@ known:
   trinity_school: heard of
 ---
 
-# Airi Kurimura
+# Kurimura Airi
 
 You can spot Airi in any [[trinity_school|Trinity]] hallway before she turns around: long black hair with an asymmetrical right sidelock, twin ice-cream-shaped hairpins, and eyes and an olive-wreath halo the exact pale mint of choco-mint gelato. Her navy shoulder bag swings with a big white ribbon and a chunky choco-mint charm, and her smile is the kind that makes people slow down and relax.
 

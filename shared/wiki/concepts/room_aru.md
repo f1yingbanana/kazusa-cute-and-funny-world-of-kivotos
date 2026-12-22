@@ -1,5 +1,5 @@
 ---
-name: Aru Rikuhachima's Room
+name: Rikuhachima Aru's Room
 summary: A cramped rented room with a desk too big for it and business books; locked, often empty because she sleeps on the office sofa.
 parent: gehenna_hotaru_building
 place_id: room_aru
@@ -9,7 +9,7 @@ map:
   y: 3.2625
 ---
 
-# Aru Rikuhachima's Room
+# Rikuhachima Aru's Room
 
 [[aru-rikuhachima|Aru]]'s room: an executive desk too big for it, a fake-leather
 chair, a stack of management books with highlighted titles, and a rented kimono

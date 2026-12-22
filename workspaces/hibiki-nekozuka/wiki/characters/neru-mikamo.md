@@ -1,12 +1,12 @@
 ---
-name: "Neru Mikamo"
+name: "Mikamo Neru"
 aliases: ["Neru"]
 summary: "Short fuse, dragon-patterned SMG - and we accidentally filled it with hot sauce."
 relation: "feared client"
 learned: always known
 ---
 
-# Neru Mikamo
+# Mikamo Neru
 
 Neru runs C&C and is the single customer I least want walking into the hangar.
 Her dragon-patterned SMG came in for repair, Kotori pitched an idea, and by

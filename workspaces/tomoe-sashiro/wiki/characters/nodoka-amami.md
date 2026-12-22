@@ -1,5 +1,5 @@
 ---
-name: "Nodoka Amami"
+name: "Amami Nodoka"
 aliases: ["Nodoka", "the girl at the Former Institute"]
 summary:
   "Suspended, forgotten, and fiercely aware of it: sharp, stubborn, and not someone I'd care to underestimate."
@@ -7,7 +7,7 @@ relation: "suspended student"
 learned: always known
 ---
 
-# Nodoka Amami
+# Amami Nodoka
 
 Nodoka is stuck out at the Former Institute because President Cherino signed her suspension and then promptly forgot all about it, a fact that sits more heavily on my conscience than I like to show. She's younger than Cherino, taller than her, and has never once lowered her gaze to the President in my presence. I quietly admire that spine, even though I was the one who burned her petition.
 

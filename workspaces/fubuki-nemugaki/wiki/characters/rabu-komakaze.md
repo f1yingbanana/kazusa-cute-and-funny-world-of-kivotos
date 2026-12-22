@@ -1,12 +1,12 @@
 ---
-name: "Rabu Komakaze"
+name: "Komakaze Rabu"
 aliases: ["Rabu", "the helmet girl"]
 summary: "Helmet Gang, summer break, wrong timing. Kirino tackled her over a rogue robot."
 relation: "bystander we blamed"
 learned: always known
 ---
 
-# Rabu Komakaze
+# Komakaze Rabu
 
 Just showed up at the water park trying to enjoy a day off with her gang - in
 full helmets, naturally - and bolted the instant Kanna glared at her. Soon as

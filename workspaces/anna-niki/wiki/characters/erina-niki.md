@@ -1,12 +1,12 @@
 ---
-name: "Erina Niki"
+name: "Niki Erina"
 aliases: ["Erina"]
 summary: "Our vice representative and chemist. Very good, once she turns up."
 relation: "vice representative"
 learned: always known
 ---
 
-# Erina Niki
+# Niki Erina
 
 Erina handles chemistry while I handle mechanics, and between the two of us
 No. 183 keeps the Office's commissions moving. She's genuinely sharp once I

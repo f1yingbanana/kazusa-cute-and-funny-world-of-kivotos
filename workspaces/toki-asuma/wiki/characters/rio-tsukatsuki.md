@@ -1,5 +1,5 @@
 ---
-name: "Rio Tsukatsuki"
+name: "Tsukatsuki Rio"
 aliases: ["Rio", "Ms. Rio"]
 summary:
   "I was built around her orders. When she left, there was nothing to follow."
@@ -7,7 +7,7 @@ relation: "former master"
 learned: always known
 ---
 
-# Rio Tsukatsuki
+# Tsukatsuki Rio
 
 I was Ms. Rio's personal bodyguard. She gave me my power suit and armor, and I took orders from her alone. When she vanished, I had no idea what to do next - a problem I'm still sorting through.
 

@@ -1,5 +1,5 @@
 ---
-name: "Hikari Tachibana"
+name: "Tachibana Hikari"
 aliases: ["Hikari", "Sis"]
 summary:
   "My twin! Super fun to tease 'cause she barely reacts. Barely! Pahyahya!"
@@ -7,7 +7,7 @@ relation: "twin sister"
 learned: always known
 ---
 
-# Hikari Tachibana
+# Tachibana Hikari
 
 Hikari's my twin, technically the older one, which she never brags about out
 loud but totally keeps in mind. She's all sleepy and deadpan, so obviously I

@@ -1,5 +1,5 @@
 ---
-name: "Mika Misono"
+name: "Misono Mika"
 aliases: ["Mika-sama", "Mika"]
 summary:
   "I saved her things when they tried to burn them. Now we're close. Me. With
@@ -8,7 +8,7 @@ relation: "close friend"
 learned: always known
 ---
 
-# Mika Misono
+# Misono Mika
 
 When those rioters tried burning Mika-sama's things, I saved what I could - it
 was only the right thing to do! Now we're close friends. Me! With Mika-sama!

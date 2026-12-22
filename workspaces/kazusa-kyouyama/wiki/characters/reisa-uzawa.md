@@ -1,5 +1,5 @@
 ---
-name: "Reisa Uzawa"
+name: "Uzawa Reisa"
 aliases: ["Reisa", "that idiot"]
 summary:
   "The Vigilante who still calls me Cath Palug. I beat her once and then had to
@@ -8,7 +8,7 @@ relation: "self-declared rival"
 learned: always known
 ---
 
-# Reisa Uzawa
+# Uzawa Reisa
 
 Reisa still thinks I'm the Cath Palug she used to chase down. Back then I beat her without even trying, and later I ended up having to bail her out too. She jumps me in hallways, I run her off, over and over - though honestly, she's not a bad kid, just loud. And of course she lives right down the hall from me at [[trinity_dorm]].
 

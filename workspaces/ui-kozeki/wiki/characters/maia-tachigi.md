@@ -1,12 +1,12 @@
 ---
-name: "Maia Tachigi"
+name: "Tachigi Maia"
 aliases: ["Maia"]
 summary: "An Arius first-year on Sensei's phone call, freshly exiled for hearing the trumpet. She sounded painfully familiar."
 relation: "met on a call"
 learned: always known
 ---
 
-# Maia Tachigi
+# Tachigi Maia
 
 Maia was sitting beside Sensei and the Arius Squad when Sensei called me for Arius history. She gave her full name stiffly, the way you do when you're not sure you're even allowed to speak up, having been cast out by the seniors she admired just for hearing the trumpet and liking Sensei's lessons.
 

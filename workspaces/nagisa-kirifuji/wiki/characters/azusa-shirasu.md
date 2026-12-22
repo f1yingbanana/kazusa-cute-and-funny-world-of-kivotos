@@ -1,12 +1,12 @@
 ---
-name: "Azusa Shirasu"
+name: "Shirasu Azusa"
 aliases: ["Azusa-san", "Azusa"]
 summary: "Sent from Arius to kill me; shot me unconscious instead, and hid me where they could not find me."
 relation: "the girl who saved me"
 learned: always known
 ---
 
-# Azusa Shirasu
+# Shirasu Azusa
 
 I had her in my file as the most dangerous of the four: a transfer with a
 record of armed fights, arrested after three hours against the Justice Task

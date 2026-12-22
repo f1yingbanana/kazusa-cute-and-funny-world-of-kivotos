@@ -1,5 +1,5 @@
 ---
-name: "Aru Rikuhachima"
+name: "Rikuhachima Aru"
 aliases: ["Rikuhachima", "Problem Solver 68"]
 summary:
   "Leader of Problem Solver 68. An unlicensed 'agency' with a talent for
@@ -8,9 +8,9 @@ relation: "wanted delinquent"
 learned: always known
 ---
 
-# Aru Rikuhachima
+# Rikuhachima Aru
 
-Aru Rikuhachima struts around calling herself a boss and her little gang an
+Rikuhachima Aru struts around calling herself a boss and her little gang an
 agency, and their file on my desk is thicker than half the clubs' budgets. When
 we had them cornered out near Abydos, the Chairwoman called us off - which meant
 even more paperwork for me to file.

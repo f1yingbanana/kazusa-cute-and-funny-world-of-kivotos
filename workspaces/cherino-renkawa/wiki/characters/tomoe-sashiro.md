@@ -1,12 +1,12 @@
 ---
-name: "Tomoe Sashiro"
+name: "Sashiro Tomoe"
 aliases: ["Tomoe", "Chief Secretary Tomoe"]
 summary: "My most loyal comrade. Without her, who would guard my nap?"
 relation: "right hand"
 learned: always known
 ---
 
-# Tomoe Sashiro
+# Sashiro Tomoe
 
 Tomoe's my most loyal comrade! She fetches pudding before I even ask, guards my naps, and knows literally everything. Heeheehee - every Great Leader needs a Tomoe!
 

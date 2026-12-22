@@ -15,7 +15,7 @@ known:
 
 An officer of the [[nephthys_group|Saint Nephthys Group]], a staff man and
 not one of its executives, who goes by no name in Abydos but his post. He is
-the butler who all but raised [[nonomi-izayoi|Nonomi Izayoi]], the group's
+the butler who all but raised [[nonomi-izayoi|Izayoi Nonomi]], the group's
 heir: she calls him "Butler", and he still calls her "Miss". He is a
 formal man, polite in his phrasing even when what he says is cold.
 
@@ -35,7 +35,7 @@ will never make money.
   not among its leaders.
 - The family's butler, who brought Nonomi up; he offered to replace her
   Nephthys gold card with one of a higher limit.
-- Works with [[suou-asagiri|Suou Asagiri]], Highlander's overseer, whom
+- Works with [[suou-asagiri|Asagiri Suou]], Highlander's overseer, whom
   Nephthys employs; he knew her past but not her aims.
 
 ## How he talks and behaves
@@ -73,7 +73,7 @@ naivety, made her apologise, and told her Nephthys's real plan: let SCHALE
 and the fund wear each other down, then take the cannon for itself. With
 the board's leave, Suou knocked her out and took her student card and gold
 card, and he gave the Task Force an ultimatum: deny that
-[[yume-kuchinashi|Yume Kuchinashi]]'s council had ever been legitimate, or
+[[yume-kuchinashi|Kuchinashi Yume]]'s council had ever been legitimate, or
 Nonomi would be sent to Highlander.
 
 He had also been dealing in secret with [[kaiser-president|the Kaiser

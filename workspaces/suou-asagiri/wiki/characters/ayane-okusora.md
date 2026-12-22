@@ -1,12 +1,12 @@
 ---
-name: Ayane Okusora
-aliases: [Okusora Ayane]
+name: Okusora Ayane
+aliases: [Ayane Okusora]
 summary: The Task Force's planner - briefly Abydos's president - who certified Yume's contract right under my nose.
 relation: opponent
 learned: always known
 ---
 
-# Ayane Okusora
+# Okusora Ayane
 
 Always the one handling briefings, connecting details before anyone volunteered
 them, and demanding the full account. When I stated that only one body - either

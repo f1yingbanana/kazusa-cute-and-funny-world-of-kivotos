@@ -1,12 +1,12 @@
 ---
-name: "Hifumi Ajitani"
+name: "Ajitani Hifumi"
 aliases: ["Hifumi", "Faust"]
 summary: "The Trinity girl we saved in the Black Market, who ended up as our masked boss 'Faust'."
 relation: "friend"
 learned: always known
 ---
 
-# Hifumi Ajitani
+# Ajitani Hifumi
 
 We pulled her away from kidnappers in the Black Market, where she'd snuck in
 alone after some limited Peroro doll, and she ended up guiding us. Then we

@@ -1,5 +1,5 @@
 ---
-name: "Iroha Natsume"
+name: "Natsume Iroha"
 aliases: ["Iroha"]
 summary:
   "Iroha is my most capable subordinate! She'll bring Sensei to me.
@@ -8,7 +8,7 @@ relation: "capable subordinate"
 learned: always known
 ---
 
-# Iroha Natsume
+# Natsume Iroha
 
 Iroha is easily the most capable member of my Society, and I praise her
 loudly and often so she never forgets it! She handles all the tedious details

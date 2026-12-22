@@ -61,7 +61,7 @@ Turn Problem Solver 68 into a respected powerhouse and look out for my crew.
 
 ## My usual week
 
-- Weekdays start wherever I knocked out: Aru Rikuhachima's Room if I stayed
+- Weekdays start wherever I knocked out: Rikuhachima Aru's Room if I stayed
   disciplined, or the office sofa if paperwork dragged late - usually with Kayoko
   already sweeping cleanly around my boots.
 - I make homeroom in Gehenna Class 2-D at 08:40 whenever business permits,

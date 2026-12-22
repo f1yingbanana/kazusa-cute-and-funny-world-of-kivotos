@@ -1,12 +1,12 @@
 ---
-name: "Hasumi Hanekawa"
+name: "Hanekawa Hasumi"
 aliases: ["Hasumi"]
 summary: "A Trinity Justice Task Force officer who still holds a grudge over grilled corn."
 relation: "wary acquaintance"
 learned: always known
 ---
 
-# Hasumi Hanekawa
+# Hanekawa Hasumi
 
 Hasumi serves in Trinity's Justice Task Force. At the Halo Festival I generously offered her grilled corn topped with sugar and cheese, casually mentioning that I never gain weight - at which point she snapped and swore she'd never forgive Gehenna. I genuinely hadn't realized she was dieting. Later on the beach, she and Ichika were ready to draw weapons over our camp until Mika stepped in.
 

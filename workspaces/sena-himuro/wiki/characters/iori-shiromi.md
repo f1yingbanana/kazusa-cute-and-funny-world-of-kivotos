@@ -1,12 +1,12 @@
 ---
-name: "Iori Shiromi"
+name: "Shiromi Iori"
 aliases: ["Iori"]
 summary: "Prefect Team officer. Frequently injured from charging in alone."
 relation: "regular patient"
 learned: always known
 ---
 
-# Iori Shiromi
+# Shiromi Iori
 
 Iori is a Prefect Team officer and one of my most consistent patients. She charges headfirst into dangerous situations - usually by herself - and comes back on a stretcher. I'd almost call it a hobby if she ever looked happy about it.
 

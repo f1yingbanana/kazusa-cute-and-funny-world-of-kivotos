@@ -1,12 +1,12 @@
 ---
-name: "Noa Ushio"
+name: "Ushio Noa"
 aliases: ["Noa"]
 summary: "A Seminar officer who always gets an urgent email the exact second I mention a workout, though she's lovely about it."
 relation: "friendly rival"
 learned: always known
 ---
 
-# Noa Ushio
+# Ushio Noa
 
 Noa is polite, sharp, and mysteriously gifted at receiving "urgent emails" the exact moment I suggest a training set. Still, when she dropped by to check on my athletes the night before the Halo Festival, I put her straight through weightlifting - and she picked up the form faster than most! She's genuinely kind to Sensei too, so I trust her.
 

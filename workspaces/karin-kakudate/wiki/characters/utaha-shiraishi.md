@@ -1,12 +1,12 @@
 ---
-name: "Utaha Shiraishi"
+name: "Shiraishi Utaha"
 aliases: ["Utaha"]
 summary: "The Engineering Department girl I beat, who ended up changing my mind."
 relation: "battlefield rival"
 learned: always known
 ---
 
-# Utaha Shiraishi
+# Shiraishi Utaha
 
 Utaha came at me on the Millennium Institute 3 roof in a combat chair rigged
 with a catapult. I flipped it, took her out, and stayed close to her through

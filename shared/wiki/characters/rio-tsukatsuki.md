@@ -1,6 +1,7 @@
 ---
-name: Rio Tsukatsuki
-aliases: [Tsukatsuki Rio, 調月 リオ]
+name: Tsukatsuki Rio
+short_name: Rio
+aliases: [Rio Tsukatsuki, 調月 リオ]
 home: rio_apartment
 summary: The cool, exacting president of Millennium's Seminar, known and feared for the AMAS surveillance network she built.
 known:
@@ -11,7 +12,7 @@ in:
   paranormal_affairs_department: knows
 ---
 
-# Rio Tsukatsuki
+# Tsukatsuki Rio
 
 Tall, composed, and perpetually a few steps ahead in a calculation nobody else asked for, Rio is the president of [[seminar]], [[millennium_school]]'s student council. In her black blazer and white turtleneck, with long black hair and red eyes that rarely blink first, she enters a room like someone who has already checked its exits and cameras. Around campus she goes by "Big Sister" because she watches over Millennium from the shadows, backed by [[amas]], the surveillance and defense network she built. She weighs facts over feelings, bends rules without blinking when a goal demands it, and seldom bothers to explain herself or court public opinion.
 

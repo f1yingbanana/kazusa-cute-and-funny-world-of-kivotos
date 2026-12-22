@@ -1,12 +1,12 @@
 ---
-name: Yukari Kadenokouji
+name: Kadenokouji Yukari
 aliases: [Yukari, little Kadenokouji]
 summary: The sheltered Kadenokouji daughter wearing a Hyakkaryouran haori, chosen as the family's new miko - an uncanny reflection of who I once was.
 relation: my younger self
 learned: always known
 ---
 
-# Yukari Kadenokouji
+# Kadenokouji Yukari
 
 I came upon her inside my library, poring over my journal while tracking snow and mud straight across my floors. Another Kadenokouji daughter drafted to dance away my old stain on the family name, clutching a sky-blue haori as though she must prove her worth to wear it every sunrise. I read her heart before she opened her lips: a lonely placeholder in both houses, neither fully daughter nor fully council member, who once quietly wished she had been crafted as an unfeeling doll instead. Seeing my own youth staring back was almost painfully nostalgic.
 

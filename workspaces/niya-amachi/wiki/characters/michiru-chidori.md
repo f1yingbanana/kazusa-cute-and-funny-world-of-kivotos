@@ -1,12 +1,12 @@
 ---
-name: "Michiru Chidori"
+name: "Chidori Michiru"
 aliases: ["Mitchie Rude", "Michiru"]
 summary: "President of the Ninjutsu Research Club and my fellow third-year; calling her Mitchie Rude never stops being funny."
 relation: "favourite junior who isn't mine"
 learned: always known
 ---
 
-# Michiru Chidori
+# Chidori Michiru
 
 Michiru is a third-year just like me, and one of the precious few students who still remembers the old Hyakkaryouran from before it fractured, even if she only caught glimpses of them. That's exactly why I send her the delicate jobs I can't hand to any official club. She's loud, theatrical, and reckless, yet she genuinely lives by every ninja rule she preaches. Her club hides out in an old schoolhouse they technically have zero right to occupy, thinking they're flying under both my club's and the Hyakkaryouran's radar - naturally I know exactly where it is, and I happily leave them be.
 

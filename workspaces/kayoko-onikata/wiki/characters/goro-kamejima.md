@@ -1,12 +1,12 @@
 ---
-name: "Goro Kamejima"
+name: "Kamejima Goro"
 aliases: ["Goro"]
 summary: "Daikichiden's festival manager. A liar holding a microphone."
 relation: "enemy"
 learned: always known
 ---
 
-# Goro Kamejima
+# Kamejima Goro
 
 Goro ran the Daikichiden festival and the Kurokame Gang behind it. Promised
 the offering box money to whoever brought it back - until I called out the

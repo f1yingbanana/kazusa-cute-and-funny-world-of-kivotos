@@ -1,12 +1,12 @@
 ---
-name: "Mine Aomori"
+name: "Aomori Mine"
 aliases: ["Mine"]
 summary: "Trinity's Remedial Knights captain. Turned up in Arius pretending to be anonymous. Took a hit meant for Hime."
 relation: "Trinity, helpful"
 learned: always known
 ---
 
-# Mine Aomori
+# Aomori Mine
 
 She marched into Arius with two of her knights under the name "Anonymous
 Community Service Club", put up a tent, and handed out rations and water

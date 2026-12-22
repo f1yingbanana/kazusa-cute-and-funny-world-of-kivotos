@@ -1,12 +1,12 @@
 ---
-name: Kanna Ogata
+name: Ogata Kanna
 aliases: [Kanna, Director Kanna]
 summary: Valkyrie's Public Peace Bureau director, the "Feral Hound"; terrifying for about a day, and one of the most decent officers I know.
 relation: student I trust
 learned: always known
 ---
 
-# Kanna Ogata
+# Ogata Kanna
 
 A Valkyrie student pulled me aside before Kanna's first duty shift at SCHALE
 and warned me not to get on the Feral Hound's bad side. I spent the whole

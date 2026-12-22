@@ -1,5 +1,5 @@
 ---
-name: "Momoi Saiba"
+name: "Saiba Momoi"
 aliases: ["Momoi"]
 summary:
   "Momoi discovered Aris in the ruins and recruited her to the party - the classic beginning of a hero's tale."
@@ -7,7 +7,7 @@ relation: "party member"
 learned: always known
 ---
 
-# Momoi Saiba
+# Saiba Momoi
 
 Momoi kicked off Aris's entire adventure by bringing Aris out of the ruins into
 the club, where they now clear games together every day. Momoi gets knocked out

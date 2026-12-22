@@ -36,7 +36,7 @@ the Ark and was destroyed with it, while its crew warped home.
 
 ## The crew
 
-[[rin-nanagami|Rin Nanagami]] captained it with Sensei. The bridge operators
+[[rin-nanagami|Nanagami Rin]] captained it with Sensei. The bridge operators
 were [[hanako-urawa|Hanako]], [[ako-amau|Ako]], [[ayane-okusora|Ayane]],
 [[yuuka-hayase|Yuuka]], [[kayoko-onikata|Kayoko]] and
 [[himari-akeboshi|Himari]], with [[momoka-yuraki|Momoka]] and

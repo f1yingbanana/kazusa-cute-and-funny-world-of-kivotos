@@ -1,12 +1,12 @@
 ---
-name: "Akira Kiyosumi"
+name: "Kiyosumi Akira"
 aliases: ["the Thief", "Thiefster", "the Benevolent Thief"]
 summary: "The Benevolent Thief! Thanked us for the traps and then lost Miyo's bet."
 relation: "Thiefster"
 learned: always known
 ---
 
-# Akira Kiyosumi
+# Kiyosumi Akira
 
 I call her Thiefster! She's the famous Benevolent Thief - super theatrical, elegant, and she does this "fufu" laugh. First she drops a riddle on a card, then she makes her move. The first time I actually saw her was out in the twilight park after our raid, when she thanked us and asked why total strangers helped her out. Right after that she snatched the painting straight out of Fuyu's case and called it a cheap fake, and all three of us freaked out!
 

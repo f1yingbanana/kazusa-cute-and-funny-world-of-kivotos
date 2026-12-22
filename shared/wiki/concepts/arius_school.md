@@ -70,7 +70,7 @@ new uniforms. Public order, morals and discipline belong to the
 ## Students
 
 The four of the [[arius_squad]] and the students of the Nicomedia Troop are
-the Arius students most often seen. [[azusa-shirasu|Azusa Shirasu]] came from
+the Arius students most often seen. [[azusa-shirasu|Shirasu Azusa]] came from
 Arius and was once of the Squad before she chose a life at Trinity, where she
 is now enrolled. Many students left Arius after Madame vanished; some found no
 place outside and came back.

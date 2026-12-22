@@ -1,12 +1,12 @@
 ---
-name: "Mika Misono"
+name: "Misono Mika"
 aliases: ["Mika"]
 summary: "A Tea Party hostess who moved heaven and earth for a barbecue to cheer up an anxious friend."
 relation: "debtor"
 learned: always known
 ---
 
-# Mika Misono
+# Misono Mika
 
 Mika is a Trinity Tea Party hostess with bottomless pockets and surprising sincerity. When she offered to buy the barbecue crate my club had claimed, I refused outright - cash is an insult at a gourmet camp. When she promised finer ingredients days later, I scolded her for lacking passion for the process. Only after she explained she was trying to keep an overworked friend from worrying did my clubmates side with her, so I let her have the set in exchange for better ingredients within three days.
 

@@ -1,12 +1,12 @@
 ---
-name: "Azami Habu"
-aliases: ["Azami", "Habu Azami"]
+name: "Habu Azami"
+aliases: ["Azami", "Azami Habu"]
 summary: "Nature's Beauty's phantom artist, who posed as Ebisu's committee president. I unmasked her, though later than I should have."
 relation: "enemy"
 learned: always known
 ---
 
-# Azami Habu
+# Habu Azami
 
 Azami greeted us at the Ebisu way station claiming to be the president and sole member of Ebisu's Self-Government Committee. She gave us an empty tour, fed us grilled mackerel, and lodged us in an abandoned dormitory. I accepted the mackerel when I should have been scrutinizing her instead.
 

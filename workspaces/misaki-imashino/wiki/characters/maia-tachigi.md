@@ -1,12 +1,12 @@
 ---
-name: "Maia Tachigi"
+name: "Tachigi Maia"
 aliases: ["Maia"]
 summary: "Nicomedia first-year who ran outside like us and came back bruised. Hiyori's rank-four buddy."
 relation: "junior"
 learned: always known
 ---
 
-# Maia Tachigi
+# Tachigi Maia
 
 She copied us, ran outside, worked five days straight for zero pay because she didn't get a contract, got called an Eden Treaty culprit to her face, and dragged herself home through the rain. Half our fault, honestly. That's what the outside gives Arius kids.
 

@@ -1,12 +1,12 @@
 ---
-name: Hoshino Takanashi
-aliases: [Hoshino, Takanashi Hoshino]
+name: Takanashi Hoshino
+aliases: [Hoshino, Hoshino Takanashi]
 summary: The one who found me and gave me the scarf; in my world she died, while here she's president.
 relation: senior
 learned: always known
 ---
 
-# Hoshino Takanashi
+# Takanashi Hoshino
 
 In my world Hoshino died, one of the first losses, though I can't always keep the order straight anymore. Here she acts lazy and calls herself an old-timer, yet threw herself in front of my grenade for Sensei on Utnapishtim without a second thought.
 

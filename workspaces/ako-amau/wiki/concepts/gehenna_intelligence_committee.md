@@ -13,7 +13,7 @@ file locked out of my reach.
 ## Notes
 
 - 2026-11-01 (told by hina-sorasaki, think so): Two years back, the
-  committee rated Hoshino Takanashi of Abydos a super-elite genius - belligerent,
+  committee rated Takanashi Hoshino of Abydos a super-elite genius - belligerent,
   sharp, and a real threat - before dropping surveillance once Abydos looked
   harmless. That's all the Head Prefect shared while I wrote my apology.
 - 2026-11-01 (always known, sure): I once let Sensei think I'd pulled

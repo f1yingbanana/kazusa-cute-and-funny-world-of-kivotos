@@ -1,5 +1,5 @@
 ---
-name: "Satsuki Kyougoku"
+name: "Kyougoku Satsuki"
 aliases: ["Satsuki"]
 summary:
   "Satsuki of the Pandemonium Society, the only third-year the broadcast missed. I trust her slightly more than my instincts like."
@@ -7,7 +7,7 @@ relation: "uneasy ally"
 learned: always known
 ---
 
-# Satsuki Kyougoku
+# Kyougoku Satsuki
 
 Satsuki heads information for the Pandemonium Society, and every Prefect instinct I have says to keep her at arm's length - she hypnotizes people with a coin on a thread and doesn't take no for an answer. Still, she's also the reason we broke the seniors' mind control, and I can't brush that aside.
 

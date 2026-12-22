@@ -1,5 +1,5 @@
 ---
-name: "Kikyou Kiryuu"
+name: "Kiryuu Kikyou"
 aliases: ["Kikyou", "the cat-eared strategist"]
 summary:
   "The Hyakkaryouran's cool-headed operations officer who beat me fairly on the water, earning a proper rematch."
@@ -7,7 +7,7 @@ relation: "rival"
 learned: always known
 ---
 
-# Kikyou Kiryuu
+# Kiryuu Kikyou
 
 Kikyou of the Hyakkaryouran, my own academy's resolution council, which gives me every reason to keep my manners polished and my guard up around her. We've crossed paths before, and I doubt she's forgotten a single skirmish. She calculates, she plans, and she's never caught half-prepared. Out on the water festival's shifting platform, she recalled someone's advice, moved with the sway of the boards, and swept my leg out from under me. I hit the water first, so I accepted the loss gracefully, though certainly not forever!
 

@@ -1,12 +1,12 @@
 ---
-name: "Yukino Shichido"
+name: "Shichido Yukino"
 aliases: ["Yukino", "FOX 1"]
 summary: "FOX's leader, who stood inside the silo and ordered the retreat she'd never admit out loud."
 relation: "senior"
 learned: always known
 ---
 
-# Yukino Shichido
+# Shichido Yukino
 
 Yukino was the senior who made SRT look worth bleeding for - we all watched
 FOX's first TV broadcast and wanted to stand where she stood. Inside the silo

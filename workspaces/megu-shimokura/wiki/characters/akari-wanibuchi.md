@@ -1,12 +1,12 @@
 ---
-name: "Akari Wanibuchi"
+name: "Wanibuchi Akari"
 aliases: ["Akari"]
 summary: "Akari lives on my floor! She eats more than I do. That's amazing!"
 relation: "neighbor"
 learned: always known
 ---
 
-# Akari Wanibuchi
+# Wanibuchi Akari
 
 Akari's in 3-A with me and lives down the hall, and she eats more than anyone at
 the dining hall. Even me! She knows her way around a grenade launcher, too, so

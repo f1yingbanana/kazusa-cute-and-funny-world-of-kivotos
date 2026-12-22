@@ -1,12 +1,12 @@
 ---
-name: "Koharu Shimoe"
+name: "Shimoe Koharu"
 aliases: ["Koharu"]
 summary: "My junior in the Task Force, suspended from duty till her grades recover - loud, proud, and braver than she knows."
 relation: "junior I look after"
 learned: always known
 ---
 
-# Koharu Shimoe
+# Shimoe Koharu
 
 Koharu's a first-year who insists she's an elite officer while yelling *"death penalty!"* at anything remotely improper - and then failed three exams straight, suspending her from active duty until she passes under Sensei in the [[make_up_work_club]]. She idolizes Tsurugi and, apparently, me. She makes me sigh constantly, and I wouldn't trade her for anyone.
 

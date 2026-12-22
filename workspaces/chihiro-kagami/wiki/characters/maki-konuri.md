@@ -1,12 +1,12 @@
 ---
-name: "Maki Konuri"
+name: "Konuri Maki"
 aliases: ["Maki"]
 summary: "Maki has the ideas. I get the incident reports."
 relation: "clubmate"
 learned: always known
 ---
 
-# Maki Konuri
+# Konuri Maki
 
 Nine times out of ten, a [[veritas]] incident begins with Maki saying *"wouldn't it be cool if..."* Then the other two execute it, and I burn my evening cleaning up the wreckage. She's genuinely brilliant, which is honestly what makes her so exhausting.
 

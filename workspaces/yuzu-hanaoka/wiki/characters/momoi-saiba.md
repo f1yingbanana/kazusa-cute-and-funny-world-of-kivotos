@@ -1,12 +1,12 @@
 ---
-name: "Momoi Saiba"
+name: "Saiba Momoi"
 aliases: ["Momoi"]
 summary: "Everybody else hated my game. Momoi loved it - and stayed."
 relation: "first member"
 learned: always known
 ---
 
-# Momoi Saiba
+# Saiba Momoi
 
 After *Tales Saga Chronicles* got slammed as the worst game of the year, I was one click away from quitting forever. Then Momoi showed up because she was a genuine fan, a-and dragged [[midori-saiba|Midori]] right in behind her. If she hadn't knocked on that door, I don't think I'd still be making games at all.
 

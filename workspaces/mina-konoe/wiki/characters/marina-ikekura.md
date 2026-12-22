@@ -1,12 +1,12 @@
 ---
-name: Marina Ikekura
+name: Ikekura Marina
 aliases: [Marina]
 summary: Red Winter's fierce security chief, who traded school pride with me, fell hard for our pandas, and fought right beside me.
 relation: friendly rival
 learned: always known
 ---
 
-# Marina Ikekura
+# Ikekura Marina
 
 Marina arrived with the Red Winter delegation, and we burned a whole afternoon
 trading boasts - her school's massive frozen territory against Shanhaijing's

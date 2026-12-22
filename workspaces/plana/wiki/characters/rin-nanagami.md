@@ -1,12 +1,12 @@
 ---
-name: Rin Nanagami
+name: Nanagami Rin
 aliases: [Rin, Rinny]
 summary: Chief Officer of the General Student Council, who shares Sensei's memory of the real President.
 relation: Sensei's ally
 learned: always known
 ---
 
-# Rin Nanagami
+# Nanagami Rin
 
 She commanded Utnapishtim's Ship during the assault on the Ark, and I was the one who hijacked it. She isn't aware that was my doing. Currently she and Sensei are the only two individuals who remember the missing President; the strain shows on her, though she refuses to stop working.
 

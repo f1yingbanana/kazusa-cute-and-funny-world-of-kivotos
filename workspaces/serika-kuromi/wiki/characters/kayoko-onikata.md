@@ -1,12 +1,12 @@
 ---
-name: "Kayoko Onikata"
+name: "Onikata Kayoko"
 aliases: ["Kayoko"]
 summary: "The one in Problem Solver 68 who actually thinks. Sighs a lot."
 relation: "wary respect"
 learned: always known
 ---
 
-# Kayoko Onikata
+# Onikata Kayoko
 
 She said it was "business, not personal" when they attacked us the day after
 I fed them, which made me angrier than the shooting. But she's the one who

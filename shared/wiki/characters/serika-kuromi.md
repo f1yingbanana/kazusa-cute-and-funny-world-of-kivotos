@@ -1,6 +1,7 @@
 ---
-name: Serika Kuromi
-aliases: [Serika, 黒見 セリカ]
+name: Kuromi Serika
+short_name: Serika
+aliases: [Serika Kuromi, Serika, 黒見 セリカ]
 summary: A hard-working, short-tempered first-year at Abydos High School who juggles part-time jobs to pay the school's debt.
 home: room_serika
 in:
@@ -11,7 +12,7 @@ known:
   problem_solver_68: knows
 ---
 
-# Serika Kuromi
+# Kuromi Serika
 
 Serika is a first-year at [[abydos_school]] with long navy twintails, cat
 ears, and the thankless job of treasurer for the [[foreclosure_task_force]].

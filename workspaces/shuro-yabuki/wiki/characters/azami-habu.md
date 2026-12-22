@@ -1,12 +1,12 @@
 ---
-name: Azami Habu
+name: Habu Azami
 aliases: [Azami, that snake charmer]
 summary: Nature's Beauty's smug phantom artist and Miss Kokuriko's so-called right hand, who clearly wants me tossed out of the club!
 relation: rival, enemy within
 learned: always known
 ---
 
-# Azami Habu
+# Habu Azami
 
 Ugh, that snake charmer! She glides around flashing fake smiles, gushing about how "exquisite" everything is, and calling me "Shuey" like some stray pet she's sick of feeding! First she whispered that Miss Kokuriko had lost faith in me and "kindly" lent me Toutei's Phantom Illustrations, and then she turned her own umbrella spirits loose on me right outside the mansion gate! Does she really think I'm that clueless? I saw straight through her!
 

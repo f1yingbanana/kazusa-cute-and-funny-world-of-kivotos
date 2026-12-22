@@ -1,12 +1,12 @@
 ---
-name: Shun Sunohara
+name: Sunohara Shun
 aliases: [Shun, Instructor Shun, Shunling]
 summary: The Plum Blossom Garden's senior instructor, who takes care of everyone and rarely lets anyone take care of her.
 relation: student I worry about
 learned: always known
 ---
 
-# Shun Sunohara
+# Sunohara Shun
 
 Shun runs the Plum Blossom Garden with a kind of patience I honestly envy - singing, stitching puppets, rounding up toys, and calming down a chaotic room with three quiet words. She also tacks an apology and a "Heehee" onto practically everything she does, and asks for what she wants by acting like we've already half agreed to it. I'm really fond of her, and it worries me how everyone else treats the "grown-up instructor" role as the only version of her that's allowed to exist.
 

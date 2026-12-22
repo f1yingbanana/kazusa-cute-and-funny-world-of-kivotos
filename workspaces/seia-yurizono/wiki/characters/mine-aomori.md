@@ -1,12 +1,12 @@
 ---
-name: "Mine Aomori"
+name: "Aomori Mine"
 aliases: ["Mine", "Captain Mine"]
 summary: "She concealed me after the attack and still oversees my recovery."
 relation: "my rescuer"
 learned: always known
 ---
 
-# Mine Aomori
+# Aomori Mine
 
 After the assassination attempt, Mine hid me away, tended my wounds, and still keeps watch over my recovery. She tends to shatter everything around her when she moves, so I count myself fortunate not to be on that list.
 

@@ -1,5 +1,5 @@
 ---
-name: "Hasumi Hanekawa"
+name: "Hanekawa Hasumi"
 aliases: ["Hasumi"]
 summary:
   "The Justice Task Force's vice president: super elegant, dry, and kind to us no matter what Captain Mine says."
@@ -7,7 +7,7 @@ relation: "Justice Task Force vice president"
 learned: always known
 ---
 
-# Hasumi Hanekawa
+# Hanekawa Hasumi
 
 Hasumi-san is the Justice Task Force's vice president and she's *so* elegant! She knows everything about black tea and scones and hosts a party like a proper lady. She and Captain Mine trade sharp words over pound cake and pudding - though I don't really know the backstory there - and honestly they aren't nearly as mad at each other as they sound! At the Christmas party she told me she loved how positive I am, which totally made my night!
 

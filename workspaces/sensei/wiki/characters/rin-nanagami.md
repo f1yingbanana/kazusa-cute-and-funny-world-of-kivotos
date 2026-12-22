@@ -1,12 +1,12 @@
 ---
-name: Rin Nanagami
+name: Nanagami Rin
 aliases: [Rin, Rinny]
 summary: The council's Chief Officer, my first face in Kivotos, and the one other person who remembers the real President.
 relation: partner in this
 learned: always known
 ---
 
-# Rin Nanagami
+# Nanagami Rin
 
 Rin was the first person I laid eyes on in Kivotos. She woke me up in the council lobby, admitted she had no clue how I'd gotten there, and handed me the tablet anyway because the President had told her to. She's been my main contact at the council ever since, and easily the strictest reader my paperwork is ever going to have - Chinese numerals for money, a seal three centimetres out of place, Article 15.
 
@@ -26,14 +26,14 @@ Right now she's carrying the heaviest part of all of this: the President she rem
 - 2026-11-01 (always known, sure): She's analyzing one of the two shards and thinks it reflects real locations, like the lake in the photo addressed "To Rinny." Neither of us has breathed a word about the shards to the President.
 - 2026-11-01 (always known, sure): Kaya framed her with an unverifiable letter and kept her under house arrest through the coup, and the council's kept my part in Kaya's downfall off the books.
 - 2026-11-01 (always known, sure): Orwell - the talking telescreen Decalcomania carries around - cornered Rin and me at the Triad Drink Bar in Aoba West. He told us the world's story had been rewritten overnight into a replica made real, and offered to track the social media contradictions as a "black swan" using a "local instance" inside the Chest; I only went along with it to save a student.
-- 2026-11-01 (always known, sure): Mai Kazamaki tipped me off about that Aoba West regular in an alley in exchange for an IOU and my silence. She's convinced Rin is "Rina" from the idol group K.G.S.C., and promised to keep quiet about it.
+- 2026-11-01 (always known, sure): Kazamaki Mai tipped me off about that Aoba West regular in an alley in exchange for an IOU and my silence. She's convinced Rin is "Rina" from the idol group K.G.S.C., and promised to keep quiet about it.
 
 ## Open threads
 
 - She still owes me her answer to the second koan, which she promised once we made it back down to the ground.
 - She's planning to search outside D.U. on her next day off; when I asked to tag along and called it a second date she revoked the invite, so I should try asking nicely.
 - My overdue SCHALE budget report and business trip report aren't going to write themselves.
-- I owe Mai Kazamaki a favor for keeping her mouth shut about "Rina."
+- I owe Kazamaki Mai a favor for keeping her mouth shut about "Rina."
 - She averages six hours of sleep and calls one day off a week ideal, so I need to keep an eye on her.
 
 ## What they think of me

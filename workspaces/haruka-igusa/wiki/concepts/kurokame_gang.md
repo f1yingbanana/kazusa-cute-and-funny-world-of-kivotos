@@ -10,5 +10,5 @@ They were running that New Year's shrine scam with the offering box doubling as 
 
 ## Notes
 
-- 2026-11-01 (told by mutsuki-asagi, sure): Mutsuki secretly filmed Goro Kamejima bragging that Kivotos is full of fools and uploaded it herself - she told me right as she did it, and the whole shrine crowd turned on him.
+- 2026-11-01 (told by mutsuki-asagi, sure): Mutsuki secretly filmed Kamejima Goro bragging that Kivotos is full of fools and uploaded it herself - she told me right as she did it, and the whole shrine crowd turned on him.
 - 2026-11-01 (seen it, sure): Kronos broadcast the clip and the Prefects arrested Goro along with most of his crew, so I doubt they're coming back from that. (think so)

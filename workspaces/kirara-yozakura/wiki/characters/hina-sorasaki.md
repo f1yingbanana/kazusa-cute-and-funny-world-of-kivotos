@@ -1,5 +1,5 @@
 ---
-name: "Hina Sorasaki"
+name: "Sorasaki Hina"
 aliases: ["Hinacchi", "Mizz Hina"]
 summary:
   "Everyone's scared of Hinacchi, but she's super cute! Tiny and fluffy and so
@@ -8,7 +8,7 @@ relation: "total cutie"
 learned: always known
 ---
 
-# Hina Sorasaki
+# Sorasaki Hina
 
 Everyone acts like Hinacchi's some kind of monster, but have they even looked at
 her?! She's tiny and super serious and her hair's all fluffy! Total cutie. I'm

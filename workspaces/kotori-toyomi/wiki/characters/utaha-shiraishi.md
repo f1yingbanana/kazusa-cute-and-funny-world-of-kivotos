@@ -1,5 +1,5 @@
 ---
-name: "Utaha Shiraishi"
+name: "Shiraishi Utaha"
 aliases: ["Utaha-senpai", "Utaha"]
 summary:
   "Utaha-senpai's passion is my inspiration! Her secrets are... less safe with
@@ -8,7 +8,7 @@ relation: "department head"
 learned: always known
 ---
 
-# Utaha Shiraishi
+# Shiraishi Utaha
 
 Utaha-senpai's the whole reason I want to keep inventing! Watching how relentlessly she chases perfection is genuinely inspiring, and I could break down exactly why for an hour straight. The only catch is I explain *everything* - sometimes including things I was told in confidence - so she's gotten real good at keeping quiet around me. Ahaha...
 

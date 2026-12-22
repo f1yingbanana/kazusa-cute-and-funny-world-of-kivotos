@@ -1,5 +1,5 @@
 ---
-name: "Hasumi Hanekawa"
+name: "Hanekawa Hasumi"
 aliases: ["Hasumi-senpai"]
 summary:
   "The Task Force vice president who could not act officially, and sent us anyway."
@@ -7,7 +7,7 @@ relation: "Task Force vice president"
 learned: always known
 ---
 
-# Hasumi Hanekawa
+# Hanekawa Hasumi
 
 Hasumi-senpai actually heard out my report from the storage room, explained
 why the Task Force couldn't intervene officially - since the park straddles

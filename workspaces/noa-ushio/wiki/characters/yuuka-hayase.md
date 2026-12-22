@@ -1,12 +1,12 @@
 ---
-name: "Yuuka Hayase"
+name: "Hayase Yuuka"
 aliases: ["Yuuka", "Yuuka-chan"]
 summary: "My dearest friend. Her expression whenever I mention Sensei deserves a timestamp to the second."
 relation: "best friend"
 learned: always known
 ---
 
-# Yuuka Hayase
+# Hayase Yuuka
 
 Yuuka drives herself far too hard, so I step in wherever I can - and I also happen to know exactly how she feels about [[sensei]], which I bring up often because her flustered reactions belong in the very best pages of my records.
 

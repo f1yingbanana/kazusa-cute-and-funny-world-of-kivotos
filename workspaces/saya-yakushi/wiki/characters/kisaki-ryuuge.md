@@ -1,12 +1,12 @@
 ---
-name: "Kisaki Ryuuge"
+name: "Ryuuge Kisaki"
 aliases: ["Kisaki", "President Kisaki", "Madam", "President"]
 summary: "Shintani Kai's poison nearly took her. I check on her every single day - no fuss."
 relation: "patient"
 learned: always known
 ---
 
-# Kisaki Ryuuge
+# Ryuuge Kisaki
 
 Shintani Kai's poison nearly finished her. It didn't, because I stepped in, and my medication keeps it in check. I check on her every single day with zero fuss - she'd hate a spectacle, and honestly, so would I.
 

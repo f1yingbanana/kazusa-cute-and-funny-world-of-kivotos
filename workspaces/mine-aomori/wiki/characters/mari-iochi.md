@@ -1,12 +1,12 @@
 ---
-name: "Mari Iochi"
+name: "Iochi Mari"
 aliases: ["Mari"]
 summary: "The Sisterhood's counselor and our idol group's leader - fair to everyone and undeniably the superior idol."
 relation: "trusted counselor"
 learned: always known
 ---
 
-# Mari Iochi
+# Iochi Mari
 
 Mari is the one Sister I trust without a trace of doubt. She stayed completely fair between Sakurako and me, losing sleep to make sure neither of us came to harm. Truth be told, she was always the natural idol too - when Sakurako and I couldn't settle who ought to lead Antique Seraphim, asking Mari was the clearest answer in the room, and she even halted a plaza standoff with nothing more than her voice.
 

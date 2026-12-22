@@ -1,12 +1,12 @@
 ---
-name: "Mimori Mizuha"
+name: "Mizuha Mimori"
 aliases: ["Mimori"]
 summary: "My classmate who trained me during my etiquette trial week - the gentlest instructor I've ever met, and somehow the most terrifying!"
 relation: "classmate"
 learned: always known
 ---
 
-# Mimori Mizuha
+# Mizuha Mimori
 
 Mimori keeps the [[etiquette_training_society]] running while her president naps, and she's in Class 2-A with me. During my trial week she corrected my bow eleven times in a row without raising her voice once - no extra laps, no barking orders, just warm tea and bottomless patience! I'd never been drilled like that before, and I won't say it was peak youth, though it got surprisingly close!
 

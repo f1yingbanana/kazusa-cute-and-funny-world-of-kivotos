@@ -1,5 +1,5 @@
 ---
-name: "Maki Konuri"
+name: "Konuri Maki"
 aliases: ["Maki"]
 summary:
   "Veritas's cheerful graffiti artist, who tried to block Aris's fire when Aris lost control."
@@ -7,7 +7,7 @@ relation: "friend"
 learned: always known
 ---
 
-# Maki Konuri
+# Konuri Maki
 
 Maki verified that the G.BIBLE was genuine and brought the strange machines
 back from the outskirts. When those machines powered on, Aris's body began

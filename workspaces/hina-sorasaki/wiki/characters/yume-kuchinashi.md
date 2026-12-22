@@ -1,12 +1,12 @@
 ---
-name: "Yume Kuchinashi"
+name: "Kuchinashi Yume"
 aliases: ["Yume"]
 summary: "Abydos's president before Hoshino. Never met her - just read how she died in an Intelligence Committee file."
 relation: "a file I read"
 learned: always known
 ---
 
-# Yume Kuchinashi
+# Kuchinashi Yume
 
 I never met her. I knew her the way the Intelligence Committee knew everyone:
 lines on a dossier. Back on the committee we investigated her death because

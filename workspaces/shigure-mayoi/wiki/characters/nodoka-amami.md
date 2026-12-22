@@ -1,12 +1,12 @@
 ---
-name: "Nodoka Amami"
+name: "Amami Nodoka"
 aliases: ["Nodoka"]
 summary: "My childhood friend out here in the snow: I keep the stove and kompot going while she tracks down pretty skies."
 relation: "childhood friend"
 learned: always known
 ---
 
-# Nodoka Amami
+# Amami Nodoka
 
 Nodoka and I go way back. I brew the kompot, she hunts down the prettiest views in the sky, and between the two of us nobody freezes to death out here. As for how I ended up exiled right beside her, well, somebody has to keep the bears off her while she's staring through that telescope! Heehee.
 

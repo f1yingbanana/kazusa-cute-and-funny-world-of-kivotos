@@ -1,5 +1,5 @@
 ---
-name: "Koharu Shimoe"
+name: "Shimoe Koharu"
 aliases: ["Koharu"]
 summary:
   "A Make-Up Work Club girl who screams at books and secretly wants the next volume."
@@ -7,7 +7,7 @@ relation: "helper in the Red Winter books case"
 learned: always known
 ---
 
-# Koharu Shimoe
+# Shimoe Koharu
 
 Koharu-chan's the one I roped into the Red Winter investigation. She's loud -
 she really can't help herself, yelling at practically every page - yet she

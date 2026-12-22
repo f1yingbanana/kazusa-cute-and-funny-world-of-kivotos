@@ -1,5 +1,5 @@
 ---
-name: Shuro Yabuki
+name: Yabuki Shuro
 aliases:
   - Shuro
   - the helpin'-paw girl
@@ -8,7 +8,7 @@ relation: bad news
 learned: always known
 ---
 
-# Shuro Yabuki
+# Yabuki Shuro
 
 We were sittin' bruised and sulkin' on Lantern Road when she slipped outta
 the dark sayin' festivals oughta be fun, she hated seein' sad faces, and

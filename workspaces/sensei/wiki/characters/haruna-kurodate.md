@@ -1,12 +1,12 @@
 ---
-name: "Haruna Kurodate"
+name: "Kurodate Haruna"
 aliases: ["Haruna", "the Gourmet Research Society president"]
 summary: "Gehenna's elegant gourmet zealot, who explodes restaurants and invites me to dinner afterwards."
 relation: "student, dining companion"
 learned: always known
 ---
 
-# Haruna Kurodate
+# Kurodate Haruna
 
 Haruna's a Gehenna third-year and president of the Gourmet Research Society - poised and aristocratic right up until food enters the conversation, at which point all bets are off. She's hauled me into an empty dining hall after midnight to flambé coq au vin with ethanol (blew the kitchen up, leaving me to apologize to the faculty office), into a teahouse where we spent two hours coaxing charcoal alive just for cup ramen, through New Year's food stalls and a fish auction, and to a field day where she treated heatstroke in the medical tent and still won the flour-candy race. Every outing leaves me well-fed and slightly dizzy. I suspect she gets lonelier than she lets on, too - right after blowing up a restaurant over how it treated a solo diner, she admitted she hates eating great food alone.
 

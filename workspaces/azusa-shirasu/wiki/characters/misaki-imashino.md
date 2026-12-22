@@ -1,12 +1,12 @@
 ---
-name: "Misaki Imashino"
+name: "Imashino Misaki"
 aliases: ["Misaki"]
 summary: "She expects the worst and is usually right. I dropped a floor on her."
 relation: "family, former squadmate"
 learned: always known
 ---
 
-# Misaki Imashino
+# Imashino Misaki
 
 Misaki never expected anything to go right, and never kept that opinion quiet. Inside the Squad she watched Saori's six while Saori watched hers. On signing day she led the unit up through the catacombs into the cathedral and laid out how they'd rewritten the treaty to designate the Squad itself as the treaty organization.
 

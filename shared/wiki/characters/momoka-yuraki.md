@@ -1,8 +1,10 @@
 ---
-name: Momoka Yuraki
+name: Yuraki Momoka
+short_name: Momoka
 aliases:
   - Momoka
   - 由良木 モモカ
+  - Momoka Yuraki
 summary: "Head of the General Student Council's Transportation Office, who would rather be eating snacks."
 home: room_momoka
 in:
@@ -11,7 +13,7 @@ known:
   everyone: heard of
 ---
 
-# Momoka Yuraki
+# Yuraki Momoka
 
 Momoka runs the Transportation Office of the [[general_student_council]], which keeps the D.U. Metro and the rail links moving (see [[kivotos_transit]]). She is small, cheeky and allergic to effort, filling her working hours with snacks and avoidance, but when the network is in trouble she knows every line by heart.
 

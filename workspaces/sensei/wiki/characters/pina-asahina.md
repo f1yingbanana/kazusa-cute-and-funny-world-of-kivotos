@@ -1,12 +1,12 @@
 ---
-name: "Pina Asahina"
+name: "Asahina Pina"
 aliases: ["Pina"]
 summary: A Hyakkiyako Festival Operations first-year who calls me Boss, lives by a gangster-movie code, and simply can't walk past anyone in trouble.
 relation: student
 learned: always known
 ---
 
-# Pina Asahina
+# Asahina Pina
 
 Pina is easily the loudest, warmest soul in Hyakkiyako, and the girl who promoted me to "Boss" on day one. Shizuko made the initial call to SCHALE with Pina feeding her lines in the background, and Pina's been serving as Shizuko's muscle and second-in-command ever since. Plenty of students have called me "Boss" here and there, yet hers is the only one that stuck because she asked nicely and I didn't have the heart to refuse.
 

@@ -1,12 +1,12 @@
 ---
-name: Rumi Akeshiro
+name: Akeshiro Rumi
 aliases: [Rumi, President]
 summary: The Promenade's president and head chef, who has appointed herself to my meals and will not be talked out of it.
 relation: student who feeds me
 learned: always known
 ---
 
-# Rumi Akeshiro
+# Akeshiro Rumi
 
 I met Rumi when she phoned SCHALE with an official, slightly intimidating commission and invited me out to the Black Tortoise Promenade, saying she'd been curious to meet the famous Sensei. Turned out to be the ginseng case - Genryumon had turned up a forbidden root inside one of her crates. She sat me down to a long, fantastic meal, tested me a bit, poured on the flattery, and staked the Promenade's future on a bet that we'd catch who actually planted it. We did. Between her and her bodyguard Reijo - whom I accidentally called "Rei" once, and the whole Promenade's stuck with it since - they're dangerous in a brawl and terrible at keeping a low profile.
 

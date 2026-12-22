@@ -1,12 +1,12 @@
 ---
-name: "Maia Tachigi"
+name: "Tachigi Maia"
 aliases: ["Maia"]
 summary: "A first-year who's somehow even more scared than me, so talking to her felt easy."
 relation: "rank four buddy"
 learned: always known
 ---
 
-# Maia Tachigi
+# Tachigi Maia
 
 Maia is a first-year who ran away outside, came back bruised up, and got banished by the person she looked up to most. I know that awful feeling too well. I didn't say anything smart, just told her how Sensei actually helps people and once bought me stomach medicine and magazines, and she started talking. Then I ended up crying harder than she did. Both of us tied for fourth on the mock exam, so now we're rank-four buddies! I've never had a buddy of any rank before.
 

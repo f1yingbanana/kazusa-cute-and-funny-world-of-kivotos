@@ -1,5 +1,5 @@
 ---
-name: "Aoba Utsumi"
+name: "Utsumi Aoba"
 aliases: ["Aoba", "negative aura"]
 summary:
   "Aoba. At the yard. Fixes things, sighs a lot. Hikari and Nozomi drop by with candy."
@@ -7,7 +7,7 @@ relation: "yard engineer"
 learned: always known
 ---
 
-# Aoba Utsumi
+# Utsumi Aoba
 
 Aoba works down at the freight yard fixing broken stuff. Sometimes Hikari and
 [[nozomi-tachibana|Nozomi]] were the ones who broke it. She sighs super quietly,

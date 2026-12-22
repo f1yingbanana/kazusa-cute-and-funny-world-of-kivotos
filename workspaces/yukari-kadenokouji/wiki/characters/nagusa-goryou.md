@@ -1,12 +1,12 @@
 ---
-name: "Nagusa Goryou"
+name: "Goryou Nagusa"
 aliases: ["President Nagusa", "Nagusa"]
 summary: "The person I admire most in all of Kivotos! Even knowing every doubt she carried, I, Yukari, admire her just as fiercely - perhaps even more!"
 relation: "president and hero"
 learned: always known
 ---
 
-# Nagusa Goryou
+# Goryou Nagusa
 
 I joined the Hyakkaryouran because I once watched President Nagusa step into a festival crisis with serene grace, and I marched down the hill at four every morning until they accepted me! Even knowing now how frightened she was and how deeply she doubted herself changes nothing at all - someone who trembles and steps forward anyway is ten times more heroic in my eyes!
 

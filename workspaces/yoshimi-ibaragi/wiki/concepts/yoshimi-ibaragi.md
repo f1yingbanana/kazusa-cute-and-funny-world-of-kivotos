@@ -1,5 +1,5 @@
 ---
-name: Yoshimi Ibaragi
+name: Ibaragi Yoshimi
 summary: "What I know about my own school and my own rules."
 learned: always known
 ---

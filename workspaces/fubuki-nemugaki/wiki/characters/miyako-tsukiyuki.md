@@ -1,12 +1,12 @@
 ---
-name: "Miyako Tsukiyuki"
+name: "Tsukiyuki Miyako"
 aliases: ["Miyako", "RABBIT leader"]
 summary: "RABBIT's leader. Kirino's blind lucky shot tagged her."
 relation: "former prisoner, then ally"
 learned: always known
 ---
 
-# Miyako Tsukiyuki
+# Tsukiyuki Miyako
 
 She led the four SRT first-years who occupied Kousagi Park, right up until
 Kirino accidentally tagged her while aiming somewhere else entirely. Sensei

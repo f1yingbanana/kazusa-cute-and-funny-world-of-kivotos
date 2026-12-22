@@ -1,12 +1,12 @@
 ---
-name: "Sumire Otohana"
+name: "Otohana Sumire"
 aliases: ["Sumire"]
 summary: "Head of the Gym Training Department - friendly, tireless, and someone whose workouts I dodge on sight."
 relation: "acquaintance"
 learned: always known
 ---
 
-# Sumire Otohana
+# Otohana Sumire
 
 Sumire is warm, chatty, and happy to drill beginners for hours without catching her breath. She poured her heart into the Halo Festival to prove athletics matter at Millennium, and while I genuinely like her, I've never once joined one of her workouts - a personal record I intend to protect.
 

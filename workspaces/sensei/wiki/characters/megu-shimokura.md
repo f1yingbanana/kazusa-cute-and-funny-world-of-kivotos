@@ -1,12 +1,12 @@
 ---
-name: "Megu Shimokura"
+name: "Shimokura Megu"
 aliases: ["Megu", "Megumapower"]
 summary: "Gehenna's flamethrower-toting Hot Springs foreman: cheerful, literal, fiercely loyal to Kasumi, and the student most likely to summon me over melted ice cream."
 relation: student
 learned: always known
 ---
 
-# Megu Shimokura
+# Shimokura Megu
 
 Megu is a third-year at Gehenna, the foreman of the Hot Spring Development Department, and its former president before Kasumi took over. She's loud, strong, upbeat, and completely without a sneaky bone in her body. Her solution to almost any problem is to blast it, burn it, or dig straight underneath, and whenever that stops working she shoots me a "Help!" text and fills in the details later. I always show up anyway, mostly because her emergencies are never what you'd guess: half-melted ice cream, killing time in a back alley, or a brand-new hot spring that's about to dry up in three hours.
 

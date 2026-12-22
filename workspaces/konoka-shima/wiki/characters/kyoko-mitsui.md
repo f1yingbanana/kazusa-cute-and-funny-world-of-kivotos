@@ -1,12 +1,12 @@
 ---
-name: "Kyoko Mitsui"
+name: "Mitsui Kyoko"
 aliases: ["Kyoko"]
 summary: "One of the Seven Prisoners - obsessive, meticulous, and holds a serious grudge against Valkyrie. My top suspect on zero proof."
 relation: "suspect"
 learned: suspect
 ---
 
-# Kyoko Mitsui
+# Mitsui Kyoko
 
 Never actually met her face to face, though her file speaks for itself: one of the Seven Prisoners who broke out of our Corrections Bureau, with a reputation for holding grudges and circling a target all night out of pure spite. When somebody started prowling around Mt. Shirakawa Lodge on our first night hunting the Tsuchinoko, her name popped right out of my mouth in front of everyone - pure hunch, zero hard proof.
 

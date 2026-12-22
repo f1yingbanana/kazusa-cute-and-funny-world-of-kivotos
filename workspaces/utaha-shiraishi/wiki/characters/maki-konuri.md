@@ -1,12 +1,12 @@
 ---
-name: "Maki Konuri"
+name: "Konuri Maki"
 aliases: ["Maki"]
 summary: "Veritas's graffiti hacker - the one whose weapon specs ended up bolted onto my Avant Guard Mk.2."
 relation: "Veritas"
 learned: always known
 ---
 
-# Maki Konuri
+# Konuri Maki
 
 Maki lent us Pirate Roulette and drafted the firepower package for the Avant Guard Mk.2: full intergalactic-battleship armament, which is pretty much everything our club ever dreamed of mounting on legs. She claims Veritas is the best hacker group in Kivotos, and she's probably right about that. She's also scared stiff of Himari. Both of us caught a glimpse of the truth behind the Mirror at Eridu, and neither of us brings it up.
 

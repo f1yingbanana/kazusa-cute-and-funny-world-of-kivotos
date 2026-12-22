@@ -1,12 +1,12 @@
 ---
-name: "Hanako Urawa"
+name: "Urawa Hanako"
 aliases: ["Hanako"]
 summary: "Azusa's clubmate. One look, and we understood each other completely."
 relation: "kindred spirit"
 learned: always known
 ---
 
-# Hanako Urawa
+# Urawa Hanako
 
 When her club tutored us, Hanako and I looked at each other once and smiled, and that was all either of us needed. Everyone else looked thoroughly baffled. I won't explain it, because explaining would spoil all the fun.
 

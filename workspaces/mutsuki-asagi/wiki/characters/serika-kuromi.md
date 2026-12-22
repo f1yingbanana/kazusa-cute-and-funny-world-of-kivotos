@@ -1,12 +1,12 @@
 ---
-name: "Serika Kuromi"
+name: "Kuromi Serika"
 aliases: ["Serika", "Little Miss Part-Timer"]
 summary: "Little Miss Part-Timer from Abydos, working every odd job in sight and stiffed on half of them!"
 relation: "rival, sort of"
 learned: always known
 ---
 
-# Serika Kuromi
+# Kuromi Serika
 
 Little Miss Part-Timer! Works every gig in Abydos - ramen cart, shrine maiden, you name it - and somehow she's the only one on their squad who always thinks to cover the back exit. Definitely has the face of somebody who's been stiffed on wages before. Okay, we stiffed her at least once too, and I feel maybe *this* tiny bit bad!
 

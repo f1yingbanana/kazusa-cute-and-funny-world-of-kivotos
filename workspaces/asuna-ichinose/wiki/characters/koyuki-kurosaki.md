@@ -1,12 +1,12 @@
 ---
-name: "Koyuki Kurosaki"
+name: "Kurosaki Koyuki"
 aliases: ["Koyuki", "White Rabbit"]
 summary: "Koyuki! Loud little math genius running from Seminar - and weirdly scared of me!"
 relation: "target"
 learned: always known
 ---
 
-# Koyuki Kurosaki
+# Kurosaki Koyuki
 
 Koyuki's a first-year math genius who cracks any password and ran all the way
 onto the Golden Fleece from Seminar! I call her Koyuki and think she's hilarious,

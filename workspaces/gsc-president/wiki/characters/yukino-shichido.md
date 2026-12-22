@@ -1,12 +1,12 @@
 ---
-name: Yukino Shichido
+name: Shichido Yukino
 aliases: [Squad Leader Yukino, FOX 1]
 summary: Leader of FOX Platoon, always trying to shoulder every ounce of blame; I gave her squad a quiet way to clear its debts.
 relation: my agent, on parole
 learned: always known
 ---
 
-# Yukino Shichido
+# Shichido Yukino
 
 Yukino leads FOX. She did real harm during Kaya's coup - sabotaged city infrastructure, fired on my officers, tried to set off a bomb in D.U. I told her straight to her face that crimes like those can't simply be pardoned, and she didn't ask me to. She asked only for mercy for her squad and all the blame for herself. Trying to swallow every bit of responsibility alone is a bad habit of hers, and I told her so: everyone shares their slice of responsibility.
 

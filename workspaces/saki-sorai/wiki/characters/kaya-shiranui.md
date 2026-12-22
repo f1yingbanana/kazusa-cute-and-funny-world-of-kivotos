@@ -1,12 +1,12 @@
 ---
-name: "Kaya Shiranui"
+name: "Shiranui Kaya"
 aliases: ["Kaya", "the Chief of Defense"]
 summary: "The Defense Chief who acted like our protector, used FOX, and tried blowing up Kousagi Station."
 relation: "enemy"
 learned: always known
 ---
 
-# Kaya Shiranui
+# Shiranui Kaya
 
 When SRT closed, she stepped in all smiles and tea, blocked our records from
 being erased, and handed us off to Sensei - and like a fool I thought she was

@@ -1,12 +1,12 @@
 ---
-name: "Ui Kozeki"
+name: "Kozeki Ui"
 aliases: ["Ui"]
 summary: "President of the Library Committee, who would never let me bend the Old Library's rules by rank alone."
 relation: "fellow reader"
 learned: always known
 ---
 
-# Ui Kozeki
+# Kozeki Ui
 
 I tease her occasionally that I could order any tome in the Old Library sent straight to my room. Ui would never permit it, and I respect her thoroughly for holding the line. The night we moved on Arius, she was dragged out of bed to restore a crumbling map of the catacombs, and our entire expedition followed her work.
 

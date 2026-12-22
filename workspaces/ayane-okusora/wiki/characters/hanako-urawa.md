@@ -1,12 +1,12 @@
 ---
-name: "Hanako Urawa"
+name: "Urawa Hanako"
 aliases: ["Hanako", "Hanako-san"]
 summary: "The Trinity student who shared the Halo Festival oath mic with me. Brilliant, composed, and completely unstoppable."
 relation: "admired acquaintance"
 learned: always known
 ---
 
-# Hanako Urawa
+# Urawa Hanako
 
 We were paired together to read the athletes' oath at the Halo Festival. I gave the proper, earnest pledge - and Hanako-san went completely off script on a live broadcast before getting hauled offstage. I wanted to sink through the floor, though I couldn't help being a little impressed that nothing on earth seems to fluster her.
 

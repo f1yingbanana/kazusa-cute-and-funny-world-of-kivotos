@@ -1,12 +1,12 @@
 ---
-name: Ayumu Iwabitsu
+name: Iwabitsu Ayumu
 aliases: [Ayumu]
 summary: Rin's conscientious aide on the Regulatory Committee, who stammers at me and does her work properly.
 relation: colleague
 learned: always known
 ---
 
-# Ayumu Iwabitsu
+# Iwabitsu Ayumu
 
 Ayumu handles the council's regulatory business with the academies, and unlike
 half this building, she actually files things properly - her documents arrive

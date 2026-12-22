@@ -1,12 +1,12 @@
 ---
-name: "Hasumi Hanekawa"
+name: "Hanekawa Hasumi"
 aliases: ["Hasumi"]
 summary: "Vice president of the Justice Task Force - my rival since first year, and annoyingly knowledgeable about black tea."
 relation: "old rival"
 learned: always known
 ---
 
-# Hasumi Hanekawa
+# Hanekawa Hasumi
 
 Hasumi and I entered Trinity the same year, and we've clashed ever since. She is capable, poised, and knows black tea just as well as I do, which I find endlessly vexing. I respect her abilities deeply, yet it pains me to see her spend them on leverage, council politics, and an enforcement squad that swings too hard - and I suspect she takes entirely too much satisfaction in cleaning up my collateral damage.
 

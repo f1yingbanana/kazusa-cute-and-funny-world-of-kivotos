@@ -1,12 +1,12 @@
 ---
-name: Kai Shintani
+name: Shintani Kai
 aliases: [Kai, the Monkey of the Senses]
 summary: The alchemist I expelled in my earliest days as president, who poisoned me and whom I still fear I helped shape.
 relation: the one I expelled
 learned: always known
 ---
 
-# Kai Shintani
+# Shintani Kai
 
 Kai dreamed of becoming a sage. She pressed an elixir of immortality on the
 students who followed her and peddled custom brews whose lingering harm never

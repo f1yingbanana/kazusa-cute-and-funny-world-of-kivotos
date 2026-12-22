@@ -37,7 +37,7 @@ untangled the whole scheme together.
 - 2026-11-01 (told by seia-yurizono, sure): Rio tried going into that room by
   herself until Seia and Neru called her out for making them do the legwork
   while shutting them out, and went in instead - running straight into
-  [[mirai-azuma|Mirai Azuma]], ex-president of the Pseudoscience Club, who had
+  [[mirai-azuma|Azuma Mirai]], ex-president of the Pseudoscience Club, who had
   a grudge against Rio for shutting her club down even though Rio didn't even
   remember her. By the time Mirai mashed her panic button, C&C had already
   bagged her crew.

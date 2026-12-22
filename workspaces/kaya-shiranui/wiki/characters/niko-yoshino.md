@@ -1,12 +1,12 @@
 ---
-name: Niko Yoshino
+name: Yoshino Niko
 aliases: [Niko, FOX 2]
 summary: FOX 2, Yukino's overly soft deputy - the one who hauled me clear when Kaiser knocked me out.
 relation: former subordinate
 learned: always known
 ---
 
-# Niko Yoshino
+# Yoshino Niko
 
 FOX 2, Yukino's veteran second-in-command. All gentle smiles and teasing chatter, constantly cooking snacks for her squad, and far too sentimental over her "adorable" juniors to want their hands dirty. Yukino kept her in line so I never had to bother.
 

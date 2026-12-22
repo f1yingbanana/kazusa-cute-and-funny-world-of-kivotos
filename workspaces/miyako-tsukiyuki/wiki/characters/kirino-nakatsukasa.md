@@ -1,12 +1,12 @@
 ---
-name: "Kirino Nakatsukasa"
+name: "Nakatsukasa Kirino"
 aliases: ["Kirino"]
 summary: "The Valkyrie officer who caught me with a stray shot she wasn't even aiming."
 relation: "neighbour on patrol"
 learned: always known
 ---
 
-# Kirino Nakatsukasa
+# Nakatsukasa Kirino
 
 Kirino arrested me back at Kousagi Park with a shot plainly aimed at something
 else entirely, then solemnly called it the Strike of Justice. Inside

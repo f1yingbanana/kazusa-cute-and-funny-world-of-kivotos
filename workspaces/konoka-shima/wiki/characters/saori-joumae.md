@@ -1,12 +1,12 @@
 ---
-name: "Saori Joumae"
+name: "Joumae Saori"
 aliases: ["Saori"]
 summary: "Leader of the Arius Squad. I walked down to holding to deliver their parole myself and told her to just call me Konoka."
 relation: "former prisoner"
 learned: always known
 ---
 
-# Saori Joumae
+# Joumae Saori
 
 I took the Arius Squad's parole papers down to the cells myself and told her to drop the stiff titles and just call me Konoka, which she actually did! Same grade as me, though a year older.
 

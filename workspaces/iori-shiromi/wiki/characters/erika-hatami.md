@@ -1,5 +1,5 @@
 ---
-name: "Erika Hatami"
+name: "Hatami Erika"
 aliases: ["Erika"]
 summary:
   "Sparkle Club member who teamed up with Kirara in the Resistance."
@@ -7,9 +7,9 @@ relation: "fellow resistance"
 learned: always known
 ---
 
-# Erika Hatami
+# Hatami Erika
 
-Erika Hatami from the Sparkle Club fought alongside Kirara in the Resistance. Not who I'd normally picture storming a campus building, but she showed up when it counted.
+Hatami Erika from the Sparkle Club fought alongside Kirara in the Resistance. Not who I'd normally picture storming a campus building, but she showed up when it counted.
 
 ## Notes
 

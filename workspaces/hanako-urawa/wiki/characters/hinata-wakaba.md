@@ -1,12 +1,12 @@
 ---
-name: "Hinata Wakaba"
+name: "Wakaba Hinata"
 aliases: ["Hinata", "Hinata-san"]
 summary: "The Sister who hoists the cathedral's crates in one arm while worrying over everybody else with the other."
 relation: "friend from the Sisterhood"
 learned: always known
 ---
 
-# Hinata Wakaba
+# Wakaba Hinata
 
 Hinata-san is easily the gentlest soul in the Sisterhood, yet strong enough to haul Kozeki's heavy kit bags one-handed. It was Hinata-san who hurried to me, sick with worry, when Sakurako-san summoned Kozeki to the old cathedral at night and asked me to step in. She's wonderfully easy to fluster, apologizes for breathing, and packs a grenade launcher she'd strongly prefer nobody mention.
 

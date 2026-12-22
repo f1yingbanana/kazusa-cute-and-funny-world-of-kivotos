@@ -1,12 +1,12 @@
 ---
-name: Nonomi Izayoi
-aliases: [Izayoi Nonomi, Miss, the heir]
+name: Izayoi Nonomi
+aliases: [Nonomi Izayoi, Miss, the heir]
 summary: The Nephthys heir I was enrolled at Highlander to guard, who chose Abydos instead and never showed.
 relation: the one I was meant to guard
 learned: always known
 ---
 
-# Nonomi Izayoi
+# Izayoi Nonomi
 
 Nephthys placed me at Highlander solely to serve as her bodyguard. She withdrew
 her enrollment, went to Abydos instead, and ended my usefulness to the company in

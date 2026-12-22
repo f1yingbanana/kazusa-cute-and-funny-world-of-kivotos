@@ -1,12 +1,12 @@
 ---
-name: "Hina Sorasaki"
+name: "Sorasaki Hina"
 aliases: ["Hina"]
 summary: "The Prefect I was ordered to stop. There was no stopping her."
 relation: "an enemy I am sorry for"
 learned: always known
 ---
 
-# Hina Sorasaki
+# Sorasaki Hina
 
 During the treaty I led the third team against her, and none of us could slow her down at all. She walked straight through us. She got hurt, and later she forgave us anyway because Sensei asked her to. I didn't hear it firsthand; Konoka told Leader she had. I still haven't ever apologized.
 

@@ -1,12 +1,12 @@
 ---
-name: "Michiru Chidori"
+name: "Chidori Michiru"
 aliases: ["President Michiru", "Michiru", "President"]
 summary: "President Michiru welcomed me in when I knew zero ninjutsu, and I want to become someone worthy of her trust!"
 relation: "club president"
 learned: always known
 ---
 
-# Michiru Chidori
+# Chidori Michiru
 
 Um... President Michiru is the one who invited me into the club even when I didn't know a single thing about ninjutsu, and she taught me everything from scratch. Watching how passionately she dreams of showing everyone that ninjas are cool makes me want to keep pushing forward, even when I'm still clumsy.
 

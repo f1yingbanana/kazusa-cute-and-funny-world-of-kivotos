@@ -1,12 +1,12 @@
 ---
-name: "Aris Tendou"
+name: "Tendou Aris"
 aliases: ["Aris"]
 summary: "The Game Development Department's 'transfer student' - so much more complicated than her registry form, and still a sweet kid."
 relation: "junior I look out for"
 learned: always known
 ---
 
-# Aris Tendou
+# Tendou Aris
 
 I screened Aris myself when she walked into the Game Development Department. She called me *"the specter,"* introduced herself as a tank, and informed me very seriously that programmers who die of overwork revive at an inn. I figured she was a strange little thing - and cute enough that I couldn't understand how I'd missed her, considering I keep tabs on every student at Millennium. Still, she had a valid ID in the registry, so I signed off and kept my suspicions filed quietly away.
 

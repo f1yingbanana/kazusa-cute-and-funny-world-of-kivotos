@@ -1,12 +1,12 @@
 ---
-name: "Rena Kinui"
+name: "Kinui Rena"
 aliases: ["Rena"]
 summary: "Our youngest coven member and sole holdout nonbeliever - for now! Nyuhuhu."
 relation: "club junior"
 learned: always known
 ---
 
-# Rena Kinui
+# Kinui Rena
 
 Rena's our youngest member and the coven's only stubborn skeptic! For now, anyway - nyuhuhu! The cards promise she'll come around eventually.
 

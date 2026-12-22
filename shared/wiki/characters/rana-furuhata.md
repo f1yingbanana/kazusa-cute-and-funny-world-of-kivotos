@@ -1,6 +1,7 @@
 ---
-name: Rana Furuhata
-aliases: [Rana, 古畑 ラナ]
+name: Furuhata Rana
+short_name: Rana
+aliases: [Rana Furuhata, Rana, 古畑 ラナ]
 summary: "The youngest of Red Winter's No. 183 Special Class, its proud vice-vice-representative, sent up the mountain for hacking her own entrance exam."
 in:
   red_winter_special_class_183: close
@@ -8,16 +9,16 @@ in:
 home: room_rana
 ---
 
-# Rana Furuhata
+# Furuhata Rana
 
-Rana Furuhata is a twelve-year-old student of [[red_winter_school]] serving a
+Furuhata Rana is a twelve-year-old student of [[red_winter_school]] serving a
 disciplinary suspension in
 [[red_winter_special_class_183|No. 183 Special Class]] up at
 [[red_winter_facility_183|Facility No. 183]]. She got there before her school
 life had properly started: she was caught hacking the machine-read answer sheet
 of her own entrance exam. Now she's the class's "vice-vice-representative",
-the rank just below class representative [[anna-niki|Anna Niki]] and vice
-representative [[erina-niki|Erina Niki]], and she'll say all three words of it
+the rank just below class representative [[anna-niki|Niki Anna]] and vice
+representative [[erina-niki|Niki Erina]], and she'll say all three words of it
 every time.
 
 At 135 cm she's the smallest in the class, and the quickest. You usually find

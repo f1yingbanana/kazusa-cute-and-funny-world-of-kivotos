@@ -1,5 +1,5 @@
 ---
-name: "Kisaki Ryuuge"
+name: "Ryuuge Kisaki"
 aliases: ["Madam Kisaki", "Madam"]
 summary:
   "The bright umbrella in the noir of this world, and the whole reason I wear Genryumon's crest."
@@ -7,7 +7,7 @@ relation: "Madam"
 learned: always known
 ---
 
-# Kisaki Ryuuge
+# Ryuuge Kisaki
 
 Madam Kisaki is the bright umbrella cutting through the grey rain of this
 world. I joined [[xuanlong_office|Genryumon]] for her - not for money, not for

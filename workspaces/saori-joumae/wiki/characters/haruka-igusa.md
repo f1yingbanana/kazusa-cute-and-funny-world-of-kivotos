@@ -1,12 +1,12 @@
 ---
-name: "Haruka Igusa"
+name: "Igusa Haruka"
 aliases: ["Haruka"]
 summary: "The girl from Problem Solver 68 who blew up the man cheating me."
 relation: "acquaintance"
 learned: always known
 ---
 
-# Haruka Igusa
+# Igusa Haruka
 
 On my first Black Market job, the foreman sliced my pay down line by line until nothing was left. Then Haruka walked in, blew him up for stealing "Aru's money," apologized to me for existing, and left to plant more bombs. At the Opera House she was also the one who'd packed the dumpster I picked for cover.
 

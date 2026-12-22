@@ -1,12 +1,12 @@
 ---
-name: "Mashiro Shizuyama"
+name: "Shizuyama Mashiro"
 aliases: ["Mashiro", "the Task Force's leader"]
 summary: "The Justice Task Force girl who hunted us, then asked when the next volume was out."
 relation: "Trinity adversary turned reader"
 learned: always known
 ---
 
-# Mashiro Shizuyama
+# Shizuyama Mashiro
 
 Mashiro led the hunt for us across Trinity. She refused to read the book on
 principle, put half her force on the search, and chased us into the Old

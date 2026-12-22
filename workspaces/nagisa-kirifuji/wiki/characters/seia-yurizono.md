@@ -1,5 +1,5 @@
 ---
-name: "Seia Yurizono"
+name: "Yurizono Seia"
 aliases: ["Seia", "Seia-san"]
 summary:
   "I trust her counsel. When I believed her dead, I could no longer tell friend
@@ -8,7 +8,7 @@ relation: "colleague I trust"
 learned: always known
 ---
 
-# Seia Yurizono
+# Yurizono Seia
 
 I trust Seia's counsel, and I have heeded her prophecies. When I believed her
 dead, I lost the ability to tell friend from foe. I will not pretend I behaved

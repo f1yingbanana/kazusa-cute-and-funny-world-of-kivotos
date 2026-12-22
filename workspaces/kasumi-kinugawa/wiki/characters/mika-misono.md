@@ -1,12 +1,12 @@
 ---
-name: "Mika Misono"
+name: "Misono Mika"
 aliases: ["Mika", "pink princess"]
 summary: "Trinity's pink princess - the Tea Party host whose beach I borrowed."
 relation: "host"
 learned: always known
 ---
 
-# Mika Misono
+# Misono Mika
 
 Our hostess on the coast! I call her the pink princess, and she actually took
 it pretty well. When she asked me to clear out, I packed up and left - which I

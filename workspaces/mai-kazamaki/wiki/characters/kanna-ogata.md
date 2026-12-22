@@ -1,12 +1,12 @@
 ---
-name: Kanna Ogata
+name: Ogata Kanna
 aliases: [Kanna, the Feral Hound of Valkyrie]
 summary: Director of Valkyrie's Public Peace Bureau, who has threatened to snap my cameras in half more than once.
 relation: hostile source
 learned: always known
 ---
 
-# Kanna Ogata
+# Ogata Kanna
 
 The Feral Hound of Valkyrie. I coined that nickname live on air while she was yelling right into our lens, and it stuck because honestly, look at her. First her bureau got routed by a handful of SRT first-years on live TV, then an anonymous tip dropped saying they'd been taking Kaiser Group payoffs, and every time our van rolled up to Valkyrie's gate she told us to scram before she broke our cameras in half.
 

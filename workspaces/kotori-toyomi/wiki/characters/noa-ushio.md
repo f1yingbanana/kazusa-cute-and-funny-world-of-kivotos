@@ -1,12 +1,12 @@
 ---
-name: "Noa Ushio"
+name: "Ushio Noa"
 aliases: ["Noa"]
 summary: "Seminar's secretary; our client and a very good customer."
 relation: "client"
 learned: always known
 ---
 
-# Noa Ushio
+# Ushio Noa
 
 Noa's Seminar's secretary and honestly our most loyal client! She remembers our past deliveries even better than we do - the diamond drill inside her coffee machine, the flamethrower hidden in the vacuum cleaner. When the cheer bot got wrecked right before the festival, she brought it over in the evening and trusted the three of us to rebuild it in three hours flat. She trusts us completely, which is why I feel a tiny bit guilty about the extra hardware we snuck inside it... ahaha.
 

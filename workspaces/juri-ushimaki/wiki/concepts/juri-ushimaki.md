@@ -1,11 +1,11 @@
 ---
-name: "Juri Ushimaki"
+name: "Ushimaki Juri"
 aliases: ["me", "Ushimaki Juri"]
 summary: "What I'm actually good at: ingredients, serving, and reading guests - whatever my pans pull!"
 learned: always known
 ---
 
-# Juri Ushimaki
+# Ushimaki Juri
 
 Okay, I'm not a good cook - yet! - but I really *do* know food! I can spot fresh bread from a faint trace of ethanol in the crust, and tell whether a customer wants a cool drink just from how much water they've already sipped! I know how parfaits stack layer by layer, how to swap in cream and lemon when butter runs out, and how to blitz glucose candies into powdered sugar! Plus I know every decent market stall and which discount crates out back are actually fresh.
 

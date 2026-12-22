@@ -1,12 +1,12 @@
 ---
-name: "Sena Himuro"
+name: "Himuro Sena"
 aliases: ["Sena"]
 summary: "The Emergency Medicine Club president who took custody of us."
 relation: "acquaintance"
 learned: always known
 ---
 
-# Sena Himuro
+# Himuro Sena
 
 Sena runs the Emergency Medicine Club and took us off Trinity's hands during Eden Treaty week. Charges a flat fee and keeps referring to injured students as "bodies" - definitely didn't feel safe in the back of her ambulance, though hey, still beats a holding cell!
 

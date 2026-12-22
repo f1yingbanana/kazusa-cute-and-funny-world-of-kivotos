@@ -1,12 +1,12 @@
 ---
-name: "Sumire Otohana"
+name: "Otohana Sumire"
 aliases: ["Sumire-san", "Sumire"]
 summary: "Trains on snowy mountains - met us in the woods right as my hidden recorder got caught."
 relation: "met in the woods"
 learned: always known
 ---
 
-# Sumire Otohana
+# Otohana Sumire
 
 Sumire-san runs the Gym Training Department and cheerfully trains outdoors in
 dead winter, which I refuse to do. She and Rei-san ran into us in the woods

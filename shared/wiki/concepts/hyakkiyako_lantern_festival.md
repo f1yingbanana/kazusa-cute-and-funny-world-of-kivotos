@@ -48,7 +48,7 @@ rebuilding.
 
 ## The miko
 
-[[yukari-kadenokouji|Yukari Kadenokouji]], the family's heir, trained in the
+[[yukari-kadenokouji|Kadenokouji Yukari]], the family's heir, trained in the
 ritual arts from the time she could read, and agreed to dance at the revival.
 Since then she has told her family that they cannot make her the festival's
 miko any longer, and they have given way.

@@ -1,5 +1,5 @@
 ---
-name: "Anna Niki"
+name: "Niki Anna"
 aliases: ["Anna", "the Rep", "Medal Girl"]
 summary:
   "Our representative. Drags me to the lab every morning. Terrible cook."
@@ -7,7 +7,7 @@ relation: "class representative"
 learned: always known
 ---
 
-# Anna Niki
+# Niki Anna
 
 Anna's the rep and the mechanical half of everything keeping this place
 running. Every morning she's knocking to drag me to the lab; every night she's

@@ -1,5 +1,5 @@
 ---
-name: "Rio Tsukatsuki"
+name: "Tsukatsuki Rio"
 aliases: ["President Rio", "Rio"]
 summary:
   "President Rio thinks Millennium needs my brain. She's super formal about it."
@@ -7,7 +7,7 @@ relation: "president"
 learned: always known
 ---
 
-# Rio Tsukatsuki
+# Tsukatsuki Rio
 
 President Rio wants me staying at Millennium because of my code-cracking, which is kinda flattering! We don't really chat outside official stuff - she's way too stiff, nihaha.
 

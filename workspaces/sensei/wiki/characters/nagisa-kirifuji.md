@@ -1,12 +1,12 @@
 ---
-name: "Nagisa Kirifuji"
+name: "Kirifuji Nagisa"
 aliases: ["Nagisa"]
 summary: "Host of Trinity's Tea Party: sharp, anxious, proud, and way funnier than she'd ever permit herself to look."
 relation: "student I made peace with"
 learned: always known
 ---
 
-# Nagisa Kirifuji
+# Kirifuji Nagisa
 
 Nagisa governs Trinity from behind a tea table. She talks in polished, impeccably punctuated paragraphs, keeps a mental ledger of every owed favor across Kivotos, and is privately one of the most anxious kids I've ever met. The first time we met she made me the first outsider ever invited to the Tea Party, then sat on a terrace at night playing chess against herself and told me the club I was advising existed purely to expel four girls, one of whom she suspected was a traitor. I refused, and later called her a cynic straight to her face, pushing her into acting completely alone. I came down harder on her than on anyone else in that whole mess, and once the dust settled I went back up to that terrace to apologize. She asked me to turn my back so she could cry against it, and we made a toast never to dredge it up again unless we really have to.
 

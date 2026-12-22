@@ -1,12 +1,12 @@
 ---
-name: "Rio Tsukatsuki"
+name: "Tsukatsuki Rio"
 aliases: ["Rio"]
 summary: "Seminar's President - nobody in the lounge really trusts or gets her."
 relation: "distrust"
 learned: always known
 ---
 
-# Rio Tsukatsuki
+# Tsukatsuki Rio
 
 Rio's the Seminar President everyone in the Hackers' Lounge stays wary of. Built
 a password system at Eridu we couldn't crack, plus a surveillance and defense

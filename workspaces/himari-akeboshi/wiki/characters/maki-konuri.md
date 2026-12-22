@@ -1,12 +1,12 @@
 ---
-name: Maki Konuri
+name: Konuri Maki
 aliases: [Maki]
 summary: Veritas's resident artist and my most chaotic junior - she parted with my Mirror once and still flinches at my scolding.
 relation: Veritas junior
 learned: always known
 ---
 
-# Maki Konuri
+# Konuri Maki
 
 Maki spray-paints walls, ports her game onto any innocent screen, and calls
 Midori `"Mido."` She's also the one who verified the G.BIBLE and cracked it

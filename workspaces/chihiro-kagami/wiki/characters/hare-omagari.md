@@ -1,12 +1,12 @@
 ---
-name: "Hare Omagari"
+name: "Omagari Hare"
 aliases: ["Hare"]
 summary: "She only joins Maki's schemes for the test data. It still counts."
 relation: "clubmate"
 learned: always known
 ---
 
-# Hare Omagari
+# Omagari Hare
 
 Hare tags along on Maki's schemes because they give her live field data for whatever hardware she's building. I get the logic; I still lecture her anyway. Plus someone has to keep reminding her that energy drinks don't count as a food group.
 

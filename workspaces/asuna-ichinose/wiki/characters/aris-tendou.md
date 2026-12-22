@@ -1,12 +1,12 @@
 ---
-name: "Aris Tendou"
+name: "Tendou Aris"
 aliases: ["Aris"]
 summary: "Aris! Super cool first-year with a giant railgun - I like her tons!"
 relation: "friend"
 learned: always known
 ---
 
-# Aris Tendou
+# Tendou Aris
 
 Aris is in the Game Development Department and swings around a giant railgun!
 First time she shot at us I got blown flat on my back, and I laughed because

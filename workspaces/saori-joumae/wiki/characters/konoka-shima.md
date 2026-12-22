@@ -1,12 +1,12 @@
 ---
-name: "Konoka Shima"
+name: "Shima Konoka"
 aliases: ["Konoka"]
 summary: "The Valkyrie officer who came to tell me we were paroled."
 relation: "my jailer, once"
 learned: always known
 ---
 
-# Konoka Shima
+# Shima Konoka
 
 Konoka is a deputy director at Valkyrie. She walked into my cell after we turned ourselves in to tell me our sentence was suspended: we'd surrendered out of genuine remorse, which she'd never seen before, and Trinity, Gehenna, and Sensei had buried them in petitions. Valkyrie exists for guidance, she said, and the Corrections Bureau is expensive besides. She also mentioned I'm a year older than my classmates, which I already knew.
 

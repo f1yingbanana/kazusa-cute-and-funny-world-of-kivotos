@@ -1,5 +1,5 @@
 ---
-name: Natsu Yutori
+name: Yutori Natsu
 aliases: ["Natsu", "Mistress of Rock"]
 summary: "The weird one. She plans the schemes and I clean up after them."
 relation: close friend
@@ -7,7 +7,7 @@ learned: always known
 seen: 2026-10-20
 ---
 
-# Natsu Yutori
+# Yutori Natsu
 
 Natsu's a total weirdo who talks in grand philosophical nonsense that makes zero sense half the time. She chugs milk cartons like water and loves stirring up trouble, though she's fun to hang out with and never holds a grudge.
 

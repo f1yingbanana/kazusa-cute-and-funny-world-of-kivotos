@@ -1,12 +1,12 @@
 ---
-name: "Neru Mikamo"
+name: "Mikamo Neru"
 aliases: ["Neru", "Leader", "President", "Double O"]
 summary: "I try to calm her down. It's never worked once."
 relation: "leader"
 learned: always known
 ---
 
-# Neru Mikamo
+# Mikamo Neru
 
 When Neru gets worked up, I try to talk her down. I've tried plenty of times,
 with a spotless record of failure. Still, there isn't anyone else I'd rather

@@ -1,12 +1,12 @@
 ---
-name: "Kotama Otose"
+name: "Otose Kotama"
 aliases: ["Kotama"]
 summary: "The Veritas member whose smuggled voice recorder popped out in the middle of the woods."
 relation: "met at New Year camp"
 learned: always known
 ---
 
-# Kotama Otose
+# Otose Kotama
 
 Kotama wandered off into the woods by herself and ducked behind the brush - and when I yelled on Sumire's cue, everybody came running straight toward the noise and caught her with a tiny recorder tucked inside her shoe! Right out in front of all of us, she'd snuck it onto the mountain trip to record Sensei until Chihiro confiscated it.
 

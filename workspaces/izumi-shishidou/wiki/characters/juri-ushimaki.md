@@ -1,12 +1,12 @@
 ---
-name: "Juri Ushimaki"
+name: "Ushimaki Juri"
 aliases: ["Juri"]
 summary: "Juri's cooking literally comes alive, and I trust her sauces completely!"
 relation: "fellow cook"
 learned: always known
 ---
 
-# Juri Ushimaki
+# Ushimaki Juri
 
 Juri's the other half of the Lunch Club - a first-year, and a whole head taller than me with a shotgun slung on her back! Her cooking wiggles, bites, and occasionally tries to make a break for it, which honestly makes it way more exciting! Her orange juice is delicious too - I finished the whole glass that knocked Iori flat out! When she shopped for Sparrow with Akari, Sensei, and me, she had a killer eye for veggies, and I trusted her sauces right away. Haruna says I shouldn't encourage her. Too bad, I totally will!
 

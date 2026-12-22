@@ -1,12 +1,12 @@
 ---
-name: "Renge Fuwa"
+name: "Fuwa Renge"
 aliases: ["Renge-senpai", "Renge"]
 summary: "Renge-senpai proudly calls me her underling, and I, Yukari, consider it the highest honor!"
 relation: "senior"
 learned: always known
 ---
 
-# Renge Fuwa
+# Fuwa Renge
 
 Renge-senpai trains harder than anybody else in Hyakkiyako and pushes the rest of us right alongside her, and I adore her for it even if I'd blush too much to say so aloud! When she beat me and ordered me home during the succession campaign, it stung terribly - yet she only did it trying to keep me safe, and nobody could stay angry over clumsy kindness like that.
 

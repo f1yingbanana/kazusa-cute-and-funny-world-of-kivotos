@@ -1,12 +1,12 @@
 ---
-name: Tsurugi Kenzaki
+name: Kenzaki Tsurugi
 aliases: ["Tsurugi"]
 summary: "The Task Force president who once sat through our club meeting."
 relation: scary senior
 learned: always known
 ---
 
-# Tsurugi Kenzaki
+# Kenzaki Tsurugi
 
 She sat right through our Monday meeting - sighing, shrieking, and laughing out of nowhere - while the three of us sat frozen stiff until she left! Everyone says the head of the Justice Task Force actually meant well, and sure, I'll believe it when my heart rate recovers.
 

@@ -1,6 +1,7 @@
 ---
-name: Mina Konoe
-aliases: [Konoe Mina, 近衛 ミナ, Executive Officer Mina, the detective]
+name: Konoe Mina
+short_name: Mina
+aliases: [Mina Konoe, 近衛 ミナ, Executive Officer Mina, the detective]
 summary: Genryumon's hard-boiled executive officer and Kisaki's bodyguard, clad in trench coat, aviators, and a terrible recorder dirge.
 home: room_mina
 in:
@@ -12,9 +13,9 @@ known:
   red_winter_office: heard of
 ---
 
-# Mina Konoe
+# Konoe Mina
 
-Mina Konoe is the executive officer of Shanhaijing's [[xuanlong_office]] and
+Konoe Mina is the executive officer of Shanhaijing's [[xuanlong_office]] and
 the fiercely devoted personal bodyguard of its president, [[kisaki-ryuuge]]. A
 second-year nominally holding second-in-command of Genryumon, she runs every
 operation outside the Old Palace walls and steps between Madam Kisaki and any

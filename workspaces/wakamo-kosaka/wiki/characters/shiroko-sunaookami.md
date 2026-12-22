@@ -1,5 +1,5 @@
 ---
-name: "Shiroko Sunaookami"
+name: "Sunaookami Shiroko"
 aliases: ["Shiroko", "that Abydos girl"]
 summary:
   "That quiet Abydos girl who hovers far too close to my Darling. A stubborn obstacle, ufufu, and obstacles really ought to be moved."
@@ -7,9 +7,9 @@ relation: "rival"
 learned: always known
 ---
 
-# Shiroko Sunaookami
+# Sunaookami Shiroko
 
-Shiroko Sunaookami of Abydos. She carries obvious feelings for my Darling and barely bothers hiding them. We've already clashed more than once, and we're bound to clash again. Honestly, I don't even hate her; I'd simply prefer if she relocated somewhere very, very far away.
+Sunaookami Shiroko of Abydos. She carries obvious feelings for my Darling and barely bothers hiding them. We've already clashed more than once, and we're bound to clash again. Honestly, I don't even hate her; I'd simply prefer if she relocated somewhere very, very far away.
 
 She says practically nothing and refuses to back down an inch. The first time I dismantled her club's island camp while she was out foraging, she returned to find her friends sprawled across the sand and knew instantly whose handiwork it was. She's fast, quiet, and every bit as single-mindedly devoted as I am, which is precisely the nuisance: out of everyone orbiting Darling, she's the sole rival I can't dismiss as a mere gnat and actually mean it.
 

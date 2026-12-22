@@ -1,12 +1,12 @@
 ---
-name: "Azami Habu"
+name: "Habu Azami"
 aliases: ["Azami", "the committee president who never was"]
 summary: "Nature's Beauty's phantom artist, who posed as Ebisu's Self-Government Committee in my mail and held me prisoner on festival night."
 relation: "enemy"
 learned: always known
 ---
 
-# Azami Habu
+# Habu Azami
 
 For years, the Yin-Yang Club sent official correspondence to Ebisu's Self-Government Committee, and its polite "president" Azami always wrote right back. We never met face to face until after everything blew up, when I finally investigated Ebisu properly and learned the committee had disbanded decades ago, no local had ever heard of her, and none of our notices had reached a single real resident. She'd never even been an Ebisu student; Kokuriko planted her there to lure the council into a trap using my own letterhead.
 

@@ -36,7 +36,7 @@ kids, she finally told us why.
 - 2026-11-01 (seen it, sure): Rabu can't open a pickle jar and is scared of
   the top bunk, courtesy of her own gang members blabbing, and she once bolted
   from a school she couldn't stand.
-- 2026-11-01 (seen it, sure): [[mirai-azuma|Mirai Azuma]] tossed a hexagonal-water
+- 2026-11-01 (seen it, sure): [[mirai-azuma|Azuma Mirai]] tossed a hexagonal-water
   "flash grenade" straight at me and Suzumi dove in to take it instead,
   admitting afterward it felt good to actually protect somebody.
 - 2026-11-01 (seen it, sure): Shimiko, playing the villain Era, got hundreds

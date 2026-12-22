@@ -1,8 +1,10 @@
 ---
-name: Yukino Shichido
+name: Shichido Yukino
+short_name: Yukino
 aliases:
   - Yukino
   - 七度 ユキノ
+  - Yukino Shichido
 summary: "Leader of FOX Platoon, the SRT's former elite unit, now working under SCHALE."
 home: room_yukino
 in:
@@ -15,7 +17,7 @@ known:
   corrections_bureau: knows
 ---
 
-# Yukino Shichido
+# Shichido Yukino
 
 Yukino commands [[fox_platoon]], the most elite unit of the defunct SRT Special Academy. After the Kaya coup, FOX now works under [[schale]] from [[fox_squad_hq]]. She is disciplined, terse and proud of her unit, and sees RABBIT Platoon as juniors who still have a lot to learn.
 

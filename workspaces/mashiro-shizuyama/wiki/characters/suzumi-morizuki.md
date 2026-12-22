@@ -1,5 +1,5 @@
 ---
-name: "Suzumi Morizuki"
+name: "Morizuki Suzumi"
 aliases: ["Suzumi"]
 summary:
   "Once one of us, now the Vigilante Crew's runner, and braver than she thinks."
@@ -7,7 +7,7 @@ relation: "former Task Force first-year"
 learned: always known
 ---
 
-# Suzumi Morizuki
+# Morizuki Suzumi
 
 I had only heard rumors that she'd once served in the Task Force as a first-year before leaving, until she told us the story herself at Borderland. She is swift, thoughtful, and far too harsh on herself - a habit I recognize more clearly than I let on.
 

@@ -1,12 +1,12 @@
 ---
-name: "Junko Akashi"
+name: "Akashi Junko"
 aliases: ["Junko", "Akashi"]
 summary: "Gourmet Research Society member who won the Halo Festival for Gehenna for a meal ticket."
 relation: "useful delinquent"
 learned: always known
 ---
 
-# Junko Akashi
+# Akashi Junko
 
 She's on the Prefect Team's wanted list as part of the Gourmet Research
 Society, and she's also the reason Gehenna took first place at the Halo

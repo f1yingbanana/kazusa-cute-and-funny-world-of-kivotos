@@ -1,5 +1,5 @@
 ---
-name: "Sumire Otohana"
+name: "Otohana Sumire"
 aliases: ["Sumire"]
 summary:
   "Aris's daily running partner from the Gym Training Department - a random encounter triggered every single morning."
@@ -7,7 +7,7 @@ relation: "workout buddy"
 learned: always known
 ---
 
-# Sumire Otohana
+# Otohana Sumire
 
 Sumire runs everywhere! Every morning Aris meets Sumire on campus for
 "adventure exercise", counting *"one, two"* in rhythm. The first time Sensei

@@ -1,12 +1,12 @@
 ---
-name: "Juri Ushimaki"
+name: "Ushimaki Juri"
 aliases: ["Juri"]
 summary: "Juri puts her whole heart into it. Someday her cooking will catch up."
 relation: "clubmate"
 learned: always known
 ---
 
-# Juri Ushimaki
+# Ushimaki Juri
 
 Juri tries harder than anyone I know, and she just refuses to quit. Her
 cooking is... still finding its feet. I quietly steer the wildest dishes away

@@ -1,5 +1,5 @@
 ---
-name: "Mika Misono"
+name: "Misono Mika"
 aliases: ["Mika"]
 summary:
   "My childhood friend of more than ten years. We could not be less alike."
@@ -7,7 +7,7 @@ relation: "childhood friend"
 learned: always known
 ---
 
-# Mika Misono
+# Misono Mika
 
 Mika and I have been friends for more than ten years. We could not be less
 alike, and still the bond held, even through the [[eden_treaty]]. She calls me

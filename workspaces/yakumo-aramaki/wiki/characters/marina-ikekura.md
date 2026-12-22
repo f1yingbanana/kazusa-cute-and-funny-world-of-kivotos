@@ -1,12 +1,12 @@
 ---
-name: "Marina Ikekura"
+name: "Ikekura Marina"
 aliases: ["Marina"]
 summary: "Security Council chair who takes every rule seriously and still gets lost on her own patrols."
 relation: "Office enforcer"
 learned: always known
 ---
 
-# Marina Ikekura
+# Ikekura Marina
 
 Marina keeps order for the Office and answers straight to the President, so
 landing on her bad side is bad for margins. She's terribly earnest and

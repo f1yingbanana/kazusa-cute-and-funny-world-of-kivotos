@@ -1,12 +1,12 @@
 ---
-name: Tomoe Sashiro
+name: Sashiro Tomoe
 aliases: [Tomoe, Chief Secretary Tomoe, Instructor Tomoe]
 summary: "Red Winter's Secretary General: a gifted speaker who runs the President's life, and who invents excuses to spend an afternoon with me."
 relation: student
 learned: always known
 ---
 
-# Tomoe Sashiro
+# Sashiro Tomoe
 
 Tomoe's easily the most capable person I deal with at Red Winter, and the only one who treats me like an equal while working full-time for somebody else. She's polite, warm, razor-sharp, and showers me with compliments so smoothly I occasionally forget she's steering me the entire time. Then she drops a line like "creating doubt in people's minds is a method of propaganda" without blinking, and I remember exactly who I'm talking to.
 

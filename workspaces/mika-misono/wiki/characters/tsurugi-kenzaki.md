@@ -1,12 +1,12 @@
 ---
-name: "Tsurugi Kenzaki"
+name: "Kenzaki Tsurugi"
 aliases: ["Tsurugi"]
 summary: "Justice Task Force president - everyone says we're evenly matched in a brawl."
 relation: "Trinity's other monster"
 learned: always known
 ---
 
-# Tsurugi Kenzaki
+# Kenzaki Tsurugi
 
 The Task Force president! People love comparing my strength to hers, usually in hushed, terrified voices. At dawn in Arius she came blasting straight through the walls with Ichika to pull Sensei and me out - really loud, honestly, and I still haven't thanked her properly.
 

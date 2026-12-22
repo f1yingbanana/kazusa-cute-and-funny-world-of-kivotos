@@ -1,6 +1,6 @@
 ---
 name: The Great Tsuchinoko Hunt
-summary: The week Kanna traded my release for minding Konoka on a cryptid hunt with Rena and Tsubasa, and Konoka let Mirai Azuma go.
+summary: The week Kanna traded my release for minding Konoka on a cryptid hunt with Rena and Tsubasa, and Konoka let Azuma Mirai go.
 learned: always known
 ---
 
@@ -23,7 +23,7 @@ cooked us, a doll that refused to stay buried, thugs, and a fugitive.
   us with a tank and a bus-mech, though they swore up and down the spooky
   parts weren't theirs.
 - 2026-11-01 (seen it, sure): The pale figure in Tsubasa's photo was
-  [[mirai-azuma|Mirai Azuma]], the wanted head of the
+  [[mirai-azuma|Azuma Mirai]], the wanted head of the
   [[pseudoscience_department|Pseudoscience Club]], who'd come out because she
   was worried about Tsubasa. Being off duty, Konoka looked the other way on
   condition the Bureau never hears of it. Rena and I know, and I've kept

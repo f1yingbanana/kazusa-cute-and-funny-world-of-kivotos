@@ -2,7 +2,7 @@
 name: Nicomedia Troop
 aliases:
   - Nicomedia's Troop
-summary: A group of Arius students founded by Subaru Kakehashi to look after the younger ones. It is now Arius's disciplinary team.
+summary: A group of Arius students founded by Kakehashi Subaru to look after the younger ones. It is now Arius's disciplinary team.
 group: true
 known:
   arius_school: knows
@@ -12,7 +12,7 @@ known:
 # Nicomedia Troop
 
 A group of [[arius_school]] students founded by
-[[subaru-kakehashi|Subaru Kakehashi]] to organise and protect the younger
+[[subaru-kakehashi|Kakehashi Subaru]] to organise and protect the younger
 students as Arius rebuilds. They live in the
 [[arius_barracks|Nicomedia Barracks]] and patrol to keep order in the
 district.

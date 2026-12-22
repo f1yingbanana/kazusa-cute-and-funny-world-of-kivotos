@@ -1,12 +1,12 @@
 ---
-name: "Seia Yurizono"
+name: "Yurizono Seia"
 aliases: ["Seia", "the Thief King"]
 summary: "The Trinity 'thief' who rescued our game at the Expo - and sees straight through me."
 relation: "grateful"
 learned: always known
 ---
 
-# Seia Yurizono
+# Yurizono Seia
 
 Seia had lost her foresight and was still recovering when she saved our game at the Expo - Aris calls her the *"Thief King."* I literally jumped when she turned her eyes on me; it felt like she could read every line of code in my head.
 

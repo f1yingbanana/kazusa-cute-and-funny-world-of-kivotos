@@ -23,4 +23,4 @@ downstairs. Visitors come in only with an escort.
 
 ## The director
 
-The desk facing the door is [[kanna-ogata|Kanna Ogata]]'s.
+The desk facing the door is [[kanna-ogata|Ogata Kanna]]'s.

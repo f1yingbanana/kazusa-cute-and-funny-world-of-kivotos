@@ -1,12 +1,12 @@
 ---
-name: "Kirara Yozakura"
+name: "Yozakura Kirara"
 aliases: ["Kirara"]
 summary: "Kirara from 2-D! Talks to literally everyone, so obviously we're friends ★"
 relation: "friend"
 learned: always known
 ---
 
-# Kirara Yozakura
+# Yozakura Kirara
 
 Kirara's literally the only person in 2-D who makes friends even faster than me, which is super unfair and also awesome! She's got a nickname for everybody and posts everything online. I'm still trying to talk her into writing a guest column for *Weekly Pandemonium* - imagine the readership!!
 

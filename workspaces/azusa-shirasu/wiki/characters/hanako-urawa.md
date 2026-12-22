@@ -1,12 +1,12 @@
 ---
-name: "Hanako Urawa"
+name: "Urawa Hanako"
 aliases: ["Hanako"]
 summary: "Her unpredictable movements have to be some kind of combat technique. Probably."
 relation: "clubmate"
 learned: always known
 ---
 
-# Hanako Urawa
+# Urawa Hanako
 
 Hanako's bizarre movements must be an advanced combat technique - they throw every target off balance immediately. Though some of them seem tactically unnecessary, which makes me second-guess my analysis. Either way, her memory is the sharpest I've ever seen.
 

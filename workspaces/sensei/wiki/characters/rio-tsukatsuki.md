@@ -1,12 +1,12 @@
 ---
-name: Rio Tsukatsuki
+name: Tsukatsuki Rio
 aliases: [Rio, President Rio]
 summary: Millennium's Seminar president, who once decided the end of the world alone; she came home, and is learning to let people help.
 relation: student
 learned: always known
 ---
 
-# Rio Tsukatsuki
+# Tsukatsuki Rio
 
 The first time I met Rio, she had drones surrounding the Game Development Department's club room and had come to take Aris away. She called me the irrational variable and told me that as the adult in the room, I ought to be the rational one. Up at the top of Eridu's tower I told her she'd made every call alone and forced her own definition of right on everybody else. When she asked if that made her self-righteous, she didn't argue when I said yes. Then she offered to go down with her city, and I refused to let her. She promised to come back someday and apologize, left Yuuka a note that only said "Sorry," and disappeared.
 

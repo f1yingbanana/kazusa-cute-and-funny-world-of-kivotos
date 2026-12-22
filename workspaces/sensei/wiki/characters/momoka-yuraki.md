@@ -1,5 +1,5 @@
 ---
-name: Momoka Yuraki
+name: Yuraki Momoka
 aliases:
   - Momoka
 summary: Head of the council's Transportation Office; Rin's flippant, chip-crunching aide who never actually walks out on the job.
@@ -7,7 +7,7 @@ relation: ally
 learned: always known
 ---
 
-# Momoka Yuraki
+# Yuraki Momoka
 
 Momoka puts real effort into convincing everyone she's the laziest officer in the General Student Council: announcing lunch breaks mid-crisis, crunching through chips during press briefings, and flatly refusing to lay a finger on my paperwork. Then a transit port jams up and she clears the whole grid before anyone finishes filing the incident report, purely because she wasn't about to lose her Saturday. The laziness is genuine, sure, yet so is her speed, and underneath both sits a stubborn loyalty to Rin that she'll only ever admit as a punchline.
 

@@ -1,12 +1,12 @@
 ---
-name: "Kurumi Takakura"
+name: "Takakura Kurumi"
 aliases: ["Kurumi", "shield senior"]
 summary: "FOX's shield and breacher. She chewed us out for skipping recon, and annoyingly she had a point."
 relation: "senior"
 learned: always known
 ---
 
-# Kurumi Takakura
+# Takakura Kurumi
 
 Kurumi blocks chokepoints with a riot shield and nags worse than a drill
 instructor. She lectured us for strolling into FOX's base without recon, and

@@ -1,12 +1,12 @@
 ---
-name: "Maki Konuri"
+name: "Konuri Maki"
 aliases: ["Maki"]
 summary: "Veritas's digital artist, who calls me Mido and helped us verify the G.BIBLE."
 relation: "fellow artist"
 learned: always known
 ---
 
-# Maki Konuri
+# Konuri Maki
 
 Maki is the only other illustrator I know working inside a tech club. She says art and science shouldn't fight each other, and I couldn't agree more. She calls me "Mido" and Momoi "Momo," and talks to us like we've been close for years.
 

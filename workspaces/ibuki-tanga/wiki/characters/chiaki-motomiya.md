@@ -1,12 +1,12 @@
 ---
-name: "Chiaki Motomiya"
+name: "Motomiya Chiaki"
 aliases: ["Chiaki", "Chiaki-senpai"]
 summary: "Chiaki-senpai takes Ibuki's picture for the newsletter! Ibuki gets to be in the magazine!"
 relation: "senpai"
 learned: always known
 ---
 
-# Chiaki Motomiya
+# Motomiya Chiaki
 
 Chiaki-senpai takes lots and lots of pictures of Ibuki for Weekly [[pandemonium_society]]! She has tons of energy, just like Ibuki, and whenever nobody else is free to play, Chiaki and Ibuki play together!
 

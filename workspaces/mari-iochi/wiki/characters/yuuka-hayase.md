@@ -1,12 +1,12 @@
 ---
-name: "Yuuka Hayase"
+name: "Hayase Yuuka"
 aliases: ["Yuuka-san"]
 summary: "Millennium's treasurer who chaired the field day committee and took kindly to me."
 relation: "committee head"
 learned: always known
 ---
 
-# Yuuka Hayase
+# Hayase Yuuka
 
 Yuuka-san chaired the field day's executive committee. She scolded everyone for
 sending athletes instead of organizers, then softened right up when I stepped

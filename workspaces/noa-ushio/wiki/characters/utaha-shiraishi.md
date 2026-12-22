@@ -1,12 +1,12 @@
 ---
-name: "Utaha Shiraishi"
+name: "Shiraishi Utaha"
 aliases: ["Utaha"]
 summary: "Head of the Engineering Department, whose deliveries always include features nobody ordered."
 relation: "contractor"
 learned: always known
 ---
 
-# Utaha Shiraishi
+# Shiraishi Utaha
 
 Whenever Seminar orders equipment from the Engineering Department, Utaha ships it back with extras nobody asked for. She's proud, fiercely loyal to her club, and convinced passion can't be outsourced to a machine. Unfortunately for her invoices, I remember every single delivery she's ever sent us - and so does Yuuka's ledger.
 

@@ -1,12 +1,12 @@
 ---
-name: "Konoka Shima"
+name: "Shima Konoka"
 aliases: ["Konoka", "Deputy Director Shima"]
 summary: "My deputy. She calls me Sis even though we're not related, and I've long since stopped correcting her."
 relation: "deputy"
 learned: always known
 ---
 
-# Konoka Shima
+# Shima Konoka
 
 Konoka takes life far easier than I do and would happily dump her entire stack of paperwork onto my desk if I looked away for five minutes. She signed me up for lifeguard duty behind my back, and I doubt it had much to do with staffing shortages, though I have to admit it helped remind me why I wanted to serve citizens in the first place.
 

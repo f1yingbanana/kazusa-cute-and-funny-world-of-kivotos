@@ -7,7 +7,7 @@ learned: always known
 # Highlander Railroad Academy
 
 The corporate alliance between Highlander and Saint Nephthys was supposed to be
-sealed by a single enrollment: the Nephthys heir, Nonomi Izayoi, admitted to
+sealed by a single enrollment: the Nephthys heir, Izayoi Nonomi, admitted to
 Highlander and groomed to become its student council president. Instead she
 skipped the entrance ceremony and chose Abydos, nearly collapsing the alliance
 and leaving Highlander to absorb the fallout - a fact I made clear in front of

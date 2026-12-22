@@ -1,6 +1,7 @@
 ---
-name: Koharu Shimoe
-aliases: [Koharu, Shimoe Koharu, 下江コハル]
+name: Shimoe Koharu
+short_name: Koharu
+aliases: [Koharu, Koharu Shimoe, 下江コハル]
 summary: A small Trinity first-year from the Justice Task Force who insists she is elite, now stuck in the Make-Up Work Club.
 home: room_koharu
 in:
@@ -9,7 +10,7 @@ in:
   trinity_school: knows
 ---
 
-# Koharu Shimoe
+# Shimoe Koharu
 
 A first-year at [[trinity_school]] and a member of the
 [[justice_task_force]] - currently barred from active duty over her grades and

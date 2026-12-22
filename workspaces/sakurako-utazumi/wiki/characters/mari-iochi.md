@@ -1,5 +1,5 @@
 ---
-name: "Mari Iochi"
+name: "Iochi Mari"
 aliases: ["Mari", "Sister Mari"]
 summary:
   "She treats me like a role model simply because I've been at this longer - and quietly carries far too much."
@@ -7,7 +7,7 @@ relation: "junior Sister"
 learned: always known
 ---
 
-# Mari Iochi
+# Iochi Mari
 
 Mari looks up to me as a model, or so I'm told, mostly because I've worn the habit a few years longer than she has. We stood together against Iridescent Hieronymus, and I have no doubt she'll become a far finer Sister than she gives herself credit for.
 

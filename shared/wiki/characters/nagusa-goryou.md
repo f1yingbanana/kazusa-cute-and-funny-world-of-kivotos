@@ -1,6 +1,7 @@
 ---
-name: Nagusa Goryou
-aliases: [Goryou Nagusa, 御稜 ナグサ]
+name: Goryou Nagusa
+short_name: Nagusa
+aliases: [Nagusa Goryou, 御稜 ナグサ]
 summary: President of Hyakkiyako's Hyakkaryouran Resolution Council; white-haired, serene, and a peerless shot with a fondness for chicken skewers.
 home: room_nagusa
 in:
@@ -10,9 +11,9 @@ known:
   everyone: heard of
 ---
 
-# Nagusa Goryou
+# Goryou Nagusa
 
-Nagusa Goryou is a third-year at [[hyakkiyako_school|Hyakkiyako Alliance Academy]] and the president of the [[hyakkaryouran_resolution_council]], carrying the council's legacy forward after the beloved former president [[ayame-nanakado|Ayame Nanakado]]. Everything about her suggests winter stillness: pale skin, white lashes, floor-length white hair, and a composed gaze that looks as though she has already solved the problem while everyone else is still catching their breath. Her right arm is wrapped in bandages from the elbow down, and across her shoulder rests the president's rifle, the [[hundred_lotus|White Lotus]].
+Goryou Nagusa is a third-year at [[hyakkiyako_school|Hyakkiyako Alliance Academy]] and the president of the [[hyakkaryouran_resolution_council]], carrying the council's legacy forward after the beloved former president [[ayame-nanakado|Nanakado Ayame]]. Everything about her suggests winter stillness: pale skin, white lashes, floor-length white hair, and a composed gaze that looks as though she has already solved the problem while everyone else is still catching their breath. Her right arm is wrapped in bandages from the elbow down, and across her shoulder rests the president's rifle, the [[hundred_lotus|White Lotus]].
 
 Around Hyakkiyako, she is the white-haired girl in the sky-blue haori who walks the night patrols, settles street disputes with a few soft-spoken words or a flurry of impossibly fast shots, and is never far from a yakitori stall. Having served as vice president under Ayame, she dropped out of sight after Ayame disappeared, returned to stand beside her clubmates during the Lantern Festival crisis, and now leads the council herself. Because she speaks formally with a slightly old-fashioned cadence and an almost motionless face, strangers expect her to be distant and frosty - right up until she says something completely deadpan about being a mysterious, cool, quite cute beauty and leaves the whole room laughing.
 
@@ -33,7 +34,7 @@ Her marksmanship borders on the surreal, she once volunteered at a festival yaki
 
 ## The Weight of the White Lotus
 
-Nagusa originally enlisted in the Hyakkaryouran hoping to become someone worthy of standing beside Ayame Nanakado, her first-year partner and the person she admired most. In hundreds of dojo sparring matches she never once beat Ayame, yet she trained relentlessly and built a fearsome reputation far beyond what she privately believed she deserved. When Ayame vanished and the entire council turned to Nagusa to fill the void, the terror of being exposed as an imitation became overwhelming; she placed the White Lotus in [[kikyou-kiryuu|Kikyou]]'s hands and disappeared.
+Nagusa originally enlisted in the Hyakkaryouran hoping to become someone worthy of standing beside Nanakado Ayame, her first-year partner and the person she admired most. In hundreds of dojo sparring matches she never once beat Ayame, yet she trained relentlessly and built a fearsome reputation far beyond what she privately believed she deserved. When Ayame vanished and the entire council turned to Nagusa to fill the void, the terror of being exposed as an imitation became overwhelming; she placed the White Lotus in [[kikyou-kiryuu|Kikyou]]'s hands and disappeared.
 
 She returned during the Lantern Festival crisis ([[hyakkaryouran_crisis]]), raising the White Lotus against Shuro of [[natures_beauty]] with tears streaming down her face - and discovered that the rifle answered her anyway. At the Waraku Festival ([[waraku_festival_crisis]]), she finally defeated Ayame in a formal [[hyakkaryouran_succession_contest|succession contest]] atop the Tenshukaku, becoming president in her own right on the same night her right arm returned whole. Ayame has slept untouched since, and Nagusa refuses to let anyone force her awake, choosing instead to wait.
 

@@ -1,12 +1,12 @@
 ---
-name: "Sakurako Utazumi"
+name: "Utazumi Sakurako"
 aliases: ["Sakurako-sama"]
 summary: "Who I hope to grow into: gentle, and faithful to every duty."
 relation: "Sisterhood president"
 learned: always known
 ---
 
-# Sakurako Utazumi
+# Utazumi Sakurako
 
 Sakurako-sama is who I hope to become one day - kind, and faithful to every last
 duty. I still have so much to learn before I deserve to be called a Sister the

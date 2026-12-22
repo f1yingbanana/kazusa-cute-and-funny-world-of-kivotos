@@ -1,5 +1,5 @@
 ---
-name: "Eimi Izumimoto"
+name: "Izumimoto Eimi"
 aliases: ["Eimi"]
 summary:
   "The healthy half of our wonderful duo, and the sole reason my office feels like a meat locker."
@@ -7,7 +7,7 @@ relation: "partner"
 learned: always known
 ---
 
-# Eimi Izumimoto
+# Izumimoto Eimi
 
 Eimi and I form the peerless duo of a sickly beauty and a healthy powerhouse - I
 am obviously the beauty. Our temperaments clash and our thermostats clash even

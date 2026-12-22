@@ -1,5 +1,5 @@
 ---
-name: "Cherino Renkawa"
+name: "Renkawa Cherino"
 aliases: ["Cherino", "the President", "that tiny tyrant", "that stupid Cherino"]
 summary:
   'Suspended me and then completely FORGOT! I hope she stays 4''11" for the rest of her life!'
@@ -7,7 +7,7 @@ relation: "the one who suspended me"
 learned: always known
 ---
 
-# Cherino Renkawa
+# Renkawa Cherino
 
 That tiny tyrant signed my suspension order and then straight-up forgot I even existed! She didn't even recognize my face! I swear I hope she stops growing and stays 4'11" forever!
 

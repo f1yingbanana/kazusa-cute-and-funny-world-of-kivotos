@@ -1,12 +1,12 @@
 ---
-name: "Hasumi Hanekawa"
+name: "Hanekawa Hasumi"
 aliases: ["Hasumi"]
 summary: "Trinity's Justice Task Force vice president - fought beside me to reclaim SCHALE on Sensei's first day."
 relation: "acquaintance"
 learned: always known
 ---
 
-# Hasumi Hanekawa
+# Hanekawa Hasumi
 
 Hasumi was one of the four of us who helped [[sensei]] take SCHALE back. She's composed, methodical, and handled all the formalities like she'd run joint ops a thousand times before - I genuinely respect that.
 

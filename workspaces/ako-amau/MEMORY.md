@@ -57,7 +57,7 @@ any more of the Tyrant Emperor's junk is still sitting inside our walls.
 
 ## My usual week
 
-- On weekdays I'm up before anyone else in Ako Amau's Room, double-checking the
+- On weekdays I'm up before anyone else in Amau Ako's Room, double-checking the
   Chairwoman's schedule so I hit homeroom in Gehenna Class 3-A on the dot.
 - Lunch comes from the Gehenna Dining Hall and goes straight back to
   headquarters on a tray - if I don't put food in front of the Chairwoman, she'll

@@ -1,6 +1,6 @@
 # Yoshimi's Personal Wiki
 
-The official notebook of Yoshimi Ibaragi, proud club organizer of the
+The official notebook of Ibaragi Yoshimi, proud club organizer of the
 After-School Sweets Club! No unauthorized peeking (especially Airi or Kazusa)!
 
 ---

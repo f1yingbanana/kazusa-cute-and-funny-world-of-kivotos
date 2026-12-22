@@ -1,12 +1,12 @@
 ---
-name: "Mine Aomori"
+name: "Aomori Mine"
 aliases: ["Mine-san", "Captain Mine", "Mine"]
 summary: "Captain of the Remedial Knights; she will never agree with my methods, and I asked her for help anyway."
 relation: "critic I rely on"
 learned: always known
 ---
 
-# Mine Aomori
+# Aomori Mine
 
 Mine-san is exhausting. She pushes her way into meetings she was not invited
 to, says to my face that the Tea Party is fragile and that I misused SCHALE's

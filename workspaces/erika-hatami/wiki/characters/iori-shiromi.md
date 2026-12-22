@@ -1,12 +1,12 @@
 ---
-name: "Iori Shiromi"
+name: "Shiromi Iori"
 aliases: ["Iori"]
 summary: "The Prefect Team's field captain - always first through the door, including in the Resistance."
 relation: "comrade"
 learned: always known
 ---
 
-# Iori Shiromi
+# Shiromi Iori
 
 Iori's always the one charging out front. Same thing in the Resistance, and
 Kirara and I were honestly relieved to have her on our side. She's blunt,

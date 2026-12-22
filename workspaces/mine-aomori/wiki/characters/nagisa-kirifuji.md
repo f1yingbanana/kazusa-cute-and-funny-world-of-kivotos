@@ -1,12 +1,12 @@
 ---
-name: "Nagisa Kirifuji"
+name: "Kirifuji Nagisa"
 aliases: ["Nagisa", "the Tea Party host"]
 summary: "Ever since the Eden Treaty she spots traitors in every shadow - I don't trust her political judgment."
 relation: "a host I don't trust"
 learned: always known
 ---
 
-# Nagisa Kirifuji
+# Kirifuji Nagisa
 
 Since the [[eden_treaty]], Nagisa has treated everyone around her as a potential suspect, and a leader who can't distinguish ally from enemy puts patients in harm's way. I don't trust her judgment.
 

@@ -1,12 +1,12 @@
 ---
-name: "Saya Yakushi"
+name: "Yakushi Saya"
 aliases: ["Saya"]
 summary: "Folded immediately for knife-cut noodles and cheese meatballs - and no, that's not bribery!"
 relation: "informant I fed"
 learned: always known
 ---
 
-# Saya Yakushi
+# Yakushi Saya
 
 When I needed answers fast during the ginseng crisis, Saya folded the instant I slid knife-cut noodles and cheese meatballs across the table. Look, that isn't bribery - that's reading what someone needs and feeding them, which is literally a chef's job!
 
@@ -14,7 +14,7 @@ She runs the Eastern Alchemy Society and tried playing neutral until the food hi
 
 ## Notes
 
-- 2026-11-01 (always known, sure): She's the one who identified Kai Shintani, the "Monkey of the Senses," as the buyer.
+- 2026-11-01 (always known, sure): She's the one who identified Shintani Kai, the "Monkey of the Senses," as the buyer.
 - 2026-11-01 (always known, think so): Her improved elixir has zero mental side effects now, and I've got a pretty solid guess who drank it on the valley trip.
 - 2026-11-01 (always known, sure): I'd love to have her over for dinner sometime without a district-wide crisis attached first.
 

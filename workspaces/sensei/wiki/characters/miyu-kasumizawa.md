@@ -1,12 +1,12 @@
 ---
-name: Miyu Kasumizawa
+name: Kasumizawa Miyu
 aliases: [Miyu, RABBIT 4]
 summary: RABBIT's sniper; nobody notices her, so I make a habit of looking twice.
 relation: student in my charge
 learned: always known
 ---
 
-# Miyu Kasumizawa
+# Kasumizawa Miyu
 
 The first time I really met Miyu was in a Valkyrie interrogation room, listening while an officer asked what she was afraid of and hearing her answer straight out: being forgotten, being tickled, and a song stuck on repeat. I'd already listened to the rest of her squad by then, yet hers was the answer that stayed stuck in my head.
 

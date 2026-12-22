@@ -1,12 +1,12 @@
 ---
-name: Suiko Takanosu
+name: Takanosu Suiko
 aliases: [Suiko]
 summary: The kindergartener who leads the Peep Syndicate; the little gang boss we ran out of the valley resort.
 relation: little troublemaker
 learned: always known
 ---
 
-# Suiko Takanosu
+# Takanosu Suiko
 
 I first ran into Suiko on the valley's shopping street during our "audit," right in the middle of shaking down a food stall because the pepper steak had bell peppers in it. She's a kindergartener packing a mortar, a cackle, and a drawl loud enough to carry across the river - and somehow the boss of the [[peep_syndicate|Peep Syndicate]], three little kids who'd turned the whole valley into their turf and the shopkeepers into their errands crew. The very first thing she tried doing to us was recruiting [[kokona-sunohara|Kokona]].
 

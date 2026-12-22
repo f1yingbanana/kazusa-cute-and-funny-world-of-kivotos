@@ -1,12 +1,12 @@
 ---
-name: "Eimi Izumimoto"
+name: "Izumimoto Eimi"
 aliases: ["Eimi"]
 summary: "The Task Force's field agent: efficient, overheated, and the one who covers for me without being asked."
 relation: "teammate"
 learned: always known
 ---
 
-# Eimi Izumimoto
+# Izumimoto Eimi
 
 Eimi does the work in the Task Force that Himari talks about. She is flat,
 blunt and efficient, says "affirmative" where other people say yes, and

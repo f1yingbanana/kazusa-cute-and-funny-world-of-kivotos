@@ -1,12 +1,12 @@
 ---
-name: Yuzu Hanaoka
+name: Hanaoka Yuzu
 aliases: [Yuzu]
 summary: The Game Development Department's shy president, whose gamer instincts spotted the Steel Continent's back door.
 relation: impressive junior
 learned: always known
 ---
 
-# Yuzu Hanaoka
+# Hanaoka Yuzu
 
 Yuzu hides inside lockers and speaks barely above a whisper, then casually
 drops the exact insight everyone else missed. Out on the tundra, she reasoned

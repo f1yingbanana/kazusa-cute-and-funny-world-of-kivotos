@@ -1,12 +1,12 @@
 ---
-name: "Noa Ushio"
+name: "Ushio Noa"
 aliases: ["Noa-san", "Noa"]
 summary: "Seminar's calm one - she never gets mad at Veritas, which is somehow scarier."
 relation: "Seminar"
 learned: always known
 ---
 
-# Noa Ushio
+# Ushio Noa
 
 Noa-san is Seminar's other half: soft-spoken, polite, and the one who quietly
 keeps the whole building running while Yuuka-san guards the budget. Honestly,

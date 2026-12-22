@@ -16,7 +16,7 @@ known:
 Soon after the [[chroma_crisis]], the Board of Administration of the
 [[general_student_council]] removed [[rin-nanagami|Rin]] as Acting President
 in a no-confidence vote, blaming her absence during the crisis, and put her
-under house arrest. [[kaya-shiranui|Kaya Shiranui]], the Chief of Defense,
+under house arrest. [[kaya-shiranui|Shiranui Kaya]], the Chief of Defense,
 announced on an emergency broadcast that she was now Acting President, and
 summoned [[sensei|Sensei]] to the council on air.
 

@@ -1,12 +1,12 @@
 ---
-name: Chise Waraku
+name: Waraku Chise
 aliases: [Chise, Princess Waraku]
 summary: The Yin-Yang Club's breezy little idol, whose singing lured the crowds right out from under my eyes.
 relation: obstacle
 learned: always known
 ---
 
-# Chise Waraku
+# Waraku Chise
 
 The entire Waraku Festival was built around her - her haiku, her plushies, her concert stage. Even with my eyes blanketing every street, she went right ahead and sang, and half of Hyakkiyako went running toward her spotlight instead of cowering under my gaze. Fear just doesn't take root in a crowd that's humming along.
 

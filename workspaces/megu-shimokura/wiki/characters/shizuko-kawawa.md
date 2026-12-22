@@ -1,12 +1,12 @@
 ---
-name: "Shizuko Kawawa"
+name: "Kawawa Shizuko"
 aliases: ["Shizuko"]
 summary: "The Hyakkiyako girl who made the department her franchise partner."
 relation: "partner"
 learned: always known
 ---
 
-# Shizuko Kawawa
+# Kawawa Shizuko
 
 Shizuko runs Hyakkiyako's Festival Operations Department, and she and the president struck a deal - we supply the muscle and dig, and Momoyodou sells the franchise! We first met on that jungle island digging for a sulfur spring, which I proudly named our crew the "Sulfur Miners" for!
 

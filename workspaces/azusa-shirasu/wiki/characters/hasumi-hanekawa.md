@@ -1,12 +1,12 @@
 ---
-name: "Hasumi Hanekawa"
+name: "Hanekawa Hasumi"
 aliases: ["Hasumi"]
 summary: "Vice President of the Justice Task Force - arrested me first, then sentenced me to the beach."
 relation: "acquaintance"
 learned: always known
 ---
 
-# Hasumi Hanekawa
+# Hanekawa Hasumi
 
 Hasumi and Mashiro were the ones who arrested me after the tear-gas storeroom standoff, before Hasumi handed me over to Sensei's club. Later, after Hifumi and I borrowed Crusadie, she interrogated us, took our club circumstances into account, and assigned us "community service" at the ocean with a six-item task list. Both Hifumi and I were certain the list was a punishment or an ambush. Sensei explained afterward it was actually meant to let Tsurugi enjoy a normal summer and help everyone unwind - I accept that correction.
 

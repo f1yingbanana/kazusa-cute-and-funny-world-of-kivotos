@@ -30,7 +30,7 @@ public, C&C drove off the thief and a stolen-art ring was broken.
 At the [[millennium_game_center|arcade]] Momoi finally beat a rival by
 mashing out a special move. The crowd called her the "Little Menace", the
 girl who never leaves until she wins, and a well-dressed man handed her a
-letter for a "cleaning" job, addressed to Neru Mikamo of C&C. Back in the
+letter for a "cleaning" job, addressed to Mikamo Neru of C&C. Back in the
 [[game_development_room|clubroom]] she confessed. [[midori-saiba|Midori]]
 scolded her and then agreed to go, since it was only cleaning;
 [[yuzu-hanaoka|Yuzu]] panicked at going outside, and [[aris-tendou|Aris]]
@@ -104,7 +104,7 @@ knocked out while running.
 
 ## What happened
 
-The thief was [[akira-kiyosumi|Akira Kiyosumi]]. Uncovering the art operation threw the department
+The thief was [[akira-kiyosumi|Kiyosumi Akira]]. Uncovering the art operation threw the department
 together with C&C, and left the students with questions about what art is for
 and how it should be preserved.
 

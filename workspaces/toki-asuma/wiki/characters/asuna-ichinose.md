@@ -1,12 +1,12 @@
 ---
-name: "Asuna Ichinose"
+name: "Ichinose Asuna"
 aliases: ["Asuna", "Zero-One"]
 summary: "C&C's Zero-One, who dodged every shot I fired and enthusiastically backs the bunny uniform."
 relation: "upperclassman"
 learned: always known
 ---
 
-# Asuna Ichinose
+# Ichinose Asuna
 
 Asuna is Zero-One. At Eridu she evaded my entire barrage on what she called pure intuition and dubbed me a loyal little puppy. Any predictive data I compile on her is worthless - she never acts for reasons a model can anticipate.
 

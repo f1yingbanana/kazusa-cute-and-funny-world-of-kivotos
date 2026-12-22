@@ -1,12 +1,12 @@
 ---
-name: "Hasumi Hanekawa"
+name: "Hanekawa Hasumi"
 aliases: ["Hasumi"]
 summary: "Vice president of Trinity's Justice Task Force, whom I accidentally mistook for Tsurugi and insulted."
 relation: "insulted her"
 learned: always known
 ---
 
-# Hasumi Hanekawa
+# Hanekawa Hasumi
 
 Back at that treaty meeting, I mistook her for Tsurugi and said some...
 unfortunate things about her height and bust. The whole meeting went sideways

@@ -1,12 +1,12 @@
 ---
-name: Cherino Renkawa
+name: Renkawa Cherino
 aliases: [the President, President Cherino]
 summary: Red Winter's president. Her Office sent me up here and decides when we get to go home.
 relation: president
 learned: always known
 ---
 
-# Cherino Renkawa
+# Renkawa Cherino
 
 Cherino's the president of Red Winter. Her Office is the one that sentenced
 me, signs off on our commissions and reads (I hope!) the records I send down.

@@ -1,12 +1,12 @@
 ---
-name: "Junko Akashi"
+name: "Akashi Junko"
 aliases: ["Junko"]
 summary: "Complains first, cleans up after, and loses her temper completely if her meal hits the floor."
 relation: "Gourmet Research Society"
 learned: always known
 ---
 
-# Junko Akashi
+# Akashi Junko
 
 Junko's the complainer in the Gourmet Research Society, which honestly makes
 her the easiest one for me to relate to. She insists every great meal gets

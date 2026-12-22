@@ -1,5 +1,5 @@
 ---
-name: "Moe Kazekura"
+name: "Kazekura Moe"
 summary: "Stuff I keep quiet about: Kaiser, Odyssey, sneaking showers, and who I actually trust."
 learned: always known
 ---

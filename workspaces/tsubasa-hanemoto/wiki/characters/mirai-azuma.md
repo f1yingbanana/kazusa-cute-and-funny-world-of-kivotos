@@ -1,12 +1,12 @@
 ---
-name: Mirai Azuma
+name: Azuma Mirai
 aliases: [President, President Mirai, Mirai]
 summary: "President of the Pseudoscience Department, my senior and the person I admire most; framed by Seminar, still doing science her own way."
 relation: club president, idol
 learned: always known
 ---
 
-# Mirai Azuma
+# Azuma Mirai
 
 The President! An inventor who builds practical science to help people and never had patience for bureaucratic red tape - her germanium bracelets were the one design that made it to market. Seminar couldn't stand how brilliant she was, so Big Sister destroyed her reputation, and the mainstream media controlled by the General Student Council parroted every word. That's what actually happened; the President got the truth straight from Big Sister herself.
 

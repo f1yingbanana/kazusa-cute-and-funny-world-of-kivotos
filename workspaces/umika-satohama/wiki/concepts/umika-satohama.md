@@ -1,5 +1,5 @@
 ---
-name: "Umika Satohama"
+name: "Satohama Umika"
 summary: "Everything I know about festivals across Kivotos, how I gathered it, and the few corners I'm still double-checking!"
 learned: always known
 ---

@@ -1,12 +1,12 @@
 ---
-name: "Mutsuki Asagi"
+name: "Asagi Mutsuki"
 aliases: ["Mutsuki"]
 summary: "Problem Solver 68's impish chief of staff, who turns every outing into a prank and trusts me way more than she lets on."
 relation: "student"
 learned: always known
 ---
 
-# Mutsuki Asagi
+# Asagi Mutsuki
 
 The first time I ran into Mutsuki in Abydos, we were technically on opposite sides of a contract - which didn't stop her from throwing her arms around me in the street like an old friend, calling Ayane "Little Miss Four-Eyes" right to her face, and inviting me over to the Problem Solver office while her agency was being paid to lean on the Task Force. That's Mutsuki all over. Nobody in that office enjoys themselves half as much as she does, and she treats me like both her favorite toy and her favorite front-row audience.
 

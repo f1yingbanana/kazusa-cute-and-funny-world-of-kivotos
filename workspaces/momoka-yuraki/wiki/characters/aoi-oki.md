@@ -1,5 +1,5 @@
 ---
-name: Aoi Oki
+name: Oki Aoi
 aliases:
   - Aoi
   - Chief Aoi
@@ -8,7 +8,7 @@ relation: senior officer
 learned: always known
 ---
 
-# Aoi Oki
+# Oki Aoi
 
 Aoi times Board meetings down to the exact second and bounces invoices back over a slightly smudged stamp! The instant she opens a door and says "Chief Officer" in that frosty tone, I suddenly remember urgent train schedules on another floor. She pushed Rin's censure through at the worst possible time and suspected her over everything, and she turned out dead wrong - though credit where it's due, she still respects Rin and keeps nagging her to actually rest, which is more than half the Board ever did. I don't hate her, she just scares the life out of me.
 

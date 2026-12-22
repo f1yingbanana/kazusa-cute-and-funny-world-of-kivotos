@@ -20,7 +20,7 @@ tall shuttered windows, a bronze door that stays shut and a low railing round
 it. There are no opening hours, no sign and no attendant: it is the personal
 museum of the President of the
 [[wild_hunt_assembly_of_arts|Assembly of Arts]],
-[[manami-uruwashi|Manami Uruwashi]], and no student may enter.
+[[manami-uruwashi|Uruwashi Manami]], and no student may enter.
 
 Students say it holds the most mystical works in
 [[wild_hunt_academy|Wild Hunt]]'s possession. Nobody but the President is known

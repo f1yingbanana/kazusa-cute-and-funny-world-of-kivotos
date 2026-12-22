@@ -1,12 +1,12 @@
 ---
-name: Otogi Tenjinyama
+name: Tenjinyama Otogi
 aliases: [Otogi, FOX 4]
 summary: FOX 4, our sniper - refuses to take anything seriously off duty, and never misses when it counts.
 relation: squadmate, friend
 learned: always known
 ---
 
-# Otogi Tenjinyama
+# Tenjinyama Otogi
 
 Otogi turns almost everything into a joke, usually at Kurumi's expense, and would live strictly on fish sausage if Niko let her. Behind a scope, though, she's the finest marksman I know - putting a high-explosive round straight into a giant crab's weak point from seven hundred meters in a twelve-knot crosswind.
 

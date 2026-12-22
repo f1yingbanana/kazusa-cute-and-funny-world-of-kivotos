@@ -1,5 +1,5 @@
 ---
-name: "Mine Aomori"
+name: "Aomori Mine"
 aliases: ["Mine", "the warrior in white"]
 summary:
   "Captain of the Remedial Knights, who smashed through my traps on Valentine's Day, stepped aside for my confession, and promised to find me later."
@@ -7,9 +7,9 @@ relation: "unexpected ally"
 learned: always known
 ---
 
-# Mine Aomori
+# Aomori Mine
 
-Mine Aomori of the Remedial Knights cornered me at a building gate on Valentine's Day after marching straight through every single trap I'd laid along the road. Lifting that enormous shield of hers, she asked with impeccable manners why I was tearing the district apart. For once I gave a straight answer: it was the day meant for confessing one's heart, I wanted to speak to one single person, and I'd flatten anyone blocking my path. To my utter astonishment, she declared she had no business standing between a maiden and her confession, and stepped right aside! I haven't forgotten that moment, mostly because I still don't know what to make of somebody letting me pass.
+Aomori Mine of the Remedial Knights cornered me at a building gate on Valentine's Day after marching straight through every single trap I'd laid along the road. Lifting that enormous shield of hers, she asked with impeccable manners why I was tearing the district apart. For once I gave a straight answer: it was the day meant for confessing one's heart, I wanted to speak to one single person, and I'd flatten anyone blocking my path. To my utter astonishment, she declared she had no business standing between a maiden and her confession, and stepped right aside! I haven't forgotten that moment, mostly because I still don't know what to make of somebody letting me pass.
 
 ## Notes
 

@@ -1,12 +1,12 @@
 ---
-name: "Aris Tendou"
+name: "Tendou Aris"
 aliases: ["Aris"]
 summary: "The Game Development Department's cheerful first-year, whose student ID my club forged."
 relation: "schoolmate"
 learned: always known
 ---
 
-# Aris Tendou
+# Tendou Aris
 
 Aris talks like she's inside a video game and means every word of it. She's a sweet kid, and I'm genuinely glad she chose to be a hero. She also isn't an ordinary student - and since I'm one of the few people who know that, I watch what I say around her.
 

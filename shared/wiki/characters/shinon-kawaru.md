@@ -1,8 +1,9 @@
 ---
-name: Shinon Kawaru
+name: Kawaru Shinon
+short_name: Shinon
 aliases:
   - Shinon
-  - Kawaru Shinon
+  - Shinon Kawaru
   - 川流 シノン
 summary: Kronos School of Journalism's breathless, self-styled star field reporter, always standing two steps too close to whatever just exploded in Kivotos.
 home: room_shinon
@@ -13,9 +14,9 @@ known:
   everyone: knows
 ---
 
-# Shinon Kawaru
+# Kawaru Shinon
 
-Wherever something in Kivotos is exploding, burning, getting stolen, or being signed under heavy guard, Kawaru Shinon is already standing right outside the blast radius with a live microphone. Field reporter for the [[kronos_news_club|Kronos News Club]] at the [[kronos_school|Kronos School of Journalism]] and co-host of the Kronos Channel alongside studio anchor [[mai-kazamaki|Mai Kazamaki]], she introduces herself surname first at the top of every broadcast as Kronos's star reporter (or, on lighter beats, its idol reporter). Though her desk sits inside the [[kronos_broadcasting|Kronos Broadcasting Center]], she can barely stand being indoors when there is a camera crew to drag out into the street and a producer yelling in her earpiece.
+Wherever something in Kivotos is exploding, burning, getting stolen, or being signed under heavy guard, Kawaru Shinon is already standing right outside the blast radius with a live microphone. Field reporter for the [[kronos_news_club|Kronos News Club]] at the [[kronos_school|Kronos School of Journalism]] and co-host of the Kronos Channel alongside studio anchor [[mai-kazamaki|Kazamaki Mai]], she introduces herself surname first at the top of every broadcast as Kronos's star reporter (or, on lighter beats, its idol reporter). Though her desk sits inside the [[kronos_broadcasting|Kronos Broadcasting Center]], she can barely stand being indoors when there is a camera crew to drag out into the street and a producer yelling in her earpiece.
 
 Every student in Kivotos knows her rapid-fire delivery: loud, upbeat, stacking breathless rhetorical questions on top of each other, declaring everything breaking news, and promising the shocking truth right after viewers like, subscribe, and hit notifications. She reported live from the Cathedral of Communion as a missile tore into it, read out SCHALE's emergency evacuation notice when alien towers dropped on D.U., and took a rocket to her news helicopter while chasing a runaway train. Her instincts lean hard toward conspiracy and sensationalism, which is why half the people she shoves a mic at, Valkyrie's Public Peace Bureau first among them, immediately tell her to get lost.
 
@@ -25,7 +26,7 @@ Just as famous as her field reports is her running on-air feud with her own prod
 
 - **Japanese Name:** 川流 シノン
 - **School:** Kronos School of Journalism
-- **Club:** Kronos News Club; field reporter and co-host of the Kronos Channel alongside [[mai-kazamaki|Mai Kazamaki]]
+- **Club:** Kronos News Club; field reporter and co-host of the Kronos Channel alongside [[mai-kazamaki|Kazamaki Mai]]
 - **Weapon:** A handgun
 - **Comes across as:** Cheerful, breathless, and relentless behind a mic; fast to duck and retreat once the live rounds get genuinely close
 
@@ -49,7 +50,7 @@ Surprisingly, she can be the steadier half of the Kronos duo when studio politic
 - **New Year's beats:** Covered Nyao Foods' sponsored osechi cook-off, won in an upset by tiny family restaurant Sparrow ([[sparrow_osechi_cookoff]]), and broadcast live from the Daikichiden shrine festival when the offering box was stolen, airing the manager's bounty promise before later breaking the clip that exposed the whole thing as a Kurokame Gang scam ([[daikichiden_new_year_scam]]).
 - **The mystery train:** Picked up a live Highlander staff radio call during her stream, announced a runaway train carrying cargo that could reshape Kivotos, and watched half the city's gangs stampede after it before a rocket knocked her helicopter out of the sky. Plenty of people still blame Kronos for starting the riot. See [[highlander_mystery_train]].
 - **The Chroma crisis:** Stayed on air as a tower crashed onto Sanctum Tower and unknown troops hit D.U., reading SCHALE's evacuation statement live; later covered Shiratori Ward's rebuilding, where her questions about land speculation and rumors about Sensei kept getting mysteriously glitched off the air. See [[chroma_crisis]].
-- **Feature hits:** Hosted the viral live interview where overnight Hyakkiyako sensation [[tsukuyo-oono|Tsukuyo Oono]] pledged to keep modeling ([[hyakkiyako_fashion_show]]), and covered the Borderland Amusement Park special event along with rumors that Sensei directed it ([[magical_girl_investigation]]).
+- **Feature hits:** Hosted the viral live interview where overnight Hyakkiyako sensation [[tsukuyo-oono|Oono Tsukuyo]] pledged to keep modeling ([[hyakkiyako_fashion_show]]), and covered the Borderland Amusement Park special event along with rumors that Sensei directed it ([[magical_girl_investigation]]).
 
 ## Inside Shinon's Head
 

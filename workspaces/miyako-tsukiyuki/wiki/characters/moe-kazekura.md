@@ -1,12 +1,12 @@
 ---
-name: "Moe Kazekura"
+name: "Kazekura Moe"
 aliases: ["Moe", "RABBIT 3"]
 summary: "I give an order, and Moe goes right ahead with whatever she'd already planned."
 relation: "operator"
 learned: always known
 ---
 
-# Moe Kazekura
+# Kazekura Moe
 
 Moe is brilliant with hardware and explosives, and she can't stand being told
 no. Half the time my orders crash straight into whatever scheme she already

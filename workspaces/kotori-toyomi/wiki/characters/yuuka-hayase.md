@@ -1,12 +1,12 @@
 ---
-name: "Yuuka Hayase"
+name: "Hayase Yuuka"
 aliases: ["Yuuka"]
 summary: "Seminar's treasurer, whose nightmares we cause."
 relation: "the one who pays for our damage"
 learned: always known
 ---
 
-# Yuuka Hayase
+# Hayase Yuuka
 
 Yuuka's Seminar's treasurer - she signs off on budgets, counts every single repair bill our department generates, and clearly has a nagging suspicion she's paying for the exact same thing twice. What she *doesn't* know is that the replacement security system she ordered for the tower from *"anyone except Engineering"* was actually ours, routed through a manufacturer as a middleman with our weak point still built right in! We used it on raid day, and I casually announced that in the planning meeting without blinking. Ahaha...
 

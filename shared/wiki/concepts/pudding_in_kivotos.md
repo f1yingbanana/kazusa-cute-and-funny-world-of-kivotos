@@ -32,7 +32,7 @@ in for it.
 
 ## Famous pudding quarrels
 
-At Gehenna, [[makoto-hanuma|Makoto Hanuma]] once ate
+At Gehenna, [[makoto-hanuma|Hanuma Makoto]] once ate
 [[ibuki-tanga|Ibuki]]'s favourite pudding, thinking it was
 [[iroha-natsume|Iroha]]'s, and had to work hard to win Ibuki back; around the
 [[pandemonium_society|Pandemonium Society]] it is known as the pudding

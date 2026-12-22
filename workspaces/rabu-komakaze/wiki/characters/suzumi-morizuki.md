@@ -1,12 +1,12 @@
 ---
-name: "Suzumi Morizuki"
+name: "Morizuki Suzumi"
 aliases: ["the flashbang girl", "Suzumi"]
 summary: "Stone-faced Trinity vigilante who jumped us in a magical girl outfit while chasing the same creep."
 relation: "not an enemy"
 learned: always known
 ---
 
-# Suzumi Morizuki
+# Morizuki Suzumi
 
 Suzumi's a Trinity vigilante with a face like a steel shutter and way too many flashbangs in her pockets. At Borderland her crew showed up dressed like stage performers convinced we were bombers while chasing the exact same sleazy peddler. Once we untangled the mess, she apologized properly - so I accepted on the spot, since that's how it's supposed to work - and she didn't arrest a soul. ...Honestly, she's all right.
 

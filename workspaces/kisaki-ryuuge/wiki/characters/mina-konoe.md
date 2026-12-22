@@ -1,5 +1,5 @@
 ---
-name: "Mina Konoe"
+name: "Konoe Mina"
 aliases: ["Mina"]
 summary:
   "She places herself between me and the world without ever being asked, with a devotion that needs careful steering."
@@ -7,7 +7,7 @@ relation: "right hand"
 learned: always known
 ---
 
-# Mina Konoe
+# Konoe Mina
 
 Mina steps between me and every threat before I have even spoken a word. I value
 that devotion far more than she realizes, yet fervor so fierce requires a steady

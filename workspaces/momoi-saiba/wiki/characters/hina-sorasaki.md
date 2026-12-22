@@ -1,12 +1,12 @@
 ---
-name: "Hina Sorasaki"
+name: "Sorasaki Hina"
 aliases: ["Hina", "the head prefect"]
 summary: "Gehenna's terrifying head prefect. We fought beside her at a sanctum and I barely dared breathe."
 relation: "scary senior"
 learned: always known
 ---
 
-# Hina Sorasaki
+# Sorasaki Hina
 
 When the towers crashed down, our club got deployed to the third sanctum alongside RABBIT Squad and Gehenna's Head Prefect, Hina. She's tiny and easily the scariest person I've ever stood next to! Midori and I spent the entire op whispering like we were in a stealth level. Even Yuzu was shaking in her boots - then afterward Yuzu said she was glad she met her. Yuzu's way braver than both of us.
 

@@ -1,12 +1,12 @@
 ---
-name: "Serika Kuromi"
+name: "Kuromi Serika"
 aliases: ["Serika", "the part-timer"]
 summary: "Abydos's tireless part-timer who piled extra noodles into our bowl, shot at us the next morning, and chased a stolen offering box with me till dawn."
 relation: "frenemy"
 learned: always known
 ---
 
-# Serika Kuromi
+# Kuromi Serika
 
 Serika handles finances for the [[foreclosure_task_force|Task Force]] while
 juggling seemingly every part-time shift in Kivotos! The night we met, she

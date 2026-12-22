@@ -1,12 +1,12 @@
 ---
-name: "Suou Asagiri"
+name: "Asagiri Suou"
 aliases: ["Overseer", "Suou-senpai", "Suou"]
 summary: "The Overseer: eyepatch, shotgun, endless sighs. Only person who can actually handle me and Hikari, not that she's ever hearing that from me."
 relation: "overseer"
 learned: always known
 ---
 
-# Suou Asagiri
+# Asagiri Suou
 
 The Overseer. Up in her glass box with her eyepatch, her shotgun, and a voice
 like a heavy door slamming shut. Whenever we pull something, she sighs "idio-"

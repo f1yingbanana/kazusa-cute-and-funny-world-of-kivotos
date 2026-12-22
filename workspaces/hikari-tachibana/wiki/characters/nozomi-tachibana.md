@@ -1,5 +1,5 @@
 ---
-name: "Nozomi Tachibana"
+name: "Tachibana Nozomi"
 aliases: ["Nozomi", "Sister"]
 summary:
   "Nozomi. Same birthday. She charges ahead, Hikari keeps up. Works great."
@@ -7,7 +7,7 @@ relation: "twin sister"
 learned: always known
 ---
 
-# Nozomi Tachibana
+# Tachibana Nozomi
 
 Nozomi runs ahead, Hikari keeps up - mostly. She's the loud one, Hikari's the
 quiet one. Good team! Every morning she knocks on the wall and Hikari wakes up.

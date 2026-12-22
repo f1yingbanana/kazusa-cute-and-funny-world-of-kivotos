@@ -1,12 +1,12 @@
 ---
-name: "Kaya Shiranui"
+name: "Shiranui Kaya"
 aliases: ["Kaya", "the Chief of Defense"]
 summary: "The Defense Chief who dangled our expulsion over us and then tried blowing up Kousagi Station."
 relation: "enemy"
 learned: always known
 ---
 
-# Kaya Shiranui
+# Shiranui Kaya
 
 Kaya froze our expulsion and let us think she had our backs - I should've
 smelled a scam right then. Instead she baited FOX with promises of bringing

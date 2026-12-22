@@ -1,12 +1,12 @@
 ---
-name: "Haruna Kurodate"
+name: "Kurodate Haruna"
 aliases: ["Haruna"]
 summary: "President of the Gourmet Research Society. Blows up dining halls over seasoning and stays polite in holding."
 relation: "repeat offender"
 learned: always known
 ---
 
-# Haruna Kurodate
+# Kurodate Haruna
 
 Haruna treats fine dining like sacred scripture and leaves smoldering craters
 to prove her devotion - even kidnapping the School Lunch Club's president over

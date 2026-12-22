@@ -1,12 +1,12 @@
 ---
-name: "Otogi Tenjinyama"
+name: "Tenjinyama Otogi"
 aliases: ["Otogi", "FOX 4"]
 summary: "FOX's loud sniper who calls us bun buns."
 relation: "senior"
 learned: always known
 ---
 
-# Otogi Tenjinyama
+# Tenjinyama Otogi
 
 A sniper who actively tries to draw eyes, breaking every sniper rule in the
 manual - and somehow makes it work anyway. She forgets to count rounds,

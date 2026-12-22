@@ -1,12 +1,12 @@
 ---
-name: "Yuzu Hanaoka"
+name: "Hanaoka Yuzu"
 aliases: ["Yuzu", "Miss Forehead"]
 summary: "The Game Development Department's president, who always steps up for her friends."
 relation: "respected opponent"
 learned: always known
 ---
 
-# Yuzu Hanaoka
+# Hanaoka Yuzu
 
 Neru calls her Miss Forehead and says she's the one who actually has the guts
 to act for her friends. I think she's the reason their club kept its room. She

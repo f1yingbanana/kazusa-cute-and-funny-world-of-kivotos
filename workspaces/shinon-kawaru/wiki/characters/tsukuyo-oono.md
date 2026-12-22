@@ -1,12 +1,12 @@
 ---
-name: Tsukuyo Oono
+name: Oono Tsukuyo
 aliases: [Tsukuyo, Miss Tsukuyo]
 summary: The super tall Hyakkiyako student who became an overnight fashion sensation and shook like a leaf on my live show.
 relation: interviewee
 learned: always known
 ---
 
-# Tsukuyo Oono
+# Oono Tsukuyo
 
 Shinecat's breakout model from Hyakkiyako, who shot from total unknown to every magazine cover in Kivotos in one week! In our studio she was shaking through practically every single question. I pushed her to tell all of Kivotos her future plans in one snappy sentence and she totally froze up, until her designer stared straight at her and she announced she'd keep modeling! Awesome clip, massive view numbers!
 

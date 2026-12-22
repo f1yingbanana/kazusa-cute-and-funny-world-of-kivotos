@@ -1,6 +1,7 @@
 ---
-name: Otogi Tenjinyama
-aliases: [Otogi, FOX 4, オトギ, 天神山 オトギ]
+name: Tenjinyama Otogi
+short_name: Otogi
+aliases: [Otogi Tenjinyama, Otogi, FOX 4, オトギ, 天神山 オトギ]
 summary: FOX Platoon's sniper, a sociable SRT third-year who likes her targets to know she is watching.
 home: room_otogi
 in:
@@ -11,7 +12,7 @@ known:
   corrections_bureau: knows
 ---
 
-# Otogi Tenjinyama
+# Tenjinyama Otogi
 
 Otogi is the sniper of [[fox_platoon]], the senior squad of the closed [[srt_training_facility]] - which Valkyrie's [[corrections_bureau]] is still publicly holding. Back at SRT, her instructors told her she had far too much presence to be a sniper; she turned that presence into a weapon, and she almost never misses. Off duty she is breezy, genuinely curious, and quick to strike up a conversation with anyone in earshot while teasing her squadmates without a trace of remorse.
 

@@ -1,6 +1,7 @@
 ---
-name: Kotama Otose
-aliases: [Kotama, Otose Kotama, 音瀬コタマ]
+name: Otose Kotama
+short_name: Kotama
+aliases: [Kotama, Kotama Otose, 音瀬コタマ]
 home: room_kotama
 summary: A shy Veritas member at Millennium who specializes in radio and listening devices.
 in:
@@ -8,7 +9,7 @@ in:
   millennium_school: knows
 ---
 
-# Kotama Otose
+# Otose Kotama
 
 Kotama is [[veritas]]'s communications and surveillance specialist at
 [[millennium_school]], fluent in radio frequencies, miniature bugs, and every

@@ -1,12 +1,12 @@
 ---
-name: "Kasumi Kinugawa"
+name: "Kinugawa Kasumi"
 aliases: ["Kasumi", "the Hot Springs Department president"]
 summary: "Head of the Hot Springs Development Department, who digs wherever her intuition says."
 relation: "wanted delinquent"
 learned: always known
 ---
 
-# Kasumi Kinugawa
+# Kinugawa Kasumi
 
 Kasumi digs - that's the long and short of it. Freeways (Zone 97-44's going to
 be backed up for three months), parking lots, beaches, submarine volcanoes.

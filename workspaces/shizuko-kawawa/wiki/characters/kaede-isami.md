@@ -1,12 +1,12 @@
 ---
-name: "Kaede Isami"
+name: "Isami Kaede"
 aliases: ["Kaede"]
 summary: "The Inner Discipline Club's loud little mascot who crashes my closed-shop meetings pitching Mushiqueen tournaments."
 relation: "exhausting junior"
 learned: always known
 ---
 
-# Kaede Isami
+# Isami Kaede
 
 Kaede is loud, earnest, fifteen, and perpetually bursting with "grown-up plans." The afternoon the Inner Discipline Club wandered into a closed Momoyodou looking for a picnic spot, she pitched selling sealed Mushiqueen boxes and hosting a massive tournament that would flood our streets with half of Gehenna and Trinity - honestly I'd braced for something even wilder, though it still had me praying for Umika to hurry back!
 

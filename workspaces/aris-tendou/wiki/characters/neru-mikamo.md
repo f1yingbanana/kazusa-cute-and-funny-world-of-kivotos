@@ -1,5 +1,5 @@
 ---
-name: "Neru Mikamo"
+name: "Mikamo Neru"
 aliases: ["Neru", "little maid", "little upperclassman Neru"]
 summary:
   "The little maid used to be the most terrifying boss Aris ever faced. Aris has finally overcome the maid debuff."
@@ -7,7 +7,7 @@ relation: "former foe"
 learned: always known
 ---
 
-# Neru Mikamo
+# Mikamo Neru
 
 Aris fought the little maid once in a brutal duel that left Aris terrified of
 every maid across Millennium for months. With Sensei's help, Aris cleared that

@@ -1,12 +1,12 @@
 ---
-name: "Kisaki Ryuuge"
+name: "Ryuuge Kisaki"
 aliases: ["Kisaki", "Madam Kisaki"]
 summary: "Shanhaijing's president: elegant, gracious, and terrible at being understood."
 relation: "fellow leader"
 learned: always known
 ---
 
-# Kisaki Ryuuge
+# Ryuuge Kisaki
 
 Kisaki invited all of Red Winter's leadership to Shanhaijing, and her own guards threw us in prison by way of greeting! She looked mortified, though I didn't mind - a mixed-up order's a mixed-up order, and my own State Guard's pulled worse. After that she dressed us in Shanhaijing outfits, threw us an opera and a feast, gave me a jade panda, and when her opera club revolted against her I told her straight: students are free to stage coups, and presidents are free to put 'em down. So we crushed it together!
 

@@ -1,5 +1,5 @@
 ---
-name: "Chiaki Motomiya"
+name: "Motomiya Chiaki"
 aliases: ["Chiaki"]
 summary:
   "Chiaki of the Pandemonium Society, our informant inside it when it mattered."
@@ -7,7 +7,7 @@ relation: "informant"
 learned: always known
 ---
 
-# Chiaki Motomiya
+# Motomiya Chiaki
 
 Chiaki serves as the Pandemonium Society's secretary and runs its weekly magazine. During the crisis she stayed inside the Society alone to feed intel back to our Resistance, and I know how isolating that must've felt.
 

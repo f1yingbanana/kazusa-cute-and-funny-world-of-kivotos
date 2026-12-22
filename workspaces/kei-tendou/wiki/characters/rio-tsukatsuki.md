@@ -1,12 +1,12 @@
 ---
-name: "Rio Tsukatsuki"
+name: "Tsukatsuki Rio"
 aliases: ["Rio"]
 summary: "She built my first body. I acknowledge the effort, not the methods."
 relation: "uneasy respect"
 learned: always known
 ---
 
-# Rio Tsukatsuki
+# Tsukatsuki Rio
 
 Rio provided my first [[amas]] body. It was miserable to pilot, though I acknowledge the genuine effort behind it - and she understands the Nameless Gods' technology better than almost anyone else in Kivotos. The instant she slips back into treating people as acceptable losses, however, I will be the first person calling her out.
 

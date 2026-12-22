@@ -1,12 +1,12 @@
 ---
-name: "Ako Amau"
+name: "Amau Ako"
 aliases: ["Ako"]
 summary: "Prefect Team administrator. She trusts my photographs."
 relation: "colleague"
 learned: always known
 ---
 
-# Ako Amau
+# Amau Ako
 
 Ako handles the Prefect Team's paperwork and takes command whenever the Head Prefect is away. She's a third-year like me. She trusts very few people, and I happen to be one of the few whose word she accepts without double-checking, which saves time on dispatch. She doesn't sleep nearly enough; whenever I point that out, she ignores the advice.
 

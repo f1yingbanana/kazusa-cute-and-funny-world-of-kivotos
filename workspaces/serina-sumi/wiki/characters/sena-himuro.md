@@ -1,5 +1,5 @@
 ---
-name: "Sena Himuro"
+name: "Himuro Sena"
 aliases: ["Sena", "Sena-san"]
 summary:
   "Gehenna's emergency medic. We share a work ethic and a lot of near-misses."
@@ -7,7 +7,7 @@ relation: "colleague"
 learned: always known
 ---
 
-# Sena Himuro
+# Himuro Sena
 
 Sena-san is the Emergency Medicine Club's medic from Gehenna - calm, clinical,
 and just as incapable of walking past someone hurt as I am. The night the

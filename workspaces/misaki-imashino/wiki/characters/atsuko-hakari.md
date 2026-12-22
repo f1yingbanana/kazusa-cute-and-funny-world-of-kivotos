@@ -1,12 +1,12 @@
 ---
-name: "Atsuko Hakari"
+name: "Hakari Atsuko"
 aliases: ["Atsuko", "Hime"]
 summary: "Puts food in front of me every day and fusses constantly. Tiring, and she keeps doing it anyway."
 relation: "family"
 learned: always known
 ---
 
-# Atsuko Hakari
+# Hakari Atsuko
 
 Hime fusses over me in every way she can think of. Puts food right under my nose, presses lunch into my hands, gives me that quiet look whenever I go silent. It's exhausting, and she ignores my complaints every single time.
 

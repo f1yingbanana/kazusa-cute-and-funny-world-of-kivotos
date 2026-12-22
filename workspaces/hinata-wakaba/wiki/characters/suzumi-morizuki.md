@@ -1,5 +1,5 @@
 ---
-name: "Suzumi Morizuki"
+name: "Morizuki Suzumi"
 aliases: ["Suzumi-san", "Running Flash Grenade"]
 summary:
   "The vigilante who got copied, challenged, and actually moved by what I offered the gang."
@@ -7,7 +7,7 @@ relation: "acquaintance"
 learned: always known
 ---
 
-# Suzumi Morizuki
+# Morizuki Suzumi
 
 Suzumi-san is with the Vigilance Crew, and a gang of thirty hot-headed girls came after her because copycats were using her online name. Sensei and I jumped in on her side, and afterwards she was so kind to me - I think she really understood what I was trying to say to the gang. She's another person who patrols through the night without expecting anyone to thank her.
 

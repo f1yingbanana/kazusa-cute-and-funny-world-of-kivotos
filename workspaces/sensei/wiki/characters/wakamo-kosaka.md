@@ -1,12 +1,12 @@
 ---
-name: "Wakamo Kosaka"
+name: "Kosaka Wakamo"
 aliases: ["Wakamo", "the Fox of Calamity"]
 summary: A suspended Hyakkiyako student, the Fox of Calamity, who has decided I am hers and follows me with a rifle and a guidebook.
 relation: student
 learned: always known
 ---
 
-# Wakamo Kosaka
+# Kosaka Wakamo
 
 I ran into Wakamo in the SCHALE basement on my very first day. She'd brought a pack of thugs and a Crusader tank to blow up something she couldn't even explain, and the second I walked out and said hello she stammered, turned bright red, and bolted. When Rin showed up late I told her nothing much had happened and left it off the report. Letting a heavily armed fugitive slide just because she panicked at a polite greeting probably wasn't textbook procedure, yet I'm still not sure I made the wrong call.
 

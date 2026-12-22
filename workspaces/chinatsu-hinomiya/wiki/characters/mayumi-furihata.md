@@ -1,5 +1,5 @@
 ---
-name: "Mayumi Furihata"
+name: "Furihata Mayumi"
 aliases: ["Mayumi"]
 summary:
   "Mayumi, chair of the Heritage League, who wanted to unite Gehenna and blamed herself."
@@ -7,7 +7,7 @@ relation: "underclassman I worry about"
 learned: always known
 ---
 
-# Mayumi Furihata
+# Furihata Mayumi
 
 Mayumi chairs the re-formed Gehenna Heritage League and genuinely means every word about bringing the school together. When she and Caren tried reasoning with Makoto and got shut out, they blamed themselves afterward - and I didn't think it was their fault then, and still don't. [[gehenna_heritage_league]]
 

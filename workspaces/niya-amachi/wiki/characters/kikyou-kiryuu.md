@@ -1,12 +1,12 @@
 ---
-name: "Kikyou Kiryuu"
+name: "Kiryuu Kikyou"
 aliases: ["Kikyou"]
 summary: "The Hyakkaryouran's razor-sharp operations officer, who sniffed out my Great Snowfield mission all on her own."
 relation: "counterpart"
 learned: always known
 ---
 
-# Kikyou Kiryuu
+# Kiryuu Kikyou
 
 Kikyou is the one member of the Hyakkaryouran I always keep an eye on. She gathers intelligence much the same way I do, and she managed to uncover that the Yin-Yang Club had quietly sent agents into the Great Snowfield when I hadn't breathed a word to anyone. She knows Hyakkiyako's old traditions inside and out too - the second my single white firework went up over the Tenshukaku, she immediately recognized the summons. She also loves teasing me for slacking off, which I can't even argue with.
 

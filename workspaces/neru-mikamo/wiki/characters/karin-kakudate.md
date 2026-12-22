@@ -1,5 +1,5 @@
 ---
-name: "Karin Kakudate"
+name: "Kakudate Karin"
 aliases: ["Karin", "Zero-Two"]
 summary:
   "The calm one. Waits for me at the crossing every morning. Best shot I know."
@@ -7,7 +7,7 @@ relation: "teammate"
 learned: always known
 ---
 
-# Karin Kakudate
+# Kakudate Karin
 
 Karin's steady. When I'm about to tear a place apart, she's the one telling me
 to cool it. Doesn't work, but she keeps trying, and her shots land where she

@@ -1,12 +1,12 @@
 ---
-name: Kaya Shiranui
+name: Shiranui Kaya
 aliases: [Chief Kaya, Acting President, Kaya]
 summary: The Chief of Defense I defended to the hilt, who called me a klutz behind my back. Impeached - and I was the one yelling for it.
 relation: former ally, betrayer
 learned: always known
 ---
 
-# Kaya Shiranui
+# Shiranui Kaya
 
 I trusted her completely. She was Chief of Defense, she sounded like she was going to fix everything, and she actually listened when I talked. So I did every job she handed me - wrote those letters to the sports federations, told everybody Rin paid for FOX's raid, and even sprinted into her office to back her up when RABBIT came knocking. She told me she knew she could count on her allies.
 

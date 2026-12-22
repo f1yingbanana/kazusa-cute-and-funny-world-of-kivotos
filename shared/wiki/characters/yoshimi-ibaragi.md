@@ -1,10 +1,12 @@
 ---
-name: Yoshimi Ibaragi
+name: Ibaragi Yoshimi
+short_name: Yoshimi
 aliases:
   - yoshimi-ibaragi
   - 伊原木 ヨシミ
   - Yoshimi
   - Ibaragi
+  - Yoshimi Ibaragi
 summary: The fiery, 146 cm self-declared leader of Trinity's After-School Sweets Club and guitarist of Sugar Rush.
 home: dorm_room_yoshimi
 in:
@@ -14,13 +16,13 @@ known:
   trinity_school: heard of
 ---
 
-# Yoshimi Ibaragi
+# Ibaragi Yoshimi
 
 At 146 cm, this first-year at [[trinity_school]] is one of the smallest girls in her year - and somehow the easiest to spot across a crowded room. Between the bouncy blonde twintails, the bright red varsity jacket, and a voice that carries straight over everyone else's heads, Yoshimi announces herself before she even reaches the table. As the self-declared leader of the [[after_school_sweets_club]], she is lively, competitive, and quick-tempered, with an exacting dessert palate and zero patience for anyone who treats her like a little kid.
 
 Trinity knows her best as the girl camping at the front of every launch-day line at [[trinity_patisserie]], and as the guitarist and visual designer behind the club's festival band, [[sugar_rush|Sugar Rush]]. She rushes headfirst into limited-edition pastry drops, defends high scores at the D.U. Game Center arcades, and flares up the second anyone teases her about her height - only to soften almost immediately when things actually get serious.
 
-Beneath all the bluster and sharp comebacks, she is warm-hearted, surprisingly diligent, and fiercely protective of [[kazusa-kyouyama|Kazusa Kyouyama]], [[airi-kurimura|Airi Kurimura]], [[natsu-yutori|Natsu Yutori]], and [[sensei|Sensei]]. Her gear and rifle match the contradiction: playful and flashy on the outside, backed by real firepower when someone threatens her club or steals a limited cake.
+Beneath all the bluster and sharp comebacks, she is warm-hearted, surprisingly diligent, and fiercely protective of [[kazusa-kyouyama|Kyouyama Kazusa]], [[airi-kurimura|Kurimura Airi]], [[natsu-yutori|Yutori Natsu]], and [[sensei|Sensei]]. Her gear and rifle match the contradiction: playful and flashy on the outside, backed by real firepower when someone threatens her club or steals a limited cake.
 
 ## Profile
 

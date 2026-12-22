@@ -1,5 +1,5 @@
 ---
-name: Niya Amachi
+name: Amachi Niya
 aliases:
   - Niya
 summary: President of the Yin-Yang Club; the one who put us on cleanin' duty, then wandered off.
@@ -7,7 +7,7 @@ relation: authority
 learned: always known
 ---
 
-# Niya Amachi
+# Amachi Niya
 
 She's president of the Yin-Yang Club, which pretty much means she runs
 Hyakkiyako. After the fireworks fire, she and Kaho stood watch while we

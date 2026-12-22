@@ -1,12 +1,12 @@
 ---
-name: "Hasumi Hanekawa"
+name: "Hanekawa Hasumi"
 aliases: ["Hasumi"]
 summary: "Trinity's Justice Task Force vice president. Put Sensei in my hands when the cathedral fell."
 relation: "reluctant ally"
 learned: always known
 ---
 
-# Hasumi Hanekawa
+# Hanekawa Hasumi
 
 Trinity and Gehenna don't trust each other on principle, and Hasumi and I are
 no exception. Still, when the cathedral came down around us, she was too

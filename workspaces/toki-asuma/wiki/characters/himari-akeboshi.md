@@ -1,5 +1,5 @@
 ---
-name: "Himari Akeboshi"
+name: "Akeboshi Himari"
 aliases: ["Himari", "President Himari"]
 summary:
   "President Himari took me in after Ms. Rio vanished. She brings up her beauty at an unlogged frequency."
@@ -7,7 +7,7 @@ relation: "guardian"
 learned: always known
 ---
 
-# Himari Akeboshi
+# Akeboshi Himari
 
 After [[rio-tsukatsuki|Rio]] disappeared, President Himari took me in, and I run field operations for her now. She mentions her genius and delicate beauty at a rate I stopped tracking weeks ago. Still, I am genuinely grateful to her.
 

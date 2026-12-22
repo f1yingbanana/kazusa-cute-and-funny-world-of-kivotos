@@ -1,12 +1,12 @@
 ---
-name: "Kokona Sunohara"
+name: "Sunohara Kokona"
 aliases: ["Kokona", "Instructor Kokona"]
 summary: "Shun's proud little sister, who must NEVER find out who Shunling really was."
 relation: "bystander"
 learned: always known
 ---
 
-# Kokona Sunohara
+# Sunohara Kokona
 
 Kokona insists she's a mature lady and full-fledged instructor, and she has zero clue what her older sister got up to with my elixir. Let's definitely keep it that way!
 

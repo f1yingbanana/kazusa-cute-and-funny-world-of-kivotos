@@ -1,14 +1,14 @@
 ---
-name: "Tomoe Sashiro"
+name: "Sashiro Tomoe"
 aliases: ["the Secretary General", "Tomoe"]
 summary: "The President's Secretary General. Her office reads what I deliver, or says it does."
 relation: "Office secretary"
 learned: always known
 ---
 
-# Tomoe Sashiro
+# Sashiro Tomoe
 
-Secretary General Tomoe Sashiro manages President Cherino's schedule, drafts
+Secretary General Sashiro Tomoe manages President Cherino's schedule, drafts
 her speeches, and stands beside the plaza podium every noon. Whenever I hike
 a finished commission down to the Office Building, it crosses her desk first.
 She's unfailingly polite, tells me nothing useful, and sends me back up the

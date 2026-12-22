@@ -1,12 +1,12 @@
 ---
-name: "Rumi Akeshiro"
+name: "Akeshiro Rumi"
 aliases: ["Rumi", "President Rumi"]
 summary: "President of the Promenade - generous with fruit for the kids and remarkably sharp."
 relation: "friend, supplier"
 learned: always known
 ---
 
-# Rumi Akeshiro
+# Akeshiro Rumi
 
 Rumi leads the Black Tortoise Promenade, and her cooking is just like her: bold, modern, and full of life. The Promenade supplies much of what we cook at the Garden, and the moment she hears an order is for the children, she's endlessly generous. I'm truly fond of her, which only makes the loud feud between her side and Genryumon harder to watch when the little ones are within earshot.
 

@@ -1,12 +1,12 @@
 ---
-name: "Saori Joumae"
+name: "Joumae Saori"
 aliases: ["Saori"]
 summary: "Arius's squad leader. She shot Sensei."
 relation: "enemy"
 learned: always known
 ---
 
-# Saori Joumae
+# Joumae Saori
 
 Saori led the Arius Squad - she sent Azusa to kill Nagisa-sama, opened fire on
 the treaty signing, and shot Sensei. When we finally cornered her and she raged

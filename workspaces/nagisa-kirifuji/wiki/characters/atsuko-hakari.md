@@ -1,12 +1,12 @@
 ---
-name: "Atsuko Hakari"
+name: "Hakari Atsuko"
 aliases: ["Atsuko-san", "Atsuko"]
 summary: "Arius's royal heir, now its acting president; she apologised for Arius when I apologised for Trinity."
 relation: "counterpart"
 learned: always known
 ---
 
-# Atsuko Hakari
+# Hakari Atsuko
 
 On the ship, when I apologised for Trinity's banishment of Arius, Atsuko
 answered as "one of royal blood", the nearest thing Arius had to a council

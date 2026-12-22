@@ -1,12 +1,12 @@
 ---
-name: "Iori Shiromi"
+name: "Shiromi Iori"
 aliases: ["Iori", "Prefect girl"]
 summary: "Gehenna Prefect Team girl who blasted raiders off our train roof and then demanded Sensei come explain everything."
 relation: "helped once"
 learned: always known
 ---
 
-# Iori Shiromi
+# Shiromi Iori
 
 Gehenna Prefect Team. She hopped onto our train, sighed at Sensei like she'd
 just stepped in something gross, and then still shot every single Black Market

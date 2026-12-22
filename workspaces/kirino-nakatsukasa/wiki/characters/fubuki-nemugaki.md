@@ -1,12 +1,12 @@
 ---
-name: "Fubuki Nemugaki"
+name: "Nemugaki Fubuki"
 aliases: ["Fubuki", "my trigger woman"]
 summary: "My partner! If she put half the energy she spends hunting donuts into patrol, we'd be unstoppable!"
 relation: "partner"
 learned: always known
 ---
 
-# Fubuki Nemugaki
+# Nemugaki Fubuki
 
 Fubuki is so lazy it genuinely hurts to watch! I keep trying to light a fire under her, and she just shrugs and says nothing's going to go wrong - right before everything goes wrong! Still, when trouble actually hits we always pull through together, so I'm not giving up on her anytime soon.
 

@@ -1,12 +1,12 @@
 ---
-name: "Hoshino Takanashi"
+name: "Takanashi Hoshino"
 aliases: ["Hoshino"]
 summary: "Abydos's sleepy third-year, president now. Sounds half-asleep until she suddenly gets terrifying. Helped keep her from walking into a train cannon."
 relation: "Task Force senpai"
 learned: always known
 ---
 
-# Hoshino Takanashi
+# Takanashi Hoshino
 
 Abydos third-year, the sleepy one on the Task Force. Everyone talks about her
 like some huge legend, though I only saw the tail end of it when we climbed off

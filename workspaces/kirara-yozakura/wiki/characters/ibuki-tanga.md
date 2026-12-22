@@ -1,12 +1,12 @@
 ---
-name: "Ibuki Tanga"
+name: "Tanga Ibuki"
 aliases: ["Ibuki"]
 summary: "Teeny, adorable Pandemonium girl. I'm pretty sure she's actually the boss, ahaha."
 relation: "mascot"
 learned: always known
 ---
 
-# Ibuki Tanga
+# Tanga Ibuki
 
 Ibuki's tiny and adorable and everybody dotes on her, so when somebody asked me
 who runs the Pandemonium Society, I straight-up said her! She's right in the

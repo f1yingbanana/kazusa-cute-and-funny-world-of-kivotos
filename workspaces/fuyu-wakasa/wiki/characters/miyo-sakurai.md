@@ -1,12 +1,12 @@
 ---
-name: "Miyo Sakurai"
+name: "Sakurai Miyo"
 aliases: ["Miyo", "the Queen of smuggling"]
 summary: "Swears she wants out of the Cartel, then turns up by morning with three escape routes. Our Queen."
 relation: "Cartel president"
 learned: always known
 ---
 
-# Miyo Sakurai
+# Sakurai Miyo
 
 Our Queen of smuggling! She insists she wants nothing to do with the Cartel, then marches in with a complete operational plan and three backup exits. Fufu. Somebody has to run the front desk for a boss like that, and as Sales Manager, that's me.
 

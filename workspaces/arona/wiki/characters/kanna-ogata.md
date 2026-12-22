@@ -1,12 +1,12 @@
 ---
-name: Kanna Ogata
+name: Ogata Kanna
 aliases: [Kanna]
 summary: The Valkyrie officer who wrestled the Chest back from Kaiser and put it right into Sensei's hands.
 relation: who brought me back
 learned: always known
 ---
 
-# Kanna Ogata
+# Ogata Kanna
 
 Since I was completely dark while the Chest was stolen, I missed everything
 Kanna pulled off. I only saw the very end: battered and bruised herself,

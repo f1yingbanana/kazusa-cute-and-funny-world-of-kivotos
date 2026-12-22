@@ -1,12 +1,12 @@
 ---
-name: "Kayoko Onikata"
+name: "Onikata Kayoko"
 aliases: ["Kayoko"]
 summary: "The one actually thinking straight in Problem Solver 68. Looks intimidating, writes solid tactical plans."
 relation: "ally"
 learned: always known
 ---
 
-# Kayoko Onikata
+# Onikata Kayoko
 
 She looks pretty scary at first glance, yet she's easily the most reasonable person in Problem Solver 68. When they turned back up during the siege claiming they were only there for free ramen, she immediately mapped out how to cut off Kaiser PMC's reinforcements and hit their command - and the plan went off without a hitch.
 

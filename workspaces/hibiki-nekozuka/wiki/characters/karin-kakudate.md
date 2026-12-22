@@ -1,12 +1,12 @@
 ---
-name: "Karin Kakudate"
+name: "Kakudate Karin"
 aliases: ["Karin"]
 summary: "Sniper on the roof I shelled - still sat right beside Utaha-senpai."
 relation: "enemy, once"
 learned: always known
 ---
 
-# Karin Kakudate
+# Kakudate Karin
 
 Karin's C&C's sniper. During the Mirror raid she held the third institute
 building's roof with rounds heavy enough to punch through walls, beat

@@ -1,12 +1,12 @@
 ---
-name: "Mina Konoe"
+name: "Konoe Mina"
 aliases: ["Mina"]
 summary: "Genryumon's executive officer, super serious about everything and really protective of me."
 relation: "Genryumon officer I look up to"
 learned: always known
 ---
 
-# Mina Konoe
+# Konoe Mina
 
 Mina is Genryumon's executive officer and the President's guard. She's strict about the rules and big on loyalty, and the officers at the gate snap straight to attention whenever she walks past. She's also really protective of me and the Garden kids, and back in the valley she practically bristled on my behalf!
 

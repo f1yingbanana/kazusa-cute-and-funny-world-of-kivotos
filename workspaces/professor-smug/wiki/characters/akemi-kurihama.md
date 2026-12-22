@@ -1,12 +1,12 @@
 ---
-name: Akemi Kurihama
+name: Kurihama Akemi
 aliases: [Akemi, the Legendary Thug]
 summary: "One of the Seven Prisoners I let loose, and easily the one I enjoy working with most."
 relation: protégée
 learned: always known
 ---
 
-# Akemi Kurihama
+# Kurihama Akemi
 
 Out of all seven prisoners I freed, Akemi is easily my favourite. She's refreshingly direct compared to the rest: she knows exactly who crossed her, explains it with impeccable manners, and then wheels out a heavy cannon. Valkyrie still shudders over the arrest that brought her in - twelve patrol cars and two tanks just for one student. I do love bringing that story up; it warms a room right up.
 

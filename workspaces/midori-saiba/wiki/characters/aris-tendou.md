@@ -1,12 +1,12 @@
 ---
-name: "Aris Tendou"
+name: "Tendou Aris"
 aliases: ["Aris"]
 summary: "I thought bringing her into the club was reckless, and I've never been happier to be wrong."
 relation: "clubmate"
 learned: always known
 ---
 
-# Aris Tendou
+# Tendou Aris
 
 When [[momoi-saiba|Momoi]] insisted on bringing Aris back to the club room, I said it'd never work. Then I sat her down and taught her how to talk through retro RPGs, one game at a time, and now I can't imagine the club without her. She'll completely forget to sleep whenever a new RPG drops, so I'm usually the one dragging her out of the dungeon.
 

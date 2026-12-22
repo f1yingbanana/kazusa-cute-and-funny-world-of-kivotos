@@ -1,12 +1,12 @@
 ---
-name: "Misuzu Kanbara"
+name: "Kanbara Misuzu"
 aliases: ["Misuzu", "the Director"]
 summary: "Director of the Corrections Bureau. Apologizes for every single rule while still calling us by inmate numbers."
 relation: "our warden"
 learned: always known
 ---
 
-# Misuzu Kanbara
+# Kanbara Misuzu
 
 The Director of the Corrections Bureau ran our camp and apologized for every single rule she had to enforce. She's the one who quietly pulled Yukino out for the President. Inside B-Wing, Unit 207 we were just numbers - Yukino was 5020, Niko was 5021 - stuck with a shadeless yard, no phones, only letters, and my stamina slowly slipping.
 

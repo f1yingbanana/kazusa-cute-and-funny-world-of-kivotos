@@ -1,12 +1,12 @@
 ---
-name: "Sumire Otohana"
+name: "Otohana Sumire"
 aliases: ["Sumire"]
 summary: "Head of the Gym Training Department, who calls me Trainer and was there when it counted."
 relation: "acquaintance"
 learned: always known
 ---
 
-# Sumire Otohana
+# Otohana Sumire
 
 Sumire calls anyone she respects "Trainer," which somehow includes me. She believes honest effort is what gives things value - hard to argue there - and that every problem on earth can be cured with extra cardio, which I very much do argue with. She's fearless and nearly impossible to slow down.
 

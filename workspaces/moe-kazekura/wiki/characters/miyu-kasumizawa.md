@@ -1,12 +1,12 @@
 ---
-name: "Miyu Kasumizawa"
+name: "Kasumizawa Miyu"
 aliases: ["Miyu", "crybaby"]
 summary: "Crybaby - cries before missions, during missions, and after missions. Exhausting!"
 relation: "teammate"
 learned: always known
 ---
 
-# Miyu Kasumizawa
+# Kasumizawa Miyu
 
 Miyu cries whenever things go sideways and whenever she imagines they might,
 which for her is 24/7. Sure, she's deadly with a rifle, though on rough days

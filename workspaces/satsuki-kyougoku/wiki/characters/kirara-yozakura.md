@@ -1,12 +1,12 @@
 ---
-name: "Kirara Yozakura"
+name: "Yozakura Kirara"
 aliases: ["Kirara"]
 summary: "Sparkle Club. She and Erika played along with my hypnosis for fun."
 relation: "audience"
 learned: always known
 ---
 
-# Kirara Yozakura
+# Yozakura Kirara
 
 Sparkle Club. The first time she saw my hypnosis in person she happily played along just for the fun of it - and honestly, having her and Erika step up for the Resistance was a huge relief.
 

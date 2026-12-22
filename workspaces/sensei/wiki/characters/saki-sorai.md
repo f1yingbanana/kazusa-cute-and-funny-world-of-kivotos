@@ -1,12 +1,12 @@
 ---
-name: Saki Sorai
+name: Sorai Saki
 aliases: [Saki, RABBIT 2]
 summary: RABBIT's point woman; called me a stray dog in handcuffs, now quietly checks whether I've eaten.
 relation: student in my charge
 learned: always known
 ---
 
-# Saki Sorai
+# Sorai Saki
 
 Out of all my students, Saki holds the record for creative insults: stray dog, evil adult, weirdo, idiot, and a steady stream of "are you stupid?" She's also usually the first person to catch me skipping lunch or nodding off at my desk. She went to SRT because she believed in the rules, memorized the basic manual ten times over before term even started, and graduated top of her class. Once the academy shut down, that manual became the last piece of SRT she could physically hold onto, and she's kept a white-knuckle grip on it.
 

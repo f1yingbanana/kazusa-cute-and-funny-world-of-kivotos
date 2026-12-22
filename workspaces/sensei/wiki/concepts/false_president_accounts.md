@@ -38,7 +38,7 @@ neither do I, and I'm not going to pretend otherwise.
   fingertip touch "like a promise" that stirred something old in her. The
   watch is real - its data flooded the Chest so hard I had to call an
   emergency shutdown, and all ARONA managed to salvage was an almond.
-- 2026-11-01 (seen it, sure): In an Aoba West bar on Mai Kazamaki's tip,
+- 2026-11-01 (seen it, sure): In an Aoba West bar on Kazamaki Mai's tip,
   [[decalcomania|Mr. Orwell]] told us the world's story was rewritten "just
   last night" and that its contradictions will blur away unless somebody logs
   them to form a black swan others can spot. I took him up on it solely to

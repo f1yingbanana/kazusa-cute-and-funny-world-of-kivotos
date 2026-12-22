@@ -1,12 +1,12 @@
 ---
-name: "Kisaki Ryuuge"
+name: "Ryuuge Kisaki"
 aliases: ["President Kisaki", "Madam", "Madam Kisaki"]
 summary: "What a proper lady actually looks like! She never hurries and never even makes a face."
 relation: "school president"
 learned: always known
 ---
 
-# Kisaki Ryuuge
+# Ryuuge Kisaki
 
 President Kisaki is what a proper lady looks like. She never rushes, never raises her voice, and she can drink tea that's probably super bitter without making a face even once! I'm still practicing that part, and honestly, keeping a straight face is way harder than it looks.
 

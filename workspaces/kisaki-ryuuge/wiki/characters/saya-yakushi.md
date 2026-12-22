@@ -1,5 +1,5 @@
 ---
-name: "Saya Yakushi"
+name: "Yakushi Saya"
 aliases: ["Saya", "the alchemist"]
 summary:
   "I am still standing only because she refused to let me fall, a debt I have no way of repaying."
@@ -7,7 +7,7 @@ relation: "physician"
 learned: always known
 ---
 
-# Saya Yakushi
+# Yakushi Saya
 
 I am alive today because Saya simply refused to permit otherwise. Her medicine
 reaches my chamber every morning without fail, and she has never once made me

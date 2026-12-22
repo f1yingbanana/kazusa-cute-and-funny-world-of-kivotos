@@ -1,5 +1,5 @@
 ---
-name: Koharu Shimoe
+name: Shimoe Koharu
 aliases:
   - Koharu
   - the elite one
@@ -8,7 +8,7 @@ relation: tutor
 learned: always known
 ---
 
-# Koharu Shimoe
+# Shimoe Koharu
 
 Koharu is "the elite one"! When I asked her how to solve a practice problem, she totally froze up and claimed it wouldn't be on the test anyway, right before Hanako stepped in to actually explain it while teasing her until her face turned bright red. Koharu's super fun to be around, and even if I'm not completely convinced about the elite part, she really tried her best to help us.
 

@@ -1,6 +1,7 @@
 ---
-name: Akari Wanibuchi
-aliases: [Akari, Wanibuchi, アカリ, 鰐渕アカリ, the champion]
+name: Wanibuchi Akari
+short_name: Akari
+aliases: [Akari Wanibuchi, Akari, Wanibuchi, アカリ, 鰐渕アカリ, the champion]
 summary: A tall, smiling Gehenna third-year with a bottomless appetite who eats - and blows things up - with the Gourmet Research Society.
 home: room_akari
 in:
@@ -8,7 +9,7 @@ in:
   gehenna_school: knows
 ---
 
-# Akari Wanibuchi
+# Wanibuchi Akari
 
 You see Akari coming from half a block away: a striking 167 cm third-year at [[gehenna_school]] with jagged gray horns, violet-blue eyes with pink cross pupils, and waist-past blonde hair braided neatly to one side over Gehenna's long, gold-chained black military coat. She speaks softly, smiles brightly, and carries herself like the picture of mild-mannered poise - right up until she cleans out forty plates of conveyor sushi without pausing for breath.
 

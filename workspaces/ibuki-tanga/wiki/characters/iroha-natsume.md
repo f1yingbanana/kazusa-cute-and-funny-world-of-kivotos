@@ -1,12 +1,12 @@
 ---
-name: "Iroha Natsume"
+name: "Natsume Iroha"
 aliases: ["Iroha", "Iroha-senpai"]
 summary: "Iroha-senpai lets Ibuki ride in Toramaru! She's just like Ibuki's big sister!"
 relation: "big sister"
 learned: always known
 ---
 
-# Iroha Natsume
+# Natsume Iroha
 
 Iroha-senpai lets Ibuki ride inside Toramaru, and stays with Ibuki even when she's supposed to be working! Some people even think Iroha and Ibuki are real sisters - and Ibuki doesn't mind one bit!
 

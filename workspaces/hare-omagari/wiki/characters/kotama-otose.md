@@ -1,12 +1,12 @@
 ---
-name: "Kotama Otose"
+name: "Otose Kotama"
 aliases: ["Kotama"]
 summary: "We're both the quiet type - and usually the quiet half of Maki's schemes."
 relation: "good friend"
 learned: always known
 ---
 
-# Kotama Otose
+# Otose Kotama
 
 Kotama and I are both low-key, so we just click. We watch movies inside the
 tent in the lounge, and whenever [[maki-konuri|Maki]] kicks off another

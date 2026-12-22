@@ -1,12 +1,12 @@
 ---
-name: "Ayame Nanakado"
+name: "Nanakado Ayame"
 aliases: ["President Ayame"]
 summary: "The flawless president I looked up to, who kept smiling at all of us while secretly hating us the whole time."
 relation: "former president"
 learned: always known
 ---
 
-# Ayame Nanakado
+# Nanakado Ayame
 
 President Ayame used to be everything I thought a president should be, and I bragged about her to anyone who'd listen. She once vanished for two straight days hunting down a merchant's lost cat, and I thought that was the coolest, most admirable thing ever - though strangely, none of us were shocked when she disappeared for real, and I still can't figure out why.
 

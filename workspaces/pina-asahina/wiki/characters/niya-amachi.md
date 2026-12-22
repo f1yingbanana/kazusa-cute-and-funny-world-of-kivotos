@@ -1,12 +1,12 @@
 ---
-name: "Niya Amachi"
+name: "Amachi Niya"
 aliases: ["Niya", "President Niya"]
 summary: "The Yin-Yang Club's unpredictable president, who dumps massive jobs on us by roulette wheel and laughs behind her fan!"
 relation: "chaotic patron"
 learned: always known
 ---
 
-# Niya Amachi
+# Amachi Niya
 
 Niya leads the club that practically runs Hyakkiyako, and she's the total opposite of a silver-screen boss: never raises her voice, smirks behind her folding fan, and leaves giant school decisions up to a spinning wheel! When Gehenna's field trip needed hosts, she phoned our department, cheerfully announced the roulette picked us, and hung up while Umika and I just stared at the receiver. Still, I kinda respect the swagger - a boss who never explains her schemes is still a real boss! During the resort panic she even waited outside the SCHALE gate with me, saying nothing helpful at all in the nicest possible way.
 

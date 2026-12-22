@@ -1,12 +1,12 @@
 ---
-name: Tomoe Sashiro
+name: Sashiro Tomoe
 aliases: [Chief Secretary Tomoe]
 summary: Red Winter's sharp-tongued Chief Secretary, who read through my opera immediately and argued my club down in White Tiger Park.
 relation: guest
 learned: always known
 ---
 
-# Tomoe Sashiro
+# Sashiro Tomoe
 
 Red Winter's Chief Secretary hides razor-sharp instincts behind polite smiles
 and gentle teasing, reading a room far faster than anyone sitting in Genryumon.

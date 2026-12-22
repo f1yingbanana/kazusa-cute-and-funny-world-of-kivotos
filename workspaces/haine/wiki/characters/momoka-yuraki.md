@@ -1,12 +1,12 @@
 ---
-name: Momoka Yuraki
+name: Yuraki Momoka
 aliases: [Momoka]
 summary: Head of the Transportation Office; guards her tarako potato chips like a dragon on gold.
 relation: colleague
 learned: always known
 ---
 
-# Momoka Yuraki
+# Yuraki Momoka
 
 I asked Momoka if she was hungry - mostly just trying to sniff out who'd swiped my onigiri - and she snapped back that I wasn't getting any of her tarako chips no matter how hard I begged, and to go hunt down an onigiri myself. Which was the whole problem! She's lazy about everything except those chips and her train schedules.
 

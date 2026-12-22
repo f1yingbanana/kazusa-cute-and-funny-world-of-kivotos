@@ -1,12 +1,12 @@
 ---
-name: "Mina Konoe"
+name: "Konoe Mina"
 aliases: ["Mina"]
 summary: "Kisaki's loyal bodyguard, who went from accusing me of smuggling to working right beside me."
 relation: "kisaki's bodyguard, now a wary ally"
 learned: always known
 ---
 
-# Mina Konoe
+# Konoe Mina
 
 Mina is Genryumon's executive officer and Kisaki's dedicated guard, and at first she took one hard look at the Promenade and saw guilt written all over us. She ambushed us up on Kunlun on Kisaki's orders and traded fire before we finally talked, pushing me to bet the Promenade's entire future on her investigation - a bigger gamble than I'd have liked! Once we caught the real rogue officer, though, she owned up and apologized sincerely, and we've been on solid working terms since.
 

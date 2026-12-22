@@ -1,12 +1,12 @@
 ---
-name: "Hina Sorasaki"
+name: "Sorasaki Hina"
 aliases: ["Hina", "Chairwoman Hina"]
 summary: "Hina points me toward the casualties, and I handle transport. We work smoothly together."
 relation: "friend"
 learned: always known
 ---
 
-# Hina Sorasaki
+# Sorasaki Hina
 
 Hina sends me wherever casualties are likely to pile up, and I go without needing an explanation. She produces quite a few corpses - injured, I mean - and I collect them. I regard her as a friend and an equal.
 

@@ -1,12 +1,12 @@
 ---
-name: "Hanae Asagao"
+name: "Asagao Hanae"
 aliases: ["Hanae"]
 summary: "The cheerful Trinity first-year who cheered her lungs out for the Hounds without knowing a single rule of baseball."
 relation: "stadium acquaintance"
 learned: always known
 ---
 
-# Hanae Asagao
+# Asagao Hanae
 
 Hanae showed up cheering for the Corgi Heroes in a full cheerleader uniform purely because she heard somebody needed encouragement - without knowing the team, the league, or even how baseball works! Honestly, she's just like a home run: one bright arc lifting everybody watching, whether they know the rules or not. I really admire her energy and wish my own club had a tenth of it - though I'm also very relieved Sensei vetoed that old Trinity skull-splitting headache cure she offered!
 

@@ -1,12 +1,12 @@
 ---
-name: "Aris Tendou"
+name: "Tendou Aris"
 aliases: ["Aris", "the hero"]
 summary: "The girl I woke in the ruins, who chose to be a hero, and whose party I have been the mascot of ever since."
 relation: "my hero"
 learned: always known
 ---
 
-# Aris Tendou
+# Tendou Aris
 
 I was the first face Aris ever saw. Whatever voice was waiting down in that ruins factory decided I was "qualified," dropped the twins into a sealed room, and there she sat - a girl lying like a discarded mannequin with "AL-1S" stamped on her, waking up the second I touched her with no name, no memories, and no idea why she was there. Momoi named her, Midori found her clothes and an RPG, and by morning she was narrating her own life like a retro quest and recruiting people into her party with an imaginary fanfare. Still haven't heard her use a single contraction.
 

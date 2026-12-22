@@ -1,12 +1,12 @@
 ---
-name: Shiroko Sunaookami
-aliases: [the wolf god, Sunaookami Shiroko]
+name: Sunaookami Shiroko
+aliases: [the wolf god, Shiroko Sunaookami]
 summary: "The Abydos student I called \"the wolf god\": my fallback candidate, and, by my reckoning, the god of death who dismantled Gematria."
 relation: subject
 learned: always known
 ---
 
-# Shiroko Sunaookami
+# Sunaookami Shiroko
 
 The second great Mystic tucked away in Abydos. When I casually remarked to Sensei that if Hoshino yielded no results we'd move on to the wolf god, I meant her, though even then I admitted the prospect looked tricky.
 

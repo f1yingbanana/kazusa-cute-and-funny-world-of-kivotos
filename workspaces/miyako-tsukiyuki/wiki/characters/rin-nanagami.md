@@ -1,12 +1,12 @@
 ---
-name: "Rin Nanagami"
+name: "Nanagami Rin"
 aliases: ["Rin", "the Senior Administrator"]
 summary: "The council officer who signed SRT's closure. Strict, cold, and not entirely wrong."
 relation: "council officer"
 learned: always known
 ---
 
-# Rin Nanagami
+# Nanagami Rin
 
 Rin signed the order closing SRT and confiscating our weapons after FOX's
 raid on the council, and she turned down Sensei's request to fund repairs for

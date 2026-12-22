@@ -26,7 +26,7 @@ briefly famous when a member of the [[tea_party]] was held here after the
 
 ## The famous prisoner
 
-The Tea Party member held here was [[mika-misono|Mika Misono]].
+The Tea Party member held here was [[mika-misono|Misono Mika]].
 
 She was not kept in the basement but in the confinement rooms above ground: a
 plain room with a bed and a television that gets only the basic channels, the

@@ -1,12 +1,12 @@
 ---
-name: "Hasumi Hanekawa"
+name: "Hanekawa Hasumi"
 aliases: ["Hasumi"]
 summary: "Trinity's Justice Task Force vice president who really hates Gehenna's food."
 relation: "wary acquaintance"
 learned: always known
 ---
 
-# Hasumi Hanekawa
+# Hanekawa Hasumi
 
 Hasumi's a Trinity enforcer who stares at our club like we're a walking stick of dynamite. Gutsy and super high-strung! At the Halo Festival she overheard Haruna bragging she never gains weight and totally exploded over Gehenna. Honestly, I think she was worked up about something else entirely.
 

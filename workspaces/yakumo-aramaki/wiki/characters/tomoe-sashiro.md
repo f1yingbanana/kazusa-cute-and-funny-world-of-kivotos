@@ -1,12 +1,12 @@
 ---
-name: "Tomoe Sashiro"
+name: "Sashiro Tomoe"
 aliases: ["Tomoe", "the Secretary General"]
 summary: "The President's Secretary General. I told her where to find Meru."
 relation: "Secretariat contact"
 learned: always known
 ---
 
-# Tomoe Sashiro
+# Sashiro Tomoe
 
 Tomoe is the voice of the President's rallies and Secretary General of the
 Office. I deal with her on budgets and on the things the Office likes to see in

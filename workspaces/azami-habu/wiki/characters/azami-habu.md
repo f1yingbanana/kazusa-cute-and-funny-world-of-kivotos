@@ -1,12 +1,12 @@
 ---
-name: Azami Habu
+name: Habu Azami
 aliases: [myself, the committee president]
 summary: Myself - both the obliging Ebisu committee president and who I actually am beneath the coat.
 relation: myself
 learned: always known
 ---
 
-# Azami Habu
+# Habu Azami
 
 I was never an Ebisu student, of course - I've only ever worn that little committee like a well-tailored coat. Such a handy coat, too: warm, polite, and forgotten the instant it comes off.
 

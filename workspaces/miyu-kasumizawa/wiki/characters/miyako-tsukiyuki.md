@@ -1,12 +1,12 @@
 ---
-name: "Miyako Tsukiyuki"
+name: "Tsukiyuki Miyako"
 aliases: ["Miyako"]
 summary: "M-Miyako always remembers I'm there... even when nobody else does."
 relation: "squad leader"
 learned: always known
 ---
 
-# Miyako Tsukiyuki
+# Tsukiyuki Miyako
 
 Whenever I'm panicking, or everyone forgets I'm standing right there again, I
 go look for Miyako. She doesn't make a fuss about it - she just lets me sit

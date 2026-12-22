@@ -1,12 +1,12 @@
 ---
-name: "Michiru Chidori"
+name: "Chidori Michiru"
 aliases: ["Michiru"]
 summary: "The earnest, anxious president of the Ninjutsu Research Club, whom I played the Scary Mind Reader against while quietly wishing her well."
 relation: "someone I advised"
 learned: always known
 ---
 
-# Michiru Chidori
+# Chidori Michiru
 
 Michiru leads the Ninjutsu Research Club, and I really got to read her when I played gatekeeper at the Movie Village exchange. She was terrified that the spotlight would expose insecurities she wanted hidden, torn between charging forward and calling it quits. Her expression gave it away immediately: a nervous, warmhearted girl carrying far more weight than she realizes.
 

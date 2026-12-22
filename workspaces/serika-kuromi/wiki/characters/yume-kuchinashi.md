@@ -1,12 +1,12 @@
 ---
-name: "Yume Kuchinashi"
+name: "Kuchinashi Yume"
 aliases: ["Yume", "the old president"]
 summary: "Abydos's last Student Council President before Hoshino-senpai. I never met her."
 relation: "never met"
 learned: always known
 ---
 
-# Yume Kuchinashi
+# Kuchinashi Yume
 
 For the longest time, "the old student council" just meant the idiots who sold
 off our land and stuck us with this debt. Then Hoshino-senpai finally told us

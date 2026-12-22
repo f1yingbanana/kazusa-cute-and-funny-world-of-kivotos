@@ -1,6 +1,7 @@
 ---
-name: Hasumi Hanekawa
-aliases: [Hasumi, Hanekawa Hasumi, 羽川ハスミ]
+name: Hanekawa Hasumi
+short_name: Hasumi
+aliases: [Hasumi, Hasumi Hanekawa, 羽川ハスミ]
 summary: The tall, black-winged vice president of Trinity's Justice Task Force.
 home: room_hasumi
 known:
@@ -16,7 +17,7 @@ in:
   trinity_school: close
 ---
 
-# Hasumi Hanekawa
+# Hanekawa Hasumi
 
 Tall, composed, and draped in black angel wings wide enough to shield someone whole, Hasumi is a third-year at [[trinity_school]] and the vice president of the [[justice_task_force]]. Where [[tsurugi-kenzaki|Tsurugi]] breaks down doors, Hasumi handles strategy, formal diplomacy, and every inch of paperwork - speaking in measured, old-fashioned tones with a gold-trimmed rifle at her side and a wary eye fixed toward [[gehenna_school]].
 

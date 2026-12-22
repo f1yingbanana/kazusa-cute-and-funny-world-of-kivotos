@@ -1,12 +1,12 @@
 ---
-name: "Hikari Tachibana"
+name: "Tachibana Hikari"
 aliases: ["Hikari"]
 summary: A sleepy, deadpan first-year officer at Highlander who treats the world like a game with a score and clocks out of work to play with me.
 relation: student
 learned: always known
 ---
 
-# Hikari Tachibana
+# Tachibana Hikari
 
 Hikari is a first-year officer in Highlander's Central Control Center, Nozomi's
 older twin, 147 centimetres of conductor cap and lime-green hair. She talks in

@@ -1,6 +1,7 @@
 ---
-name: Rena Kinui
-aliases: [Kinui Rena, 衣斐 レナ]
+name: Kinui Rena
+short_name: Rena
+aliases: [Rena Kinui, 衣斐 レナ]
 summary: A first-year fashion design student at Wild Hunt, never without her ribbons.
 home: wildhunt_room404
 in:
@@ -8,7 +9,7 @@ in:
   wild_hunt_academy: knows
 ---
 
-# Rena Kinui
+# Kinui Rena
 
 Rena is a first-year fashion design student at [[wild_hunt_academy|Wild Hunt]]
 and the youngest member of the [[occult_research_society]], though she will
@@ -102,7 +103,7 @@ the club in the [[wildhunt_dorm4_attic|attic Meditation Room]], earning
 endless teasing that she's no real sceptic at heart.
 
 Determined to shut her seniors up once and for all, she also spent a week at
-Mt. Shirakawa with Valkyrie's Konoka Shima, streamer Tsubasa, and Sensei
+Mt. Shirakawa with Valkyrie's Shima Konoka, streamer Tsubasa, and Sensei
 chasing the mythical lucky snake of online lore ([[tsuchinoko_hunt]]). She
 named the party "Expedition Team X," yelled her way through the mountain to
 prove no Tsuchinoko existed, and came home only for Room 404 to stop believing

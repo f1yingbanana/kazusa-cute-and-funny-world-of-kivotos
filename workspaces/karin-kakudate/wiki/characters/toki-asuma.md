@@ -1,12 +1,12 @@
 ---
-name: "Toki Asuma"
+name: "Asuma Toki"
 aliases: ["Toki", "Zero-Four"]
 summary: "She used to be on the other side. That doesn't bother me."
 relation: "new teammate"
 learned: always known
 ---
 
-# Toki Asuma
+# Asuma Toki
 
 Toki fought against us before, and that doesn't matter to me. She spent a long
 time alone, so I'm trying to show her how we actually live: missions, meals,

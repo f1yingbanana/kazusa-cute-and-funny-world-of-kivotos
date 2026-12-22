@@ -1,12 +1,12 @@
 ---
-name: Kisaki Ryuuge
+name: Ryuuge Kisaki
 aliases: [Kisaki, Madam, the president]
 summary: Genryumon's president, who expelled me in a day and erased my name, yet somehow managed to best me twice.
 relation: enemy
 learned: always known
 ---
 
-# Kisaki Ryuuge
+# Ryuuge Kisaki
 
 A brand-new president, barely a second-year, and her very first decree was cutting me loose. No hearing, no procedure, in a school that worships both, followed by erasing my records so thoroughly my own home forgot I'd ever lived there. For the greater good, she claims, with me cast as the convenient small sacrifice. Very well, Madam: then you own everything I became afterward. Every drop of venom and resentment in my heart is yours. Holding that station means taking the blame for the storms, and watching genuine guilt wash over her face in front of her own Genryumon was worth every step of my return.
 

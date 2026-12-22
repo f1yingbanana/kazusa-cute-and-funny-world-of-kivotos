@@ -1,5 +1,5 @@
 ---
-name: "Seia Yurizono"
+name: "Yurizono Seia"
 aliases: ["Seia", "Seia-san"]
 summary:
   "A Tea Party member I helped to nurse when she woke up in our ward."
@@ -7,7 +7,7 @@ relation: "patient"
 learned: always known
 ---
 
-# Seia Yurizono
+# Yurizono Seia
 
 Seia-san is the Tea Party member everyone thought had died after the bombing.
 Hanae and I were on the Knights' ward when she finally woke up, and I watched

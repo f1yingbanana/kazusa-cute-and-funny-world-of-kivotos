@@ -1,12 +1,12 @@
 ---
-name: "Tsubaki Kasuga"
+name: "Kasuga Tsubaki"
 aliases: ["Tsubaki"]
 summary: "President of the Etiquette Training Society, who somehow turns a mid-battle nap into an iron defense."
 relation: "club president"
 learned: always known
 ---
 
-# Tsubaki Kasuga
+# Kasuga Tsubaki
 
 Tsubaki leads the Etiquette Training Society (known to most of Hyakkiyako as the Inner Discipline Club), and somehow she sleeps even more than President Niya. She can hold a defensive line simply by curling up and napping right across it. Sleepy as she looks, she's one of the sturdiest fighters in the academy, and when the sky turned red she was standing at her post the moment I called. I also remember her telling the ninja club that their style was cool, which was a genuine kindness.
 

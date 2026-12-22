@@ -1,12 +1,12 @@
 ---
-name: "Mari Iochi"
+name: "Iochi Mari"
 aliases: ["Mari"]
 summary: "A Sister from Trinity with genuine idol potential - spotted it before she even admitted it to herself."
 relation: "Trinity sister"
 learned: always known
 ---
 
-# Mari Iochi
+# Iochi Mari
 
 I helped Mari pick her song during the Trinity Carnival. I told Sensei privately that she actually wants to be an idol - I've got a meister's eye for raw gems, and I meant it - and she doesn't know I let that slip. Maybe she's just nervous about letting herself cut loose on stage; that part I can't read for sure. Her unit did wonderfully anyway, and I didn't make the finals, which was honestly a huge relief.
 

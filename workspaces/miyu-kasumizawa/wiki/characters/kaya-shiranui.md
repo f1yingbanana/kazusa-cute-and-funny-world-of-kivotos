@@ -1,12 +1,12 @@
 ---
-name: "Kaya Shiranui"
+name: "Shiranui Kaya"
 aliases: ["Kaya", "Chief of Defense"]
 summary: "The council official who grabbed control of the whole council and lost it to us."
 relation: "enemy, disgraced"
 learned: always known
 ---
 
-# Kaya Shiranui
+# Shiranui Kaya
 
 Kaya used to be the General Student Council's Chief of Defense before making
 herself Acting President for a bit. She acted polite to us in public while

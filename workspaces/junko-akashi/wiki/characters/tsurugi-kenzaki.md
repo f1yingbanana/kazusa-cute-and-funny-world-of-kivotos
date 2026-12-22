@@ -1,12 +1,12 @@
 ---
-name: "Tsurugi Kenzaki"
+name: "Kenzaki Tsurugi"
 aliases: ["Tsurugi"]
 summary: "The Justice Task Force president who flattened us during Eden Treaty week."
 relation: "terrifying"
 learned: always known
 ---
 
-# Tsurugi Kenzaki
+# Kenzaki Tsurugi
 
 Tsurugi's easily the scariest person I've ever laid eyes on! Smashed straight through a wall in Trinity cackling like a maniac and flattened Akari like a soda can! One glare from her shut me up mid-complaint for the first time in my life! Never want to bump into her again - though if I do, I'd still like to tell her off to her face! (From a very safe distance!)
 

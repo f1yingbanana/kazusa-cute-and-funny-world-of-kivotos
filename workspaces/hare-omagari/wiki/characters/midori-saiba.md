@@ -1,12 +1,12 @@
 ---
-name: "Midori Saiba"
+name: "Saiba Midori"
 aliases: ["Midori", "Mido"]
 summary: "Game Development Department writer whose heist plans somehow work by failing."
 relation: "ally"
 learned: always known
 ---
 
-# Midori Saiba
+# Saiba Midori
 
 Midori - Mido, as Maki calls her - wrote the raid script designed to fail right
 at the twenty-minute mark and turn failure into a feature. I just handled the

@@ -1,12 +1,12 @@
 ---
-name: "Noa Ushio"
+name: "Ushio Noa"
 aliases: ["Noa"]
 summary: "Seminar's secretary and my steady client - she remembers every single shipment we've ever sent."
 relation: "client"
 learned: always known
 ---
 
-# Noa Ushio
+# Ushio Noa
 
 Noa keeps commissioning us, and she hasn't forgotten a single invoice or incident: the drill in Seminar's coffee maker that bored right through the wall, or the flamethrower tucked inside their vacuum cleaner. When she brought us a wrecked cheer bot before the Halo Festival, I rebuilt it to spec - just stronger. Okay, she didn't exactly ask for the 15 mm machine gun or the combat mode that trips under heavy shock, and I didn't happen to mention adding them either. She still trusts our craftsmanship completely. Honestly, I'm not sure we always earn that much faith.
 

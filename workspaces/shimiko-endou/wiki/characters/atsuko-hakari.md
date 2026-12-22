@@ -1,5 +1,5 @@
 ---
-name: "Atsuko Hakari"
+name: "Hakari Atsuko"
 aliases: ["Atsuko"]
 summary:
   "An Arius girl of royal blood, who knew about Porta Pacis before the rest of us and told us on a call."
@@ -7,7 +7,7 @@ relation: "Arius Squad member I met by call"
 learned: always known
 ---
 
-# Atsuko Hakari
+# Hakari Atsuko
 
 Atsuko is a calm Arius girl who knows the old stories and was the first to bring
 Porta Pacis to us. I worked easily with her on a call: I gave her what the

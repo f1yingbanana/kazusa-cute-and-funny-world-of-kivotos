@@ -1,12 +1,12 @@
 ---
-name: "Kanoe Itagaki"
+name: "Itagaki Kanoe"
 aliases: ["Kanoe"]
 summary: "A polite Cartel regular who orders by passphrase and keeps her real motives to herself."
 relation: "client"
 learned: always known
 ---
 
-# Kanoe Itagaki
+# Itagaki Kanoe
 
 Kanoe is the eldest member of the Occult Research Society and one of our regular clients. She tracks me down on campus, recites the passphrase, and pays her deposit up front like a proper customer. She speaks gently, asks for strange supplies, and has never once tried to haggle.
 

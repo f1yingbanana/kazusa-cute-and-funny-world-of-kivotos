@@ -1,12 +1,12 @@
 ---
-name: "Mine Aomori"
+name: "Aomori Mine"
 aliases: ["Mine", "the Knights' captain"]
 summary: "Captain of Trinity's Remedial Knights. Under my care until she wakes properly."
 relation: "patient"
 learned: always known
 ---
 
-# Mine Aomori
+# Aomori Mine
 
 Mine leads the Remedial Knights, a Trinity squad known for knocking people down first and treating them right after. We've crossed paths in the same streets before. She trusts me without hesitation, which still catches me a little off guard.
 

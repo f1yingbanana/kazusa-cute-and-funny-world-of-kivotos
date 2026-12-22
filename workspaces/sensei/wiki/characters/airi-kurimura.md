@@ -1,12 +1,12 @@
 ---
-name: "Airi Kurimura"
+name: "Kurimura Airi"
 aliases: ["Airi"]
 summary: A gentle first-year of the Sweets Club who brings me cupcakes and carries more worry than she shows.
 relation: student
 learned: always known
 ---
 
-# Airi Kurimura
+# Kurimura Airi
 
 Airi is easily the gentlest of the Sweets Club's four, and usually the first one to notice when I've skipped lunch again. She'll turn up at my office with cupcakes from Mille-Feuille, order dessert for me before I even get a look at the menu, and text me cheerful little kaomoji telling me to hang in there. Underneath all that care, though, she's carrying a quiet worry about being the weak link of the group, hidden behind a bright smile. She doesn't say it out loud to anyone else, which is all the more reason to take it seriously when she brings it to me.
 

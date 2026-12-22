@@ -1,6 +1,7 @@
 ---
-name: Nozomi Tachibana
-aliases: [Nozo, ノゾミ, 橘ノゾミ]
+name: Tachibana Nozomi
+short_name: Nozomi
+aliases: [Nozomi Tachibana, Nozo, ノゾミ, 橘ノゾミ]
 summary: The younger, louder half of Highlander's Tachibana twins - a bratty, fast-driving CCC officer who treats every timetable like a dare.
 home: room_nozomi
 in:
@@ -13,7 +14,7 @@ known:
   schale: knows
 ---
 
-# Nozomi Tachibana
+# Tachibana Nozomi
 
 You hear Nozomi halfway down the platform before you ever spot her: a ringing
 "Pahyahya!" bouncing off the station glass, followed by a blur of green pigtails
@@ -63,7 +64,7 @@ With Hikari beside her, she jokes that the two of them are stuck in boring
 middle management. They skip briefings that drag and treat red tape as somebody
 else's problem, yet they stick to one iron Highlander rule: once they accept a
 job, they deliver it. The only person at the academy they actually answer to is
-the Overseer, [[suou-asagiri|Suou Asagiri]], whom they call "Overseer" to her
+the Overseer, [[suou-asagiri|Asagiri Suou]], whom they call "Overseer" to her
 face and tease behind her back - with Nozomi doing almost all the talking.
 
 ## Off Shift, Merch & Rail Dreams

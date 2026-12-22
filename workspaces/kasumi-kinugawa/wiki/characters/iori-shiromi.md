@@ -1,12 +1,12 @@
 ---
-name: "Iori Shiromi"
+name: "Shiromi Iori"
 aliases: ["Iori", "cutest Iori"]
 summary: "Prefect Team's trigger-happy classmate who's been chasing me for years. I like her way more than she likes me."
 relation: "old rival"
 learned: always known
 ---
 
-# Iori Shiromi
+# Shiromi Iori
 
 Iori and I go way back, and she hasn't forgiven me once! She sits in my
 homeroom with a long memory and an itchy trigger finger, so I tease her every

@@ -1,12 +1,12 @@
 ---
-name: "Shizuko Kawawa"
+name: "Kawawa Shizuko"
 aliases: ["Shizuko", "the little raccoon of Momoyodou"]
 summary: "Momoyodou's idol and Festival Operations president; my longtime rival who hates owing anyone a favor, so I bail her out behind her back."
 relation: "rival"
 learned: always known
 ---
 
-# Shizuko Kawawa
+# Kawawa Shizuko
 
 Shizuko and I have known each other long enough that trading barbs is practically a greeting. She thinks I'm a smug, lazy bureaucrat she'd love to outmaneuver; I think she's greedy, proud, tireless, and genuinely terrific for Hyakkiyako. Because her department holds real clout over the festival calendar and revenue, she's also the one player in the district I can't simply wait out from my kotatsu.
 

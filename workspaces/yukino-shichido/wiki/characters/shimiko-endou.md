@@ -1,12 +1,12 @@
 ---
-name: Shimiko Endou
+name: Endou Shimiko
 aliases: [the librarian]
 summary: Trinity librarian who recalled the pulled Perorodzilla newspaper article down to the details.
 relation: helpful stranger
 learned: always known
 ---
 
-# Shimiko Endou
+# Endou Shimiko
 
 Crossed paths with her at Shiratori District Library 3 while tracking down the recalled Perorodzilla newspaper edition. She remembered the article in thorough detail and proposed that Lore might take shape from intense affection for a story, not solely from terror. When I asked for a media recommendation afterward, she suggested "Magical Girl Heavy Caliber."
 

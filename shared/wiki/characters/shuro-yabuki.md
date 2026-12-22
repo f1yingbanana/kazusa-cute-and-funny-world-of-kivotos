@@ -1,8 +1,9 @@
 ---
-name: Shuro Yabuki
+name: Yabuki Shuro
+short_name: Shuro
 aliases:
   - Shuro
-  - Yabuki Shuro
+  - Shuro Yabuki
   - 箭吹 シュロ
 summary: Nature's Beauty's shrill, theatrical bard who hijacked the Lantern Festival's live stream to swear Hyakkiyako would burn; still at large.
 home: natures_beauty_schoolhouse
@@ -14,9 +15,9 @@ known:
   yin_yang_club: knows
 ---
 
-# Shuro Yabuki
+# Yabuki Shuro
 
-Shuro Yabuki announces herself with a dramatic flourish as "Yabuki Shuro, the bard of ghost stories" - the loud, theatrical bard of [[natures_beauty|Nature's Beauty]] answering directly to [[kokuriko|Kokuriko]]. Small and young-looking, she speaks in a mocking sing-song cadence with a laugh that climbs from a bright giggle to an unhinged cackle, treating every crisis as her personal play where the cast is gathered, the curtain is rising, and nobody gets to leave before the last page. "Elegance" is her favorite praise, almost everyone else is an "idiot" or a "dummy", and calling her cute, a kid, a brat, or "little" is guaranteed to set her shrieking.
+Yabuki Shuro announces herself with a dramatic flourish as "Yabuki Shuro, the bard of ghost stories" - the loud, theatrical bard of [[natures_beauty|Nature's Beauty]] answering directly to [[kokuriko|Kokuriko]]. Small and young-looking, she speaks in a mocking sing-song cadence with a laugh that climbs from a bright giggle to an unhinged cackle, treating every crisis as her personal play where the cast is gathered, the curtain is rising, and nobody gets to leave before the last page. "Elegance" is her favorite praise, almost everyone else is an "idiot" or a "dummy", and calling her cute, a kid, a brat, or "little" is guaranteed to set her shrieking.
 
 She masterminded the attack on the revived Lantern Festival ([[hyakkaryouran_crisis]]): mailing Nature's Beauty's letter to the [[yin_yang_club|Yin-Yang Club]] to lure [[sensei]] to Hyakkiyako, whispering divisive rumors into the ears of [[yukari-kadenokouji|Yukari]], [[renge-fuwa|Renge]], and [[kikyou-kiryuu|Kikyou]], goading the [[mouryo|Mouryo]], loosing Artifact Spirits and the giant cat Kurokage down [[hyakkiyako_lantern_road|Lantern Road]], hijacking the festival's live-stream blimp to broadcast the sleeping miko across Kivotos, and forging the Faceless Katashiro from Yukari's despair. Only the [[hundred_lotus]] in [[nagusa-goryou|Nagusa]]'s hands pierced her tome Inou's Phantom Records ([[phantom_tomes]]); defeated and arrested by Yukari, she tore out a page to flee while her tome burned behind her.
 

@@ -31,7 +31,7 @@ himself: he laughs a short "haha", talks in terms of plans, payments and
 priorities, and lectures anyone in front of him on obedience and power. He is
 known to hate [[srt_training_facility|SRT]], and to boast that he never makes
 the same mistake twice. He has lost to [[rabbit_platoon|RABBIT Platoon]]
-twice and to [[hoshino-takanashi|Hoshino Takanashi]] once.
+twice and to [[hoshino-takanashi|Takanashi Hoshino]] once.
 
 He was never charged over the coup. When Kaya fell, Kaiser Group blamed a
 single rogue executive, and the General stayed at his post; he was at the
@@ -52,7 +52,7 @@ President in hospital since then, he is still Kaiser's man with the guns.
 When the sky turned strange, Kaiser PMC soldiers dressed as Valkyrie students
 carried [[sensei|Sensei]] off by helicopter on the General's orders. That
 night he walked into the empty council room, took
-[[rin-nanagami|Rin Nanagami]] prisoner, announced that all the council's
+[[rin-nanagami|Nanagami Rin]] prisoner, announced that all the council's
 rights now belonged to Kaiser, and shut D.U. off under martial law; Sanctum
 Tower was in Kaiser's hands. He held Rin in [[schale|SCHALE]] while Kaiser
 tried to break into its basement, and called in his Special Operations Forces

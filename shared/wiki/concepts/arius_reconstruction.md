@@ -24,7 +24,7 @@ Arius Squad was granted parole with support from Sensei and other schools.
 
 It began in Trinity's exam season, when Sensei went into Arius with the
 Squad, then still fugitives, to teach the students who had stayed behind under
-[[subaru-kakehashi|Subaru Kakehashi]]. A strange crisis in the district cut
+[[subaru-kakehashi|Kakehashi Subaru]]. A strange crisis in the district cut
 the lessons short. Trinity's [[knights_hospitaller|Remedial Knights]] and
 Gehenna's [[emergency_medicine_club]] treated the injured; the Squad turned
 themselves in to [[valkyrie_police|Valkyrie]] and got a suspended sentence.
@@ -55,7 +55,7 @@ In a ruined classroom Sensei made the Squad student teachers: Saori taught
 social contracts (starting with a rant about getting paid),
 [[misaki-imashino|Misaki]] physics through ballistics, Atsuko biology, and
 [[hiyori-tsuchinaga|Hiyori]] fashion and life outside, the best-liked lesson.
-Sensei slept in a sleeping bag in a bare room. [[maia-tachigi|Maia Tachigi]],
+Sensei slept in a sleeping bag in a bare room. [[maia-tachigi|Tachigi Maia]],
 a first-year devoted to Subaru who had run away and come back scarred, asked
 sharp questions. On a field trip into the city, while the wanted Squad
 guarded Arius, the students met traffic lights, burgers and an arcade. In a
@@ -117,7 +117,7 @@ meaning, and from the bottom the only way is up.
 
 ## After the crisis
 
-[[subaru-kakehashi|Subaru Kakehashi]] and the students of the
+[[subaru-kakehashi|Kakehashi Subaru]] and the students of the
 [[nicomedia_troop]] struggled with distrust of outsiders and the weight of
 Arius's history. A crisis at the [[arius_porta_pasis|Porta Pacis]] archives
 brought those tensions to a head. Maia, the Squad and Sensei reached out to
@@ -128,7 +128,7 @@ The Emergency Medicine Club, the Remedial Knights and others moved the
 injured to the Remedial Knights' ward, where Mine woke and at once set them
 studying for the practice exams. Subaru thanked the Knights, though some
 students found it hard to be helped by Trinity and Gehenna.
-[[konoka-shima|Konoka Shima]] of Valkyrie told Saori the Squad were paroled:
+[[konoka-shima|Shima Konoka]] of Valkyrie told Saori the Squad were paroled:
 they had given themselves up in remorse, Trinity, Gehenna and Sensei had
 petitioned, and Sensei would answer for them. [[hina-sorasaki|Hina]], hurt in
 the treaty attack, had forgiven them at Sensei's request.

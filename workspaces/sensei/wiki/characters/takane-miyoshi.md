@@ -1,12 +1,12 @@
 ---
-name: Takane Miyoshi
+name: Miyoshi Takane
 aliases: [Takane, Miyoshi]
 summary: Red Winter's critic, a verbose second-year who made me her subject and then let me see her creative side.
 relation: student at Red Winter, my critic-in-training
 learned: always known
 ---
 
-# Takane Miyoshi
+# Miyoshi Takane
 
 Takane's a second-year in Red Winter's Publishing Department, a critic by trade and temperament, and easily the most verbose, formal student I know. On her very first Student Rep shift she announced she'd be studying me because a good critic has to understand their subject - then promptly dug up the book stashed under my desk along with a pile of student gifts she insisted on organizing. Honestly I didn't mind; she's whip-smart, unintentionally funny, and I suspect a lot lonelier than she lets on.
 

@@ -1,12 +1,12 @@
 ---
-name: "Shizuko Kawawa"
+name: "Kawawa Shizuko"
 aliases: ["Shizuko-san", "Shizuko"]
 summary: "President of Festival Operations, who sought me out as her festival miko and then fiercely defended my right to choose my own path."
 relation: "kind senior"
 learned: always known
 ---
 
-# Shizuko Kawawa
+# Kawawa Shizuko
 
 Shizuko-san marched into the council hall searching for the Kadenokouji miko to headline her revived Lantern Festival, whereupon Kikyou revealed it was me. I initially refused, then relented after Kikyou defeated me - and Shizuko-san tracked me down herself just to assure me I could still choose my own path even then! She watched over me through the preparations and even delivered my apology to Sensei. She is genuinely kindhearted, even if she smoothly shifts straight into calculating tourist wallets in the very next breath, which gives Renge chills!
 

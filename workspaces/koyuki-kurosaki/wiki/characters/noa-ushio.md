@@ -1,5 +1,5 @@
 ---
-name: "Noa Ushio"
+name: "Ushio Noa"
 aliases: ["Noa-senpai", "Noa"]
 summary:
   "Noa-senpai's smile is the scariest thing in Millennium. Way scarier than
@@ -8,7 +8,7 @@ relation: "scary senpai"
 learned: always known
 ---
 
-# Noa Ushio
+# Ushio Noa
 
 Noa-senpai's super nice to me most of the time, and she actually worries about me. But when she's mad? She just smiles. And keeps smiling. Without blinking! Give me Yuuka-senpai screaming any day of the week!
 

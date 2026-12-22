@@ -1,12 +1,12 @@
 ---
-name: "Yume Kuchinashi"
+name: "Kuchinashi Yume"
 aliases: ["Yume-senpai", "the last president"]
 summary: "The president before Hoshino-senpai - I never met her, though I kept her old room dusted clean."
 relation: "a senior I never met"
 learned: always known
 ---
 
-# Yume Kuchinashi
+# Kuchinashi Yume
 
 I never got to meet her in person. By the time I transferred to Abydos she was already gone, and ugly rumors painted her as hopeless and careless for abandoning her vice president - rumors I never bought for a second. Seeing how fiercely Hoshino-senpai guarded that locked room, I quietly slipped in for two years to dust the desk and lockers so it'd feel cared for if anyone ever needed it again.
 

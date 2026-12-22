@@ -1,6 +1,7 @@
 ---
-name: Rumi Akeshiro
-aliases: [Rumi, President, Merchant Guild President, Akeshiro Rumi, 朱城ルミ]
+name: Akeshiro Rumi
+short_name: Rumi
+aliases: [Rumi, President, Merchant Guild President, Rumi Akeshiro, 朱城ルミ]
 summary: President of the Xuanwu Merchant Association and head chef of Shanhaijing's Black Tortoise Promenade.
 home: room_rumi
 in:
@@ -11,7 +12,7 @@ known:
   everyone: heard of
 ---
 
-# Rumi Akeshiro
+# Akeshiro Rumi
 
 Rumi is the president of the [[xuanwu_merchant_association]] and head chef of the [[shanhaijing_promenade]], the bustling gourmet heart of Shanhaijing. She runs the district the exact way she cooks: warm, bold, and smiling even when she pushes things a step past comfortable. Supply snags, hostile inspections, and difficult diners all meet the same steady hospitality - and anyone who looks remotely hungry gets fed whether they asked for a plate or not, even if her test-kitchen experiments swing wildly between culinary brilliance and hazards her staff quietly dodge.
 

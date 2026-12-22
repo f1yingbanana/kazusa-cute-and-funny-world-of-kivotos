@@ -1,12 +1,12 @@
 ---
-name: "Kaguya Urushibara"
+name: "Urushibara Kaguya"
 aliases: ["Kaguya"]
 summary: "President of the Peking Opera Club, who was totally sure the Madam's moves were opera."
 relation: "club leader I met in the park"
 learned: always known
 ---
 
-# Kaguya Urushibara
+# Urushibara Kaguya
 
 I met Kaguya in White Tiger Park while she was busy arguing with Reijo over whose art the President's dawn moves belonged to. She had it completely wrong, obviously! I could've told her they were just stretching, except I wasn't about to blurt out the Madam's secret.
 

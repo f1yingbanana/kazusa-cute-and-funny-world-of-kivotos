@@ -1,14 +1,14 @@
 ---
-name: "Makoto Hanuma"
+name: "Hanuma Makoto"
 aliases: ["Makoto Hanuma", "Makoto"]
 summary: "Our student council president and dorm neighbor - wealthy, loud, and tragic when it comes to taste."
 relation: "neighbor"
 learned: always known
 ---
 
-# Makoto Hanuma
+# Hanuma Makoto
 
-Makoto Hanuma lives right down the hall in Dormitory No. 2 and runs the [[pandemonium_society]]. She'll buy out an entire shopping street and then serve convenience-store pudding on fine china - money stripped of every ounce of ceremony. It's a tragedy I have to watch from the parlor far too often.
+Hanuma Makoto lives right down the hall in Dormitory No. 2 and runs the [[pandemonium_society]]. She'll buy out an entire shopping street and then serve convenience-store pudding on fine china - money stripped of every ounce of ceremony. It's a tragedy I have to watch from the parlor far too often.
 
 ## Notes
 

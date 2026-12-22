@@ -1,12 +1,12 @@
 ---
-name: "Rumi Akeshiro"
+name: "Akeshiro Rumi"
 aliases: ["President Rumi", "Rumi"]
 summary: "My counterweight: my instinct is to escalate, hers is to wait, and somehow she keeps being right."
 relation: "president"
 learned: always known
 ---
 
-# Rumi Akeshiro
+# Akeshiro Rumi
 
 President Rumi is my counterweight. Whenever trouble hits, my instinct is to escalate immediately while hers is to hold steady and wait - and since her judgment has been right every single time, I follow her lead. That's professional loyalty. Sampling every one of her experimental dishes before a customer ever sees it? Also professional loyalty.
 

@@ -1,5 +1,5 @@
 ---
-name: "Chihiro Kagami"
+name: "Kagami Chihiro"
 aliases: ["Chihiro-senpai", "Chihiro"]
 summary:
   "Chihiro-senpai is super strict. Her and Sensei are the only ones who can
@@ -8,7 +8,7 @@ relation: "club leader"
 learned: always known
 ---
 
-# Chihiro Kagami
+# Kagami Chihiro
 
 Chihiro-senpai is the responsible one in [[veritas]], and I'm the ideas one! So
 naturally I get lectured a LOT. Somehow she can actually hit my brakes when

@@ -1,5 +1,5 @@
 ---
-name: "Sakurako Utazumi"
+name: "Utazumi Sakurako"
 aliases: ["Sakurako"]
 summary:
   "The Sisterhood's leader. I covered for her absence in Arius, and I will not say why."
@@ -7,7 +7,7 @@ relation: "Sisterhood leader"
 learned: always known
 ---
 
-# Sakurako Utazumi
+# Utazumi Sakurako
 
 Sakurako-san leads the Sisterhood, which supplies us with silver exorcism
 bullets and sends Sisters out to search when anyone goes missing. When the

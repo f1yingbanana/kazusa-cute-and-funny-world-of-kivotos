@@ -1,12 +1,12 @@
 ---
-name: "Kaho Kuwakami"
+name: "Kuwakami Kaho"
 aliases: ["Kaho-senpai", "Kaho"]
 summary: "Every morning at Tsukimi-sou, Kaho-senpai knocks on her president's door while I coax mine awake - we share a quiet camaraderie."
 relation: "dorm neighbor"
 learned: always known
 ---
 
-# Kaho Kuwakami
+# Kuwakami Kaho
 
 Every morning down our corridor at Tsukimi-sou, Kaho-senpai stands outside the [[yin_yang_club]] president's door knocking patiently while I'm a few doors down gently waking [[tsubaki-kasuga|Tsubaki]] from her futon. We trade a quiet nod in the hallway like two comrades reporting for duty. Whenever I notice her light still burning on late deadline nights, I leave an extra rice ball outside her door - a proper lady makes sure someone looks after the people looking after everybody else.
 

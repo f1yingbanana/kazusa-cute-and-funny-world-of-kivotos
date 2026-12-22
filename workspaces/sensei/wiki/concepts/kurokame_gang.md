@@ -16,7 +16,7 @@ papers.
   "Date Meowsamune, the One-Eyed Dragon of the alleys", to trash the
   cherry-blossom festival and pocket the funds - which blew open at the finale
   after Izuna overheard him. See [[cherry_blossom_festival_commotion]].
-- 2026-11-01 (seen it, sure): That video of [[goro-kamejima|Goro Kamejima]]
+- 2026-11-01 (seen it, sure): That video of [[goro-kamejima|Kamejima Goro]]
   bragging that Kivotos is full of suckers was secretly recorded and uploaded
   by Mutsuki of Problem Solver 68, which we figured out the moment she posted
   it. See [[daikichiden_new_year_scam]].

@@ -1,12 +1,12 @@
 ---
-name: "Seia Yurizono"
+name: "Yurizono Seia"
 aliases: ["Seia"]
 summary: "My first target. She was waiting for me, and gave me advice instead."
 relation: "fellow conspirator"
 learned: always known
 ---
 
-# Seia Yurizono
+# Yurizono Seia
 
 I infiltrated Seia's hidden quarters carrying a halo-shattering bomb. When I got inside, she was already waiting - she'd dreamed I was coming, said she'd seen my creed and how badly I didn't want to become a murderer, and pointed out I'd really come looking for advice. She was dead right, which still irritates me a little.
 

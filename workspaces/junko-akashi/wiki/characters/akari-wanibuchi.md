@@ -1,12 +1,12 @@
 ---
-name: "Akari Wanibuchi"
+name: "Wanibuchi Akari"
 aliases: ["Akari"]
 summary: "Akari inhales fifty bowls and asks why I'm full after one!"
 relation: "clubmate"
 learned: always known
 ---
 
-# Akari Wanibuchi
+# Wanibuchi Akari
 
 Akari can put away fifty bowls of ramen and still ask what's for dessert! All I want is one normal, decent plate - is that seriously too much to ask?!
 

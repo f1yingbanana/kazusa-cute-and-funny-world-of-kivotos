@@ -1,5 +1,5 @@
 ---
-name: "Yakumo Aramaki"
+name: "Aramaki Yakumo"
 aliases: ["Yakumo"]
 summary:
   "The Red Winter publisher whose sales pitch was a masterclass and whose Princess was invented."
@@ -7,7 +7,7 @@ relation: "Publishing Department seller"
 learned: always known
 ---
 
-# Yakumo Aramaki
+# Aramaki Yakumo
 
 Yakumo-san sold banned Red Winter books in Trinity with three-for-two deals
 and a completely invented Princess. I genuinely admire the editing and the

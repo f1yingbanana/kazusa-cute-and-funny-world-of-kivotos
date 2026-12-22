@@ -1,12 +1,12 @@
 ---
-name: "Izuna Kuda"
+name: "Kuda Izuna"
 aliases: ["Izuna"]
 summary: "The bright fox ninja who once worked for the wrong side at my festival and now makes a great beach-shack escort!"
 relation: "part-timer"
 learned: always known
 ---
 
-# Izuna Kuda
+# Kuda Izuna
 
 Back at the Cherry Blossom Festival, Izuna fought on the Mouryo's side believing she was carrying out a real shinobi mission for a secret client - who turned out to be Date Meowru using her on the cheap and mocking her dream behind her back. Once she switched to Sensei's side (calling Sensei "my lord", tossing out "nin nin!", and training nonstop to be the greatest ninja in Kivotos), I held zero grudge against her; she was plainly duped.
 

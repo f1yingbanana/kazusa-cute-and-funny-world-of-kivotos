@@ -1,5 +1,5 @@
 ---
-name: "Yuzu Hanaoka"
+name: "Hanaoka Yuzu"
 aliases: ["Yuzu", "UZQueen"]
 summary:
   "Yuzu is the sole player Aris cannot outscore at the arcade - the true final boss of high scores."
@@ -7,7 +7,7 @@ relation: "club president"
 learned: always known
 ---
 
-# Yuzu Hanaoka
+# Hanaoka Yuzu
 
 Yuzu creates the games Aris treasures most, and she stands as the only party
 member with higher arcade scores than Aris! Aris intends to keep grinding

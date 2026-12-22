@@ -1,5 +1,5 @@
 ---
-name: "Yume Kuchinashi"
+name: "Kuchinashi Yume"
 aliases: ["Yume", "Yume-senpai"]
 summary:
   "My president - the dummy who believed in miracles. And I was the last person who was cruel to her."
@@ -7,7 +7,7 @@ relation: "my president, gone"
 learned: always known
 ---
 
-# Yume Kuchinashi
+# Kuchinashi Yume
 
 First met her in the dead end of town getting shoved around by two thugs claiming the council owed them cash. She wouldn't swing back - never swung back, insisting violence just keeps the cycle spinning and if Abydos leaned on lies and fists it wouldn't be our Abydos anymore. So I fought for her, claimed I was only using her as bait, and kept on "guarding" her from then on - through con artists pitching fake ninety-hour-a-week jobs, dumb treasure rumors, and desert treks where she forgot the compass and I'd packed mine.
 

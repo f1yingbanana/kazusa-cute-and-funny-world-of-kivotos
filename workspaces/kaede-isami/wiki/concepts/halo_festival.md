@@ -8,4 +8,4 @@ I teamed up with Izuna, Tsukuyo, and Chise on Hyakkiyako's cavalry squad! Right 
 
 ## Notes
 
-- 2026-11-01 (was there, sure): Hasumi Hanekawa from Trinity personally coached our four-member squad right before the cavalry final, leading us to victory.
+- 2026-11-01 (was there, sure): Hanekawa Hasumi from Trinity personally coached our four-member squad right before the cavalry final, leading us to victory.

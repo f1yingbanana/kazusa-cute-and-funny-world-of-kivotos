@@ -1,12 +1,12 @@
 ---
-name: "Asuna Ichinose"
+name: "Ichinose Asuna"
 aliases: ["Asuna", "Zero-One"]
 summary: "C&C's lucky maid who calls me Master and turns up wherever I am."
 relation: "student"
 learned: always known
 ---
 
-# Asuna Ichinose
+# Ichinose Asuna
 
 Asuna was the very first C&C agent to call me "Master," and I've never once succeeded in talking her out of it. She started saying it before she bothered learning my actual title, and by now it's just stuck. She's a tall Millennium third-year in a maid uniform with a blue ribbon tying back all that hair, treating pretty much every crisis like a game she expects to win - and more often than not, she actually does.
 

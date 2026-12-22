@@ -1,12 +1,12 @@
 ---
-name: "Kaya Shiranui"
+name: "Shiranui Kaya"
 aliases: ["Chief Shiranui", "Kaya"]
 summary: "The council Defense Chief who protected our records, then tried to use us. I arrested her."
 relation: "enemy, arrested"
 learned: always known
 ---
 
-# Kaya Shiranui
+# Shiranui Kaya
 
 Right after SRT closed, Chief Shiranui looked like the one council official
 actually looking out for us. She handed our custody to Sensei instead of the

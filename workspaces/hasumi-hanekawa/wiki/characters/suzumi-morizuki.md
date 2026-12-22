@@ -1,5 +1,5 @@
 ---
-name: "Suzumi Morizuki"
+name: "Morizuki Suzumi"
 aliases: ["Morizuki-san"]
 summary:
   "Vigilante Crew - earnest, capable, and far too generous with flashbangs. She fought beside me the day SCHALE was retaken."
@@ -7,7 +7,7 @@ relation: "capable amateur"
 learned: always known
 ---
 
-# Suzumi Morizuki
+# Morizuki Suzumi
 
 Morizuki-san was one of the four who helped [[sensei]] retake SCHALE, and she held her own cleanly. Still, the [[vigilante_crew]] has no official jurisdiction, and their stun grenades keep turning up in my incident logs. She's earnest enough that I'd recruit her tomorrow if she'd just follow procedure.
 

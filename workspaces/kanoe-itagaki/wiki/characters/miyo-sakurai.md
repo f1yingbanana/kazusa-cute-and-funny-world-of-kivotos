@@ -1,12 +1,12 @@
 ---
-name: "Miyo Sakurai"
+name: "Sakurai Miyo"
 aliases: ["Miyo", "the smuggler"]
 summary: "My campus supplier. She grumbles, takes my deposit up front, and swears every job is her last."
 relation: "supplier"
 learned: always known
 ---
 
-# Miyo Sakurai
+# Sakurai Miyo
 
 Miyo is the one I call whenever the Council's gate refuses to let something through. I'm a loyal regular. She grumbles, insists on the coded passphrase, pockets the deposit in advance, and promises every single time that this will be her very last job... heehee, and of course she always takes the next one too.
 

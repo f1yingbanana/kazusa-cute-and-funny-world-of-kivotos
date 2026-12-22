@@ -29,7 +29,7 @@ at the helm.
 ## Notes
 
 - 2026-11-01 (always known, sure): The pale one in the old haori was
-  Nagusa Goryou - gone a long time, then suddenly back.
+  Goryou Nagusa - gone a long time, then suddenly back.
 - 2026-11-01 (always known, sure): We told 'em straight to their faces that
   creepy girl used us.
 - 2026-11-01 (always known, think so): The Hyakkaryouran said her group's

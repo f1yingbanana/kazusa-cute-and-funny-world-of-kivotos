@@ -1,5 +1,5 @@
 ---
-name: "Satsuki Kyougoku"
+name: "Kyougoku Satsuki"
 aliases: ["Kyougoku"]
 summary:
   "Classmate in 3-A and Pandemonium Society member. Still overdue for her vaccinations."
@@ -7,9 +7,9 @@ relation: "classmate"
 learned: always known
 ---
 
-# Satsuki Kyougoku
+# Kyougoku Satsuki
 
-Satsuki Kyougoku sits two rows over in homeroom and turns pale the moment I open my medical kit. She's overdue for three vaccinations and barricades herself in her room whenever the school nurse makes rounds. It would be simpler if she were an emergency case, though I don't wish injury on her.
+Kyougoku Satsuki sits two rows over in homeroom and turns pale the moment I open my medical kit. She's overdue for three vaccinations and barricades herself in her room whenever the school nurse makes rounds. It would be simpler if she were an emergency case, though I don't wish injury on her.
 
 She was the only third-year untouched by the broadcast, and nobody has explained why - which interests me more than I'd care to admit. From what I heard afterward, she warned Sensei and the juniors what was going on and how to break it, though how she knew escapes me. She also uses the exact same name as that affair for her hypnosis hobby, which I prefer not to speculate on.
 

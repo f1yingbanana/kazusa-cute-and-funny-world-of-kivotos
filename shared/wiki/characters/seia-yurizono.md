@@ -1,6 +1,7 @@
 ---
-name: Seia Yurizono
-aliases: [Yurizono Seia, 百合園 セイア]
+name: Yurizono Seia
+short_name: Seia
+aliases: [Seia Yurizono, 百合園 セイア]
 summary: A frail, sharp-witted Tea Party leader called the "great sage of Trinity", always surrounded by small white birds.
 home: room_seia
 known:
@@ -11,11 +12,11 @@ in:
   trinity_school: close
 ---
 
-# Seia Yurizono
+# Yurizono Seia
 
 A third-year at [[trinity_school]] and one of the three representatives of the [[tea_party]], known across campus as the "great sage of Trinity". Small, pale, and trailed everywhere by a flock of small white birds, Seia cuts an unmistakable figure: long champagne-yellow hair, fox ears, and an ornate manner of speaking thick with literary allusions, philosophical puzzles, and a soft "fufu" behind her sleeve. When people cannot find her in her suite, they check the [[school_library|Great Library]] first.
 
-She leads Sanctus, one of Trinity's three old factions, sitting beside [[nagisa-kirifuji|Nagisa Kirifuji]] of Filius and [[mika-misono|Mika Misono]] of Pater. Trinity knows her as pedantic, hard to please, and famous both for foreseeing what others could not and for returning endlessly to the [[seven_koans]], especially the fifth.
+She leads Sanctus, one of Trinity's three old factions, sitting beside [[nagisa-kirifuji|Kirifuji Nagisa]] of Filius and [[mika-misono|Misono Mika]] of Pater. Trinity knows her as pedantic, hard to please, and famous both for foreseeing what others could not and for returning endlessly to the [[seven_koans]], especially the fifth.
 
 For much of the [[eden_treaty_crisis]], she was officially away ill; in truth she survived an assassination attempt and remains physically frail. Since returning to the Tea Party table, however, students have caught sight of a far more capricious, childish Seia: one who bickers openly with Mika, drives herself around Kivotos rather than waiting for an official car, and turns up where nobody expected her.
 

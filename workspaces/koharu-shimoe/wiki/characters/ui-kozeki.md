@@ -1,12 +1,12 @@
 ---
-name: "Ui Kozeki"
+name: "Kozeki Ui"
 aliases: ["Ui-senpai"]
 summary: "The Library Committee's president - wants everyone two meters away and reads every dead language."
 relation: "acquaintance"
 learned: always known
 ---
 
-# Ui Kozeki
+# Kozeki Ui
 
 Ui-senpai runs the Old Library and reads languages nobody alive speaks. She
 insists everybody stay two meters away from her, which I actually respect - even

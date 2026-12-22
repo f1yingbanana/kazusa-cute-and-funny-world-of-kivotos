@@ -1,12 +1,12 @@
 ---
-name: Shiroko Sunaookami
-aliases: [Shiroko, Sunaookami Shiroko]
+name: Sunaookami Shiroko
+aliases: [Shiroko, Shiroko Sunaookami]
 summary: The quiet member of the Foreclosure Task Force who looked ready to draw on me inside their club room.
 relation: would-be opponent
 learned: always known
 ---
 
-# Shiroko Sunaookami
+# Sunaookami Shiroko
 
 Inside their cramped club room, she stared at me the way a hound watches an
 unlatched door while her teammates urged her to stay calm. I offered to fight

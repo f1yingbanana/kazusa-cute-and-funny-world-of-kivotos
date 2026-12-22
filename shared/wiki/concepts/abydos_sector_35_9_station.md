@@ -38,6 +38,6 @@ hunting treasure and nearly got lost in a sandstorm.
 During the [[abydos_train_cannon_affair|Train Cannon Affair]] the control room
 was opened with Nonomi's card, trains left for the Valley, and the
 [[foreclosure_task_force]] and Sensei walked in for an hour after their train
-was wrecked. On the way back [[hina-sorasaki|Hina Sorasaki]] was waiting here
+was wrecked. On the way back [[hina-sorasaki|Sorasaki Hina]] was waiting here
 for Hoshino; their fight wrecked the control room and carried on aboard a
 train to Great Oasis Station.

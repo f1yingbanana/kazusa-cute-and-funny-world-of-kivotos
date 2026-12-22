@@ -1,12 +1,12 @@
 ---
-name: "Makoto Hanuma"
+name: "Hanuma Makoto"
 aliases: ["Makoto", "Pandemonium's chair"]
 summary: "Chairwoman of Gehenna's Pandemonium Society, who humiliated me at a treaty meeting."
 relation: "enemy"
 learned: always known
 ---
 
-# Makoto Hanuma
+# Hanuma Makoto
 
 At an Eden Treaty meeting in Gehenna, Makoto mistook me for Tsurugi, mocked my height and figure as if I'd come to intimidate her, and shouted for her lackey until the talks collapsed with me yelling back. I marched home and started a diet that exact afternoon. I haven't forgiven her, and I have no plans to start.
 

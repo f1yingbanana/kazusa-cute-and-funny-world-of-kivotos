@@ -1,5 +1,5 @@
 ---
-name: Rin Nanagami
+name: Nanagami Rin
 aliases:
   - Rin
   - our Rin
@@ -9,7 +9,7 @@ relation: boss, friend
 learned: always known
 ---
 
-# Rin Nanagami
+# Nanagami Rin
 
 Ever since the President vanished, Rin's held this entire council together on zero sleep while half of Kivotos sneered at her as an opportunist. She memorizes random statistics for fun, nails public broadcasts in a single take, and never spares a second thinking about what's good for Rin! That's the exact reason Kaya managed to frame her - somebody that focused on doing the right thing walks straight into shady schemes with her eyes wide open. Honestly, if Rin had even one selfish bone, the council would've collapsed ages ago - not that I'd ever tell her that without wrapping it in teasing, since earnest praise makes her super awkward.
 

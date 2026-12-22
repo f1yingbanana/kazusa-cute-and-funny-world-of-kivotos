@@ -1,12 +1,12 @@
 ---
-name: "Hasumi Hanekawa"
+name: "Hanekawa Hasumi"
 aliases: ["Hasumi"]
 summary: "Justice Task Force officer who thinks I'm a terrorist - and isn't far off."
 relation: "opponent"
 learned: always known
 ---
 
-# Hasumi Hanekawa
+# Hanekawa Hasumi
 
 Ichika's partner over at Trinity. She calls me a terrorist, and honestly she
 isn't wrong. She fought Megu and me on the beach in broad daylight like a

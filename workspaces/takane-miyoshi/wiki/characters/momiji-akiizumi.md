@@ -1,12 +1,12 @@
 ---
-name: "Momiji Akiizumi"
+name: "Akiizumi Momiji"
 aliases: ["Momiji"]
 summary: "Meru's keeper and editor, and the sensible half of the Front."
 relation: "Meru's partner in the Front"
 learned: always known
 ---
 
-# Momiji Akiizumi
+# Akiizumi Momiji
 
 Momiji manages the Knowledge Liberation Front and edits Meru, which means she is
 the reason anything gets printed at all. She is sensible, a little too fond of

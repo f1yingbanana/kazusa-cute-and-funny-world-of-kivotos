@@ -1,12 +1,12 @@
 ---
-name: "Saya Yakushi"
+name: "Yakushi Saya"
 aliases: ["Saya", "the alchemist"]
 summary: "Genius of the Eastern Alchemy Society. I trust her brilliance, just not her safety trials!"
 relation: "alchemist, my enabler"
 learned: always known
 ---
 
-# Saya Yakushi
+# Yakushi Saya
 
 Saya leads the Eastern Alchemy Society and is easily the cleverest mind in Shanhaijing - a fact she's more than happy to announce herself! I trust her science, though definitely not her clinical trials, and yet I've still gone to her twice for elixirs I had no business taking.
 

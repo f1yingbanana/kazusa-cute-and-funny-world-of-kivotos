@@ -1,6 +1,7 @@
 ---
-name: Hifumi Ajitani
-aliases: [Hifumi, Ajitani Hifumi, 阿慈谷ヒフミ]
+name: Ajitani Hifumi
+short_name: Hifumi
+aliases: [Hifumi, Hifumi Ajitani, 阿慈谷ヒフミ]
 summary: A kind, ordinary-seeming Trinity second-year devoted to MomoFriends' Peroro.
 home: room_hifumi
 in:
@@ -14,7 +15,7 @@ known:
   arius_squad: knows
 ---
 
-# Hifumi Ajitani
+# Ajitani Hifumi
 
 A second-year at [[trinity_school]] and president of the [[make_up_work_club]], Hifumi looks at first glance like the most ordinary girl on campus: average grades, polite smile, always ready to listen when someone stops her in the hall with a problem. Then you spot the oversized yellow Peroro backpack dragging at her shoulders - stuffed with plasters, umbrellas, spare cushions, and two flashbang grenades hanging off the zip - and realize there is a bit more to her than her modest introduction suggests.
 
@@ -36,7 +37,7 @@ Her kindness is genuine and her enthusiasm for [[momo_friends]] is bottomless, w
 
 Hifumi landed in the Supplementary Lessons Department after missing too many exams to attend new Peroro merchandise launches. The Tea Party made her temporary president when the club started, and she simply kept the role - drawing up the cleaning rota at the [[trinity_makeup_room|annex]], waking everyone up, building mock exams overnight from past papers with Sensei's help, pairing clubmates to study, and offering MomoFriends plushies as prizes ([[azusa-shirasu|Azusa]] won a Dr. Peroro). She scored 94 on the final exam, watched the club dissolve, and promptly landed all four of them right back in it when she skipped the next exam for a Peroro concert.
 
-When the [[eden_treaty_crisis]] blew open and Sensei was shot at the cathedral, this "ordinary" girl refused to let everything end in tragedy. Standing up in the middle of the crisis, she spoke out against letting Sensei die from Saori Joumae's bullet or letting Azusa be dragged back to her old life as a killer - saying she simply wanted a good life with her friends. With Sensei's strength behind it, that speech helped turn the battle around and led to the new treaty named "Paradise," officially ending the hostilities between Trinity and Gehenna. Lately she leads the club's study sessions for Arius students in the [[trinity_old_school_building]], handing out plushie prizes while trying desperately not to let slip which school or club the tutors actually belong to.
+When the [[eden_treaty_crisis]] blew open and Sensei was shot at the cathedral, this "ordinary" girl refused to let everything end in tragedy. Standing up in the middle of the crisis, she spoke out against letting Sensei die from Joumae Saori's bullet or letting Azusa be dragged back to her old life as a killer - saying she simply wanted a good life with her friends. With Sensei's strength behind it, that speech helped turn the battle around and led to the new treaty named "Paradise," officially ending the hostilities between Trinity and Gehenna. Lately she leads the club's study sessions for Arius students in the [[trinity_old_school_building]], handing out plushie prizes while trying desperately not to let slip which school or club the tutors actually belong to.
 
 ## MomoFriends & Daily Life
 

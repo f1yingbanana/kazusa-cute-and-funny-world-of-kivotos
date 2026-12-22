@@ -1,12 +1,12 @@
 ---
-name: "Hina Sorasaki"
+name: "Sorasaki Hina"
 aliases: ["the Chairwoman", "the Prefect Team chairwoman"]
 summary: "Don't say her name. Please. I'm begging you."
 relation: "nightmare"
 learned: always known
 ---
 
-# Hina Sorasaki
+# Sorasaki Hina
 
 We don't... we don't say that name in hideout eighty-six. Or any of the
 others. I can talk circles around anybody in [[kivotos_overview]], except she

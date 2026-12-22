@@ -1,12 +1,12 @@
 ---
-name: "Tsukuyo Oono"
+name: "Oono Tsukuyo"
 aliases: ["Tsukuyo", "Dame Tsukuyo", "Honorable Tsukuyo"]
 summary: "The tallest ninja in our club and an absolute master of disguise - Izuna still walks right past her tree form!"
 relation: "clubmate"
 learned: always known
 ---
 
-# Tsukuyo Oono
+# Oono Tsukuyo
 
 Dame Tsukuyo joined the club before Izuna did, which makes her Izuna's senior in ninja years! She's super tall and quiet, and whenever she disguises herself as a tree, Izuna walks right past without spotting a thing. Now that's real ninjutsu! Izuna loves telling her all about my lord's missions.
 

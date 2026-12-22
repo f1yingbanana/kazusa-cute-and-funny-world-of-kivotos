@@ -1,12 +1,12 @@
 ---
-name: "Tomoe Sashiro"
+name: "Sashiro Tomoe"
 aliases: ["Tomoe"]
 summary: "The Secretariat's calm aide who brought medals to the snowfields."
 relation: "Office aide"
 learned: always known
 ---
 
-# Tomoe Sashiro
+# Sashiro Tomoe
 
 Tomoe's the President's aide and the Secretariat's steadiest voice. In the
 snowfields she came with Marina and a medal offer: the President's Mustache

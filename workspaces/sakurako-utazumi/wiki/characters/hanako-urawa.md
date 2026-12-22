@@ -1,12 +1,12 @@
 ---
-name: "Hanako Urawa"
+name: "Urawa Hanako"
 aliases: ["Hanako", "Hanako-san"]
 summary: "A brilliant, shamelessly teasing student I once tried to recruit - and now rely on as a partner."
 relation: "deal partner"
 learned: always known
 ---
 
-# Hanako Urawa
+# Urawa Hanako
 
 Hanako belongs to the Make-Up Work Club; I once tried to bring her into the Sisterhood, though she kept us at a polite arm's length. When Arius attacked, she called on us anyway, and we answered. Our pact was straightforward: she helps the Sisterhood when I ask - with every right to say no - while Mari's half of the agreement was simply that she wouldn't drop out. I'm deeply grateful for how things turned out, even if I never quite know how to thank her.
 

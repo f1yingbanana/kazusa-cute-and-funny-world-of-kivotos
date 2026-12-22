@@ -31,8 +31,8 @@ in.
 During a Lantern Festival they twisted the district's rumors and let loose
 dangerous spirits ([[hyakkiyako_phantom_fables]]). Each carries a tome of
 phantom tales ([[phantom_tomes]]). In the [[great_snowfield]], Kokuriko took
-Ayame Nanakado, the Hyakkaryouran's former president, while
-[[nagusa-goryou|Nagusa Goryou]] watched and could not stop her. It later came
+Nanakado Ayame, the Hyakkaryouran's former president, while
+[[nagusa-goryou|Goryou Nagusa]] watched and could not stop her. It later came
 out that Ayame had gone willingly: she turned on Hyakkiyako of her own will,
 out of a hatred she had kept hidden for years under the perfect mask of the
 president. The public was told that the attacker was a Nature's Beauty fake.

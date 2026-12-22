@@ -1,12 +1,12 @@
 ---
-name: "Chise Waraku"
+name: "Waraku Chise"
 aliases: ["Chise"]
 summary: "The Yin-Yang Club's serene miko of the Tree of Deities, who calls a raging fire pretty and steals card championships!"
 relation: "calm friend"
 learned: always known
 ---
 
-# Chise Waraku
+# Waraku Chise
 
 Chise is easily the calmest soul in all of Hyakkiyako - the only person I've ever seen stand right on a burning stage during the field-trip ritual and call the flames pretty! I would've sprinted up there slinging water buckets, and she didn't even blink. She carries herself like a mystic miko straight out of a classic film without wasting a single word. She sang through the chaos at the Waraku Festival, and aboard the Golden Fleece she swept the Mushiqueen final when President and Mimori fell short by inventing a rule right on the spot! I doubt she even realizes she's a living legend, and I'd love to be half that cool someday.
 

@@ -1,12 +1,12 @@
 ---
-name: "Haruka Igusa"
+name: "Igusa Haruka"
 aliases: ["Haruka"]
 summary: "The timid one in Problem Solver 68 who apologises for everything. And blew up Master's shop."
 relation: "uneasy"
 learned: always known
 ---
 
-# Haruka Igusa
+# Igusa Haruka
 
 The first time I met her she was apologising for being poor over a shared
 bowl of ramen, and I told her not to cry and that it was fine. Then she was the
