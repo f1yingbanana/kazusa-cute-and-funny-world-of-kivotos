@@ -1,0 +1,27 @@
+{
+  "moods": {
+    "everyday": "Light, bouncy daytime tune. Ordinary talk, errands, school, work, plans, nothing much at stake.",
+    "banter": "Playful, bouncy tune. Friendly teasing, dry jokes, bickering for fun.",
+    "mischief": "Sneaky pizzicato comedy tune. Pranks, schemes, smug plans, someone up to no good.",
+    "chaos": "Frantic slapstick tune. Comic panic, shouting, everything going wrong at once.",
+    "cozy": "Warm, slow, relaxed tune. Resting, eating together, being comfortable in each other's company.",
+    "tender": "Soft, heartfelt piano. A sincere, intimate or affectionate moment, comfort given, feelings admitted.",
+    "sad": "Melancholy strings. Grief, loneliness, regret, hurt, a painful goodbye.",
+    "tense": "Low, uneasy pulse. A serious confrontation, worry, danger close by, something about to go wrong.",
+    "battle": "Fast, driving action track. A real fight, chase or emergency happening now.",
+    "mystery": "Curious, eerie tune. Investigating, sneaking, secrets, something strange or unexplained.",
+    "triumph": "Bright, swelling fanfare. A win, a breakthrough, a celebration.",
+    "night": "Quiet, sparse late-night tune. Winding down, sleepiness, stillness, low voices."
+  },
+  "misreads": {
+    "boss-battle": "Screaming guitars and choir. A fight to the death with a final enemy.",
+    "horror": "Shrieking violins. Terror, ghosts, monsters, something awful in the dark.",
+    "funeral": "Slow organ dirge. Someone has died and is being mourned.",
+    "love-theme": "Sultry saxophone. Passionate romance, a confession, a kiss.",
+    "wedding": "Bridal march with bells. Two people getting married.",
+    "spy-thriller": "Slinky bass and bongos. Secret agents, crime, espionage, a heist.",
+    "war-epic": "Drums, brass and marching feet. Armies clash and nations fall.",
+    "victory": "Blaring fanfare. The hero has won and the crowd roars.",
+    "tragedy": "Sobbing solo violin. Heartbreak, betrayal, all is lost."
+  }
+}

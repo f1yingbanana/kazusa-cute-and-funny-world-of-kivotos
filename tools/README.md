@@ -13,6 +13,7 @@ build them from any source is Kazusa's guide: the `kazusa` skill's
 | --------- | ------------------------------------------------- | --------------------------------- |
 | `art/`    | Stickers, portraits, backdrops                    | `art-sources/portraits/`, `art-sources/backdrops/` |
 | `voices/` | Each character's recording and ElevenLabs voice   | `art-sources/voices/`             |
+| `music/`  | Scene music, original tracks (`shared/music/`)    | `.cache/music/` (raw takes)       |
 | `story/`  | The lore update (World Wiki and character wikis) | `story-sources/` (read its README) |
 | `vectors/` | The World Wiki's shipped search vectors         | none                              |
 
@@ -25,6 +26,7 @@ git too, so a re-run fetches only what is missing:
   `--cache ~/.cache/kazusa-art`).
 - `.cache/voices/`: voice clips, ElevenLabs tries, the speaker models and the
   Python venv.
+- `.cache/music/`: each track as ElevenLabs made it, before mastering.
 - `~/.cache/kazusa-wiki/`: the wiki's 8,881 articles and the lore update's
   working folder.
 
