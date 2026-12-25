@@ -1,5 +1,6 @@
 ---
 name: Utaha Shiraishi
+short_name: Utaha
 aliases: [Shiraishi Utaha, 白石 ウタハ, Meister Utaha, Utaha-senpai]
 home: room_utaha
 summary: The perfectionist meister heading Millennium's Engineering Department, maker of the Thundergun turrets.

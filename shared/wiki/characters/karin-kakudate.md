@@ -1,5 +1,6 @@
 ---
 name: Karin Kakudate
+short_name: Karin
 aliases: [Zero-Two, カリン, 角楯 カリン]
 home: room_karin
 summary: A tall, serious sniper of Millennium's Cleaning & Clearing who hits impossible shots without math - and nearly fails math in class.

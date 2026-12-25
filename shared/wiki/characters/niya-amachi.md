@@ -1,5 +1,6 @@
 ---
 name: Niya Amachi
+short_name: Niya
 aliases: [Niya, Amachi Niya, 天地 ニヤ, the Non-Working President]
 summary: President of Hyakkiyako's Yin-Yang Club, the laid-back schemer at the center of the academy's politics.
 home: room_niya

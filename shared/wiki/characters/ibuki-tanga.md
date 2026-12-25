@@ -1,5 +1,6 @@
 ---
 name: Ibuki Tanga
+short_name: Ibuki
 aliases: [Ibuki, Professor Ibuki, イブキ, 丹花イブキ]
 summary: The youngest member of Gehenna's Pandemonium Society, an eleven-year-old who is the whole academy's beloved mascot.
 home: room_ibuki

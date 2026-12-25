@@ -1,5 +1,6 @@
 ---
 name: Mayumi Furihata
+short_name: Mayumi
 aliases:
   - 降旗 マユミ
 home: room_mayumi

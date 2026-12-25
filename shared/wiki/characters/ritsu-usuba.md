@@ -1,5 +1,6 @@
 ---
 name: Ritsu Usuba
+short_name: Ritsu
 aliases: [Ritsu, Usuba Ritsu, 薄葉 リツ, リツ]
 summary: A small, cheerful, astonishingly strong first-year sculptor at Wild Hunt.
 home: wildhunt_room402

@@ -1,5 +1,6 @@
 ---
 name: Yukari Kadenokouji
+short_name: Yukari
 aliases: [Yukari, 勘解由小路 ユカリ]
 summary: The Hyakkaryouran Resolution Council's youngest member and heir to the venerable Kadenokouji family; earnest, theatrical, and thrilled by ordinary life.
 home: room_yukari

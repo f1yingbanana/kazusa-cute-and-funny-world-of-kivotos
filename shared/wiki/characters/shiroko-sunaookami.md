@@ -1,5 +1,6 @@
 ---
 name: Shiroko Sunaookami
+short_name: Shiroko
 aliases: [Sunaookami Shiroko, 砂狼シロコ]
 summary: A quiet, wolf-eared second-year at Abydos High School who rides everywhere by bike.
 home: room_shiroko

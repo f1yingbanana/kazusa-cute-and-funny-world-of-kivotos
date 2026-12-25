@@ -1,5 +1,6 @@
 ---
 name: Juri Ushimaki
+short_name: Juri
 aliases: [Juri, ジュリ, 牛牧ジュリ]
 summary: Fuuka's tall, eager helper in Gehenna's School Lunch Club, whose cooking goes wrong in spectacular ways.
 home: room_juri

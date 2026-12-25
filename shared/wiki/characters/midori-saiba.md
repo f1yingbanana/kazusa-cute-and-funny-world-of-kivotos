@@ -1,5 +1,6 @@
 ---
 name: Midori Saiba
+short_name: Midori
 aliases: [Saiba Midori, 才羽 ミドリ, Mido]
 home: room_saiba_twins
 summary: The quieter Saiba twin, illustrator and deadline-keeper of Millennium's Game Development Department.

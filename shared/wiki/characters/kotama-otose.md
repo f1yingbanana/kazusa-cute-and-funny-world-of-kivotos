@@ -1,5 +1,6 @@
 ---
 name: Kotama Otose
+short_name: Kotama
 aliases: [Kotama, Otose Kotama, 音瀬コタマ]
 home: room_kotama
 summary: A shy Veritas member at Millennium who specializes in radio and listening devices.

@@ -1,5 +1,6 @@
 ---
 name: Nodoka Amami
+short_name: Nodoka
 summary: "A suspended stargazer of [[special_class_227]] who watches the world through a giant telescope."
 in:
   special_class_227: close

@@ -1,5 +1,6 @@
 ---
 name: Shimiko Endou
+short_name: Shimiko
 aliases: [Endou Shimiko, 円堂シミコ, シミコ]
 summary: A cheerful, bookish first-year of Trinity's Library Committee who recommends books to everyone she meets.
 home: room_shimiko

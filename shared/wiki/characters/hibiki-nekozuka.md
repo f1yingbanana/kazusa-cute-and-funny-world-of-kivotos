@@ -1,5 +1,6 @@
 ---
 name: Hibiki Nekozuka
+short_name: Hibiki
 aliases: [Nekozuka Hibiki, 猫塚 ヒビキ, ヒビキ, Hibiki-chan]
 home: room_hibiki
 summary: A shy first-year inventor of Millennium's Engineering Department whose creations always hide a strange extra feature.

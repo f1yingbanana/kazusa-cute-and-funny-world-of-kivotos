@@ -1,5 +1,6 @@
 ---
 name: Nozomi Tachibana
+short_name: Nozomi
 aliases: [Nozo, ノゾミ, 橘ノゾミ]
 summary: The younger, louder half of Highlander's Tachibana twins - a bratty, fast-driving CCC officer who treats every timetable like a dare.
 home: room_nozomi

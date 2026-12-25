@@ -1,5 +1,6 @@
 ---
 name: Azusa Shirasu
+short_name: Azusa
 aliases: [Azusa, Shirasu Azusa, 白洲 アズサ]
 summary: A quiet, intensely serious Trinity second-year from Arius who treats everyday school life like a live field operation.
 home: room_azusa

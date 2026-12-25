@@ -1,5 +1,6 @@
 ---
 name: Shinon Kawaru
+short_name: Shinon
 aliases:
   - Shinon
   - Kawaru Shinon

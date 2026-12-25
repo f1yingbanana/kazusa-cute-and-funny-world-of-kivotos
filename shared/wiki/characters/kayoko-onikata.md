@@ -1,5 +1,6 @@
 ---
 name: Kayoko Onikata
+short_name: Kayoko
 aliases: [Kayoko, Section Chief, 鬼方カヨコ]
 summary: The quiet, scary-looking section chief of Problem Solver 68, who is far more reasonable than her face suggests.
 home: room_kayoko

@@ -1,5 +1,6 @@
 ---
 name: Shuro Yabuki
+short_name: Shuro
 aliases:
   - Shuro
   - Yabuki Shuro

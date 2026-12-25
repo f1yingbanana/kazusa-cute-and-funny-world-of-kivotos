@@ -1,5 +1,6 @@
 ---
 name: Hoshino Takanashi
+short_name: Hoshino
 aliases: [Takanashi Hoshino, 小鳥遊 ホシノ]
 summary: A sleepy third-year at Abydos High School who chairs its Foreclosure Task Force. Since the Train Cannon Affair she is also Abydos's Student Council President.
 home: room_hoshino

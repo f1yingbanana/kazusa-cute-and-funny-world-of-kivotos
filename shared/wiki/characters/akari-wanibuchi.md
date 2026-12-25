@@ -1,5 +1,6 @@
 ---
 name: Akari Wanibuchi
+short_name: Akari
 aliases: [Akari, Wanibuchi, アカリ, 鰐渕アカリ, the champion]
 summary: A tall, smiling Gehenna third-year with a bottomless appetite who eats - and blows things up - with the Gourmet Research Society.
 home: room_akari

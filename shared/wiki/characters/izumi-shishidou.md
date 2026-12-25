@@ -1,5 +1,6 @@
 ---
 name: Izumi Shishidou
+short_name: Izumi
 aliases: [Izumi, イズミ, 獅子堂イズミ, 獅子堂 イズミ]
 summary: A bubbly Gourmet Research Society member at Gehenna who will eat anything - the stranger, the better.
 home: room_izumi

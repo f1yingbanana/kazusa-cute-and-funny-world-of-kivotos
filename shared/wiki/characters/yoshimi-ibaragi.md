@@ -1,5 +1,6 @@
 ---
 name: Yoshimi Ibaragi
+short_name: Yoshimi
 aliases:
   - yoshimi-ibaragi
   - 伊原木 ヨシミ

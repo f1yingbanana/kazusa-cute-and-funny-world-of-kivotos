@@ -1,5 +1,6 @@
 ---
 name: Noa Ushio
+short_name: Noa
 aliases: [Ushio Noa, 生塩 ノア]
 home: room_noa
 summary: Seminar's calm secretary at Millennium, who remembers everything and writes it all down to the second.

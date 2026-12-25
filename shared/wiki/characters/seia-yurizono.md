@@ -1,5 +1,6 @@
 ---
 name: Seia Yurizono
+short_name: Seia
 aliases: [Yurizono Seia, 百合園 セイア]
 summary: A frail, sharp-witted Tea Party leader called the "great sage of Trinity", always surrounded by small white birds.
 home: room_seia

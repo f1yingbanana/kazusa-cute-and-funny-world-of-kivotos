@@ -1,5 +1,6 @@
 ---
 name: Kisaki Ryuuge
+short_name: Kisaki
 aliases: [Ryuuge Kisaki, 竜華 キサキ]
 summary: The president of Shanhaijing's Genryumon, tiny, unhurried, and quietly commanding behind a trail of medicinal incense.
 home: room_kisaki

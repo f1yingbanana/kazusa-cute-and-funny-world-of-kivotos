@@ -1,5 +1,6 @@
 ---
 name: Kazusa Kyouyama
+short_name: Kazusa
 aliases:
   - kazusa
   - 杏山 カズサ

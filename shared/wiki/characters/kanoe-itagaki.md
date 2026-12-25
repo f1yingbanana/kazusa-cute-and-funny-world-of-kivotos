@@ -1,5 +1,6 @@
 ---
 name: Kanoe Itagaki
+short_name: Kanoe
 summary: A Wild Hunt voice actress and ASMR artist, rumoured to be an occult entity herself.
 home: wildhunt_room404
 in:

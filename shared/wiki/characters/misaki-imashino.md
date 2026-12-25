@@ -1,5 +1,6 @@
 ---
 name: Misaki Imashino
+short_name: Misaki
 aliases: [Imashino Misaki, 戒野 ミサキ]
 summary: A withdrawn, blunt Arius Squad member who says little and expects the worst.
 known:

@@ -1,5 +1,6 @@
 ---
 name: Kaya Shiranui
+short_name: Kaya
 aliases:
   - Kaya
   - 不知火 カヤ

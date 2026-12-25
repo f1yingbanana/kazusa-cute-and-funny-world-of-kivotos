@@ -1,5 +1,6 @@
 ---
 name: Junko Akashi
+short_name: Junko
 aliases: [Junko, ジュンコ, 赤司ジュンコ]
 summary: A hot-tempered Gourmet Research Society first-year at Gehenna who just wants to eat in peace and never quite gets to.
 home: room_junko

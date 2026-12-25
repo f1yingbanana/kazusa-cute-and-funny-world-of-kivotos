@@ -1,5 +1,6 @@
 ---
 name: Manami Uruwashi
+short_name: Manami
 aliases:
   - Uruwashi Manami
   - the Assembly President

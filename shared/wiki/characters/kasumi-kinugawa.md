@@ -1,5 +1,6 @@
 ---
 name: Kasumi Kinugawa
+short_name: Kasumi
 aliases: [Kasumi, Kinugawa Kasumi, 鬼怒川カスミ, Miss Wahaha]
 summary: The wanted, smooth-talking president of Gehenna's Hot Spring Development Department, who blasts craters wherever her nose smells hot water.
 home: kasumi_hideout_86

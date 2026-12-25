@@ -1,5 +1,6 @@
 ---
 name: Aoba Utsumi
+short_name: Aoba
 aliases:
   - Aoba
   - 内海 アオバ

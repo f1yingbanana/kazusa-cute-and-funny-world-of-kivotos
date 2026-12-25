@@ -1,5 +1,6 @@
 ---
 name: Tsubaki Kasuga
+short_name: Tsubaki
 aliases: [Tsubaki, the Sleeping Beauty, 春日ツバキ]
 summary: The napping president of Hyakkiyako's Etiquette Training Society, known across Kivotos as the Sleeping Beauty.
 home: room_tsubaki

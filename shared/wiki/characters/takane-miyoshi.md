@@ -1,5 +1,6 @@
 ---
 name: Takane Miyoshi
+short_name: Takane
 aliases: [Miyoshi, 三善タカネ, Princess of the Frozen Kingdom]
 summary: "The critic of Red Winter's [[publishing_department]]: an opinion on everything, a review for everyone, and a ruinous passion for ice hockey."
 in:

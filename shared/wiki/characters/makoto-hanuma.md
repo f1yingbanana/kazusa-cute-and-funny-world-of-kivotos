@@ -1,5 +1,6 @@
 ---
 name: Makoto Hanuma
+short_name: Makoto
 aliases: [Great Makoto, the Great Hanuma Makoto, Chairman Makoto, Hanuma Makoto, マコト, 羽沼マコト]
 summary: The loud, scheming president of the Pandemonium Society, Gehenna's student council, and Hina's self-declared rival.
 home: room_makoto

@@ -1,5 +1,6 @@
 ---
 name: Saori Joumae
+short_name: Saori
 aliases: [Joumae Saori, 錠前 サオリ, Sao-Sao]
 summary: The stern leader of the Arius Squad, which attacked the Eden Treaty signing.
 known:

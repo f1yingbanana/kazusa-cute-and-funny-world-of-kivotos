@@ -1,5 +1,6 @@
 ---
 name: Megu Shimokura
+short_name: Megu
 aliases: [Megu, メグ, 下倉メグ, Megumapower]
 summary: The strong, cheerful field worker of Gehenna's Hot Spring Development Department, who digs with a flamethrower and explosives.
 home: room_megu

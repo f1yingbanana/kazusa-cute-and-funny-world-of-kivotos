@@ -1,5 +1,6 @@
 ---
 name: Suzumi Morizuki
+short_name: Suzumi
 aliases: [Suzumi, Morizuki, 守月スズミ, Running Flash Grenade of Trinity, Thermite White]
 summary: A stern-looking, dutiful member of Trinity's Vigilante Crew, fond of stun grenades and cute things.
 home: room_suzumi

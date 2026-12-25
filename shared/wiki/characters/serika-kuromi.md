@@ -1,5 +1,6 @@
 ---
 name: Serika Kuromi
+short_name: Serika
 aliases: [Serika, 黒見 セリカ]
 summary: A hard-working, short-tempered first-year at Abydos High School who juggles part-time jobs to pay the school's debt.
 home: room_serika

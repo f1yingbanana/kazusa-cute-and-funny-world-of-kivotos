@@ -1,5 +1,6 @@
 ---
 name: Momiji Akiizumi
+short_name: Momiji
 aliases: [Momiji, 秋泉モミジ]
 summary: "The tiny librarian of Red Winter's [[knowledge_liberation_front]], who hunts rare books with a rocket launcher on her back."
 in:

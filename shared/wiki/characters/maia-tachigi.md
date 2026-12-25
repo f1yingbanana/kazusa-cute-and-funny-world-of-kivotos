@@ -1,5 +1,6 @@
 ---
 name: Maia Tachigi
+short_name: Maia
 aliases:
   - Maia
   - 立木 マイア

@@ -1,5 +1,6 @@
 ---
 name: Nonomi Izayoi
+short_name: Nonomi
 aliases: [Izayoi Nonomi, 十六夜 ノノミ]
 summary: A cheerful, very rich second-year at Abydos High School who carries a minigun and a bag of snacks.
 home: room_nonomi

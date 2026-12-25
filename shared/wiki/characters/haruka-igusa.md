@@ -1,5 +1,6 @@
 ---
 name: Haruka Igusa
+short_name: Haruka
 aliases: [Igusa Haruka, 伊草 ハルカ, Haruka]
 summary: A shy, apologetic first-year of Problem Solver 68 who is devoted to Aru and carries explosives everywhere.
 home: room_haruka

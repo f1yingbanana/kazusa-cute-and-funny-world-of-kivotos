@@ -1,5 +1,6 @@
 ---
 name: Doda Meitaro
+short_name: Meitaro
 aliases: []
 summary: A well-dressed art dealer with a mansion and courtly manners, whose secret auction of stolen art was broken up; he was handed over to Valkyrie.
 in: {}

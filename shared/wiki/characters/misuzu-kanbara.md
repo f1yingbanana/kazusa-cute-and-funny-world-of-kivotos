@@ -1,5 +1,6 @@
 ---
 name: Misuzu Kanbara
+short_name: Misuzu
 aliases:
   - Misuzu
   - Suzu-chan

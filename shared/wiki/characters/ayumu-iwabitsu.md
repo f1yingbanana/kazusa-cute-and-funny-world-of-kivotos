@@ -1,5 +1,6 @@
 ---
 name: Ayumu Iwabitsu
+short_name: Ayumu
 aliases:
   - Ayumu
   - 岩櫃 アユム

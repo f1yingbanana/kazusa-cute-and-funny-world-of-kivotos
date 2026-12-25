@@ -1,5 +1,6 @@
 ---
 name: Maki Konuri
+short_name: Maki
 aliases: [Maki, 小塗マキ, Konuri Maki]
 home: room_maki
 summary: A red-haired Veritas hacker and graffiti artist at Millennium who can't leave a gray wall alone.

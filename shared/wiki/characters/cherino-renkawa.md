@@ -1,5 +1,6 @@
 ---
 name: Cherino Renkawa
+short_name: Cherino
 aliases: [Renkawa Cherino, 連河チェリノ, President Cherino, Great Leader, Red Dictator]
 summary: "The tiny, mustached president of [[red_winter_school]], overthrown almost every week and always back in charge."
 known:

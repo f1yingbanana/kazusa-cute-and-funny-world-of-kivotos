@@ -1,5 +1,6 @@
 ---
 name: Anna Niki
+short_name: Anna
 aliases: [Anna, 仁木 アンナ]
 summary: "The engineer who represents [[red_winter_special_class_183]], proud of the medal she still wears."
 in:

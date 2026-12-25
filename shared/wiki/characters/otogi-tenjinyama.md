@@ -1,5 +1,6 @@
 ---
 name: Otogi Tenjinyama
+short_name: Otogi
 aliases: [Otogi, FOX 4, オトギ, 天神山 オトギ]
 summary: FOX Platoon's sniper, a sociable SRT third-year who likes her targets to know she is watching.
 home: room_otogi

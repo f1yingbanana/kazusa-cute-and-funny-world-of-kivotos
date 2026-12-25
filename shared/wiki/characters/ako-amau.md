@@ -1,5 +1,6 @@
 ---
 name: Ako Amau
+short_name: Ako
 aliases: [Amau Ako, 天雨 アコ, "Hina's Pet"]
 summary: The sharp-tongued administrator of Gehenna's Prefect Team, fiercely devoted to its chair, Hina.
 home: room_ako

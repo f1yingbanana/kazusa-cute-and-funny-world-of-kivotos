@@ -1,5 +1,6 @@
 ---
 name: Michiru Chidori
+short_name: Michiru
 aliases: [Chidori Michiru, 千鳥 ミチル]
 summary: Theatrical third-year president of Hyakkiyako's unofficial Ninjutsu Research Department, determined to prove ninjas are cool via her video channel.
 home: room_michiru

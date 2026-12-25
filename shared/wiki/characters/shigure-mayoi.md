@@ -1,5 +1,6 @@
 ---
 name: Shigure Mayoi
+short_name: Shigure
 aliases: [Shigure, シグレ, 間宵シグレ, Mayoi Shigure]
 summary: "A laid-back survivalist of [[special_class_227]] who makes homemade drinks and looks after her friend Nodoka."
 in:

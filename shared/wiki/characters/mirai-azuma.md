@@ -1,5 +1,6 @@
 ---
 name: Mirai Azuma
+short_name: Mirai
 aliases:
   - Mirai
   - 東 ミライ

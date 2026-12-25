@@ -1,5 +1,6 @@
 ---
 name: Goro Kamejima
+short_name: Goro
 aliases: []
 summary: The boss of the Kurokame Gang, who ran the Daikichiden New Year festival as a front and was arrested when his own boasts went on air.
 in:

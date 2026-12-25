@@ -1,5 +1,6 @@
 ---
 name: Hina Sorasaki
+short_name: Hina
 aliases: [Sorasaki Hina, 空崎 ヒナ]
 summary: The small, formidable chairwoman of Gehenna's Prefect Team - feared as a one-woman army across Kivotos, and quietly exhausted behind the armband.
 home: hina_office

@@ -1,5 +1,6 @@
 ---
 name: Wakamo Kosaka
+short_name: Wakamo
 aliases: [Wakamo, the Fox of Calamity, 災厄の狐, 狐坂ワカモ]
 summary: The Fox of Calamity, a suspended Hyakkiyako student and one of the Seven Prisoners, infamous across Kivotos for theatrical destruction and fierce, single-minded devotion to Sensei.
 known:

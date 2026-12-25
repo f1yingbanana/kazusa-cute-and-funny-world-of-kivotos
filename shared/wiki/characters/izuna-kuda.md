@@ -1,5 +1,6 @@
 ---
 name: Izuna Kuda
+short_name: Izuna
 aliases: [Kuda Izuna, 久田 イズナ]
 summary: A cheerful first-year fox girl at Hyakkiyako who trains nonstop to become the greatest ninja in Kivotos.
 home: room_izuna

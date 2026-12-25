@@ -1,5 +1,6 @@
 ---
 name: Yuzu Hanaoka
+short_name: Yuzu
 aliases: [Yuzu, UZ, UZQueen, ユズ, the Queen, Miss Forehead]
 home: gdd_locker
 summary: The painfully shy president of Millennium's Game Development Department - a hidden arcade legend who lives inside a locker.

@@ -1,5 +1,6 @@
 ---
 name: Asuna Ichinose
+short_name: Asuna
 aliases: [Asuna, Zero-One, 01, アスナ, 一之瀬アスナ]
 home: room_asuna
 summary: A cheerful, impossibly lucky maid of Millennium's Cleaning & Clearing who calls Sensei "Master".

@@ -1,5 +1,6 @@
 ---
 name: Nagisa Kirifuji
+short_name: Nagisa
 aliases: [Kirifuji Nagisa, Nagi, 桐藤ナギサ]
 summary: The composed host of Trinity's Tea Party, politically razor-sharp, fiercely loyal beneath the porcelain manners, and devoted to fine black tea.
 home: room_nagisa

@@ -1,5 +1,6 @@
 ---
 name: Shizuko Kawawa
+short_name: Shizuko
 aliases: [Shizuko, Kawawa Shizuko, 河和シズコ]
 summary: Sharp-minded president of Hyakkiyako's Festival Operations Department and the charming poster girl running the Momoyodou tea house.
 home: room_shizuko

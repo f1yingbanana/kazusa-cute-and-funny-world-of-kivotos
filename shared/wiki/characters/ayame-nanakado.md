@@ -1,5 +1,6 @@
 ---
 name: Ayame Nanakado
+short_name: Ayame
 aliases:
   - 七稜 アヤメ
 home: room_ayame

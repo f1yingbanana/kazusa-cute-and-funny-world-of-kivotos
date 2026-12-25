@@ -1,5 +1,6 @@
 ---
 name: Date Meowru
+short_name: Meowru
 aliases:
   - Date Meowsamune
 summary: Ousted Hyakkiyako merchants' guild president and back-alley schemer who hired the Mouryo to wreck the Cherry Blossom Festival and later led Kurokame Gang remnants at a rigged summer resort.

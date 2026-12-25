@@ -1,5 +1,6 @@
 ---
 name: Yukino Shichido
+short_name: Yukino
 aliases:
   - Yukino
   - 七度 ユキノ

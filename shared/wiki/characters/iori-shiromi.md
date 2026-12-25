@@ -1,5 +1,6 @@
 ---
 name: Iori Shiromi
+short_name: Iori
 summary: The fast, sharp-tongued field captain of Gehenna's Prefect Team, who runs down rule-breakers with her rifle.
 home: room_iori
 in:

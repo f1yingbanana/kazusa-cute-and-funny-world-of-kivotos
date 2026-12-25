@@ -1,5 +1,6 @@
 ---
 name: Ichika Nakamasa
+short_name: Ichika
 aliases: [Ichika, Nakamasa Ichika, 仲正イチカ]
 summary: An easygoing officer of Trinity's Justice Task Force who talks with her eyes almost closed.
 home: room_ichika

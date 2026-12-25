@@ -1,5 +1,6 @@
 ---
 name: Saki Sorai
+short_name: Saki
 aliases: [空井 サキ, RABBIT 2]
 summary: RABBIT Platoon's loud, manual-quoting point woman who wears her helmet on every shift and forages the hills to keep her squad fed.
 home: room_saki

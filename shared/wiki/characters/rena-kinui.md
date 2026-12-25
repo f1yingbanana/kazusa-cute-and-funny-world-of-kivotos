@@ -1,5 +1,6 @@
 ---
 name: Rena Kinui
+short_name: Rena
 aliases: [Kinui Rena, 衣斐 レナ]
 summary: A first-year fashion design student at Wild Hunt, never without her ribbons.
 home: wildhunt_room404

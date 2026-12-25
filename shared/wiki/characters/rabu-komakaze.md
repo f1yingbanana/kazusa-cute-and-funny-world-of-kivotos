@@ -1,5 +1,6 @@
 ---
 name: Rabu Komakaze
+short_name: Rabu
 aliases: [Rabu, Komakaze Rabu, Captain Rabu, ラブ, 河駒風ラブ]
 summary: Captain of the Splash Helmet Gang, a Trinity dropout who fights with her shotgun as a bat.
 home: room_rabu

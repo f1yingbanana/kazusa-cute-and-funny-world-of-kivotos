@@ -1,5 +1,6 @@
 ---
 name: Kaho Kuwakami
+short_name: Kaho
 aliases: [Kuwakami Kaho, 桑上 カホ, Vice President Kuwakami]
 summary: Vice president of Hyakkiyako's Yin-Yang Club, its tireless organizer and the district's most devoted promoter.
 home: room_kaho

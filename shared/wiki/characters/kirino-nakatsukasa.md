@@ -1,5 +1,6 @@
 ---
 name: Kirino Nakatsukasa
+short_name: Kirino
 aliases: [Kirino, Officer Nakatsukasa, 中務キリノ]
 summary: An eager Valkyrie Public Safety Bureau officer who dreams of heroic police work and cannot shoot straight.
 home: room_kirino

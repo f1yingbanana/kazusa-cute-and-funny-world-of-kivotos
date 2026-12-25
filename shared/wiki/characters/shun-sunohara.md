@@ -1,5 +1,6 @@
 ---
 name: Shun Sunohara
+short_name: Shun
 aliases: [Shun, Instructor Shun, Miss Shun, Sunohara Shun, シュン]
 summary: The gentle, long-serving senior instructor at Shanhaijing's Plum Blossom Garden whose age is strictly off limits.
 home: room_shun

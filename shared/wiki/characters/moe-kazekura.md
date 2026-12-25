@@ -1,5 +1,6 @@
 ---
 name: Moe Kazekura
+short_name: Moe
 aliases: [Moe, RABBIT3, RABBIT 3, モエ, 風倉モエ]
 summary: RABBIT Platoon's thrill-seeking operator and Black Hawk pilot with a sweet tooth and an itchy trigger finger for big red buttons.
 home: room_moe

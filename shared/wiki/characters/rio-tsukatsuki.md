@@ -1,5 +1,6 @@
 ---
 name: Rio Tsukatsuki
+short_name: Rio
 aliases: [Tsukatsuki Rio, 調月 リオ]
 home: rio_apartment
 summary: The cool, exacting president of Millennium's Seminar, known and feared for the AMAS surveillance network she built.

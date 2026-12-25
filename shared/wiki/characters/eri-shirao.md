@@ -1,5 +1,6 @@
 ---
 name: Eri Shirao
+short_name: Eri
 aliases: [Eri, Shirao Eri, 白尾 エリ]
 summary: A Wild Hunt painter and self-proclaimed witch who heads its Occult Research Society.
 home: wildhunt_room404

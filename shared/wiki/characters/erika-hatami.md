@@ -1,5 +1,6 @@
 ---
 name: Erika Hatami
+short_name: Erika
 aliases: [Hatami Erika, エリカ, 旗見エリカ]
 summary: A friendly, cool-looking Gehenna second-year in leopard print who runs around with the Sparkle Club.
 home: room_erika

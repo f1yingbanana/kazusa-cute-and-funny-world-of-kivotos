@@ -1,5 +1,6 @@
 ---
 name: Subaru Kakehashi
+short_name: Subaru
 aliases:
   - Kakehashi Subaru
   - 梯 スバル

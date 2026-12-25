@@ -1,5 +1,6 @@
 ---
 name: Mari Iochi
+short_name: Mari
 aliases: [Mari, Sister Mari, Iochi Mari, 伊落マリー, マリー]
 summary: A gentle young Sister of Trinity's Sisterhood whom many students go to with their worries.
 home: room_mari

@@ -1,5 +1,6 @@
 ---
 name: Satsuki Kyougoku
+short_name: Satsuki
 aliases: [Satsuki, Kyougoku Satsuki, Director Satsuki, サツキ, 京極サツキ]
 summary: The Pandemonium Society's tall, theatrical Director of the Intelligence Committee, forever trying hypnosis that almost never works.
 home: room_satsuki

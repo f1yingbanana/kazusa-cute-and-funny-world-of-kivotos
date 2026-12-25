@@ -1,5 +1,6 @@
 ---
 name: Hanako Urawa
+short_name: Hanako
 aliases: [Urawa Hanako, 浦和 ハナコ]
 summary: A brilliant, mischievous Trinity second-year notorious for her outrageous behavior.
 home: room_hanako

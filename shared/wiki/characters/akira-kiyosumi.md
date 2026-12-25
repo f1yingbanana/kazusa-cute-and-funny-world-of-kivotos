@@ -1,5 +1,6 @@
 ---
 name: Akira Kiyosumi
+short_name: Akira
 aliases:
   - Akira
   - 清澄 アキラ

@@ -1,5 +1,6 @@
 ---
 name: Fuyu Wakasa
+short_name: Fuyu
 aliases: [Fuyu, Wakasa Fuyu, 若狭フユ, フユ, Mogul]
 summary: A Wild Hunt media artist who builds light shows out of broken TVs and sells what the store won't.
 home: wildhunt_room402

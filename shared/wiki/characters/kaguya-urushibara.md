@@ -1,5 +1,6 @@
 ---
 name: Kaguya Urushibara
+short_name: Kaguya
 aliases:
   - Kaguya
   - 漆原 カグヤ

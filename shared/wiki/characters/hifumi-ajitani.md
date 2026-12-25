@@ -1,5 +1,6 @@
 ---
 name: Hifumi Ajitani
+short_name: Hifumi
 aliases: [Hifumi, Ajitani Hifumi, 阿慈谷ヒフミ]
 summary: A kind, ordinary-seeming Trinity second-year devoted to MomoFriends' Peroro.
 home: room_hifumi

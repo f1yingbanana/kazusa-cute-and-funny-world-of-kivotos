@@ -1,5 +1,6 @@
 ---
 name: Caren Myouraku
+short_name: Caren
 aliases:
   - Karen Myouraku
   - 明楽 カレン

@@ -1,5 +1,6 @@
 ---
 name: Kan Nyaomoto
+short_name: Kan
 aliases:
   - Chairman Nyao
 summary: The loud president of the food distributor Nyao Foods and its Cafe Nyao chain, whose osechi lost a televised New Year cook-off to the little diner Sparrow.

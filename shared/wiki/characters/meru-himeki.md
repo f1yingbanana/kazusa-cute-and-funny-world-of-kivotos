@@ -1,5 +1,6 @@
 ---
 name: Meru Himeki
+short_name: Meru
 aliases: [Meru, Meruri, Meruly, 姫木メル]
 summary: "The tiny, theatrical manga artist of Red Winter's [[knowledge_liberation_front]], who draws under the pen name Meruri."
 in:

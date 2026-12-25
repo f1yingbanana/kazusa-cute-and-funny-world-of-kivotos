@@ -1,5 +1,6 @@
 ---
 name: Natsuki Asakusa
+short_name: Natsuki
 aliases: [浅草 ナツキ]
 home: room_natsuki
 summary: A rickshaw puller of Hyakkiyako's Rickshaw Club, friendly and heat-hardened, who offers cheap rides to anyone who looks tired of walking.

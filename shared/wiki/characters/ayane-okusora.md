@@ -1,5 +1,6 @@
 ---
 name: Ayane Okusora
+short_name: Ayane
 aliases: [Okusora Ayane, 奥空 アヤネ]
 summary: The meticulous first-year secretary holding Abydos High School's Foreclosure Task Force - and its budget - together.
 home: room_ayane

@@ -1,5 +1,6 @@
 ---
 name: Tsukuyo Oono
+short_name: Tsukuyo
 aliases: [Ono Tsukuyo, 大野 ツクヨ, Dame Tsukuyo]
 summary: A towering, painfully shy first-year in Hyakkiyako's Ninjutsu Research Department who hides as a tree and briefly became famous across Kivotos as model Ono Tsukuyo.
 home: room_tsukuyo

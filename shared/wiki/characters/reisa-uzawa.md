@@ -1,5 +1,6 @@
 ---
 name: Reisa Uzawa
+short_name: Reisa
 aliases: [Reisa, Uzawa Reisa, 宇沢レイサ, Thermite Pink, Ace of the Vigilante Crew]
 summary: A loud, eager first-year of Trinity's Vigilante Crew who keeps challenging Kazusa Kyouyama as "Cath Palug".
 home: room_reisa

@@ -1,5 +1,6 @@
 ---
 name: Eimi Izumimoto
+short_name: Eimi
 aliases: [Izumimoto Eimi, 和泉元エイミ]
 home: room_eimi
 summary: A calm, efficient first-year of Millennium's Paranormal Affairs Department who always feels too hot.
