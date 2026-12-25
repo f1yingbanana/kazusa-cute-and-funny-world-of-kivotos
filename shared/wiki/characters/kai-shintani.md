@@ -1,5 +1,6 @@
 ---
 name: Kai Shintani
+short_name: Kai
 aliases:
   - Kai
   - 申谷 カイ

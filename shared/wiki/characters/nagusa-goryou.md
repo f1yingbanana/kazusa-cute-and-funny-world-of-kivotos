@@ -1,5 +1,6 @@
 ---
 name: Nagusa Goryou
+short_name: Nagusa
 aliases: [Goryou Nagusa, 御稜 ナグサ]
 summary: President of Hyakkiyako's Hyakkaryouran Resolution Council; white-haired, serene, and a peerless shot with a fondness for chicken skewers.
 home: room_nagusa

@@ -1,5 +1,6 @@
 ---
 name: Sena Himuro
+short_name: Sena
 aliases: [Himuro Sena, 氷室セナ]
 summary: The calm, blunt head of Gehenna's Emergency Medicine Club, who drives the ambulance and calls the injured "corpses".
 home: room_sena

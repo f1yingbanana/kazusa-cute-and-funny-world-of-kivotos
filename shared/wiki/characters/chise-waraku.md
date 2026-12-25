@@ -1,5 +1,6 @@
 ---
 name: Chise Waraku
+short_name: Chise
 aliases: [Chise, Waraku Chise, 和楽 チセ, Princess Waraku]
 summary: A dreamy Yin-Yang Club member at Hyakkiyako who writes haiku and has fans she never seems to notice. Onstage she is the idol Princess Waraku.
 home: room_chise

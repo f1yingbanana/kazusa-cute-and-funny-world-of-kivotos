@@ -1,5 +1,6 @@
 ---
 name: Kei Tendou
+short_name: Kei
 aliases: [Kei, Kei-Kei, 天童 ケイ]
 summary: Aris Tendou's sharp-tongued, white-haired sister, a brilliant transfer student at Millennium who nags the Game Development Department and hates being called "Kei-Kei".
 home: room_kei

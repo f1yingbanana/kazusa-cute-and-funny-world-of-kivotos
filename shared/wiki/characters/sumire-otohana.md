@@ -1,5 +1,6 @@
 ---
 name: Sumire Otohana
+short_name: Sumire
 home: room_sumire
 aliases: [Sumire, Otohana Sumire, 乙花スミレ]
 summary: The tireless leader of Millennium's Gym Training Department, who treats everything as a chance to train.

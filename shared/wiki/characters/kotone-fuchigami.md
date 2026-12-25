@@ -1,5 +1,6 @@
 ---
 name: Kotone Fuchigami
+short_name: Kotone
 aliases: [Kotone, Fuchigami, コトネ, 淵上 コトネ]
 summary: Vice president of Odyssey's Diving Club, near-blind without her strong glasses yet gifted with razor-sharp hearing and a late-night ham radio habit.
 home: room_kotone

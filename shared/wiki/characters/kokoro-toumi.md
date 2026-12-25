@@ -1,5 +1,6 @@
 ---
 name: Kokoro Toumi
+short_name: Kokoro
 aliases: [Kokoro, 渡海ココロ, ココロ, the Diving Club president]
 summary: President of Odyssey's Diving Club, a meticulous, skilled diver who refuses to touch the water until every valve, strap, and tide table has been checked twice.
 home: room_kokoro

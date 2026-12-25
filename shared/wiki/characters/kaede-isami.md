@@ -1,5 +1,6 @@
 ---
 name: Kaede Isami
+short_name: Kaede
 aliases: [勇美カエデ, Miss Mushiqueen]
 summary: A small, loud first-year at Hyakkiyako from the countryside, training to become a proper lady; loves beetles and Mushiqueen cards.
 home: room_kaede

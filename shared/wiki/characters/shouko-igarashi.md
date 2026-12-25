@@ -1,5 +1,6 @@
 ---
 name: Shouko Igarashi
+short_name: Shouko
 aliases:
   - 五十嵐 ショウコ
 summary: An underclassman of Gehenna Academy, the re-formed Gehenna Heritage League's negotiator, now in prison over the broadcast that turned the school's third-year leaders.

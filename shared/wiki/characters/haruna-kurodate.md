@@ -1,5 +1,6 @@
 ---
 name: Haruna Kurodate
+short_name: Haruna
 aliases: [Haruna, ハルナ, 黒舘ハルナ, the Gourmet Research Society president]
 summary: The elegant president of Gehenna's Gourmet Research Society, notorious for blowing up restaurants that disappoint her.
 home: room_haruna

@@ -1,5 +1,6 @@
 ---
 name: Hiyori Tsuchinaga
+short_name: Hiyori
 aliases: [Hiyori, 槌永 ヒヨリ]
 summary: The Arius Squad's gloomy sniper, who hauls a huge survival backpack and loves magazines.
 known:

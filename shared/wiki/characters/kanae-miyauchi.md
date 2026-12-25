@@ -1,5 +1,6 @@
 ---
 name: Kanae Miyauchi
+short_name: Kanae
 aliases:
   - 宮内 カナエ
   - Miyauchi Kanae

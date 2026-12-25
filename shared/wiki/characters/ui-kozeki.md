@@ -1,5 +1,6 @@
 ---
 name: Ui Kozeki
+short_name: Ui
 aliases: [Kozeki Ui, Magician of the Old Library, 古関ウイ]
 summary: The reclusive head of Trinity's Library Committee, an expert in old books who rarely leaves the Old Library.
 home: room_ui

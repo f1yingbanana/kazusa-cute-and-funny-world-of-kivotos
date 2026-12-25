@@ -1,5 +1,6 @@
 ---
 name: Aru Rikuhachima
+short_name: Aru
 aliases: [Rikuhachima Aru, 陸八魔 アル]
 summary: The self-styled boss of Problem Solver 68, a Gehenna odd-jobs agency, who dreams of being a stylish outlaw - right up until her plans catch fire.
 home: room_aru

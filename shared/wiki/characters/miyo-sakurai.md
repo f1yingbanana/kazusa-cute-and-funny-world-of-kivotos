@@ -1,5 +1,6 @@
 ---
 name: Miyo Sakurai
+short_name: Miyo
 aliases: [Miyo, 桜井 ミヨ]
 summary: A quiet, proper literature student at Wild Hunt who collects vintage typewriters.
 home: wildhunt_room402

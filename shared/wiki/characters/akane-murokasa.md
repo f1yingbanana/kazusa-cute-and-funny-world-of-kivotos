@@ -1,5 +1,6 @@
 ---
 name: Akane Murokasa
+short_name: Akane
 aliases:
   [
     Akane,

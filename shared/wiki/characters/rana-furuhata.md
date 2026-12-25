@@ -1,5 +1,6 @@
 ---
 name: Rana Furuhata
+short_name: Rana
 aliases: [Rana, 古畑 ラナ]
 summary: "The youngest of Red Winter's No. 183 Special Class, its proud vice-vice-representative, sent up the mountain for hacking her own entrance exam."
 in:

@@ -1,5 +1,6 @@
 ---
 name: Tsumugi Shiina
+short_name: Tsumugi
 aliases: [Tsumugi, Shiina Tsumugi, 椎名 ツムギ]
 summary: A soft-spoken Wild Hunt musician who fronts a death-metal band on stage.
 home: wildhunt_room404

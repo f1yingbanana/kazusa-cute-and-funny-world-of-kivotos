@@ -1,5 +1,6 @@
 ---
 name: Mika Misono
+short_name: Mika
 aliases: [Misono Mika, 聖園 ミカ]
 summary: A former Tea Party leader of Trinity, cheerful and immensely strong, who turned against the Eden Treaty.
 home: room_mika

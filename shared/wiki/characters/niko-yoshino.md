@@ -1,5 +1,6 @@
 ---
 name: Niko Yoshino
+short_name: Niko
 aliases: [Niko, FOX 2, 吉野 ニコ]
 summary: FOX Platoon's platoon sergeant, a calm SRT third-year who keeps her squad counted, covered, and fed on homemade inarizushi.
 home: room_niko

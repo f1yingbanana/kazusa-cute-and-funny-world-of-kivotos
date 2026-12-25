@@ -1,5 +1,6 @@
 ---
 name: Tsurugi Kenzaki
+short_name: Tsurugi
 aliases: [Tsurugi, Kenzaki Tsurugi, 剣先ツルギ, ツルギ]
 summary: The feared president of Trinity's Justice Task Force, known as "Trinity's secret weapon".
 home: room_tsurugi

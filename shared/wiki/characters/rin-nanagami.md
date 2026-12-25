@@ -1,5 +1,6 @@
 ---
 name: Rin Nanagami
+short_name: Rin
 aliases:
   - Rin
   - 七神 リン

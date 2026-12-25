@@ -1,5 +1,6 @@
 ---
 name: Hikari Tachibana
+short_name: Hikari
 aliases: [Hikari, ヒカリ, 橘ヒカリ]
 summary: The older, quieter of the Tachibana twins of Highlander's Central Control Center - an ace train driver who treats everything boring like a boss fight to skip.
 home: room_hikari

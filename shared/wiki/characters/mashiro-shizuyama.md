@@ -1,5 +1,6 @@
 ---
 name: Mashiro Shizuyama
+short_name: Mashiro
 aliases: [Mashiro, 静山マシロ, マシロ]
 summary: The small, earnest sniper of Trinity's Justice Task Force, whose rifle is bigger than she is.
 home: room_mashiro

@@ -1,5 +1,6 @@
 ---
 name: Mina Konoe
+short_name: Mina
 aliases: [Konoe Mina, 近衛 ミナ, Executive Officer Mina, the detective]
 summary: Genryumon's hard-boiled executive officer and Kisaki's bodyguard, clad in trench coat, aviators, and a terrible recorder dirge.
 home: room_mina

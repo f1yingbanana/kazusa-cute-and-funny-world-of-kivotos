@@ -1,5 +1,6 @@
 ---
 name: Atsuko Hakari
+short_name: Atsuko
 aliases: [Hakari Atsuko, 秤 アツコ, Hime]
 summary: Arius's acting student council president, a gentle Arius Squad girl who loves flowers and still slips into sign language.
 known:

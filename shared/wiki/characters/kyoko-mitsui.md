@@ -1,5 +1,6 @@
 ---
 name: Kyoko Mitsui
+short_name: Kyoko
 aliases: []
 summary: One of the Seven Prisoners, a hacker by repute with a grudge against Valkyrie, whom nobody has been seen to meet.
 in:

@@ -1,5 +1,6 @@
 ---
 name: Chihiro Kagami
+short_name: Chihiro
 aliases: [Kagami Chihiro, 各務 チヒロ, Chii-chan]
 home: room_chihiro
 summary: Millennium's Veritas leader, a careful security expert hired across Kivotos.

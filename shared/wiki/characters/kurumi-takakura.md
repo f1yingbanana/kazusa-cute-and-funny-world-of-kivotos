@@ -1,5 +1,6 @@
 ---
 name: Kurumi Takakura
+short_name: Kurumi
 aliases: [Kurumi, FOX 3, 高倉 クルミ]
 summary: FOX Platoon's point woman, a blunt SRT third-year who goes first through every door behind a heavy shield.
 home: room_kurumi

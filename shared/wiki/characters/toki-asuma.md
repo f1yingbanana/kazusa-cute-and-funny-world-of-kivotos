@@ -1,5 +1,6 @@
 ---
 name: Toki Asuma
+short_name: Toki
 aliases: [Asuma Toki, Zero-Four, 飛鳥馬 トキ]
 home: room_toki
 summary: A composed, deadpan maid of Millennium's Cleaning & Clearing, codename Zero-Four, once Rio's bodyguard.

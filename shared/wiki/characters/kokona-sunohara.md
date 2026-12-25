@@ -1,5 +1,6 @@
 ---
 name: Kokona Sunohara
+short_name: Kokona
 aliases: [Kokona, Instructor Kokona, Kokona-chan, Sunohara Kokona, ココナ]
 summary: A proud eleven-year-old instructor at Shanhaijing's Plum Blossom Garden who insists on being called Instructor Kokona.
 home: room_kokona

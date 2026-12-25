@@ -1,5 +1,6 @@
 ---
 name: Momoka Yuraki
+short_name: Momoka
 aliases:
   - Momoka
   - 由良木 モモカ

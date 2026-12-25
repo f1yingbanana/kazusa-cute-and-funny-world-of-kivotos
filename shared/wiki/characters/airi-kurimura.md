@@ -1,5 +1,6 @@
 ---
 name: Airi Kurimura
+short_name: Airi
 aliases:
   - airi-kurimura
   - 栗村 アイリ

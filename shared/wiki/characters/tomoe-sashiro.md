@@ -1,5 +1,6 @@
 ---
 name: Tomoe Sashiro
+short_name: Tomoe
 aliases: [Sashiro Tomoe, 佐城トモエ, トモエ, Chief Secretary Tomoe, Instructor Tomoe]
 summary: "President Cherino's devoted Secretary General in the [[red_winter_office]]: speechwriter, scheduler, and the voice of every rally."
 in:

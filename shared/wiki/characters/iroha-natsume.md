@@ -1,5 +1,6 @@
 ---
 name: Iroha Natsume
+short_name: Iroha
 aliases: [Iroha, Natsume Iroha, イロハ, 棗イロハ]
 summary: A lazy, dry-witted Pandemonium Society officer who commands the council's tank, Toramaru.
 home: room_iroha

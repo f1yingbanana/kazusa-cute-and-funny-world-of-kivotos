@@ -1,5 +1,6 @@
 ---
 name: Fuuka Aikiyo
+short_name: Fuuka
 aliases: [Fuuka, フウカ, 愛清フウカ]
 summary: The tireless head of Gehenna's School Lunch Club, feeding the whole academy before dawn with a soup ladle always in hand.
 home: room_fuuka

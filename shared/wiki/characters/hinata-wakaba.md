@@ -1,5 +1,6 @@
 ---
 name: Hinata Wakaba
+short_name: Hinata
 aliases: [Hinata, Wakaba Hinata, Sister Hinata, Siege Sister, 若葉ヒナタ]
 summary: An earnest, astonishingly strong Sister of Trinity's Sisterhood who carries the cathedral's heavy loads.
 home: room_hinata

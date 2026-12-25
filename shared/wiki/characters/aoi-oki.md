@@ -1,5 +1,6 @@
 ---
 name: Aoi Oki
+short_name: Aoi
 aliases:
   - Aoi
   - 扇喜 アオイ

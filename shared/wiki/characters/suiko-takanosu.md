@@ -1,5 +1,6 @@
 ---
 name: Suiko Takanosu
+short_name: Suiko
 aliases: [鷹野主 スイコ, Suiko]
 summary: Loud, bossy kindergartener with a mortar and a Southern drawl who leads the Peep Syndicate.
 home: peep_syndicate_den

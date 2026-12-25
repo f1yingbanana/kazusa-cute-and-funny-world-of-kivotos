@@ -1,5 +1,6 @@
 ---
 name: Mai Kazamaki
+short_name: Mai
 aliases:
   - Mai
   - Kazamaki Mai

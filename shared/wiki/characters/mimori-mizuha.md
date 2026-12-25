@@ -1,5 +1,6 @@
 ---
 name: Mimori Mizuha
+short_name: Mimori
 aliases: [Mimori, 水羽ミモリ, Mimori the Mind Reader of Hyakkiyako]
 summary: Vice president of Hyakkiyako's Etiquette Training Society, who runs it for its napping president and looks after everyone.
 home: room_mimori

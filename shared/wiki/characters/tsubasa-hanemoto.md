@@ -1,5 +1,6 @@
 ---
 name: Tsubasa Hanemoto
+short_name: Tsubasa
 aliases:
   - 羽咋 ツバサ
   - Director Tsubasa

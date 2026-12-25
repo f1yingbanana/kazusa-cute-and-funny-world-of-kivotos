@@ -1,5 +1,6 @@
 ---
 name: Kotori Toyomi
+short_name: Kotori
 aliases: [Toyomi Kotori, 豊見 コトリ, コトリ, Walking Encyclopedia]
 home: room_kotori
 summary: A talkative first-year engineer at Millennium, the "Walking Encyclopedia" who will explain anything at length.

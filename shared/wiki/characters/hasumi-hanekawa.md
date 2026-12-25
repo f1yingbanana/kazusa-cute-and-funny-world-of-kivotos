@@ -1,5 +1,6 @@
 ---
 name: Hasumi Hanekawa
+short_name: Hasumi
 aliases: [Hasumi, Hanekawa Hasumi, 羽川ハスミ]
 summary: The tall, black-winged vice president of Trinity's Justice Task Force.
 home: room_hasumi

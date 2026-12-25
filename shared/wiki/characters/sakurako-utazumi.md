@@ -1,5 +1,6 @@
 ---
 name: Sakurako Utazumi
+short_name: Sakurako
 aliases: [Sister Sakurako, Sakurako-sama, 歌住サクラコ]
 summary: The earnest, old-fashioned leader of Trinity's Sisterhood, whose gentle smile manages to terrify half the school.
 home: room_sakurako

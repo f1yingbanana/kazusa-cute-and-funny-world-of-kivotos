@@ -1,5 +1,6 @@
 ---
 name: Neru Mikamo
+short_name: Neru
 aliases: [Double O, Mikamo Neru, 美甘 ネル]
 summary: The pint-sized, short-fused leader of Millennium's Cleaning & Clearing - codename Double O, unbeaten on record, and itching for a scrap.
 home: room_neru

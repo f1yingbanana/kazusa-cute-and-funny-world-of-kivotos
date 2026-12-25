@@ -1,5 +1,6 @@
 ---
 name: Koyuki Kurosaki
+short_name: Koyuki
 aliases: [White Rabbit, Kurosaki Koyuki, 黒崎 コユキ, コユキ]
 home: millennium_self_reflection_room
 summary: Seminar's mischievous first-year codebreaker at Millennium, more often found in the self-reflection room than at her desk.

@@ -1,5 +1,6 @@
 ---
 name: Marina Ikekura
+short_name: Marina
 aliases: [Ikekura Marina, 池倉 マリナ, マリナ, Marina, Chairman Marina, Security Chair Marina]
 summary: "The loud, earnest chair of Red Winter's Security Council in the [[red_winter_office]], first into every charge and usually lost by the end of it."
 in:

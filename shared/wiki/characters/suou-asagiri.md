@@ -1,5 +1,6 @@
 ---
 name: Suou Asagiri
+short_name: Suou
 aliases:
   - Suou
   - 朝霧 スオウ

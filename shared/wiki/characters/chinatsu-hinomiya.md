@@ -1,5 +1,6 @@
 ---
 name: Chinatsu Hinomiya
+short_name: Chinatsu
 aliases: [Chinatsu, チナツ, 火宮チナツ]
 summary: The Prefect Team's quiet, formal medic, a Gehenna first-year who carries a satchel of medical supplies everywhere.
 home: room_chinatsu

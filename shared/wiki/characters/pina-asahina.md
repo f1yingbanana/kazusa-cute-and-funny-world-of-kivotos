@@ -1,5 +1,6 @@
 ---
 name: Pina Asahina
+short_name: Pina
 summary: A bright blonde Festival Operations Department member and Hyakkiyako tour guide who lives loudly by a chivalrous code learned from gangster movies.
 home: room_pina
 in:

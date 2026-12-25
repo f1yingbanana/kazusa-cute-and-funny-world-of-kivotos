@@ -1,5 +1,6 @@
 ---
 name: Mutsuki Asagi
+short_name: Mutsuki
 aliases: [Mutsuki, 浅黄ムツキ]
 summary: Problem Solver 68's impish chief of staff, Aru's childhood friend, and a fearless prankster hauling a duffel bag full of bombs.
 home: room_mutsuki

@@ -1,5 +1,6 @@
 ---
 name: Kikyou Kiryuu
+short_name: Kikyou
 aliases: [Kikyou, Kiryuu Kikyou, 桐生 キキョウ]
 summary: The Hyakkaryouran Resolution Council's cat-eared operations officer; cool, blunt, and always three moves ahead.
 home: room_kikyou

@@ -1,5 +1,6 @@
 ---
 name: Yukishiro Hakuto
+short_name: Hakuto
 aliases:
   - yukishiro-hakuto
   - Hakuto

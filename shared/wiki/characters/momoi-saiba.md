@@ -1,5 +1,6 @@
 ---
 name: Momoi Saiba
+short_name: Momoi
 aliases: [Saiba Momoi, 才羽 モモイ, Peach_Fighter, Noisy-Moi]
 home: room_saiba_twins
 summary: The louder Saiba twin, scenario writer, and button-mashing hardcore gamer of Millennium's Game Development Department.

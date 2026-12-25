@@ -1,5 +1,6 @@
 ---
 name: Mine Aomori
+short_name: Mine
 aliases: [Mine, Captain Mine, Aomori Mine, 蒼森ミネ]
 summary: The forceful leader of Trinity's Knights Hospitaller, known as the "warrior in white".
 home: room_mine

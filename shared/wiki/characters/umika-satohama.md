@@ -1,5 +1,6 @@
 ---
 name: Umika Satohama
+short_name: Umika
 aliases: [Umika, Satohama Umika, 里浜ウミカ, ウミカ]
 summary: Encyclopedic festival researcher of Hyakkiyako's Festival Operations Department and Momoyodou part-timer who turns every spare moment into a celebration.
 home: room_umika

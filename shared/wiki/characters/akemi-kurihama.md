@@ -1,5 +1,6 @@
 ---
 name: Akemi Kurihama
+short_name: Akemi
 aliases:
   - Akemi
   - 栗浜 アケミ

@@ -1,5 +1,6 @@
 ---
 name: Serina Sumi
+short_name: Serina
 aliases: [Serina, Serina-senpai, 鷲見 セリナ, セリナ]
 summary: A gentle, motherly nurse of Trinity's Knights Hospitaller who seems to appear wherever someone is hurt.
 home: room_serina

@@ -1,5 +1,6 @@
 ---
 name: Kanna Ogata
+short_name: Kanna
 aliases: [Feral Hound, Mad Dog, Director Kanna, 尾刃 カンナ]
 summary: Director of Valkyrie's Public Peace Bureau, a disciplined officer feared across D.U. as the Feral Hound.
 known:

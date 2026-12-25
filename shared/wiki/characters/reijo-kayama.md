@@ -1,5 +1,6 @@
 ---
 name: Reijo Kayama
+short_name: Reijo
 aliases: [Reijo, Kayama Reijo, レイジョ, 鹿山]
 summary: The Xuanwu Merchant Association's composed, kung-fu-devoted floor manager and bodyguard.
 home: room_reijo

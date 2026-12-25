@@ -1,5 +1,6 @@
 ---
 name: Azami Habu
+short_name: Azami
 aliases:
   - Habu Azami
   - Azami

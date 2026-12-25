@@ -1,5 +1,6 @@
 ---
 name: Yume Kuchinashi
+short_name: Yume
 aliases:
   - 梔子 ユメ
 summary: The last president of the Abydos Student Council before Hoshino, a kind, scatterbrained girl who died in the desert two years before the Train Cannon Affair.

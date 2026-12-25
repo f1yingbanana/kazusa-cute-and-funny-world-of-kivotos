@@ -1,5 +1,6 @@
 ---
 name: Chiaki Motomiya
+short_name: Chiaki
 aliases: [Chiaki, 元宮 チアキ]
 summary: The Pandemonium Society's lively secretary, who writes and publishes its weekly magazine.
 home: room_chiaki

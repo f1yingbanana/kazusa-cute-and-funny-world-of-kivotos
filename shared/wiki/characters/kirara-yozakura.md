@@ -1,5 +1,6 @@
 ---
 name: Kirara Yozakura
+short_name: Kirara
 aliases: [Kirara, キララ, 夜桜 キララ]
 summary: A bubbly, trend-chasing Gehenna second-year who founded the Sparkle Club and will chat with anyone.
 home: room_kirara

@@ -1,5 +1,6 @@
 ---
 name: Fubuki Nemugaki
+short_name: Fubuki
 aliases: [Fubuki, 合歓垣 フブキ]
 summary: A sleepy Valkyrie Public Safety Bureau officer who prefers a quiet shift, a radio, and a good donut.
 home: room_fubuki

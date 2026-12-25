@@ -1,5 +1,6 @@
 ---
 name: Himari Akeboshi
+short_name: Himari
 aliases: [Akeboshi Himari, 明星ヒマリ]
 home: himari_hideout
 summary: Millennium's self-proclaimed delicate, omniscient super-genius beauty - a frail hacker in a high-tech wheelchair who leads the Paranormal Affairs Department.

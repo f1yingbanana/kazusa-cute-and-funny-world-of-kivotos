@@ -1,5 +1,6 @@
 ---
 name: Saya Yakushi
+short_name: Saya
 aliases: [Saya, Yakushi Saya, 薬子 サヤ, the Eastern Alchemy Society's president]
 summary: Shanhaijing's loud, brilliant alchemy prodigy whose elixirs always work, just rarely the way she predicted.
 home: room_saya

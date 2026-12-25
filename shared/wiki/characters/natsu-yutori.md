@@ -1,5 +1,6 @@
 ---
 name: Natsu Yutori
+short_name: Natsu
 aliases:
   - natsu-yutori
   - ゆとり ナツ

@@ -1,5 +1,6 @@
 ---
 name: Erina Niki
+short_name: Erina
 aliases: [Erina, エリナ, 二木 エリナ, Vice Representative]
 summary: "Chemist and vice representative of [[red_winter_special_class_183]], perpetual sniffle, always eyeing the road down the mountain."
 in:

@@ -1,5 +1,6 @@
 ---
 name: Rei Nomasa
+short_name: Rei
 aliases: [Rei, Nomasa Rei, 野正レイ]
 home: room_rei
 summary: A baseball-loving first-year at Millennium, training with the Gym Training Department to get better at the game.

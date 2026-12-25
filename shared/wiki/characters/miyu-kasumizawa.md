@@ -1,5 +1,6 @@
 ---
 name: Miyu Kasumizawa
+short_name: Miyu
 aliases: [Miyu, RABBIT 4, 霞沢ミユ]
 summary: RABBIT Platoon's timid sniper with a near-zero presence and a perfect marksmanship record.
 home: room_miyu

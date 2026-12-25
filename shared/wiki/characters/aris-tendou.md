@@ -1,5 +1,6 @@
 ---
 name: Aris Tendou
+short_name: Aris
 aliases: [Arisu, Tendou Aris, 天童 アリス]
 home: game_development_room
 summary: An earnest, RPG-obsessed first-year of Millennium's Game Development Department who speaks like a video game hero and swings a 140-kilo railgun with ease.

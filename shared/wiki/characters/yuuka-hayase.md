@@ -1,5 +1,6 @@
 ---
 name: Yuuka Hayase
+short_name: Yuuka
 aliases: [Hayase Yuuka, 早瀬 ユウカ]
 home: room_yuuka
 summary: Seminar's sharp-tongued treasurer at Millennium - a math prodigy keeping every club's budget, and Sensei's receipts, under control.

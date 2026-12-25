@@ -1,5 +1,6 @@
 ---
 name: Nanami Gonokami
+short_name: Nanami
 aliases:
   - 護守 ナナミ
   - the Dragon Queen

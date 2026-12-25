@@ -1,5 +1,6 @@
 ---
 name: Yakumo Aramaki
+short_name: Yakumo
 aliases: ["荒槇 ヤクモ", "Yakumo", "the Red Bear's editor-in-chief"]
 summary: "Head of Red Winter's [[publishing_department]] and editor of the Red Bear: a tiny, cunning dealmaker with a proposal for everything and a timetable in every pocket."
 in:

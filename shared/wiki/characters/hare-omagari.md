@@ -1,5 +1,6 @@
 ---
 name: Hare Omagari
+short_name: Hare
 aliases: [Omagari Hare, 小鈎 ハレ]
 home: room_hare
 summary: A quiet Veritas engineer at Millennium who builds clever devices and lives on Frenzy MAX energy drinks.

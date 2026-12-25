@@ -1,5 +1,6 @@
 ---
 name: Miyako Tsukiyuki
+short_name: Miyako
 aliases: [月雪 ミヤコ, RABBIT 1]
 summary: RABBIT Platoon's stoic first-year leader, camping in Kousagi Park until SRT reopens.
 home: room_miyako

@@ -1,5 +1,6 @@
 ---
 name: Konoka Shima
+short_name: Konoka
 aliases: [Konoka, Deputy Director Shima, 志真 コノカ]
 summary: Deputy director of Valkyrie's Public Peace Bureau, a laid-back, horoscope-obsessed powerhouse who dodges paperwork like an art form.
 home: room_konoka

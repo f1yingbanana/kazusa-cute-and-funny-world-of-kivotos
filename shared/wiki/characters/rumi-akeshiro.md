@@ -1,5 +1,6 @@
 ---
 name: Rumi Akeshiro
+short_name: Rumi
 aliases: [Rumi, President, Merchant Guild President, Akeshiro Rumi, 朱城ルミ]
 summary: President of the Xuanwu Merchant Association and head chef of Shanhaijing's Black Tortoise Promenade.
 home: room_rumi

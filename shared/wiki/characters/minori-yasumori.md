@@ -1,5 +1,6 @@
 ---
 name: Minori Yasumori
+short_name: Minori
 aliases: [Minori, Yasumori Minori, President Minori, ミノリ, 安守ミノリ]
 summary: "Foreman of Red Winter's Labor Party: builds anything you pay for, and strikes over everything you don't."
 known:

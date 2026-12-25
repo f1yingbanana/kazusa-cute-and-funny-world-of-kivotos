@@ -1,5 +1,6 @@
 ---
 name: Hanae Asagao
+short_name: Hanae
 aliases: [Hanae, Hanae-chan, 朝顔 ハナエ]
 summary: A cheerful, excitable first-year nurse in Trinity's Knights Hospitaller.
 home: room_hanae

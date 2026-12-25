@@ -1,5 +1,6 @@
 ---
 name: Renge Fuwa
+short_name: Renge
 aliases: [Renge, Fuwa Renge, 不破 レンゲ]
 summary: Assault captain of the Hyakkaryouran Resolution Council; a fiery drill instructor chasing a sparkling youth straight out of her favorite light novels.
 home: renge_house
