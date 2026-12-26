@@ -1,1 +1,156 @@
-{"size":[847,1535],"eyeline":0.128,"placement":{"":{"centre":0.362,"eyes":0.128,"scale":0.975},"pajamas":{"centre":0.517,"eyes":0.141,"scale":0.99}}}
+{
+  "size": [
+    847,
+    1535
+  ],
+  "eyeline": 0.128,
+  "placement": {
+    "": {
+      "centre": 0.362,
+      "eyes": 0.128,
+      "scale": 0.975,
+      "sticker": [
+        169,
+        55,
+        275
+      ]
+    },
+    "pajamas": {
+      "centre": 0.517,
+      "eyes": 0.141,
+      "scale": 0.99,
+      "sticker": [
+        125,
+        73,
+        278
+      ]
+    }
+  },
+  "patches": {
+    "neutral": {
+      "on": "neutral"
+    },
+    "content": {
+      "on": "neutral",
+      "at": [
+        232,
+        176
+      ]
+    },
+    "happy": {
+      "on": "neutral",
+      "at": [
+        232,
+        176
+      ]
+    },
+    "flustered": {
+      "on": "neutral",
+      "at": [
+        232,
+        160
+      ]
+    },
+    "pleased": {
+      "on": "neutral",
+      "at": [
+        280,
+        240
+      ]
+    },
+    "pouting": {
+      "on": "neutral",
+      "at": [
+        240,
+        160
+      ]
+    },
+    "shy": {
+      "on": "neutral",
+      "at": [
+        248,
+        160
+      ]
+    },
+    "worried": {
+      "on": "neutral",
+      "at": [
+        248,
+        232
+      ]
+    },
+    "pajamas-content": {
+      "on": "pajamas-content"
+    },
+    "pajamas-happy": {
+      "on": "pajamas-content",
+      "at": [
+        200,
+        208
+      ]
+    },
+    "pajamas-eerie": {
+      "on": "pajamas-content",
+      "at": [
+        200,
+        184
+      ]
+    },
+    "pajamas-flustered": {
+      "on": "pajamas-content",
+      "at": [
+        192,
+        176
+      ]
+    },
+    "pajamas-pleased": {
+      "on": "pajamas-content",
+      "at": [
+        200,
+        200
+      ]
+    },
+    "pajamas-pouting": {
+      "on": "pajamas-content",
+      "at": [
+        192,
+        176
+      ]
+    },
+    "pajamas-sheepish": {
+      "on": "pajamas-content",
+      "at": [
+        192,
+        176
+      ]
+    },
+    "pajamas-surprised": {
+      "on": "pajamas-content",
+      "at": [
+        200,
+        200
+      ]
+    },
+    "pajamas-thinking": {
+      "on": "pajamas-content",
+      "at": [
+        200,
+        200
+      ]
+    },
+    "pajamas-worried": {
+      "on": "pajamas-content",
+      "at": [
+        200,
+        200
+      ]
+    },
+    "pajamas-wry": {
+      "on": "pajamas-content",
+      "at": [
+        192,
+        176
+      ]
+    }
+  }
+}

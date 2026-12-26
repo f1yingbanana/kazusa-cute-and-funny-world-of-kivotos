@@ -3,7 +3,7 @@ import { tmpdir } from "node:os";
 import path from "node:path";
 import sharp from "sharp";
 import { afterAll, beforeAll, describe, expect, it } from "vitest";
-import { stage } from "./stickers.mjs";
+import { STICKER_SIZE, stage } from "./stickers.mjs";
 import { drawCharacter, startFakeWiki } from "./testing/fake-wiki.mjs";
 
 let wiki;
@@ -24,7 +24,7 @@ beforeAll(async () => {
 afterAll(() => wiki.close());
 
 describe("stickers stage", () => {
-  it("crops a face set to 256 px WebP stickers around the same box as before", async () => {
+  it("crops a face set to WebP stickers around the same box as before", async () => {
     const dir = mkdtempSync(path.join(tmpdir(), "kazusa-stickers-"));
     const plan = path.join(dir, "plan.json");
     const names = ["neutral", "happy", "surprised"];
@@ -56,8 +56,8 @@ describe("stickers stage", () => {
         const meta = await sharp(sticker.file).metadata();
         expect([meta.format, meta.width, meta.height]).toEqual([
           "webp",
-          256,
-          256,
+          STICKER_SIZE,
+          STICKER_SIZE,
         ]);
       }
   });

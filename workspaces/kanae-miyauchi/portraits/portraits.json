@@ -1,1 +1,150 @@
-{"size":[706,1535],"eyeline":0.154,"placement":{"":{"centre":0.367,"floor":0.984,"eyes":0.154}}}
+{
+  "size": [
+    706,
+    1535
+  ],
+  "eyeline": 0.154,
+  "placement": {
+    "": {
+      "centre": 0.367,
+      "floor": 0.984,
+      "eyes": 0.154,
+      "sticker": [
+        126,
+        98,
+        267
+      ]
+    }
+  },
+  "patches": {
+    "neutral": {
+      "on": "neutral"
+    },
+    "content": {
+      "on": "neutral",
+      "at": [
+        200,
+        192
+      ]
+    },
+    "happy": {
+      "on": "neutral",
+      "at": [
+        216,
+        192
+      ]
+    },
+    "annoyed": {
+      "on": "neutral",
+      "at": [
+        208,
+        192
+      ]
+    },
+    "confused": {
+      "on": "neutral",
+      "at": [
+        200,
+        192
+      ]
+    },
+    "crying": {
+      "on": "neutral",
+      "at": [
+        192,
+        216
+      ]
+    },
+    "embarrassed": {
+      "on": "neutral",
+      "at": [
+        160,
+        176
+      ]
+    },
+    "excited": {
+      "on": "neutral",
+      "at": [
+        208,
+        224
+      ]
+    },
+    "flustered": {
+      "on": "neutral",
+      "at": [
+        160,
+        176
+      ]
+    },
+    "grinning": {
+      "on": "neutral",
+      "at": [
+        200,
+        192
+      ]
+    },
+    "laughing": {
+      "on": "neutral",
+      "at": [
+        192,
+        216
+      ]
+    },
+    "playful": {
+      "on": "neutral",
+      "at": [
+        192,
+        208
+      ]
+    },
+    "scheming": {
+      "on": "neutral",
+      "at": [
+        184,
+        184
+      ]
+    },
+    "shocked": {
+      "on": "neutral",
+      "at": [
+        192,
+        208
+      ]
+    },
+    "sleepy": {
+      "on": "neutral",
+      "at": [
+        192,
+        216
+      ]
+    },
+    "smug": {
+      "on": "neutral",
+      "at": [
+        216,
+        192
+      ]
+    },
+    "surprised": {
+      "on": "neutral",
+      "at": [
+        208,
+        192
+      ]
+    },
+    "wink": {
+      "on": "neutral",
+      "at": [
+        192,
+        192
+      ]
+    },
+    "worried": {
+      "on": "neutral",
+      "at": [
+        200,
+        192
+      ]
+    }
+  }
+}

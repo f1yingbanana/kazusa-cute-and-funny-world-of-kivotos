@@ -1,1 +1,135 @@
-{"size":[765,1533],"eyeline":0.179,"placement":{"":{"centre":0.637,"eyes":0.179,"scale":1.025},"hotspring":{"centre":0.583,"eyes":0.206,"scale":1.2}}}
+{
+  "size": [
+    765,
+    1533
+  ],
+  "eyeline": 0.179,
+  "placement": {
+    "": {
+      "centre": 0.637,
+      "eyes": 0.179,
+      "scale": 1.025,
+      "sticker": [
+        353,
+        135,
+        267
+      ]
+    },
+    "hotspring": {
+      "centre": 0.583,
+      "eyes": 0.206,
+      "scale": 1.2,
+      "sticker": [
+        1058,
+        189,
+        230
+      ]
+    }
+  },
+  "patches": {
+    "neutral": {
+      "on": "neutral"
+    },
+    "calm": {
+      "on": "neutral",
+      "at": [
+        416,
+        232
+      ]
+    },
+    "happy": {
+      "on": "neutral",
+      "at": [
+        416,
+        232
+      ]
+    },
+    "annoyed": {
+      "on": "neutral",
+      "at": [
+        424,
+        232
+      ]
+    },
+    "flustered": {
+      "on": "neutral",
+      "at": [
+        416,
+        232
+      ]
+    },
+    "sheepish": {
+      "on": "neutral",
+      "at": [
+        416,
+        232
+      ]
+    },
+    "smug": {
+      "on": "neutral",
+      "at": [
+        432,
+        232
+      ]
+    },
+    "surprised": {
+      "on": "neutral",
+      "at": [
+        472,
+        312
+      ]
+    },
+    "hotspring-content": {
+      "on": "hotspring-content"
+    },
+    "hotspring-happy": {
+      "on": "hotspring-content",
+      "at": [
+        1112,
+        288
+      ]
+    },
+    "hotspring-annoyed": {
+      "on": "hotspring-content",
+      "at": [
+        1112,
+        272
+      ]
+    },
+    "hotspring-excited": {
+      "on": "hotspring-content",
+      "at": [
+        1112,
+        288
+      ]
+    },
+    "hotspring-flustered": {
+      "on": "hotspring-content",
+      "at": [
+        1112,
+        288
+      ]
+    },
+    "hotspring-laughing": {
+      "on": "hotspring-content",
+      "at": [
+        1112,
+        296
+      ]
+    },
+    "hotspring-sheepish": {
+      "on": "hotspring-content",
+      "at": [
+        1144,
+        272
+      ]
+    },
+    "hotspring-surprised": {
+      "on": "hotspring-content",
+      "at": [
+        1112,
+        288
+      ]
+    }
+  }
+}

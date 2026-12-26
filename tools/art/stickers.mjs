@@ -30,9 +30,21 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import sharp from "sharp";
 
-const SIZE = 256;
+/**
+ * Pixels a side. Discord shows a sticker at its own size, and 256 was too big
+ * there; Kazusa's chat draws it at 128, and cuts those of packed portraits at
+ * this size too.
+ */
+export const STICKER_SIZE = 192;
+/** Chosen 2026-12-25 side by side; lossless WebP was 3.8 times the size. */
+const STICKER_WEBP = {
+  quality: 80,
+  alphaQuality: 80,
+  smartSubsample: true,
+  effort: 6,
+};
 export const AGENT = "kazusa-stickers/1.0 (character sticker import)";
-/** Source width for face crops: plenty for a 256 px face, a third the bytes. */
+/** Source width for face crops: plenty for a sticker's face, a third the bytes. */
 export const FACE_SOURCE_WIDTH = 1200;
 export const NAME = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 
@@ -187,11 +199,11 @@ export async function faceBox(buffers) {
 
 export const toSticker = (image) =>
   image
-    .resize(SIZE, SIZE, {
+    .resize(STICKER_SIZE, STICKER_SIZE, {
       fit: "contain",
       background: { r: 0, g: 0, b: 0, alpha: 0 },
     })
-    .webp({ quality: 82, alphaQuality: 90, effort: 6 })
+    .webp(STICKER_WEBP)
     .toBuffer();
 
 /**

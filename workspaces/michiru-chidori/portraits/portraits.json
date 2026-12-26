@@ -1,1 +1,163 @@
-{"size":[1136,1534],"eyeline":0.173,"placement":{"":{"centre":0.558,"eyes":0.173,"scale":0.978},"dress":{"centre":0.629,"eyes":0.175,"scale":0.979}}}
+{
+  "size": [
+    1136,
+    1534
+  ],
+  "eyeline": 0.173,
+  "placement": {
+    "": {
+      "centre": 0.558,
+      "eyes": 0.173,
+      "scale": 0.978,
+      "sticker": [
+        468,
+        94,
+        332
+      ]
+    },
+    "dress": {
+      "centre": 0.629,
+      "eyes": 0.175,
+      "scale": 0.979,
+      "sticker": [
+        394,
+        113,
+        298
+      ]
+    }
+  },
+  "patches": {
+    "neutral": {
+      "on": "neutral"
+    },
+    "content": {
+      "on": "neutral",
+      "at": [
+        544,
+        224
+      ]
+    },
+    "annoyed": {
+      "on": "neutral",
+      "at": [
+        552,
+        224
+      ]
+    },
+    "laughing": {
+      "on": "neutral",
+      "at": [
+        544,
+        216
+      ]
+    },
+    "shocked": {
+      "on": "neutral",
+      "at": [
+        544,
+        224
+      ]
+    },
+    "surprised": {
+      "on": "neutral",
+      "at": [
+        568,
+        216
+      ]
+    },
+    "worried": {
+      "on": "neutral",
+      "at": [
+        576,
+        224
+      ]
+    },
+    "dress-content": {
+      "on": "dress-content"
+    },
+    "dress-happy": {
+      "on": "dress-content",
+      "at": [
+        464,
+        248
+      ]
+    },
+    "dress-annoyed": {
+      "on": "dress-content",
+      "at": [
+        464,
+        232
+      ]
+    },
+    "dress-dismayed": {
+      "on": "dress-content",
+      "at": [
+        464,
+        232
+      ]
+    },
+    "dress-flustered": {
+      "on": "dress-content",
+      "at": [
+        464,
+        232
+      ]
+    },
+    "dress-gloomy": {
+      "on": "dress-content",
+      "at": [
+        464,
+        208
+      ]
+    },
+    "dress-laughing": {
+      "on": "dress-content",
+      "at": [
+        464,
+        232
+      ]
+    },
+    "dress-proud": {
+      "on": "dress-content",
+      "at": [
+        464,
+        248
+      ]
+    },
+    "dress-sad": {
+      "on": "dress-content",
+      "at": [
+        464,
+        232
+      ]
+    },
+    "dress-shocked": {
+      "on": "dress-content",
+      "at": [
+        464,
+        232
+      ]
+    },
+    "dress-smug": {
+      "on": "dress-content",
+      "at": [
+        464,
+        208
+      ]
+    },
+    "dress-surprised": {
+      "on": "dress-content",
+      "at": [
+        464,
+        232
+      ]
+    },
+    "dress-worried": {
+      "on": "dress-content",
+      "at": [
+        464,
+        232
+      ]
+    }
+  }
+}

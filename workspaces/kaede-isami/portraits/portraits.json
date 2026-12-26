@@ -1,1 +1,332 @@
-{"size":[963,1513],"eyeline":0.207,"placement":{"":{"centre":0.395,"floor":0.987,"eyes":0.207,"scale":0.976},"gym":{"centre":0.402,"floor":0.986,"eyes":0.219,"scale":0.995},"guide":{"centre":0.557,"eyes":0.198,"scale":0.938}}}
+{
+  "size": [
+    963,
+    1513
+  ],
+  "eyeline": 0.207,
+  "placement": {
+    "": {
+      "centre": 0.395,
+      "floor": 0.987,
+      "eyes": 0.207,
+      "scale": 0.976,
+      "sticker": [
+        222,
+        151,
+        317
+      ]
+    },
+    "gym": {
+      "centre": 0.402,
+      "floor": 0.986,
+      "eyes": 0.219,
+      "scale": 0.995,
+      "sticker": [
+        191,
+        158,
+        333
+      ]
+    },
+    "guide": {
+      "centre": 0.557,
+      "eyes": 0.198,
+      "scale": 0.938,
+      "sticker": [
+        176,
+        156,
+        280
+      ]
+    }
+  },
+  "patches": {
+    "neutral": {
+      "on": "neutral"
+    },
+    "happy": {
+      "on": "neutral",
+      "at": [
+        296,
+        256
+      ]
+    },
+    "angry": {
+      "on": "neutral",
+      "at": [
+        296,
+        256
+      ]
+    },
+    "annoyed": {
+      "on": "neutral",
+      "at": [
+        296,
+        256
+      ]
+    },
+    "awkward": {
+      "on": "neutral",
+      "at": [
+        296,
+        256
+      ]
+    },
+    "curious": {
+      "on": "neutral",
+      "at": [
+        376,
+        368
+      ]
+    },
+    "doubtful": {
+      "on": "neutral",
+      "at": [
+        296,
+        256
+      ]
+    },
+    "flustered": {
+      "on": "neutral",
+      "at": [
+        296,
+        256
+      ]
+    },
+    "laughing": {
+      "on": "neutral",
+      "at": [
+        296,
+        256
+      ]
+    },
+    "sleepy": {
+      "on": "neutral",
+      "at": [
+        304,
+        272
+      ]
+    },
+    "surprised": {
+      "on": "neutral",
+      "at": [
+        296,
+        256
+      ]
+    },
+    "teary": {
+      "on": "neutral",
+      "at": [
+        296,
+        256
+      ]
+    },
+    "whining": {
+      "on": "neutral",
+      "at": [
+        296,
+        256
+      ]
+    },
+    "worried": {
+      "on": "neutral",
+      "at": [
+        296,
+        256
+      ]
+    },
+    "guide-content": {
+      "on": "guide-content"
+    },
+    "guide-happy": {
+      "on": "guide-content",
+      "at": [
+        248,
+        264
+      ]
+    },
+    "guide-angry": {
+      "on": "guide-content",
+      "at": [
+        248,
+        256
+      ]
+    },
+    "guide-annoyed": {
+      "on": "guide-content",
+      "at": [
+        248,
+        256
+      ]
+    },
+    "guide-awkward": {
+      "on": "guide-content",
+      "at": [
+        248,
+        248
+      ]
+    },
+    "guide-curious": {
+      "on": "guide-content",
+      "at": [
+        248,
+        256
+      ]
+    },
+    "guide-flustered": {
+      "on": "guide-content",
+      "at": [
+        248,
+        272
+      ]
+    },
+    "guide-laughing": {
+      "on": "guide-content",
+      "at": [
+        248,
+        256
+      ]
+    },
+    "guide-sheepish": {
+      "on": "guide-content",
+      "at": [
+        248,
+        256
+      ]
+    },
+    "guide-smug": {
+      "on": "guide-content",
+      "at": [
+        248,
+        272
+      ]
+    },
+    "guide-surprised": {
+      "on": "guide-content",
+      "at": [
+        248,
+        256
+      ]
+    },
+    "guide-teary": {
+      "on": "guide-content",
+      "at": [
+        248,
+        256
+      ]
+    },
+    "guide-whining": {
+      "on": "guide-content",
+      "at": [
+        248,
+        256
+      ]
+    },
+    "guide-wink": {
+      "on": "guide-content",
+      "at": [
+        256,
+        288
+      ]
+    },
+    "guide-worried": {
+      "on": "guide-content",
+      "at": [
+        248,
+        272
+      ]
+    },
+    "gym-neutral": {
+      "on": "gym-neutral"
+    },
+    "gym-happy": {
+      "on": "gym-neutral",
+      "at": [
+        272,
+        272
+      ]
+    },
+    "gym-angry": {
+      "on": "gym-neutral",
+      "at": [
+        272,
+        272
+      ]
+    },
+    "gym-annoyed": {
+      "on": "gym-neutral",
+      "at": [
+        272,
+        272
+      ]
+    },
+    "gym-awkward": {
+      "on": "gym-neutral",
+      "at": [
+        272,
+        272
+      ]
+    },
+    "gym-curious": {
+      "on": "gym-neutral",
+      "at": [
+        352,
+        384
+      ]
+    },
+    "gym-doubtful": {
+      "on": "gym-neutral",
+      "at": [
+        272,
+        272
+      ]
+    },
+    "gym-flustered": {
+      "on": "gym-neutral",
+      "at": [
+        272,
+        272
+      ]
+    },
+    "gym-laughing": {
+      "on": "gym-neutral",
+      "at": [
+        272,
+        272
+      ]
+    },
+    "gym-sleepy": {
+      "on": "gym-neutral",
+      "at": [
+        272,
+        288
+      ]
+    },
+    "gym-surprised": {
+      "on": "gym-neutral",
+      "at": [
+        272,
+        272
+      ]
+    },
+    "gym-teary": {
+      "on": "gym-neutral",
+      "at": [
+        272,
+        272
+      ]
+    },
+    "gym-whining": {
+      "on": "gym-neutral",
+      "at": [
+        272,
+        272
+      ]
+    },
+    "gym-worried": {
+      "on": "gym-neutral",
+      "at": [
+        272,
+        272
+      ]
+    }
+  }
+}

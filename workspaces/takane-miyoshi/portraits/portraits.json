@@ -1,1 +1,143 @@
-{"size":[625,1534],"eyeline":0.159,"placement":{"":{"centre":0.569,"eyes":0.159,"scale":0.93}}}
+{
+  "size": [
+    625,
+    1534
+  ],
+  "eyeline": 0.159,
+  "placement": {
+    "": {
+      "centre": 0.569,
+      "eyes": 0.159,
+      "scale": 0.93,
+      "sticker": [
+        202,
+        85,
+        308
+      ]
+    }
+  },
+  "patches": {
+    "neutral": {
+      "on": "neutral"
+    },
+    "content": {
+      "on": "neutral",
+      "at": [
+        272,
+        200
+      ]
+    },
+    "happy": {
+      "on": "neutral",
+      "at": [
+        280,
+        200
+      ]
+    },
+    "angry": {
+      "on": "neutral",
+      "at": [
+        280,
+        200
+      ]
+    },
+    "annoyed": {
+      "on": "neutral",
+      "at": [
+        280,
+        200
+      ]
+    },
+    "confused": {
+      "on": "neutral",
+      "at": [
+        280,
+        200
+      ]
+    },
+    "determined": {
+      "on": "neutral",
+      "at": [
+        280,
+        200
+      ]
+    },
+    "excited": {
+      "on": "neutral",
+      "at": [
+        280,
+        200
+      ]
+    },
+    "flustered": {
+      "on": "neutral",
+      "at": [
+        280,
+        200
+      ]
+    },
+    "laughing": {
+      "on": "neutral",
+      "at": [
+        272,
+        200
+      ]
+    },
+    "pleased": {
+      "on": "neutral",
+      "at": [
+        280,
+        200
+      ]
+    },
+    "pouting": {
+      "on": "neutral",
+      "at": [
+        272,
+        200
+      ]
+    },
+    "sheepish": {
+      "on": "neutral",
+      "at": [
+        280,
+        200
+      ]
+    },
+    "sleepy": {
+      "on": "neutral",
+      "at": [
+        272,
+        216
+      ]
+    },
+    "smug": {
+      "on": "neutral",
+      "at": [
+        272,
+        200
+      ]
+    },
+    "surprised": {
+      "on": "neutral",
+      "at": [
+        288,
+        200
+      ]
+    },
+    "unimpressed": {
+      "on": "neutral",
+      "at": [
+        272,
+        200
+      ]
+    },
+    "worried": {
+      "on": "neutral",
+      "at": [
+        280,
+        200
+      ]
+    }
+  }
+}

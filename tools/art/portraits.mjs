@@ -25,7 +25,9 @@
  *   the face; `floor` and `eyes`, where it stands and where its eyes are;
  *   `scale`, from the character's height, `--height` or the plan's `height`,
  *   and the eye height in the picture; a `scale`, `floor` or `offset` already
- *   in the file is kept). It writes nothing else.
+ *   in the file is kept; `sticker`, the square its stickers were cut from). It
+ *   writes nothing else. Kazusa's `picture.mjs pack` then keeps the portraits as
+ *   bodies and patches, and drops the stickers it can cut from them.
  *
  * Originals are kept in `.cache/art/<wiki host>/<File>` (git-ignored, or
  * `--cache`). A re-run reads them and fetches only what is missing.
@@ -46,6 +48,7 @@ import sharp from "sharp";
 import {
   FACE_SOURCE_WIDTH,
   NAME,
+  STICKER_SIZE,
   contactSheet,
   cropOfSet,
   faceFeatures,
@@ -126,8 +129,12 @@ const SPREAD = 32;
 const EDGE = 12;
 /** …and are twins, told apart by no one, when fewer channels do. */
 const MIN_CHANNELS = 40;
-/** Lossy colour that keeps flat shading and line art; lossless alpha. */
-export const PORTRAIT_WEBP = {
+/**
+ * Lossy colour that keeps flat shading and line art; lossless alpha. Packing
+ * (Kazusa's `picture.mjs pack`) is what makes portraits small. Quality 80 would
+ * take another third off, but strays twice as far from the original.
+ */
+const PORTRAIT_WEBP = {
   quality: 88,
   alphaQuality: 100,
   smartSubsample: true,
@@ -385,6 +392,14 @@ export const heightScale = (heightCm, eyes, floor, pictureHeight, eyePerCm) =>
 export const setScale = (canvasHeight, scale, referenceHeight) =>
   (scale * referenceHeight) / canvasHeight;
 
+/** A square of a source picture, in the pixels of the portrait made from it. */
+function squareIn([left, top, side], trim, size) {
+  const k = size[0] / trim.width;
+  return [(left - trim.left) * k, (top - trim.top) * k, side * k].map(
+    Math.round,
+  );
+}
+
 /**
  * Output size for a kept box: `scale` times its pixels, unless that would be
  * taller than `maxHeight` (then shrunk to it, and `capped`).
@@ -416,13 +431,25 @@ async function faceSource(buffer) {
 }
 
 /**
+ * A picture (a file, buffer or `sharp` pipeline) decoded whole. Shrinking a
+ * WebP while loading it goes a different way for lossy and lossless files, so
+ * two copies of one picture would come out different.
+ */
+async function decoded(input) {
+  const image = typeof input?.raw === "function" ? input : sharp(input);
+  const { data, info } = await image
+    .ensureAlpha()
+    .raw()
+    .toBuffer({ resolveWithObject: true });
+  return sharp(data, { raw: info });
+}
+
+/**
  * A sticker (a file, buffer or `sharp` pipeline) shrunk to 64 px, colour
  * premultiplied by alpha.
  */
 export async function signature(input) {
-  const image = typeof input?.raw === "function" ? input : sharp(input);
-  const data = await image
-    .ensureAlpha()
+  const data = await (await decoded(input))
     .resize(SIGNATURE, SIGNATURE, {
       fit: "contain",
       background: { r: 0, g: 0, b: 0, alpha: 0 },
@@ -444,9 +471,7 @@ export async function signature(input) {
  * picture comes out the same.
  */
 export async function fineSignature(input, side = FINE, blur = FINE_BLUR) {
-  const image = typeof input?.raw === "function" ? input : sharp(input);
-  const data = await image
-    .ensureAlpha()
+  const data = await (await decoded(input))
     .resize(side, side, {
       fit: "contain",
       background: { r: 0, g: 0, b: 0, alpha: 0 },
@@ -465,8 +490,8 @@ export async function fineSignature(input, side = FINE, blur = FINE_BLUR) {
   );
 }
 
-/** A sticker at its full 256 px, unblurred: the second look (`matchPictures`). */
-export const fullSignature = (input) => fineSignature(input, 256, 0);
+/** A sticker at its full size, unblurred: the second look (`matchPictures`). */
+export const fullSignature = (input) => fineSignature(input, STICKER_SIZE, 0);
 
 /**
  * The face: pixels where `stickers` (one outfit's) or `pictures` (one set's
@@ -1568,6 +1593,9 @@ export async function stagePortraits(planFile, workspace, dir, options = {}) {
       ...(fits.includes(false) ? { canvasesDiffer: true } : {}),
       ...(eyeline === undefined ? {} : { eyeline }),
       ...(centre === undefined ? {} : { centre }),
+      ...(stickerBox
+        ? { sticker: squareIn(inSource(stickerBox), trim, size) }
+        : {}),
       ...(floor === 1 ? {} : { floor }),
       ...(drawn === undefined ? {} : { heightScale: drawn }),
       portraits: entries,
@@ -1678,6 +1706,7 @@ export function placePortraits(reportFile) {
       ...(set.eyeline === undefined ? {} : { eyes: set.eyeline }),
       ...(scale === undefined ? {} : { scale }),
       ...(kept.offset === undefined ? {} : { offset: kept.offset }),
+      ...(set.sticker === undefined ? {} : { sticker: set.sticker }),
     };
     if (Object.keys(entry).length > 0) placement[set.outfit ?? ""] = entry;
   }

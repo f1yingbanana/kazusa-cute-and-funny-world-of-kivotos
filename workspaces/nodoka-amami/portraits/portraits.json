@@ -1,1 +1,226 @@
-{"size":[1090,1534],"eyeline":0.212,"placement":{"":{"centre":0.357,"eyes":0.212,"scale":0.85},"yukata":{"centre":0.492,"eyes":0.155,"scale":1}}}
+{
+  "size": [
+    1090,
+    1534
+  ],
+  "eyeline": 0.212,
+  "placement": {
+    "": {
+      "centre": 0.357,
+      "eyes": 0.212,
+      "scale": 0.85,
+      "sticker": [
+        236,
+        166,
+        307
+      ]
+    },
+    "yukata": {
+      "centre": 0.492,
+      "eyes": 0.155,
+      "scale": 1,
+      "sticker": [
+        504,
+        106,
+        255
+      ]
+    }
+  },
+  "patches": {
+    "content": {
+      "on": "content"
+    },
+    "happy": {
+      "on": "content",
+      "at": [
+        312,
+        296
+      ]
+    },
+    "cheerful": {
+      "on": "content",
+      "at": [
+        312,
+        280
+      ]
+    },
+    "excited": {
+      "on": "content",
+      "at": [
+        312,
+        280
+      ]
+    },
+    "pouting": {
+      "on": "content",
+      "at": [
+        312,
+        280
+      ]
+    },
+    "sleepy": {
+      "on": "content",
+      "at": [
+        312,
+        280
+      ]
+    },
+    "surprised": {
+      "on": "content",
+      "at": [
+        312,
+        280
+      ]
+    },
+    "worried": {
+      "on": "content",
+      "at": [
+        312,
+        280
+      ]
+    },
+    "yukata-content": {
+      "on": "yukata-content"
+    },
+    "yukata-happy": {
+      "on": "yukata-content",
+      "at": [
+        560,
+        200
+      ]
+    },
+    "yukata-annoyed": {
+      "on": "yukata-content",
+      "at": [
+        560,
+        176
+      ]
+    },
+    "yukata-cheerful": {
+      "on": "yukata-content",
+      "at": [
+        560,
+        176
+      ]
+    },
+    "yukata-embarrassed": {
+      "on": "yukata-content",
+      "at": [
+        512,
+        176
+      ]
+    },
+    "yukata-excited": {
+      "on": "yukata-content",
+      "at": [
+        560,
+        176
+      ]
+    },
+    "yukata-flustered": {
+      "on": "yukata-content",
+      "at": [
+        568,
+        176
+      ]
+    },
+    "yukata-giddy": {
+      "on": "yukata-content",
+      "at": [
+        512,
+        176
+      ]
+    },
+    "yukata-gloomy": {
+      "on": "yukata-content",
+      "at": [
+        560,
+        168
+      ]
+    },
+    "yukata-laughing": {
+      "on": "yukata-content",
+      "at": [
+        568,
+        176
+      ]
+    },
+    "yukata-nervous": {
+      "on": "yukata-content",
+      "at": [
+        560,
+        176
+      ]
+    },
+    "yukata-pouting": {
+      "on": "yukata-content",
+      "at": [
+        560,
+        176
+      ]
+    },
+    "yukata-sad": {
+      "on": "yukata-content",
+      "at": [
+        560,
+        176
+      ]
+    },
+    "yukata-sheepish": {
+      "on": "yukata-content",
+      "at": [
+        560,
+        176
+      ]
+    },
+    "yukata-shy": {
+      "on": "yukata-content",
+      "at": [
+        512,
+        176
+      ]
+    },
+    "yukata-sleepy": {
+      "on": "yukata-content",
+      "at": [
+        600,
+        176
+      ]
+    },
+    "yukata-smug": {
+      "on": "yukata-content",
+      "at": [
+        600,
+        176
+      ]
+    },
+    "yukata-stunned": {
+      "on": "yukata-content",
+      "at": [
+        568,
+        176
+      ]
+    },
+    "yukata-sulky": {
+      "on": "yukata-content",
+      "at": [
+        512,
+        176
+      ]
+    },
+    "yukata-surprised": {
+      "on": "yukata-content",
+      "at": [
+        560,
+        176
+      ]
+    },
+    "yukata-worried": {
+      "on": "yukata-content",
+      "at": [
+        560,
+        176
+      ]
+    }
+  }
+}

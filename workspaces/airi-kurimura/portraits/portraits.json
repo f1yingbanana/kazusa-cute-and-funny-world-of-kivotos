@@ -1,1 +1,274 @@
-{"size":[714,1531],"eyeline":0.151,"placement":{"":{"centre":0.502,"eyes":0.151,"scale":0.998},"coveralls":{"centre":0.416,"eyes":0.154,"scale":1.001},"band":{"centre":0.499,"eyes":0.176,"scale":1.028}}}
+{
+  "size": [
+    714,
+    1531
+  ],
+  "eyeline": 0.151,
+  "placement": {
+    "": {
+      "centre": 0.502,
+      "eyes": 0.151,
+      "scale": 0.998,
+      "sticker": [
+        199,
+        67,
+        319
+      ]
+    },
+    "coveralls": {
+      "centre": 0.416,
+      "eyes": 0.154,
+      "scale": 1.001,
+      "sticker": [
+        140,
+        85,
+        292
+      ]
+    },
+    "band": {
+      "centre": 0.499,
+      "eyes": 0.176,
+      "scale": 1.028,
+      "sticker": [
+        103,
+        107,
+        297
+      ]
+    }
+  },
+  "patches": {
+    "band-neutral": {
+      "on": "band-neutral"
+    },
+    "band-content": {
+      "on": "band-neutral",
+      "at": [
+        184,
+        240
+      ]
+    },
+    "band-happy": {
+      "on": "band-neutral",
+      "at": [
+        184,
+        216
+      ]
+    },
+    "band-annoyed": {
+      "on": "band-neutral",
+      "at": [
+        184,
+        216
+      ]
+    },
+    "band-confused": {
+      "on": "band-neutral",
+      "at": [
+        184,
+        216
+      ]
+    },
+    "band-excited": {
+      "on": "band-neutral",
+      "at": [
+        184,
+        216
+      ]
+    },
+    "band-flustered": {
+      "on": "band-neutral",
+      "at": [
+        184,
+        216
+      ]
+    },
+    "band-laughing": {
+      "on": "band-neutral",
+      "at": [
+        184,
+        240
+      ]
+    },
+    "band-sad": {
+      "on": "band-neutral",
+      "at": [
+        184,
+        216
+      ]
+    },
+    "band-shy": {
+      "on": "band-neutral",
+      "at": [
+        176,
+        216
+      ]
+    },
+    "band-startled": {
+      "on": "band-neutral",
+      "at": [
+        184,
+        240
+      ]
+    },
+    "band-surprised": {
+      "on": "band-neutral",
+      "at": [
+        200,
+        240
+      ]
+    },
+    "band-worried": {
+      "on": "band-neutral",
+      "at": [
+        184,
+        208
+      ]
+    },
+    "neutral": {
+      "on": "neutral"
+    },
+    "content": {
+      "on": "neutral",
+      "at": [
+        280,
+        216
+      ]
+    },
+    "flustered": {
+      "on": "neutral",
+      "at": [
+        288,
+        176
+      ]
+    },
+    "laughing": {
+      "on": "neutral",
+      "at": [
+        280,
+        176
+      ]
+    },
+    "pouting": {
+      "on": "neutral",
+      "at": [
+        288,
+        176
+      ]
+    },
+    "sad": {
+      "on": "neutral",
+      "at": [
+        288,
+        176
+      ]
+    },
+    "surprised": {
+      "on": "neutral",
+      "at": [
+        296,
+        168
+      ]
+    },
+    "wink": {
+      "on": "neutral",
+      "at": [
+        280,
+        176
+      ]
+    },
+    "coveralls-neutral": {
+      "on": "coveralls-neutral"
+    },
+    "coveralls-content": {
+      "on": "coveralls-neutral",
+      "at": [
+        216,
+        192
+      ]
+    },
+    "coveralls-happy": {
+      "on": "coveralls-neutral",
+      "at": [
+        224,
+        192
+      ]
+    },
+    "coveralls-annoyed": {
+      "on": "coveralls-neutral",
+      "at": [
+        216,
+        192
+      ]
+    },
+    "coveralls-confused": {
+      "on": "coveralls-neutral",
+      "at": [
+        232,
+        192
+      ]
+    },
+    "coveralls-eerie": {
+      "on": "coveralls-neutral",
+      "at": [
+        216,
+        184
+      ]
+    },
+    "coveralls-excited": {
+      "on": "coveralls-neutral",
+      "at": [
+        216,
+        192
+      ]
+    },
+    "coveralls-flustered": {
+      "on": "coveralls-neutral",
+      "at": [
+        216,
+        192
+      ]
+    },
+    "coveralls-laughing": {
+      "on": "coveralls-neutral",
+      "at": [
+        216,
+        192
+      ]
+    },
+    "coveralls-sad": {
+      "on": "coveralls-neutral",
+      "at": [
+        216,
+        192
+      ]
+    },
+    "coveralls-smug": {
+      "on": "coveralls-neutral",
+      "at": [
+        216,
+        192
+      ]
+    },
+    "coveralls-startled": {
+      "on": "coveralls-neutral",
+      "at": [
+        232,
+        192
+      ]
+    },
+    "coveralls-surprised": {
+      "on": "coveralls-neutral",
+      "at": [
+        248,
+        192
+      ]
+    },
+    "coveralls-worried": {
+      "on": "coveralls-neutral",
+      "at": [
+        240,
+        192
+      ]
+    }
+  }
+}

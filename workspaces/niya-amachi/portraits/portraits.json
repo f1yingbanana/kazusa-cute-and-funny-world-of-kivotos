@@ -1,1 +1,52 @@
-{"size":[769,1534],"eyeline":0.179,"placement":{"":{"centre":0.496,"eyes":0.179,"scale":1.069}}}
+{
+  "size": [
+    769,
+    1534
+  ],
+  "eyeline": 0.179,
+  "placement": {
+    "": {
+      "centre": 0.496,
+      "eyes": 0.179,
+      "scale": 1.069,
+      "sticker": [
+        257,
+        136,
+        249
+      ]
+    }
+  },
+  "patches": {
+    "annoyed": {
+      "on": "annoyed"
+    },
+    "eerie": {
+      "on": "annoyed",
+      "at": [
+        312,
+        208
+      ]
+    },
+    "shy": {
+      "on": "annoyed",
+      "at": [
+        320,
+        216
+      ]
+    },
+    "smug": {
+      "on": "annoyed",
+      "at": [
+        320,
+        216
+      ]
+    },
+    "thinking": {
+      "on": "annoyed",
+      "at": [
+        320,
+        240
+      ]
+    }
+  }
+}

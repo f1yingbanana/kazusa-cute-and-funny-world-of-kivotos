@@ -1,1 +1,275 @@
-{"size":[806,1534],"eyeline":0.135,"placement":{"":{"centre":0.623,"floor":0.988,"eyes":0.135,"scale":0.948},"camp":{"centre":0.416,"eyes":0.152,"scale":0.954},"pajamas":{"centre":0.442,"eyes":0.154,"scale":0.955}}}
+{
+  "size": [
+    806,
+    1534
+  ],
+  "eyeline": 0.135,
+  "placement": {
+    "": {
+      "centre": 0.623,
+      "floor": 0.988,
+      "eyes": 0.135,
+      "scale": 0.948,
+      "sticker": [
+        380,
+        87,
+        245
+      ]
+    },
+    "camp": {
+      "centre": 0.416,
+      "eyes": 0.152,
+      "scale": 0.954,
+      "sticker": [
+        89,
+        87,
+        286
+      ]
+    },
+    "pajamas": {
+      "centre": 0.442,
+      "eyes": 0.154,
+      "scale": 0.955,
+      "sticker": [
+        116,
+        80,
+        305
+      ]
+    }
+  },
+  "patches": {
+    "neutral": {
+      "on": "neutral"
+    },
+    "annoyed": {
+      "on": "neutral",
+      "at": [
+        440,
+        160
+      ]
+    },
+    "exasperated": {
+      "on": "neutral",
+      "at": [
+        440,
+        160
+      ]
+    },
+    "pouting": {
+      "on": "neutral",
+      "at": [
+        440,
+        160
+      ]
+    },
+    "sleepy": {
+      "on": "neutral",
+      "at": [
+        448,
+        184
+      ]
+    },
+    "surprised": {
+      "on": "neutral",
+      "at": [
+        520,
+        256
+      ]
+    },
+    "camp-neutral": {
+      "on": "camp-neutral"
+    },
+    "camp-happy": {
+      "on": "camp-neutral",
+      "at": [
+        152,
+        184
+      ]
+    },
+    "camp-annoyed": {
+      "on": "camp-neutral",
+      "at": [
+        160,
+        184
+      ]
+    },
+    "camp-exasperated": {
+      "on": "camp-neutral",
+      "at": [
+        160,
+        184
+      ]
+    },
+    "camp-excited": {
+      "on": "camp-neutral",
+      "at": [
+        152,
+        184
+      ]
+    },
+    "camp-flustered": {
+      "on": "camp-neutral",
+      "at": [
+        152,
+        184
+      ]
+    },
+    "camp-laughing": {
+      "on": "camp-neutral",
+      "at": [
+        160,
+        184
+      ]
+    },
+    "camp-nervous": {
+      "on": "camp-neutral",
+      "at": [
+        160,
+        184
+      ]
+    },
+    "camp-pouting": {
+      "on": "camp-neutral",
+      "at": [
+        160,
+        184
+      ]
+    },
+    "camp-sad": {
+      "on": "camp-neutral",
+      "at": [
+        160,
+        184
+      ]
+    },
+    "camp-sheepish": {
+      "on": "camp-neutral",
+      "at": [
+        160,
+        208
+      ]
+    },
+    "camp-sleepy": {
+      "on": "camp-neutral",
+      "at": [
+        160,
+        208
+      ]
+    },
+    "camp-startled": {
+      "on": "camp-neutral",
+      "at": [
+        160,
+        184
+      ]
+    },
+    "camp-surprised": {
+      "on": "camp-neutral",
+      "at": [
+        160,
+        184
+      ]
+    },
+    "camp-worried": {
+      "on": "camp-neutral",
+      "at": [
+        152,
+        184
+      ]
+    },
+    "pajamas-neutral": {
+      "on": "pajamas-neutral"
+    },
+    "pajamas-happy": {
+      "on": "pajamas-neutral",
+      "at": [
+        192,
+        192
+      ]
+    },
+    "pajamas-annoyed": {
+      "on": "pajamas-neutral",
+      "at": [
+        192,
+        192
+      ]
+    },
+    "pajamas-exasperated": {
+      "on": "pajamas-neutral",
+      "at": [
+        192,
+        192
+      ]
+    },
+    "pajamas-excited": {
+      "on": "pajamas-neutral",
+      "at": [
+        192,
+        192
+      ]
+    },
+    "pajamas-flustered": {
+      "on": "pajamas-neutral",
+      "at": [
+        192,
+        192
+      ]
+    },
+    "pajamas-laughing": {
+      "on": "pajamas-neutral",
+      "at": [
+        192,
+        192
+      ]
+    },
+    "pajamas-nervous": {
+      "on": "pajamas-neutral",
+      "at": [
+        192,
+        192
+      ]
+    },
+    "pajamas-pouting": {
+      "on": "pajamas-neutral",
+      "at": [
+        192,
+        192
+      ]
+    },
+    "pajamas-sad": {
+      "on": "pajamas-neutral",
+      "at": [
+        192,
+        192
+      ]
+    },
+    "pajamas-sleepy": {
+      "on": "pajamas-neutral",
+      "at": [
+        192,
+        216
+      ]
+    },
+    "pajamas-startled": {
+      "on": "pajamas-neutral",
+      "at": [
+        192,
+        192
+      ]
+    },
+    "pajamas-surprised": {
+      "on": "pajamas-neutral",
+      "at": [
+        192,
+        192
+      ]
+    },
+    "pajamas-worried": {
+      "on": "pajamas-neutral",
+      "at": [
+        200,
+        192
+      ]
+    }
+  }
+}

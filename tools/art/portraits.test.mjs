@@ -173,12 +173,11 @@ describe("portraits stage", () => {
       });
       expect(byMood[mood].distance).toBeLessThan(report.match.maxDistance / 2);
     }
-    // `happy` and its copy `glad` are twins: one look with two names.
-    expect(byMood.happy).toMatchObject({
-      status: "matched",
-      name: "happy",
-      also: ["glad"],
-    });
+    // `happy` and its copy `glad` are twins: one look with two names, and
+    // nothing to say which comes first.
+    const { status, name, also } = byMood.happy;
+    expect(status).toBe("matched");
+    expect([name, ...also].sort()).toEqual(["glad", "happy"]);
     // No sticker was ever made of `sad`.
     expect(byMood.sad).toMatchObject({ status: "unmatched", name: null });
     expect(byMood.sad.distance).toBeGreaterThan(report.match.maxDistance);
@@ -342,6 +341,7 @@ describe("portraits stage", () => {
       centre: labels.sets[0].centre,
       floor: labels.sets[0].floor,
       eyes: labels.sets[0].eyeline,
+      sticker: labels.sets[0].sticker,
     };
     expect(measured.floor).toBeGreaterThan(0.95);
     expect(measured.floor).toBeLessThan(0.99);
@@ -354,6 +354,33 @@ describe("portraits stage", () => {
       path.join(workspace, "portraits", "neutral.webp"),
     ).metadata();
     expect([meta.width, meta.height]).toEqual(manifest.size);
+    // Kazusa cuts this square out in place of the sticker's file.
+    const pad = 200;
+    const [left, top, side] = measured.sticker;
+    const padded = await sharp(
+      path.join(workspace, "portraits", "neutral.webp"),
+    )
+      .extend({
+        top: pad,
+        left: pad,
+        right: pad,
+        background: { r: 0, g: 0, b: 0, alpha: 0 },
+      })
+      .png()
+      .toBuffer();
+    const cut = await signature(
+      sharp(padded).extract({
+        left: left + pad,
+        top: top + pad,
+        width: side,
+        height: side,
+      }),
+    );
+    const sticker = await signature(
+      path.join(workspace, "stickers", "neutral.webp"),
+    );
+    const apart = cut.reduce((sum, v, i) => sum + Math.abs(v - sticker[i]), 0);
+    expect(apart / cut.length).toBeLessThan(3);
 
     // A scale and offset set by hand outlive the next import.
     const manifestFile = path.join(workspace, "portraits", "portraits.json");
@@ -399,6 +426,7 @@ describe("portraits stage", () => {
       centre: set.centre,
       floor: set.floor,
       eyes: set.eyeline,
+      sticker: set.sticker,
       scale: set.heightScale,
     });
     // A floor set by hand is kept, and the scale follows it.
