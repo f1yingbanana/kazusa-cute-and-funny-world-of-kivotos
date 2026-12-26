@@ -30,12 +30,8 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import sharp from "sharp";
 
-/**
- * Pixels a side. Discord shows a sticker at its own size, and 256 was too big
- * there; Kazusa's chat draws it at 128, and cuts those of packed portraits at
- * this size too.
- */
-export const STICKER_SIZE = 192;
+/** Pixels a side, as Kazusa cuts those of packed portraits. */
+export const STICKER_SIZE = 256;
 /** Chosen 2026-12-25 side by side; lossless WebP was 3.8 times the size. */
 const STICKER_WEBP = {
   quality: 80,

@@ -96,8 +96,8 @@ stickers from those. From a checkout of Kazusa:
 node scripts/picture.mjs pack <this folder>/workspaces/<id>
 ```
 
-It took the portraits and stickers from 1,040 MB to 109 on 2026-12-25. A sticker
-that isn't the same as its cut keeps its file: 220 do, for a painted background,
+It took the portraits and stickers from 1,091 MB to 113 on 2026-12-25. A sticker
+that isn't the same as its cut keeps its file: 210 do, for a painted background,
 a prop, or no portrait. Run `pack` before each release; packing what is packed
 changes nothing.
 
