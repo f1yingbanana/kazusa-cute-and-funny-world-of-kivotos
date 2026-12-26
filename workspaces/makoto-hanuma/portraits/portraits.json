@@ -1,1 +1,490 @@
-{"size":[1145,1534],"eyeline":0.178,"placement":{"":{"centre":0.497,"eyes":0.178,"scale":1.087},"dress":{"centre":0.554,"eyes":0.154,"scale":1.057},"swimsuit":{"centre":0.49,"eyes":0.182,"scale":1.095},"pirate":{"centre":0.485,"eyes":0.187,"scale":1.099}}}
+{
+  "size": [
+    1145,
+    1534
+  ],
+  "eyeline": 0.178,
+  "placement": {
+    "": {
+      "centre": 0.497,
+      "eyes": 0.178,
+      "scale": 1.087,
+      "sticker": [
+        450,
+        150,
+        236
+      ]
+    },
+    "dress": {
+      "centre": 0.554,
+      "eyes": 0.154,
+      "scale": 1.057,
+      "sticker": [
+        251,
+        115,
+        266
+      ]
+    },
+    "swimsuit": {
+      "centre": 0.49,
+      "eyes": 0.182,
+      "scale": 1.095,
+      "sticker": [
+        280,
+        140,
+        268
+      ]
+    },
+    "pirate": {
+      "centre": 0.485,
+      "eyes": 0.187,
+      "scale": 1.099,
+      "sticker": [
+        298,
+        167,
+        233
+      ]
+    }
+  },
+  "patches": {
+    "neutral": {
+      "on": "neutral"
+    },
+    "happy": {
+      "on": "neutral",
+      "at": [
+        504,
+        240
+      ]
+    },
+    "angry": {
+      "on": "neutral",
+      "at": [
+        528,
+        232
+      ]
+    },
+    "annoyed": {
+      "on": "neutral",
+      "at": [
+        528,
+        240
+      ]
+    },
+    "doubtful": {
+      "on": "neutral",
+      "at": [
+        528,
+        232
+      ]
+    },
+    "dreamy": {
+      "on": "neutral",
+      "at": [
+        504,
+        240
+      ]
+    },
+    "excited": {
+      "on": "neutral",
+      "at": [
+        504,
+        240
+      ]
+    },
+    "gleeful": {
+      "on": "neutral",
+      "at": [
+        504,
+        240
+      ]
+    },
+    "laughing": {
+      "on": "neutral",
+      "at": [
+        504,
+        240
+      ]
+    },
+    "pained": {
+      "on": "neutral",
+      "at": [
+        528,
+        232
+      ]
+    },
+    "scheming": {
+      "on": "neutral",
+      "at": [
+        520,
+        232
+      ]
+    },
+    "shocked": {
+      "on": "neutral",
+      "at": [
+        512,
+        232
+      ]
+    },
+    "sleepy": {
+      "on": "neutral",
+      "at": [
+        552,
+        248
+      ]
+    },
+    "smug": {
+      "on": "neutral",
+      "at": [
+        520,
+        232
+      ]
+    },
+    "worried": {
+      "on": "neutral",
+      "at": [
+        544,
+        232
+      ]
+    },
+    "dress-neutral": {
+      "on": "dress-neutral"
+    },
+    "dress-angry": {
+      "on": "dress-neutral",
+      "at": [
+        296,
+        192
+      ]
+    },
+    "dress-annoyed": {
+      "on": "dress-neutral",
+      "at": [
+        312,
+        232
+      ]
+    },
+    "dress-doubtful": {
+      "on": "dress-neutral",
+      "at": [
+        328,
+        280
+      ]
+    },
+    "dress-gleeful": {
+      "on": "dress-neutral",
+      "at": [
+        296,
+        216
+      ]
+    },
+    "dress-grimacing": {
+      "on": "dress-neutral",
+      "at": [
+        296,
+        192
+      ]
+    },
+    "dress-laughing": {
+      "on": "dress-neutral",
+      "at": [
+        296,
+        216
+      ]
+    },
+    "dress-nervous": {
+      "on": "dress-neutral",
+      "at": [
+        304,
+        224
+      ]
+    },
+    "dress-pained": {
+      "on": "dress-neutral",
+      "at": [
+        296,
+        224
+      ]
+    },
+    "dress-proud": {
+      "on": "dress-neutral",
+      "at": [
+        296,
+        232
+      ]
+    },
+    "dress-scheming": {
+      "on": "dress-neutral",
+      "at": [
+        296,
+        192
+      ]
+    },
+    "dress-shocked": {
+      "on": "dress-neutral",
+      "at": [
+        296,
+        192
+      ]
+    },
+    "dress-sinister": {
+      "on": "dress-neutral",
+      "at": [
+        296,
+        192
+      ]
+    },
+    "dress-sleepy": {
+      "on": "dress-neutral",
+      "at": [
+        296,
+        232
+      ]
+    },
+    "dress-smug": {
+      "on": "dress-neutral",
+      "at": [
+        296,
+        232
+      ]
+    },
+    "dress-worried": {
+      "on": "dress-neutral",
+      "at": [
+        304,
+        232
+      ]
+    },
+    "pirate-neutral": {
+      "on": "pirate-neutral"
+    },
+    "pirate-angry": {
+      "on": "pirate-neutral",
+      "at": [
+        368,
+        240
+      ]
+    },
+    "pirate-flustered": {
+      "on": "pirate-neutral",
+      "at": [
+        368,
+        256
+      ]
+    },
+    "pirate-gleeful": {
+      "on": "pirate-neutral",
+      "at": [
+        376,
+        256
+      ]
+    },
+    "pirate-laughing": {
+      "on": "pirate-neutral",
+      "at": [
+        384,
+        256
+      ]
+    },
+    "pirate-nervous": {
+      "on": "pirate-neutral",
+      "at": [
+        376,
+        256
+      ]
+    },
+    "pirate-pained": {
+      "on": "pirate-neutral",
+      "at": [
+        376,
+        248
+      ]
+    },
+    "pirate-pleased": {
+      "on": "pirate-neutral",
+      "at": [
+        376,
+        248
+      ]
+    },
+    "pirate-scheming": {
+      "on": "pirate-neutral",
+      "at": [
+        368,
+        256
+      ]
+    },
+    "pirate-shocked": {
+      "on": "pirate-neutral",
+      "at": [
+        368,
+        256
+      ]
+    },
+    "pirate-shy": {
+      "on": "pirate-neutral",
+      "at": [
+        376,
+        256
+      ]
+    },
+    "pirate-sleepy": {
+      "on": "pirate-neutral",
+      "at": [
+        392,
+        264
+      ]
+    },
+    "pirate-smug": {
+      "on": "pirate-neutral",
+      "at": [
+        384,
+        256
+      ]
+    },
+    "pirate-worried": {
+      "on": "pirate-neutral",
+      "at": [
+        376,
+        248
+      ]
+    },
+    "swimsuit-neutral": {
+      "on": "swimsuit-neutral"
+    },
+    "swimsuit-angry": {
+      "on": "swimsuit-neutral",
+      "at": [
+        368,
+        232
+      ]
+    },
+    "swimsuit-annoyed": {
+      "on": "swimsuit-neutral",
+      "at": [
+        384,
+        240
+      ]
+    },
+    "swimsuit-doubtful": {
+      "on": "swimsuit-neutral",
+      "at": [
+        384,
+        256
+      ]
+    },
+    "swimsuit-dread": {
+      "on": "swimsuit-neutral",
+      "at": [
+        368,
+        232
+      ]
+    },
+    "swimsuit-embarrassed": {
+      "on": "swimsuit-neutral",
+      "at": [
+        376,
+        248
+      ]
+    },
+    "swimsuit-flustered": {
+      "on": "swimsuit-neutral",
+      "at": [
+        368,
+        248
+      ]
+    },
+    "swimsuit-gleeful": {
+      "on": "swimsuit-neutral",
+      "at": [
+        376,
+        248
+      ]
+    },
+    "swimsuit-laughing": {
+      "on": "swimsuit-neutral",
+      "at": [
+        384,
+        248
+      ]
+    },
+    "swimsuit-nervous": {
+      "on": "swimsuit-neutral",
+      "at": [
+        376,
+        248
+      ]
+    },
+    "swimsuit-pained": {
+      "on": "swimsuit-neutral",
+      "at": [
+        384,
+        240
+      ]
+    },
+    "swimsuit-pleased": {
+      "on": "swimsuit-neutral",
+      "at": [
+        384,
+        248
+      ]
+    },
+    "swimsuit-scheming": {
+      "on": "swimsuit-neutral",
+      "at": [
+        368,
+        232
+      ]
+    },
+    "swimsuit-sheepish": {
+      "on": "swimsuit-neutral",
+      "at": [
+        376,
+        248
+      ]
+    },
+    "swimsuit-shocked": {
+      "on": "swimsuit-neutral",
+      "at": [
+        368,
+        232
+      ]
+    },
+    "swimsuit-shy": {
+      "on": "swimsuit-neutral",
+      "at": [
+        376,
+        248
+      ]
+    },
+    "swimsuit-sleepy": {
+      "on": "swimsuit-neutral",
+      "at": [
+        392,
+        264
+      ]
+    },
+    "swimsuit-smug": {
+      "on": "swimsuit-neutral",
+      "at": [
+        384,
+        248
+      ]
+    },
+    "swimsuit-unimpressed": {
+      "on": "swimsuit-neutral",
+      "at": [
+        376,
+        248
+      ]
+    },
+    "swimsuit-worried": {
+      "on": "swimsuit-neutral",
+      "at": [
+        384,
+        240
+      ]
+    }
+  }
+}

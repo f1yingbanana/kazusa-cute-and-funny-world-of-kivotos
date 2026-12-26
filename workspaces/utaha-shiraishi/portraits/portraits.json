@@ -1,1 +1,274 @@
-{"size":[972,1536],"eyeline":0.154,"placement":{"":{"centre":0.45,"eyes":0.154,"scale":1.011},"kimono":{"centre":0.69,"eyes":0.158,"scale":0.92},"cheer":{"centre":0.501,"eyes":0.2,"scale":1.07}}}
+{
+  "size": [
+    972,
+    1536
+  ],
+  "eyeline": 0.154,
+  "placement": {
+    "": {
+      "centre": 0.45,
+      "eyes": 0.154,
+      "scale": 1.011,
+      "sticker": [
+        305,
+        100,
+        266
+      ]
+    },
+    "kimono": {
+      "centre": 0.69,
+      "eyes": 0.158,
+      "scale": 0.92,
+      "sticker": [
+        637,
+        88,
+        291
+      ]
+    },
+    "cheer": {
+      "centre": 0.501,
+      "eyes": 0.2,
+      "scale": 1.07,
+      "sticker": [
+        485,
+        176,
+        254
+      ]
+    }
+  },
+  "patches": {
+    "neutral": {
+      "on": "neutral"
+    },
+    "calm": {
+      "on": "neutral",
+      "at": [
+        384,
+        216
+      ]
+    },
+    "happy": {
+      "on": "neutral",
+      "at": [
+        384,
+        200
+      ]
+    },
+    "annoyed": {
+      "on": "neutral",
+      "at": [
+        384,
+        200
+      ]
+    },
+    "confused": {
+      "on": "neutral",
+      "at": [
+        384,
+        192
+      ]
+    },
+    "smug": {
+      "on": "neutral",
+      "at": [
+        384,
+        200
+      ]
+    },
+    "surprised": {
+      "on": "neutral",
+      "at": [
+        384,
+        224
+      ]
+    },
+    "tired": {
+      "on": "neutral",
+      "at": [
+        384,
+        200
+      ]
+    },
+    "cheer-neutral": {
+      "on": "cheer-neutral"
+    },
+    "cheer-calm": {
+      "on": "cheer-neutral",
+      "at": [
+        552,
+        280
+      ]
+    },
+    "cheer-happy": {
+      "on": "cheer-neutral",
+      "at": [
+        608,
+        304
+      ]
+    },
+    "cheer-annoyed": {
+      "on": "cheer-neutral",
+      "at": [
+        552,
+        264
+      ]
+    },
+    "cheer-dazed": {
+      "on": "cheer-neutral",
+      "at": [
+        552,
+        280
+      ]
+    },
+    "cheer-laughing": {
+      "on": "cheer-neutral",
+      "at": [
+        552,
+        264
+      ]
+    },
+    "cheer-nervous": {
+      "on": "cheer-neutral",
+      "at": [
+        552,
+        264
+      ]
+    },
+    "cheer-sad": {
+      "on": "cheer-neutral",
+      "at": [
+        552,
+        264
+      ]
+    },
+    "cheer-sheepish": {
+      "on": "cheer-neutral",
+      "at": [
+        552,
+        264
+      ]
+    },
+    "cheer-sleepy": {
+      "on": "cheer-neutral",
+      "at": [
+        552,
+        264
+      ]
+    },
+    "cheer-smug": {
+      "on": "cheer-neutral",
+      "at": [
+        552,
+        264
+      ]
+    },
+    "cheer-surprised": {
+      "on": "cheer-neutral",
+      "at": [
+        552,
+        264
+      ]
+    },
+    "cheer-worried": {
+      "on": "cheer-neutral",
+      "at": [
+        552,
+        264
+      ]
+    },
+    "kimono-happy": {
+      "on": "kimono-happy"
+    },
+    "kimono-awkward": {
+      "on": "kimono-happy",
+      "at": [
+        728,
+        184
+      ]
+    },
+    "kimono-confused": {
+      "on": "kimono-happy",
+      "at": [
+        752,
+        280
+      ]
+    },
+    "kimono-dismayed": {
+      "on": "kimono-happy",
+      "at": [
+        704,
+        192
+      ]
+    },
+    "kimono-excited": {
+      "on": "kimono-happy",
+      "at": [
+        744,
+        280
+      ]
+    },
+    "kimono-flustered": {
+      "on": "kimono-happy",
+      "at": [
+        720,
+        192
+      ]
+    },
+    "kimono-nervous": {
+      "on": "kimono-happy",
+      "at": [
+        720,
+        200
+      ]
+    },
+    "kimono-peaceful": {
+      "on": "kimono-happy",
+      "at": [
+        704,
+        216
+      ]
+    },
+    "kimono-sheepish": {
+      "on": "kimono-happy",
+      "at": [
+        720,
+        192
+      ]
+    },
+    "kimono-shy": {
+      "on": "kimono-happy",
+      "at": [
+        704,
+        192
+      ]
+    },
+    "kimono-singing": {
+      "on": "kimono-happy",
+      "at": [
+        704,
+        216
+      ]
+    },
+    "kimono-smug": {
+      "on": "kimono-happy",
+      "at": [
+        720,
+        192
+      ]
+    },
+    "kimono-surprised": {
+      "on": "kimono-happy",
+      "at": [
+        720,
+        192
+      ]
+    },
+    "kimono-worried": {
+      "on": "kimono-happy",
+      "at": [
+        712,
+        192
+      ]
+    }
+  }
+}

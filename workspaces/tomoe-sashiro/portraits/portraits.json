@@ -1,1 +1,156 @@
-{"size":[914,1529],"eyeline":0.184,"placement":{"":{"centre":0.529,"eyes":0.184,"scale":1.073},"qipao":{"centre":0.562,"eyes":0.16,"scale":1.037}}}
+{
+  "size": [
+    914,
+    1529
+  ],
+  "eyeline": 0.184,
+  "placement": {
+    "": {
+      "centre": 0.529,
+      "eyes": 0.184,
+      "scale": 1.073,
+      "sticker": [
+        372,
+        168,
+        222
+      ]
+    },
+    "qipao": {
+      "centre": 0.562,
+      "eyes": 0.16,
+      "scale": 1.037,
+      "sticker": [
+        147,
+        117,
+        261
+      ]
+    }
+  },
+  "patches": {
+    "neutral": {
+      "on": "neutral"
+    },
+    "content": {
+      "on": "neutral",
+      "at": [
+        416,
+        264
+      ]
+    },
+    "happy": {
+      "on": "neutral",
+      "at": [
+        424,
+        248
+      ]
+    },
+    "confused": {
+      "on": "neutral",
+      "at": [
+        440,
+        248
+      ]
+    },
+    "surprised": {
+      "on": "neutral",
+      "at": [
+        440,
+        264
+      ]
+    },
+    "troubled": {
+      "on": "neutral",
+      "at": [
+        424,
+        248
+      ]
+    },
+    "worried": {
+      "on": "neutral",
+      "at": [
+        432,
+        248
+      ]
+    },
+    "qipao-neutral": {
+      "on": "qipao-neutral"
+    },
+    "qipao-content": {
+      "on": "qipao-neutral",
+      "at": [
+        208,
+        224
+      ]
+    },
+    "qipao-happy": {
+      "on": "qipao-neutral",
+      "at": [
+        208,
+        208
+      ]
+    },
+    "qipao-annoyed": {
+      "on": "qipao-neutral",
+      "at": [
+        216,
+        208
+      ]
+    },
+    "qipao-displeased": {
+      "on": "qipao-neutral",
+      "at": [
+        216,
+        208
+      ]
+    },
+    "qipao-embarrassed": {
+      "on": "qipao-neutral",
+      "at": [
+        208,
+        208
+      ]
+    },
+    "qipao-grinning": {
+      "on": "qipao-neutral",
+      "at": [
+        208,
+        224
+      ]
+    },
+    "qipao-sad": {
+      "on": "qipao-neutral",
+      "at": [
+        208,
+        208
+      ]
+    },
+    "qipao-sheepish": {
+      "on": "qipao-neutral",
+      "at": [
+        208,
+        208
+      ]
+    },
+    "qipao-shy": {
+      "on": "qipao-neutral",
+      "at": [
+        208,
+        208
+      ]
+    },
+    "qipao-surprised": {
+      "on": "qipao-neutral",
+      "at": [
+        208,
+        208
+      ]
+    },
+    "qipao-worried": {
+      "on": "qipao-neutral",
+      "at": [
+        208,
+        208
+      ]
+    }
+  }
+}

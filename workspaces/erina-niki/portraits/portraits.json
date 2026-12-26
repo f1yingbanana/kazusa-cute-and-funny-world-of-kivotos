@@ -1,1 +1,171 @@
-{"size":[640,1535],"eyeline":0.167,"placement":{"":{"centre":0.606,"eyes":0.167,"scale":1.047}}}
+{
+  "size": [
+    640,
+    1535
+  ],
+  "eyeline": 0.167,
+  "placement": {
+    "": {
+      "centre": 0.606,
+      "eyes": 0.167,
+      "scale": 1.047,
+      "sticker": [
+        266,
+        130,
+        243
+      ]
+    }
+  },
+  "patches": {
+    "neutral": {
+      "on": "neutral"
+    },
+    "content": {
+      "on": "neutral",
+      "at": [
+        312,
+        232
+      ]
+    },
+    "happy": {
+      "on": "neutral",
+      "at": [
+        312,
+        216
+      ]
+    },
+    "angry": {
+      "on": "neutral",
+      "at": [
+        312,
+        216
+      ]
+    },
+    "annoyed": {
+      "on": "neutral",
+      "at": [
+        336,
+        216
+      ]
+    },
+    "bored": {
+      "on": "neutral",
+      "at": [
+        312,
+        216
+      ]
+    },
+    "crying": {
+      "on": "neutral",
+      "at": [
+        312,
+        216
+      ]
+    },
+    "curious": {
+      "on": "neutral",
+      "at": [
+        336,
+        216
+      ]
+    },
+    "dismayed": {
+      "on": "neutral",
+      "at": [
+        312,
+        216
+      ]
+    },
+    "flustered": {
+      "on": "neutral",
+      "at": [
+        328,
+        216
+      ]
+    },
+    "frustrated": {
+      "on": "neutral",
+      "at": [
+        312,
+        216
+      ]
+    },
+    "laughing": {
+      "on": "neutral",
+      "at": [
+        312,
+        216
+      ]
+    },
+    "pouting": {
+      "on": "neutral",
+      "at": [
+        344,
+        216
+      ]
+    },
+    "sad": {
+      "on": "neutral",
+      "at": [
+        312,
+        216
+      ]
+    },
+    "sheepish": {
+      "on": "neutral",
+      "at": [
+        312,
+        216
+      ]
+    },
+    "shy": {
+      "on": "neutral",
+      "at": [
+        312,
+        216
+      ]
+    },
+    "sleepy": {
+      "on": "neutral",
+      "at": [
+        312,
+        216
+      ]
+    },
+    "smug": {
+      "on": "neutral",
+      "at": [
+        312,
+        216
+      ]
+    },
+    "surprised": {
+      "on": "neutral",
+      "at": [
+        328,
+        216
+      ]
+    },
+    "unimpressed": {
+      "on": "neutral",
+      "at": [
+        312,
+        216
+      ]
+    },
+    "whining": {
+      "on": "neutral",
+      "at": [
+        312,
+        216
+      ]
+    },
+    "worried": {
+      "on": "neutral",
+      "at": [
+        336,
+        216
+      ]
+    }
+  }
+}

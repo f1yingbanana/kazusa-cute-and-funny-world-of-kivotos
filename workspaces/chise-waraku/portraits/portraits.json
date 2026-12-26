@@ -1,1 +1,249 @@
-{"size":[1058,1535],"eyeline":0.119,"placement":{"":{"centre":0.402,"eyes":0.119,"scale":0.954},"gym":{"centre":0.507,"eyes":0.122,"scale":0.957},"swimsuit":{"centre":0.514,"eyes":0.131,"scale":0.967}}}
+{
+  "size": [
+    1058,
+    1535
+  ],
+  "eyeline": 0.119,
+  "placement": {
+    "": {
+      "centre": 0.402,
+      "eyes": 0.119,
+      "scale": 0.954,
+      "sticker": [
+        276,
+        28,
+        298
+      ]
+    },
+    "gym": {
+      "centre": 0.507,
+      "eyes": 0.122,
+      "scale": 0.957,
+      "sticker": [
+        123,
+        30,
+        306
+      ]
+    },
+    "swimsuit": {
+      "centre": 0.514,
+      "eyes": 0.131,
+      "scale": 0.967,
+      "sticker": [
+        605,
+        68,
+        256
+      ]
+    }
+  },
+  "patches": {
+    "neutral": {
+      "on": "neutral"
+    },
+    "happy": {
+      "on": "neutral",
+      "at": [
+        344,
+        136
+      ]
+    },
+    "excited": {
+      "on": "neutral",
+      "at": [
+        376,
+        136
+      ]
+    },
+    "flustered": {
+      "on": "neutral",
+      "at": [
+        360,
+        136
+      ]
+    },
+    "sheepish": {
+      "on": "neutral",
+      "at": [
+        344,
+        136
+      ]
+    },
+    "shy": {
+      "on": "neutral",
+      "at": [
+        352,
+        136
+      ]
+    },
+    "sighing": {
+      "on": "neutral",
+      "at": [
+        344,
+        136
+      ]
+    },
+    "stunned": {
+      "on": "neutral",
+      "at": [
+        344,
+        136
+      ]
+    },
+    "surprised": {
+      "on": "neutral",
+      "at": [
+        400,
+        240
+      ]
+    },
+    "thinking": {
+      "on": "neutral",
+      "at": [
+        344,
+        160
+      ]
+    },
+    "gym-neutral": {
+      "on": "gym-neutral"
+    },
+    "gym-happy": {
+      "on": "gym-neutral",
+      "at": [
+        200,
+        144
+      ]
+    },
+    "gym-excited": {
+      "on": "gym-neutral",
+      "at": [
+        208,
+        144
+      ]
+    },
+    "gym-flustered": {
+      "on": "gym-neutral",
+      "at": [
+        208,
+        144
+      ]
+    },
+    "gym-sheepish": {
+      "on": "gym-neutral",
+      "at": [
+        200,
+        144
+      ]
+    },
+    "gym-shy": {
+      "on": "gym-neutral",
+      "at": [
+        200,
+        144
+      ]
+    },
+    "gym-sighing": {
+      "on": "gym-neutral",
+      "at": [
+        200,
+        144
+      ]
+    },
+    "gym-stunned": {
+      "on": "gym-neutral",
+      "at": [
+        200,
+        144
+      ]
+    },
+    "gym-surprised": {
+      "on": "gym-neutral",
+      "at": [
+        240,
+        144
+      ]
+    },
+    "gym-thinking": {
+      "on": "gym-neutral",
+      "at": [
+        200,
+        144
+      ]
+    },
+    "swimsuit-neutral": {
+      "on": "swimsuit-neutral"
+    },
+    "swimsuit-happy": {
+      "on": "swimsuit-neutral",
+      "at": [
+        664,
+        160
+      ]
+    },
+    "swimsuit-amazed": {
+      "on": "swimsuit-neutral",
+      "at": [
+        680,
+        160
+      ]
+    },
+    "swimsuit-embarrassed": {
+      "on": "swimsuit-neutral",
+      "at": [
+        680,
+        160
+      ]
+    },
+    "swimsuit-excited": {
+      "on": "swimsuit-neutral",
+      "at": [
+        680,
+        160
+      ]
+    },
+    "swimsuit-flustered": {
+      "on": "swimsuit-neutral",
+      "at": [
+        680,
+        160
+      ]
+    },
+    "swimsuit-sheepish": {
+      "on": "swimsuit-neutral",
+      "at": [
+        664,
+        160
+      ]
+    },
+    "swimsuit-shy": {
+      "on": "swimsuit-neutral",
+      "at": [
+        664,
+        160
+      ]
+    },
+    "swimsuit-sighing": {
+      "on": "swimsuit-neutral",
+      "at": [
+        664,
+        160
+      ]
+    },
+    "swimsuit-stunned": {
+      "on": "swimsuit-neutral",
+      "at": [
+        664,
+        160
+      ]
+    },
+    "swimsuit-surprised": {
+      "on": "swimsuit-neutral"
+    },
+    "swimsuit-thinking": {
+      "on": "swimsuit-neutral",
+      "at": [
+        664,
+        160
+      ]
+    }
+  }
+}

@@ -1,1 +1,129 @@
-{"size":[1174,1534],"eyeline":0.194,"placement":{"":{"centre":0.541,"floor":0.982,"eyes":0.231,"scale":0.88},"casual":{"centre":0.401,"eyes":0.194,"scale":0.977}}}
+{
+  "size": [
+    1174,
+    1534
+  ],
+  "eyeline": 0.194,
+  "placement": {
+    "": {
+      "centre": 0.541,
+      "floor": 0.982,
+      "eyes": 0.231,
+      "scale": 0.88,
+      "sticker": [
+        362,
+        173,
+        347
+      ]
+    },
+    "casual": {
+      "centre": 0.401,
+      "eyes": 0.194,
+      "scale": 0.977,
+      "sticker": [
+        320,
+        149,
+        301
+      ]
+    }
+  },
+  "patches": {
+    "casual-happy": {
+      "on": "casual-happy"
+    },
+    "casual-excited": {
+      "on": "casual-happy",
+      "at": [
+        424,
+        312
+      ]
+    },
+    "casual-laughing": {
+      "on": "casual-happy",
+      "at": [
+        384,
+        240
+      ]
+    },
+    "casual-pouting": {
+      "on": "casual-happy",
+      "at": [
+        384,
+        240
+      ]
+    },
+    "casual-shy": {
+      "on": "casual-happy",
+      "at": [
+        384,
+        224
+      ]
+    },
+    "casual-smug": {
+      "on": "casual-happy",
+      "at": [
+        392,
+        264
+      ]
+    },
+    "casual-worried": {
+      "on": "casual-happy",
+      "at": [
+        384,
+        240
+      ]
+    },
+    "happy": {
+      "on": "happy"
+    },
+    "flustered": {
+      "on": "happy",
+      "at": [
+        448,
+        304
+      ]
+    },
+    "laughing": {
+      "on": "happy",
+      "at": [
+        448,
+        304
+      ]
+    },
+    "pouting": {
+      "on": "happy",
+      "at": [
+        472,
+        304
+      ]
+    },
+    "smug": {
+      "on": "happy",
+      "at": [
+        448,
+        320
+      ]
+    },
+    "surprised": {
+      "on": "happy",
+      "at": [
+        448,
+        304
+      ]
+    },
+    "teary": {
+      "on": "happy",
+      "at": [
+        448,
+        304
+      ]
+    },
+    "wink": {
+      "on": "happy",
+      "at": [
+        472,
+        304
+      ]
+    }
+  }
+}

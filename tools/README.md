@@ -64,6 +64,7 @@ A set is one outfit's expression series on the wiki (`Airi_00.png`, `Airi_01.png
    Look at every set it flags (pictures far from their stickers outside the
    face: often another outfit's series), then
    `node tools/art/portraits.mjs place <dir>/stage.json`.
+3. **Pack** them (below).
 
 Picks by hand, kept for re-runs:
 
@@ -78,12 +79,30 @@ Check each outfit's clothes against its sticker before placing: the match
 looks at the face only, so a series of other clothes can pass.
 
 **The 2026-11 run.** 4,642 of 4,769 stickers have a portrait (97.3%), every
-character in their usual clothes, about 0.9 GB. Every portrait is scaled
+character in their usual clothes, about 0.9 GB before packing. Every portrait is scaled
 0.8 × 1920 ÷ its canvas height, keeps the canvas bottom, and is drawn as tall as
 the character is (8.11 px/cm × height ÷ floor-to-eyes). Twenty seated,
 kneeling or crouched outfits have a scale set by hand, three a floor. Missing:
 pictures the wiki lacks in that outfit's series, looks too alike to tell apart,
 and two outfits whose stickers were cut from other art.
+
+### Packing
+
+`place` writes whole pictures. The looks of an outfit differ only in the face,
+so Kazusa keeps one of them whole and a patch for each other, and cuts the
+stickers from those. From a checkout of Kazusa:
+
+```sh
+node scripts/picture.mjs pack <this folder>/workspaces/<id>
+```
+
+It took the portraits and stickers from 1,091 MB to 113 on 2026-12-25. A sticker
+that isn't the same as its cut keeps its file: 210 do, for a painted background,
+a prop, or no portrait. Run `pack` before each release; packing what is packed
+changes nothing.
+
+`stage` names portraits by their sticker files, so to stage a packed character
+again, `place` their stickers first.
 
 ## Backdrops
 

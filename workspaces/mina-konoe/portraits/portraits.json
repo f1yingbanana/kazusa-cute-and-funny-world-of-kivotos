@@ -1,1 +1,129 @@
-{"size":[694,1535],"eyeline":0.159,"placement":{"":{"centre":0.559,"eyes":0.159,"scale":1.043}}}
+{
+  "size": [
+    694,
+    1535
+  ],
+  "eyeline": 0.159,
+  "placement": {
+    "": {
+      "centre": 0.559,
+      "eyes": 0.159,
+      "scale": 1.043,
+      "sticker": [
+        242,
+        94,
+        291
+      ]
+    }
+  },
+  "patches": {
+    "neutral": {
+      "on": "neutral"
+    },
+    "happy": {
+      "on": "neutral",
+      "at": [
+        336,
+        224
+      ]
+    },
+    "angry": {
+      "on": "neutral",
+      "at": [
+        352,
+        224
+      ]
+    },
+    "annoyed": {
+      "on": "neutral",
+      "at": [
+        344,
+        224
+      ]
+    },
+    "confused": {
+      "on": "neutral",
+      "at": [
+        336,
+        224
+      ]
+    },
+    "determined": {
+      "on": "neutral",
+      "at": [
+        336,
+        224
+      ]
+    },
+    "eerie": {
+      "on": "neutral",
+      "at": [
+        336,
+        192
+      ]
+    },
+    "excited": {
+      "on": "neutral",
+      "at": [
+        344,
+        224
+      ]
+    },
+    "laughing": {
+      "on": "neutral",
+      "at": [
+        336,
+        224
+      ]
+    },
+    "proud": {
+      "on": "neutral",
+      "at": [
+        336,
+        224
+      ]
+    },
+    "sad": {
+      "on": "neutral",
+      "at": [
+        336,
+        224
+      ]
+    },
+    "sleepy": {
+      "on": "neutral",
+      "at": [
+        336,
+        224
+      ]
+    },
+    "smug": {
+      "on": "neutral",
+      "at": [
+        336,
+        224
+      ]
+    },
+    "surprised": {
+      "on": "neutral",
+      "at": [
+        352,
+        240
+      ]
+    },
+    "thinking": {
+      "on": "neutral",
+      "at": [
+        336,
+        224
+      ]
+    },
+    "worried": {
+      "on": "neutral",
+      "at": [
+        320,
+        224
+      ]
+    }
+  }
+}

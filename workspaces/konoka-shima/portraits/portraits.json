@@ -1,1 +1,143 @@
-{"size":[617,1533],"eyeline":0.159,"placement":{"":{"centre":0.616,"eyes":0.159,"scale":1.038}}}
+{
+  "size": [
+    617,
+    1533
+  ],
+  "eyeline": 0.159,
+  "placement": {
+    "": {
+      "centre": 0.616,
+      "eyes": 0.159,
+      "scale": 1.038,
+      "sticker": [
+        238,
+        92,
+        284
+      ]
+    }
+  },
+  "patches": {
+    "content": {
+      "on": "content"
+    },
+    "happy": {
+      "on": "content",
+      "at": [
+        312,
+        224
+      ]
+    },
+    "angry": {
+      "on": "content",
+      "at": [
+        312,
+        200
+      ]
+    },
+    "annoyed": {
+      "on": "content",
+      "at": [
+        312,
+        200
+      ]
+    },
+    "cheerful": {
+      "on": "content",
+      "at": [
+        352,
+        272
+      ]
+    },
+    "flustered": {
+      "on": "content",
+      "at": [
+        312,
+        200
+      ]
+    },
+    "gloomy": {
+      "on": "content",
+      "at": [
+        312,
+        184
+      ]
+    },
+    "laughing": {
+      "on": "content",
+      "at": [
+        312,
+        200
+      ]
+    },
+    "sad": {
+      "on": "content",
+      "at": [
+        312,
+        200
+      ]
+    },
+    "sheepish": {
+      "on": "content",
+      "at": [
+        312,
+        200
+      ]
+    },
+    "sleepy": {
+      "on": "content",
+      "at": [
+        352,
+        288
+      ]
+    },
+    "smiling": {
+      "on": "content",
+      "at": [
+        312,
+        224
+      ]
+    },
+    "stunned": {
+      "on": "content",
+      "at": [
+        312,
+        200
+      ]
+    },
+    "surprised": {
+      "on": "content",
+      "at": [
+        304,
+        224
+      ]
+    },
+    "suspicious": {
+      "on": "content",
+      "at": [
+        304,
+        192
+      ]
+    },
+    "teasing": {
+      "on": "content",
+      "at": [
+        312,
+        200
+      ]
+    },
+    "whining": {
+      "on": "content",
+      "at": [
+        312,
+        200
+      ]
+    },
+    "worried": {
+      "on": "content",
+      "at": [
+        304,
+        200
+      ]
+    }
+  }
+}

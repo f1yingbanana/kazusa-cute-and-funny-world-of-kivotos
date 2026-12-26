@@ -1,1 +1,161 @@
-{"size":[492,1535],"eyeline":0.134,"placement":{"":{"centre":0.461,"eyes":0.134},"battle":{"centre":0.616,"eyes":0.125}}}
+{
+  "size": [
+    492,
+    1535
+  ],
+  "eyeline": 0.134,
+  "placement": {
+    "": {
+      "centre": 0.461,
+      "eyes": 0.134,
+      "sticker": [
+        126,
+        102,
+        202
+      ]
+    },
+    "battle": {
+      "centre": 0.616,
+      "eyes": 0.125,
+      "sticker": [
+        187,
+        58,
+        260
+      ]
+    }
+  },
+  "patches": {
+    "neutral": {
+      "on": "neutral"
+    },
+    "angry": {
+      "on": "neutral",
+      "at": [
+        184,
+        176
+      ]
+    },
+    "annoyed": {
+      "on": "neutral",
+      "at": [
+        184,
+        176
+      ]
+    },
+    "determined": {
+      "on": "neutral",
+      "at": [
+        184,
+        184
+      ]
+    },
+    "flustered": {
+      "on": "neutral",
+      "at": [
+        184,
+        168
+      ]
+    },
+    "smug": {
+      "on": "neutral",
+      "at": [
+        184,
+        240
+      ]
+    },
+    "sulking": {
+      "on": "neutral",
+      "at": [
+        184,
+        176
+      ]
+    },
+    "surprised": {
+      "on": "neutral",
+      "at": [
+        184,
+        168
+      ]
+    },
+    "teasing": {
+      "on": "neutral",
+      "at": [
+        192,
+        184
+      ]
+    },
+    "worried": {
+      "on": "neutral",
+      "at": [
+        232,
+        168
+      ]
+    },
+    "battle-neutral": {
+      "on": "battle-neutral"
+    },
+    "battle-angry": {
+      "on": "battle-neutral",
+      "at": [
+        272,
+        160
+      ]
+    },
+    "battle-annoyed": {
+      "on": "battle-neutral",
+      "at": [
+        272,
+        168
+      ]
+    },
+    "battle-determined": {
+      "on": "battle-neutral",
+      "at": [
+        272,
+        160
+      ]
+    },
+    "battle-flustered": {
+      "on": "battle-neutral",
+      "at": [
+        272,
+        136
+      ]
+    },
+    "battle-smug": {
+      "on": "battle-neutral",
+      "at": [
+        272,
+        168
+      ]
+    },
+    "battle-sulking": {
+      "on": "battle-neutral",
+      "at": [
+        272,
+        168
+      ]
+    },
+    "battle-surprised": {
+      "on": "battle-neutral",
+      "at": [
+        272,
+        168
+      ]
+    },
+    "battle-teasing": {
+      "on": "battle-neutral",
+      "at": [
+        280,
+        168
+      ]
+    },
+    "battle-worried": {
+      "on": "battle-neutral",
+      "at": [
+        288,
+        168
+      ]
+    }
+  }
+}

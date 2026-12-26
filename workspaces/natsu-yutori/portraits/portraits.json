@@ -1,1 +1,280 @@
-{"size":[483,1534],"eyeline":0.177,"placement":{"":{"centre":0.579,"eyes":0.177,"scale":0.976},"band":{"centre":0.511,"eyes":0.194,"scale":1},"gym":{"centre":0.631,"eyes":0.177,"scale":0.978},"halloween":{"centre":0.538,"eyes":0.184,"scale":0.985}}}
+{
+  "size": [
+    483,
+    1534
+  ],
+  "eyeline": 0.177,
+  "placement": {
+    "": {
+      "centre": 0.579,
+      "eyes": 0.177,
+      "scale": 0.976,
+      "sticker": [
+        121,
+        107,
+        317
+      ]
+    },
+    "band": {
+      "centre": 0.511,
+      "eyes": 0.194,
+      "scale": 1,
+      "sticker": [
+        109,
+        132,
+        319
+      ]
+    },
+    "gym": {
+      "centre": 0.631,
+      "eyes": 0.177,
+      "scale": 0.978,
+      "sticker": [
+        125,
+        112,
+        309
+      ]
+    },
+    "halloween": {
+      "centre": 0.538,
+      "eyes": 0.184,
+      "scale": 0.985,
+      "sticker": [
+        145,
+        107,
+        340
+      ]
+    }
+  },
+  "patches": {
+    "neutral": {
+      "on": "neutral"
+    },
+    "happy": {
+      "on": "neutral",
+      "at": [
+        200,
+        240
+      ]
+    },
+    "annoyed": {
+      "on": "neutral",
+      "at": [
+        200,
+        224
+      ]
+    },
+    "excited": {
+      "on": "neutral",
+      "at": [
+        208,
+        248
+      ]
+    },
+    "sheepish": {
+      "on": "neutral",
+      "at": [
+        208,
+        248
+      ]
+    },
+    "sleepy": {
+      "on": "neutral",
+      "at": [
+        208,
+        240
+      ]
+    },
+    "surprised": {
+      "on": "neutral",
+      "at": [
+        240,
+        224
+      ]
+    },
+    "band-neutral": {
+      "on": "band-neutral"
+    },
+    "band-content": {
+      "on": "band-neutral",
+      "at": [
+        184,
+        248
+      ]
+    },
+    "band-happy": {
+      "on": "band-neutral",
+      "at": [
+        184,
+        264
+      ]
+    },
+    "band-annoyed": {
+      "on": "band-neutral",
+      "at": [
+        184,
+        248
+      ]
+    },
+    "band-dismayed": {
+      "on": "band-neutral",
+      "at": [
+        184,
+        240
+      ]
+    },
+    "band-excited": {
+      "on": "band-neutral",
+      "at": [
+        216,
+        288
+      ]
+    },
+    "band-sheepish": {
+      "on": "band-neutral",
+      "at": [
+        200,
+        248
+      ]
+    },
+    "band-shocked": {
+      "on": "band-neutral",
+      "at": [
+        184,
+        240
+      ]
+    },
+    "band-sleepy": {
+      "on": "band-neutral",
+      "at": [
+        184,
+        264
+      ]
+    },
+    "band-surprised": {
+      "on": "band-neutral",
+      "at": [
+        200,
+        296
+      ]
+    },
+    "gym-neutral": {
+      "on": "gym-neutral"
+    },
+    "gym-happy": {
+      "on": "gym-neutral",
+      "at": [
+        200,
+        240
+      ]
+    },
+    "gym-annoyed": {
+      "on": "gym-neutral",
+      "at": [
+        200,
+        224
+      ]
+    },
+    "gym-excited": {
+      "on": "gym-neutral",
+      "at": [
+        208,
+        248
+      ]
+    },
+    "gym-sheepish": {
+      "on": "gym-neutral",
+      "at": [
+        216,
+        264
+      ]
+    },
+    "gym-sleepy": {
+      "on": "gym-neutral",
+      "at": [
+        208,
+        240
+      ]
+    },
+    "gym-surprised": {
+      "on": "gym-neutral",
+      "at": [
+        216,
+        224
+      ]
+    },
+    "halloween-neutral": {
+      "on": "halloween-neutral"
+    },
+    "halloween-content": {
+      "on": "halloween-neutral",
+      "at": [
+        224,
+        232
+      ]
+    },
+    "halloween-happy": {
+      "on": "halloween-neutral",
+      "at": [
+        224,
+        256
+      ]
+    },
+    "halloween-annoyed": {
+      "on": "halloween-neutral",
+      "at": [
+        224,
+        232
+      ]
+    },
+    "halloween-dismayed": {
+      "on": "halloween-neutral",
+      "at": [
+        224,
+        224
+      ]
+    },
+    "halloween-excited": {
+      "on": "halloween-neutral",
+      "at": [
+        248,
+        264
+      ]
+    },
+    "halloween-sheepish": {
+      "on": "halloween-neutral",
+      "at": [
+        304,
+        320
+      ]
+    },
+    "halloween-shocked": {
+      "on": "halloween-neutral",
+      "at": [
+        224,
+        232
+      ]
+    },
+    "halloween-sleepy": {
+      "on": "halloween-neutral",
+      "at": [
+        224,
+        256
+      ]
+    },
+    "halloween-surprised": {
+      "on": "halloween-neutral",
+      "at": [
+        304,
+        320
+      ]
+    },
+    "halloween-upset": {
+      "on": "halloween-neutral",
+      "at": [
+        224,
+        232
+      ]
+    }
+  }
+}

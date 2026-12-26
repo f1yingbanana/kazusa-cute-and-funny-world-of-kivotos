@@ -1,1 +1,149 @@
-{"size":[1076,1530],"eyeline":0.208,"placement":{"":{"centre":0.328,"floor":0.973,"eyes":0.208},"hatless":{"centre":0.321,"floor":0.973,"eyes":0.206}}}
+{
+  "size": [
+    1076,
+    1530
+  ],
+  "eyeline": 0.208,
+  "placement": {
+    "": {
+      "centre": 0.328,
+      "floor": 0.973,
+      "eyes": 0.208,
+      "sticker": [
+        289,
+        264,
+        128
+      ]
+    },
+    "hatless": {
+      "centre": 0.321,
+      "floor": 0.973,
+      "eyes": 0.206,
+      "sticker": [
+        269,
+        236,
+        152
+      ]
+    }
+  },
+  "patches": {
+    "neutral": {
+      "on": "neutral"
+    },
+    "calm": {
+      "on": "neutral",
+      "at": [
+        320,
+        288
+      ]
+    },
+    "amused": {
+      "on": "neutral",
+      "at": [
+        320,
+        288
+      ]
+    },
+    "crying": {
+      "on": "neutral",
+      "at": [
+        296,
+        288
+      ]
+    },
+    "sad": {
+      "on": "neutral",
+      "at": [
+        320,
+        288
+      ]
+    },
+    "serene": {
+      "on": "neutral",
+      "at": [
+        320,
+        288
+      ]
+    },
+    "solemn": {
+      "on": "neutral",
+      "at": [
+        320,
+        288
+      ]
+    },
+    "surprised": {
+      "on": "neutral",
+      "at": [
+        320,
+        288
+      ]
+    },
+    "worried": {
+      "on": "neutral",
+      "at": [
+        320,
+        344
+      ]
+    },
+    "hatless-neutral": {
+      "on": "hatless-neutral"
+    },
+    "hatless-calm": {
+      "on": "hatless-neutral",
+      "at": [
+        320,
+        288
+      ]
+    },
+    "hatless-amused": {
+      "on": "hatless-neutral",
+      "at": [
+        320,
+        288
+      ]
+    },
+    "hatless-crying": {
+      "on": "hatless-neutral",
+      "at": [
+        296,
+        288
+      ]
+    },
+    "hatless-sad": {
+      "on": "hatless-neutral",
+      "at": [
+        312,
+        288
+      ]
+    },
+    "hatless-serene": {
+      "on": "hatless-neutral",
+      "at": [
+        320,
+        288
+      ]
+    },
+    "hatless-solemn": {
+      "on": "hatless-neutral",
+      "at": [
+        312,
+        288
+      ]
+    },
+    "hatless-surprised": {
+      "on": "hatless-neutral",
+      "at": [
+        312,
+        288
+      ]
+    },
+    "hatless-worried": {
+      "on": "hatless-neutral",
+      "at": [
+        312,
+        288
+      ]
+    }
+  }
+}

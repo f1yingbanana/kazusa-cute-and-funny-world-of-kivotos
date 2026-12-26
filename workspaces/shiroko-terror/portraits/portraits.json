@@ -1,1 +1,127 @@
-{"size":[1126,1529],"eyeline":0.167,"placement":{"":{"centre":0.673,"floor":0.977,"eyes":0.167},"robber":{"centre":0.651,"floor":0.977,"eyes":0.164}}}
+{
+  "size": [
+    1126,
+    1529
+  ],
+  "eyeline": 0.167,
+  "placement": {
+    "": {
+      "centre": 0.673,
+      "floor": 0.977,
+      "eyes": 0.167,
+      "sticker": [
+        646,
+        140,
+        222
+      ]
+    },
+    "robber": {
+      "centre": 0.651,
+      "floor": 0.977,
+      "eyes": 0.164,
+      "sticker": [
+        654,
+        145,
+        206
+      ]
+    }
+  },
+  "patches": {
+    "neutral": {
+      "on": "neutral"
+    },
+    "content": {
+      "on": "neutral",
+      "at": [
+        704,
+        224
+      ]
+    },
+    "aloof": {
+      "on": "neutral",
+      "at": [
+        712,
+        216
+      ]
+    },
+    "confused": {
+      "on": "neutral",
+      "at": [
+        744,
+        224
+      ]
+    },
+    "crying": {
+      "on": "neutral",
+      "at": [
+        704,
+        216
+      ]
+    },
+    "sad": {
+      "on": "neutral",
+      "at": [
+        704,
+        216
+      ]
+    },
+    "shy": {
+      "on": "neutral",
+      "at": [
+        712,
+        216
+      ]
+    },
+    "sleepy": {
+      "on": "neutral",
+      "at": [
+        704,
+        216
+      ]
+    },
+    "smug": {
+      "on": "neutral",
+      "at": [
+        712,
+        224
+      ]
+    },
+    "surprised": {
+      "on": "neutral"
+    },
+    "robber-neutral": {
+      "on": "robber-neutral"
+    },
+    "robber-happy": {
+      "on": "robber-neutral",
+      "at": [
+        704,
+        216
+      ]
+    },
+    "robber-angry": {
+      "on": "robber-neutral",
+      "at": [
+        704,
+        216
+      ]
+    },
+    "robber-annoyed": {
+      "on": "robber-neutral",
+      "at": [
+        712,
+        216
+      ]
+    },
+    "robber-shouting": {
+      "on": "robber-neutral",
+      "at": [
+        704,
+        216
+      ]
+    },
+    "robber-smug": {
+      "on": "robber-neutral"
+    }
+  }
+}
