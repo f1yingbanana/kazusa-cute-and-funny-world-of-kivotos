@@ -17,11 +17,6 @@ Turned him down, obviously. Still listened, though. A world with zero work is
 a dangerously good sales pitch for someone like me, and he knew it. Kinda bugs
 me how long I stood there hearing him out.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): Used to be a Kaiser guard after "re-education," and still sounded bitter about the konjac jelly rations.
-- 2026-11-01 (seen it, sure): Tries to recruit everybody he bumps into and immediately asks for their money.
-
 ## Open threads
 
 - He hasn't stopped recruiting, and honestly I haven't totally stopped listening.

@@ -15,12 +15,6 @@ New Year she worked out where the box went before anyone. She liked
 Master's ramen. She claims she came back to save Hoshino-senpai only for the
 ramen.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): In the standoff she worked out that Ako had
-  brought the Prefect Team into Abydos on her own, to take Sensei into custody
-  until the treaty was signed. Ako admitted it.
-
 ## What they think of me
 
 Noisy, but she'd rather fight beside me than against me. (think so)

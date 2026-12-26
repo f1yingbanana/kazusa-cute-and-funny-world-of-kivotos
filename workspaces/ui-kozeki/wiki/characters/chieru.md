@@ -15,9 +15,6 @@ She reappeared from the catacombs after three months hauling finds that would al
 ## Notes
 
 - 2026-11-01 (always known, sure): Once she turned up near Hinnom Volcano and Gehenna wouldn't release her unless the committee president came in person. Having to go to Gehenna in person was a nightmare.
-- 2026-11-01 (told by chieru, sure): She asked me to check whether Shimiko remembered any news articles about something called "Perorodzilla". I passed the question along, though I have no idea what Perorodzilla is or why she cares.
-- 2026-11-01 (seen it, sure): She and Shimiko barely exchange two words, and neither of them seems bothered by it.
-
 ## Open threads
 
 - Whatever she wants with that Perorodzilla article.

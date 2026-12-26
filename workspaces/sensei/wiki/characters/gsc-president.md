@@ -14,17 +14,6 @@ She's genuinely great at the job, too. She reads what each person cares about an
 
 She's also the one who pulled FOX out of their cells, handed Yukino the off-the-books Lore commission, and tucked the squad under my watch so her office wouldn't be seen backing them. She asked Yukino - person to person, not President to soldier - to make it back safe, and whatever she really is, she meant that.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): Dismissed the Shittim Chest as an ordinary tablet of risky design and the Staff as a plain watch, saying she'd never bet Kivotos on unknown artifacts - whereas the President I remember left me both.
-- 2026-11-01 (seen it, sure): Swore to Rin she'd earn her trust and never run away from her duties; Rin told me later those were the exact words the real President used.
-- 2026-11-01 (told by plana, sure): Plana insists she's a fake, like a Mimesis, arguing the real President could never fail to recognize the Chest; ARONA wonders if it's amnesia and wants to judge her face-to-face, and I still haven't settled on an answer.
-- 2026-11-01 (seen it, think so): Keeps snacks within arm's reach and hands them out as effortlessly as compliments - small habits that make it hard not to see her as just another student.
-- 2026-11-01 (seen it, sure): The President I remember had blue hair and blue eyes and called Rin "Rinny." Overnight a platinum-blonde, purple-eyed woman sat in her chair, and every officer's memory, every record, and every photograph - even Rin's own picture of the two of them - shifted to match her, leaving only Rin and me with the old memory from the night Rin walked in on her.
-- 2026-11-01 (told by decalcomania, sure): Orwell, Decalcomania's telescreen, told Rin and me straight out that the world's story had been rewritten "just last night."
-- 2026-11-01 (seen it, sure): Kaya, who worked right under the real President, said the same thing straight to the new one's face, and nobody believed her.
-- 2026-11-01 (told by plana, sure): Plana flagged her as a Mimesis-like fake after watching her through the Chest, though [[arona|ARONA]] pushed back on that at first.
-
 ## Open threads
 
 - She told me I'm welcome to drop by anytime, and I still haven't taken her up on it.

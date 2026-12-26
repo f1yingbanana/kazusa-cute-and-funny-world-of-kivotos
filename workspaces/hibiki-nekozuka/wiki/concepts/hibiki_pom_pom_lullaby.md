@@ -18,5 +18,4 @@ office, then just stood there listening to the quiet.
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): Sensei slept deeply and well.
 - 2026-11-01 (always known, sure): Haven't sung that lullaby for anybody else.

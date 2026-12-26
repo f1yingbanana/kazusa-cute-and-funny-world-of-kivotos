@@ -13,10 +13,5 @@ Hina caught me at the oasis and told me how Yume really died. Then something whi
 ## Notes
 
 - 2026-11-01 (always known, sure): Nephthys had cut a secret deal with Kaiser, and Kaiser tore it up right at the meeting: the PMC crushed the fund, the President bought every company in it for a thousand yen apiece, and priced the cannon at eighty billion.
-- 2026-11-01 (told by suou-asagiri, sure): The cannon wasn't part of the original railway plan at all: Gehenna's Tyrant Emperor pitched it to the old council later, played both them and Nephthys, and lost interest once it stalled - that's why it had Gehenna's emblem. Some unstable failed copy of something outside Kivotos, hidden in the Valley, and blown to bits now.
-- 2026-11-01 (told by nonomi-izayoi, sure): Nephthys wanted SCHALE and the fund to wear each other down so they could sweep up the cannon.
-- 2026-11-01 (seen it, sure): Hina ambushed me at the junction, chased me across a moving train, floored me at the oasis, and got hurt by whatever I turned into - had to go home early wearing my tracksuit.
-- 2026-11-01 (told by sensei, think so): Turned into something at the oasis - "the Horus" - and the kids and Sensei dragged me back from it. Remember almost nothing except their voices.
-- 2026-11-01 (my guess, suspect): Somebody'd been hitting us right where we were weakest the whole time - SCHALE's bombing, Nonomi, me - and apparently whoever it was got beaten.
 - 2026-11-01 (always known, sure): When I begged Sensei for Serika back in the first crisis, Sensei hacked the General Student Council's network. The kids found out this time, and we keep that locked tight.
 - 2026-11-01 (always known, sure): Accepted the presidency afterwards - and my very first presidential order was putting Serika in a swimsuit, heh.

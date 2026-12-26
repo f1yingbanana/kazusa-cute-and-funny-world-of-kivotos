@@ -18,14 +18,6 @@ What really bugs me isn't Suiko herself, it's whoever is funding her. Somebody
 with deep pockets bought those kids real mortars and hired mercenaries, and I
 hate an open trail with no name at the end of it.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): The second Madam's name was announced, Nagomi
-  sneered right at Genryumon; I barked out our creed, and the Peeps immediately
-  regretted trying to grab Madam hostage.
-- 2026-11-01 (my guess, doubt it): The valley merchants think the Peeps wandered
-  in on their own, though I'm betting some hidden sponsor pointed them there.
-
 ## Open threads
 
 - Track down whoever bankrolled the Peep Syndicate's gear and mercenaries.

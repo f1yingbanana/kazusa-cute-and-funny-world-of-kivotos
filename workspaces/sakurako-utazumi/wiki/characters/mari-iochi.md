@@ -17,8 +17,6 @@ She led Antique Seraphim at our request, and after studying idols myself I'm con
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): She pulled Mine and me together into Antique Seraphim for the Carnival, then ordered every photo destroyed afterward.
-- 2026-11-01 (seen it, sure): She was deeply shaken when I was injured at the cathedral.
 - 2026-11-01 (always known, sure): She overworks herself quietly and always insists it's nothing.
 
 ## Open threads

@@ -13,7 +13,4 @@ When the thief locked me in a trap upstairs, the club came straight up to rescue
 ## Notes
 
 - 2026-11-01 (always known, sure): Only C&C and I knew about my second objective at first; the club found out at the auction. Neru knew everything from minute one - both my missions and their disguise.
-- 2026-11-01 (seen it, sure): The auction lots (the Clock King's Crown, Kronos Holding His Son, the Gleaning Ishtar, the Statue of Venus) were stolen art C&C and Valkyrie were hunting. Valkyrie took custody of all of it.
-- 2026-11-01 (seen it, sure): Meitaro's guests turned out to be Genryumon guards from Shanhaijing.
 - 2026-11-01 (always known, sure): While Seminar keeps me pinned in C&C, the only orders I'm authorized to take come from the General Student Council, which effectively means Sensei.
-- 2026-11-01 (seen it, sure): I walked away an honorary member of Aris's party and an official friend, and assigned every one of them a proper designation.

@@ -10,5 +10,4 @@ I signed up for a trial week with the Inner Discipline Club after their promo vi
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): Tsubaki is president, Mimori is vice president, and Kaede is the one shouting loudest about becoming a proper lady; they run district patrols too, and the Festival Department hires them for upkeep.
 - 2026-11-01 (always known, sure): Even now my spine snaps straight automatically the second Mimori walks into a room!

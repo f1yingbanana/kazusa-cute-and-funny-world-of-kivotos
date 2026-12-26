@@ -19,8 +19,6 @@ She calls me "President" with total devotion and holds down Momoyodou whenever I
 - 2026-11-01 (always known, sure): For some reason she thinks I prowl Hyakkiyako every night clearing out street scum, when really I'm just soaking at Sakurayu Bathhouse.
 - 2026-11-01 (always known, sure): She sounded the alarm at SCHALE when Umika and I were stuck on the islands, then guarded the home shop faithfully while we were gone.
 - 2026-11-01 (always known, sure): After getting knocked out beside us at the Lantern Festival, she swore to guard the Waraku Festival with her life and battled spirits right alongside the ninjas - I was genuinely proud of her.
-- 2026-11-01 (told by umika-satohama, sure): While I was away in Trinity, she kept Umika on her feet through the entire Gehenna field trip.
-
 ## What they think of me
 
 She looks up to me like I'm completely unshakeable, and I'm going to work hard to keep it that way! (think so)

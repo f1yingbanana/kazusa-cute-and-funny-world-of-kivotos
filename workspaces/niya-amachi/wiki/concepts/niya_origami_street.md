@@ -12,5 +12,4 @@ Funny how a few days later, the street stood spotless and strung with origami la
 
 ## Notes
 
-- 2026-11-01 (told by sensei, sure): Later Sensei texted me their own wild theory claiming I tipped the Mouryo off on club registration, pitched origami art to the merchants' guild, and arranged a downtown room swap - honestly, the imagination on that adult!
 - 2026-11-01 (always known, sure): I told them that if anyone deserves credit, it's all the people working quietly behind the scenes, which happens to be completely true.

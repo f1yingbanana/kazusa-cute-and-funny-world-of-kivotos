@@ -9,8 +9,3 @@ We rolled out with strict orders to demolish the illegal resort, and I was right
 When Gehenna's Hot Spring Development Department rolled out their giant excavator, President Cherino ordered the Purginator No. 1 forward and I hit the gas! Charge!! I smashed straight through their Department and wrecked their machine, earning the Special First-Class Valorous Order of Military Merit right from the President! What a glorious decoration! I just wish the day had ended right there, before Nodoka paid the Labor Party a million yen to boot us out and the whole resort collapsed into rubble!
 
 Thankfully one open-air bath survived the wreckage, so everybody piled in together: President Cherino, Tomoe, Minori, Nodoka, and Shigure. Shigure passed me a glass of her fermented mors, and after all that fighting I actually drank it and enjoyed a genuinely peaceful soak.
-
-## Notes
-
-- 2026-11-01 (seen it, sure): The Purginator No. 1 is President Cherino's personal tank, and I'm the only officer trusted to drive it!
-- 2026-11-01 (seen it, sure): The Special First-Class Valorous Order of Military Merit is the single real metal medal I've ever received, since the Cherenka chocolate medal doesn't exactly count as brass!

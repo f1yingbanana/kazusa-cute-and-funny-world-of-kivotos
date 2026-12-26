@@ -26,13 +26,7 @@ dozen crullers she promised is honestly the only way I know to call us square.
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): At Kousagi Park she told Sensei Public Safety was her last chess piece and called us useless - then we pulled it off, and she actually looked surprised.
 - 2026-11-01 (always known, sure): Owes me a dozen limited Master Donuts crullers from Kousagi Station. When I reminded her at the shooting range, she just pointed at the pile in her office.
-- 2026-11-01 (seen it, sure): At the water park she admitted Public Safety used to be her first choice, until she figured she looked too fierce for public outreach. Her takoyaki's actually great.
-- 2026-11-01 (seen it, sure): At the third satellite school she explained why she acted alone: didn't want juniors breaking the law for her, and swore she'd testify we were just following orders.
-- 2026-11-01 (seen it, sure): Held the Kousagi Station entrance completely by herself while we pushed inside.
-- 2026-11-01 (was told, think so): Got put on leave and disciplined over the Chroma mess, then reinstated early. Everybody says she's the one who brought Kaya down.
-
 ## Open threads
 
 - Those dozen crullers.

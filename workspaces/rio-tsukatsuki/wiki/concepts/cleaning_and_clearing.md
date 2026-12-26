@@ -12,4 +12,3 @@ C&C were Seminar's covert agents under the president's direct authority - which 
 
 - 2026-11-01 (always known, sure): Through Akane I dispatched Asuna and Karin undercover into Gehenna on an off-book assignment. I hear Aris and Sensei stumbled across it and agreed to keep quiet; no one outside C&C knows, and that file isn't closed yet.
 - 2026-11-01 (always known, sure): Abi-Eshuh was engineered partly to neutralize C&C if they ever turned on me. See [[abi_eshuh]].
-- 2026-11-01 (seen it, sure): During the Chroma crisis they deployed to rescue Toki before anyone even asked, acting purely on Seia's hunch. I'd misread them in the opposite direction too.

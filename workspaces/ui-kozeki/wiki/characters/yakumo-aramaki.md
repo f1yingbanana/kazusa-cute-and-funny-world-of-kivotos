@@ -12,10 +12,6 @@ Yakumo runs Red Winter's Publishing Department and insists culture is a living t
 
 I listened while she defended herself to Sensei: most works never even get one shot at the market, and she wants every book to have that chance. I don't agree with her methods, though I understood what she meant.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): Sensei told her to shut down that scheme and warned her they'll be keeping a closer eye on her ([[red_winter_books_at_trinity]]).
-
 ## What they think of me
 
 She views me as an untapped market she just hasn't pitched properly yet. (suspect)

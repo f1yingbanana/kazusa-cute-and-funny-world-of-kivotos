@@ -14,18 +14,6 @@ She's pint-sized, lightning-quick, and a shameless actress. Every little game sh
 
 I'm genuinely fond of her, even if I still check my pockets the second she walks out the door.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): I've watched twenty board games come out of that bag of hers, and I've also seen the bag move on its own; she made me promise never to peek, swore she'll never tell what's inside, and I haven't touched it.
-- 2026-11-01 (seen it, sure): Her actual hobby is explosives, and after she showed me her favorite Black Market shop I realized she knows her smoke bombs, flashbangs, and glitter bombs inside out - and is surprisingly careful where she sets them off.
-- 2026-11-01 (seen it, sure): At the Opera House she and Haruka swept the building ahead of time and tied up an entire crew of bombers, proving she's way sharper on real jobs than her giggling lets on.
-- 2026-11-01 (seen it, sure): At the Daikichiden she slipped fake bills into the offering box, filmed the manager bragging about it, and leaked the clip at the exact moment it'd do the most damage - cleaner sabotage than anyone else pulled off.
-- 2026-11-01 (seen it, sure): I ended up footing the bill for her crepes on a fake commission, and later for her hotel room too.
-- 2026-11-01 (seen it, sure): Her fancy dress is basically armor for playing a haughty rich girl - a role she nails while drafting me as her personal butler and furniture.
-- 2026-11-01 (seen it, sure): She lifted a pile of cash off some scalpers and told me to keep quiet about it, so I promised to donate it and haven't said a word to anyone.
-- 2026-11-01 (seen it, sure): On New Year's I wrote a wish for her on an ema since she hadn't written one for herself, and she laughed so hard she nearly ran out of air.
-- 2026-11-01 (seen it, sure): On Valentine's Day she handed me a box of spicy chocolates and watched me pick first, and I still owe her proper payback for that.
-
 ## Open threads
 
 - Setting a date for the second outing I promised her whenever she decides to pick the day.

@@ -12,12 +12,6 @@ Those Helmet Gangsters simply called her "the part-timer," while one of her frie
 
 I respect genuine skill when I meet it. I told her as much and used my breathing style on her - a courtesy I don't waste on pretenders - which is precisely why I can't let things end there.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): She's no ordinary Helmet Gangster. She moves like a trained soldier, and the three who backed her up fought like a real unit.
-- 2026-11-01 (seen it, sure): She called my girls' spirit incredible - I heard every word.
-- 2026-11-01 (seen it, think so): That adult calling shots behind her was someone she deeply trusted; she asked for orders the way soldiers do.
-
 ## Open threads
 
 - I warned her she'd better pray we don't cross paths in the streets, and I meant every word.

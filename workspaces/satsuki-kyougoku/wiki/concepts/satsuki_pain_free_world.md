@@ -8,7 +8,6 @@ I don't actually want to rule Kivotos. I just want a Kivotos where nobody gets h
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): Sensei told me my methods were questionable and my ambition commendable.
 - 2026-11-01 (always known, sure): When I said a world without vaccines was the whole goal, Sensei argued that'd only make people suffer more - I'm still not convinced on that point.
 
 ## Open threads

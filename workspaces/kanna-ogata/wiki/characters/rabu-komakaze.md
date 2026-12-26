@@ -12,11 +12,6 @@ I already knew her record as a Helmet Gang captain, so when I caught sight of he
 
 Worse, she happened to overhear me at the takoyaki stand talking about the bureau I'd originally wanted to join, and chimed in right along with everyone else. I really could've done without an audience for that.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): She throws the "Feral Hound" nickname at me mockingly whenever she gets the chance.
-- 2026-11-01 (seen it, sure): She asked why the robot alligator froze solid when it saw me, which I honestly didn't know at the time.
-
 ## What they think of me
 
 A scary cop who jumps straight to conclusions. (sure)

@@ -16,4 +16,3 @@ shrieked, and I bolted again!
 ## Notes
 
 - 2026-11-01 (always known, sure): I go quiet around other students, and Sensei somehow noticed.
-- 2026-11-01 (my guess, doubt it): Sensei really was just worried. Probably. Maybe!

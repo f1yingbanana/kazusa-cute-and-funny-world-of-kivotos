@@ -33,41 +33,6 @@ the Defected body and I backed her call because it was her life to choose.
 She shouldered eight prophets' cores, got hijacked by the god through the very
 body she'd picked, tore herself loose on pure spite, and finished the job.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): When she woke up she was livid that one of my
-  old lines had stuck inside her code, and called me the worst - I chose to
-  hear it as a compliment.
-- 2026-11-01 (seen it, sure): Out on the tundra she and Aris froze for two
-  seconds while everyone else kept moving, right before Aris split the sky;
-  neither has told me what passed between them.
-- 2026-11-01 (overheard kei-tendou, sure): I stepped out to leave her and Rio
-  alone on purpose and eavesdropped anyway. She thanked Rio for giving her a
-  life and forgave her because Aris already had, leaving Rio in tears - I
-  stayed with Rio afterwards.
-- 2026-11-01 (seen it, sure): Down in the vault Ohr taunted Aris that she'd
-  forgotten her own creation while her "servant" hid it, and Kei snapped at
-  Aris not to listen. Kei definitely knows something she's choosing to carry
-  alone.
-- 2026-11-01 (seen it, sure): She warned me that if I ever use the Chest to
-  rewrite reality, she'll stop me herself. Honestly, I'm glad she said it.
-- 2026-11-01 (seen it, sure): She and Rio claimed their hushed scheme was just
-  a dish for a surprise party. I played along, even if Aris is still waiting on
-  that party.
-- 2026-11-01 (seen it, sure): I sat in on one of her classes where she
-  answered a city question with the whole syllabus and pivoted into quantum
-  field theory until the math teacher fled. She mouthed at me to rescue her,
-  and I sat right where I was.
-- 2026-11-01 (seen it, sure): She's basically the Game Development
-  Department's producer, playtester and janitor in everything but paperwork,
-  hanging out there way more than with the Task Force she officially joined.
-- 2026-11-01 (seen it, sure): She forced me to look her in the eye and admit
-  the state of my own rooms, then helped me clean them.
-- 2026-11-01 (seen it, think so): One evening after Student Rep duty I watched
-  her flicker blurry for a split second; she blamed my tired eyes, then
-  promised she'd fight to stay alive as long as I don't give up on this world
-  either, hooking her pinky around mine on the walk home.
-
 ## Open threads
 
 - Her frame is an unnumbered failed prototype with no spare parts, and she

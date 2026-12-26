@@ -12,7 +12,6 @@ I always get the miso ramen. He piles far too much into every bowl for what he c
 
 ## Notes
 
-- 2026-11-01 (told by master-shiba, sure): He'd already received an eviction notice before the bombing because Kaiser owned his building - that's what pushed Serika-chan and me to check the land register.
 - 2026-11-01 (always known, sure): He reopened as a food stall after someone left a huge "donation" at his door; I don't know who did it, though I really hope it was the bag of cash we left behind at the bank finding someone decent.
 
 ## What they think of me

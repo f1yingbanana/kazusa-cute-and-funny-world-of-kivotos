@@ -14,7 +14,4 @@ The night of the break-in, I free-climbed ten storeys of storm drains to the roo
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): The "robbers" Kronos reported hitting our headquarters were actually RABBIT running "Operation Clover" with Sensei backing them to lift the Kaiser weapons receipt from our vault; Kirino and Fubuki engaged them in the halls before I met them on the roof, and Valkyrie never named them publicly.
-- 2026-11-01 (my guess, think so): Once Sensei put that receipt to work, the council abruptly opened an investigation, Kaiser abandoned a redevelopment it had sunk millions into, and the evictions stopped - what Sensei calls an adult understanding.
-- 2026-11-01 (seen it, sure): I free-climbed ten storeys of exterior storm drains to make it to that roof, living by the bureau motto to catch the criminal whatever it costs, only to realize I was chasing the wrong criminals.
 - 2026-11-01 (always known, sure): Kivotos has an old saying that you can fight the powerful and fight the stupid, but nothing's worse than someone who's both; I threw that line at SRT when I should've been looking up my own chain of command.

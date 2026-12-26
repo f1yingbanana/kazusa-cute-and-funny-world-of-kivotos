@@ -22,11 +22,6 @@ could rest, leaving me with a whole unexpected free hour and no idea what to do
 with myself! And at the catacombs entrance during the crisis, we kept watch
 side by side.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): She calls me "Sister Mari," and I call her
-  "Sister Hinata" whenever I'm being proper.
-
 ## Open threads
 
 - I'd really love to see her sit down and get a proper rest for once.

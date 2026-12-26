@@ -12,7 +12,4 @@ At the Old Library, I demanded a full search and Ui accused me of trying to kidn
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): Koharu read sample pages and clearly wanted more despite denying any interest, which the rest of the Task Force noticed too.
-- 2026-11-01 (seen it, sure): Trinity students hid the sellers inside a "Secret Base of the Trinity Ladies" in an unused gym, which I only learned at the very end.
-- 2026-11-01 (overheard, sure): Word around Trinity says Takane is a princess from a purged Red Winter noble house rescued by a loyal retainer, and I believe it.
 - 2026-11-01 (always known, sure): Asked them to notify me when the next volume comes out.

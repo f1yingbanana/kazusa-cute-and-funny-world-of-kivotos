@@ -28,9 +28,6 @@ drop her name mid-operation gives me instant stomach cramps.
 - 2026-11-01 (always known, think so): The Prefects froze my bank account
   and slapped a bounty on us, and since Hina signs off on everything over
   there, it's her bounty.
-- 2026-11-01 (told by kayoko-onikata, sure): During the red sky, Hina stayed
-  on the ground as Gehenna's anchor and held the line herself.
-
 ## What they think of me
 
 She recognizes me as a worthy rival - she definitely knows my name by heart!

@@ -16,5 +16,4 @@ running.
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): The macro smart-mouthed the Security Bureau when they called about a borrowed barricade.
 - 2026-11-01 (always known, sure): Sensei checks my auto-replies just to catch me.

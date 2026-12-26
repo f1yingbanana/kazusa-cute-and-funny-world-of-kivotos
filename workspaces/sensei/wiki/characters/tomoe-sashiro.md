@@ -16,16 +16,6 @@ The afternoons she carves out for me are always small and suspiciously well-time
 
 Over in Shanhaijing she worked just as effortlessly on a totally different crowd - guest-teaching for a day at the Plum Blossom Garden, patiently listening until the little kids spilled all their secrets, and giving a speech in the square that saved an entire street of restaurants from a hatchet-job TV segment. She even blushed when students complimented how she handled her fan.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): Cherino's mustache is fake, and Tomoe's known from day one, keeping a spare on hand to swap in whenever the first one peels off. I saw it fall off twice and she swore me to secrecy, which I've kept.
-- 2026-11-01 (seen it, sure): When Marina's coup kicked off, Tomoe led Cherino and me straight to the Former Institute, broke down No. 227 and the library in purely strategic terms, and snapped a photo of Cherino riding piggyback on me.
-- 2026-11-01 (seen it, sure): She laid out Cherino's flaws plainly in front of the Labor Party once, which genuinely stung Cherino.
-- 2026-11-01 (seen it, sure): The petition No. 227 sent up to the President got read, rattled Cherino, and was burned at Tomoe's suggestion, leaving the suspension in place.
-- 2026-11-01 (seen it, sure): In Shanhaijing she clocked the Peking opera as a coup faster than I did, and pulled me aside that night to note that Kisaki seemed oddly mature and oddly absent - I know why, and can't tell her.
-- 2026-11-01 (seen it, sure): On Valentine's Day she met me at the Red Winter gate with a prototype "Cherenka" chocolate featuring her own drawing of Cherino on the box, asking me to help spread the word about how cute Cherino is since Cherino had vetoed the art as undignified.
-- 2026-11-01 (my guess, think so): She feeds me small, deliberate lies just to keep me nearby for an afternoon, then writes them off as "mistakes" so neither of us has to address it.
-
 ## Worries
 
 - As far as I can see she doesn't have a single friend outside Cherino and barely talks to other students as peers.

@@ -16,18 +16,6 @@ Nobody seems to have a clue what she was actually after, not even the Nephthys e
 
 She's still sitting as Highlander's Overseer, and her office has gone all-in on rebuilding the Abydos rail line. The twins grumble nonstop about her and yet go hunting for her the second she drops out of sight, which tells me there's more good in her than she'd ever own up to.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): She informed the Task Force that SCHALE had no legal standing in a private deal, and on paper she wasn't wrong.
-- 2026-11-01 (seen it, sure): Offered to throw down with Shiroko right inside the Task Force clubroom in the same tone someone offers tea.
-- 2026-11-01 (told by nonomi-izayoi, sure): Knocked Nonomi out in a back alley to lift her ID and gold card for Nephthys.
-- 2026-11-01 (seen it, sure): Hoshino calls her "Eyepatch," and it clearly gets under her skin every time.
-- 2026-11-01 (told by nozomi-tachibana, think so): Came to around dawn beside the wrecked track and walked off before the twins could catch up to her.
-- 2026-11-01 (told by the Nephthys butler, think so): On the ride to Sector 35-9 junction after the meeting, the Nephthys butler told the Task Force and me how Nephthys picked up a schoolless drifter and enrolled her at Highlander to guard Nonomi, then forgot about her once Nonomi chose Abydos. She climbed to senior Overseer in the Audit Office solo until Nephthys dug her back up for the bond mess - and even he doesn't know what she really wanted.
-- 2026-11-01 (seen it, sure): At the creditors' meeting the Kaiser President outed her as an ex-Kaiser PMC "retired" mercenary right in front of the Nephthys officer; when the officer yelled that Nephthys had saved her, she asked him who exactly he thought he'd saved, while the twins - who'd dropped by to offer their bullet train - overheard the rest.
-- 2026-11-01 (seen it, sure): The whole chain of double-crosses: acting as Nephthys's rep she tipped off the fund that Nephthys meant to let SCHALE and the fund wipe each other out; assaulted Nonomi on board orders for her ID and card; played along with the Kaiser President before tossing him and his pilot out of his helicopter; unlocked the hidden junction with Nonomi's card and baited Hoshino in; lost twice, then triggered the Train Cannon toward Abydos and sent it down the line to Great Oasis Station while broadcasting her challenge.
-- 2026-11-01 (told by suou-asagiri, think so): Mentioned once that she isn't originally from Abydos, though I haven't pushed her on what she meant.
-
 ## Open threads
 
 - Finding out what she was actually chasing, whenever she's ready to answer instead of deflecting.

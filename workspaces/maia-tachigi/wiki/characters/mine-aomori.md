@@ -14,7 +14,6 @@ I recognized the Remedial Knights the second they stepped onto our street, right
 
 ## Notes
 
-- 2026-11-01 (told by atsuko-hakari, sure): By taking down four angels she sealed their power inside herself so the seven could never sound together, and she woke up almost the moment Subaru was defeated. I have no idea if she even knows what she's carrying around inside her.
 - 2026-11-01 (always known, sure): I heard she was stuck in bed recovering for a while, though she's totally fine now, and the very first thing she did upon waking up was make the injured Arius students study for the practice exams!
 - 2026-11-01 (always known, sure): Subaru actually called the Knights' captain an ignorant blockhead right to her face without realizing who she was talking to.
 

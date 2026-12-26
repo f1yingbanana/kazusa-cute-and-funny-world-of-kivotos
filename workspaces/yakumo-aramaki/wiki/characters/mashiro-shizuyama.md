@@ -13,12 +13,6 @@ mobilised so many Task Force members that Trinity students hid every book that
 wasn't a textbook. That's the highest compliment my marketing has ever had.
 Mfufu.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): She came to the Old Library to search it. After
-  the agreement she said she reads beyond justice now, and wants to know when
-  the next volume is out.
-
 ## Open threads
 
 - She's a customer for Volume 2 now. I should see to it.

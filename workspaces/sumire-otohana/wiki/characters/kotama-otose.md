@@ -12,7 +12,6 @@ Kotama is one of the three Veritas juniors who'd definitely pick a dark room and
 
 ## Notes
 
-- 2026-11-01 (learned on the trip, sure): She'd hidden a tiny recorder inside the sole of her shoe to record Sensei. Chihiro-senpai spotted it and confiscated it, and Kotama owned up to it right in front of Rei and me.
 - 2026-11-01 (always known, think so): She wasn't trying to hurt anyone; she just really wanted to listen to Sensei.
 
 ## What they think of me

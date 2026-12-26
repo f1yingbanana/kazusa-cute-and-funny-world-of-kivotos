@@ -27,21 +27,6 @@ members and the Promenade's had worked themselves into a hair-trigger brawl
 with Plum Blossom kids sneaking over to watch. All I could do was tell Madam
 and Mina I'd given it my absolute best and slip away to recover.
 
-## Notes
-
-- 2026-11-01 (told by rumi-akeshiro, sure): The entire audit was a cover to make
-  Madam rest; Rumi, Reijo, and Sensei were in on it, and Mina pieced it
-  together right after the meeting.
-- 2026-11-01 (seen it, sure): Once Madam stepped out, Rumi and Shun openly told
-  Mina and Sensei that the audit was a pretext for clean mountain air and cool
-  water for Madam's sake, with Shun in on it too. Mina called me "in league
-  with the Promenade" and marched along as bodyguard anyway.
-- 2026-11-01 (seen it, sure): Genryumon and the Promenade were inches from an
-  all-out brawl by the time everyone returned, and I simply couldn't hold them
-  back.
-- 2026-11-01 (my guess, suspect): Rumi intentionally plotted to stick me with
-  running Genryumon from the start!
-
 ## Open threads
 
 - The tension between our rank-and-file and the Promenade's is still simmering.

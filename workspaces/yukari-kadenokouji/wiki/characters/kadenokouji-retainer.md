@@ -15,10 +15,7 @@ Right before the midnight dance, it was my retainer who finally explained why th
 ## Notes
 
 - 2026-11-01 (always known, sure): Addresses me as "my lady" and "young mistress", and formally as "Lady Kadenokouji" in public.
-- 2026-11-01 (seen it, sure): When I brought my seniors to the estate to see Riku, my retainer welcomed them politely while asking hopefully if I'd finally quit the council - which I most certainly hadn't!
 - 2026-11-01 (always known, sure): Privately views the Hyakkaryouran as childish nonsense and a passing phase.
-- 2026-11-01 (my guess, think so): My retainer knows about the twenty-year miko scandal, though almost certainly not that she became Kokuriko, and I haven't breathed a word.
-
 ## Open threads
 
 - Every single evening brings the exact same gentle plea to return home earlier.

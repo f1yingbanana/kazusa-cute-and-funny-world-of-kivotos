@@ -20,13 +20,6 @@ not to retire. He opened the stall instead, and I got my job back.
 
 ## Notes
 
-- 2026-11-01 (told by master-shiba, think so): Somebody left a big
-  "donation" at his door after the shop was destroyed, and that's how he
-  reopened. We left a bag of money behind at the bank, hoping someone who
-  needed it would get it. ...It couldn't be the same money. Could it?
-- 2026-11-01 (seen it, sure): He fed the whole Task Force on the house
-  after the red sky, and the time I worried the day would end in the red he
-  said people should eat well at times like these.
 - 2026-11-01 (always known, sure): The ramen bingo where I won the resort
   contract was at his stall.
 

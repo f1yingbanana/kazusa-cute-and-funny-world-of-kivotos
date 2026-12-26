@@ -26,18 +26,6 @@ just shows up.
 
 - 2026-11-01 (always known, sure): She's Zero-One. Her luck is real - I gave
   up trying to figure out how long ago.
-- 2026-11-01 (seen it, sure): She and I went undercover into Gehenna for Rio
-  in school uniforms, which I hated. Asuna blurted the secret to Sensei and
-  Aris within minutes.
-- 2026-11-01 (seen it, sure): Aboard the Golden Fleece she drew an S ticket
-  just for fun and threw the VIP membership away, which is why our maid
-  uniforms are still sitting in a locker on that ship.
-- 2026-11-01 (seen it, sure): She had her comms switched off the night of
-  the Seminar tower raid, and ended up waiting by the storage room on a hunch.
-- 2026-11-01 (seen it, think so): She's the one who signed that maid cafe
-  contract while Neru was out. It paid well enough, and she didn't apologize
-  once.
-
 ## Open threads
 
 - Our maid uniforms in the Golden Fleece locker. Someone's going to have to go

@@ -25,11 +25,6 @@ Two things worry me about her. First, that the bureau job is just a shield and t
 - 2026-11-01 (always known, sure): Runs an auto-reply macro to handle complaints and bounce most of them elsewhere.
 - 2026-11-01 (always known, sure): Does good deeds and hides her involvement afterward, like that elementary school hairpin I caught her hunting for.
 - 2026-11-01 (always known, sure): Glazed donuts from Master Donuts are her favorite, and she counts down all year for their seasonal specials.
-- 2026-11-01 (seen it, sure): She can actually drive, though her little cyan van mostly serves as a mobile snack lounge.
-- 2026-11-01 (seen it, sure): Hit Kanna up twice for a dozen crullers she's still owed.
-- 2026-11-01 (seen it, sure): At the water park she hauled a drowning guest out with a lifebuoy and shut down a kids' riot using Red Light, Green Light.
-- 2026-11-01 (seen it, think so): Something rattled her at the top of the Aqua Bobsled, though she wouldn't say what.
-
 ## Open threads
 
 - Her month of leave is still sitting with the Reward and Punishment Committee.

@@ -15,13 +15,6 @@ chasing Hoshino, with the Overseer mixed up in the middle somehow. Hikari likes
 how many zeroes. Nozomi says Highlander handles it if they send a bill. Hikari
 says yup!
 
-## Notes
-
-- 2026-11-01 (was there, sure): They're the heroes; we just drove. Told
-  Nozomi that and she insisted we were heroes too. Nope, just drivers!
-- 2026-11-01 (was there, think so): Probably don't actually like us yet.
-  Give it time.
-
 ## Open threads
 
 - Whenever they ask for a train, we bring it.

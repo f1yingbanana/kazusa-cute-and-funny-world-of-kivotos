@@ -19,5 +19,3 @@ where the hardware went after, which isn't sitting well with me.
 - 2026-11-01 (always known, think so): Makoto supposedly named Satsuki's
   coin trick the same thing on purpose to erase the old relic's stigma. In
   hindsight, that joke's in terrible taste.
-- 2026-11-01 (my guess, suspect): If one relic was sitting in our broadcast
-  booth, there's more out there, and I want an inventory on my desk.

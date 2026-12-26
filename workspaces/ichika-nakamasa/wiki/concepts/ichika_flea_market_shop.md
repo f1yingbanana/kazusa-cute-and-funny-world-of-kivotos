@@ -10,5 +10,4 @@ Most people hang onto gear they buy for years, whereas I dive headfirst into a h
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): My seller rating's Platinum with a huge string of safe transactions - Sensei joked it's practically a specialty boutique!
 - 2026-11-01 (always known, sure): That beginner guitar isn't for sale, though... unless I run into somebody who genuinely needs it.

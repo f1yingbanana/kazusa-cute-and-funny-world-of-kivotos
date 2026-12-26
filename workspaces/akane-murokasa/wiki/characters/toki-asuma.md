@@ -15,12 +15,6 @@ Before Eridu, she was Rio's secret Zero-Four. I knew the call sign without ever 
 
 She also quotes a proverb about never having too much gunpowder as if some revered senior passed it down. I suspect she means me, and I haven't had the heart to correct her.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): She held that hidden sanctum all by herself until we reached her in Millennium's fastest helicopter; she hadn't asked anyone for help.
-- 2026-11-01 (told by rio-tsukatsuki, think so): Rio openly stated at Eridu that Abi-Eshuh could be turned against C&C if we ever betrayed her. That's all I know of its purpose.
-- 2026-11-01 (seen it, sure): She spends her free afternoons in the Game Development Department's club room, hanging out with the girls she used to fight.
-
 ## Open threads
 
 - Help Toki settle comfortably into C&C.

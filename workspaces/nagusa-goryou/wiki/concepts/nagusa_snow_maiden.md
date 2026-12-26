@@ -12,5 +12,4 @@ Still, I never liked those tales, because not a single one ends happily. She tri
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): Later I asked Sensei why folklore insists on making the Snow Maiden so beautiful, and when they answered that beauty draws people in, I realized a trap needs honey - making me relieved I'm not actually a youkai.
 - 2026-11-01 (always known, sure): I've always loved winter best, because when the whole world turns white I can finally blend right into the scenery.

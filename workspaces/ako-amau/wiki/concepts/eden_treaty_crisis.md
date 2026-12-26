@@ -24,9 +24,5 @@ hello to Okusora, who looked like she didn't know what to make of it.
 
 ## Notes
 
-- 2026-11-01 (my guess, suspect): I'm terrified the Head Prefect means to
-  retire. She wanted this treaty too badly, and she's carrying a kind of
-  exhaustion sleep doesn't touch. She hasn't said anything, and I haven't
-  asked.
 - 2026-11-01 (always known, sure): Both Iori and I got clipped in the blast,
   and Sena patched us up.

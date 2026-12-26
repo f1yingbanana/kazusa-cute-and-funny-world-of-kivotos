@@ -42,29 +42,6 @@ precious student too. Every time she cleans she polishes a thank-you
 certificate from the students, because it was the first proof her work
 actually reached somebody.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): She runs the club in everything except title.
-  Students say she's more of a president than the president, and she hates
-  hearing it.
-- 2026-11-01 (seen it, sure): She has a huge soft spot for Chise, treating
-  Chise's rehearsals like a privilege and jotting down her haiku like gold.
-- 2026-11-01 (seen it, sure): At the Movie Village she shut down the ninja
-  club, called the show a failure, and billed them an eight-figure sum.
-  Michiru called her a stickler, which is true - and she was clearly moved
-  anyway.
-- 2026-11-01 (seen it, sure): On the red-sky day she, Niya and Seia sat with
-  me to explain Kuzunoha isn't on any registry, and briefed the ninjas for the
-  trip north. I asked her to have the president contact SCHALE.
-- 2026-11-01 (seen it, sure): During the Waraku Festival she directed the
-  evacuation and kept the festival running without escalating into a brawl,
-  then got her own president hospitalised for tests right afterwards. I trust
-  her judgement completely.
-- 2026-11-01 (seen it, sure): Before heading north I asked the ninjas to guard
-  Niya, and they reported straight to Kaho.
-- 2026-11-01 (my guess, think so): Being caught unprepared rattles her far more
-  than actual danger does.
-
 ## Open threads
 
 - The collaboration proposal: she set it aside, not away, and if she ever hits

@@ -17,8 +17,3 @@ that one.
 We ran ourselves ragged. Wished there were ten of me, wished I'd trained my
 stamina. When Chroma hit Millennium we held the campus with Sumire, and a
 stray AMAS fought alongside us - Himari swore it wasn't hers.
-
-## Notes
-
-- 2026-11-01 (seen it, sure): Utaha-senpai, Kotori, and I fired Rio's cruise missile on Himari's plan with Chihiro's hack - went straight through the target.
-- 2026-11-01 (told by himari-akeboshi, think so): Nobody besides Himari could've hacked an AMAS, yet she denies it. Kotori figured it was a ghost.

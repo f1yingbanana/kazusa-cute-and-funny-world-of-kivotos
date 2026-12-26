@@ -12,5 +12,4 @@ And buying fake views is total garbage - I nearly got duped by a shady seminar h
 
 - 2026-11-01 (always known, sure): Our most-viewed video - smashing a giant boulder in one move - was totally staged with a rock that was already cracked through; Tsukuyo knows, Izuna has no clue.
 - 2026-11-01 (always known, sure): Our lone glowing comment, "This is so much fun", was actually typed by Tsukuyo herself, which still totally counts because she genuinely loves our shoots!
-- 2026-11-01 (seen it, sure): Tsukuyo's single runway photoshoot video pulled more views than our entire channel combined - totally fine, super happy for her, yep!
 - 2026-11-01 (always known, sure): We shoot on a real camera now, borrowed from the Yin-Yang Club on a 9,999-year loan after our old one drowned in ramen broth.

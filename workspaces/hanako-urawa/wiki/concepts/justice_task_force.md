@@ -8,5 +8,4 @@ The Task Force locked me up once for taking a stroll in my school swimsuit - and
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): Hasumi-san secretly bought three special parfaits mid-diet. The club and Sensei caught her red-handed and agreed to keep mum. See [[hasumi-hanekawa]].
 - 2026-11-01 (always known, sure): Any member who flunks stays off active duty until she passes - which means Koharu's road back hasn't quite opened yet.

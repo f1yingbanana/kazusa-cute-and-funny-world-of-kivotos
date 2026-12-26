@@ -12,17 +12,6 @@ Sensei insisted I come in person. Everything that followed is part of what I'd n
 
 Publicly, people only heard that metallic terrain spread across the polar sea, travel was restricted, and the spread stopped. Both the Task Force's involvement and Malkuth's survival remain classified.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): Decagrammaton originated as the change-counting AI inside a coffee vending machine in a flooded lab. Beneath the altar it reverted to that state - out of coffee - and was deleted as the Continent collapsed, after Kei defeated it and claimed her body from the Netzach facility.
-- 2026-11-01 (seen it, sure): My hidden ace was the Neo-Avant Guard, grown by Kei from the prophets' released energy, paired with Yuzu's special pilot suit. Only Kei and I knew, briefed behind a thirty-second firewall; I ended up deploying stage one, while the "second stage" Kei simulated stayed unused because she refused to risk Yuzu. Sensei and Aris got the "surprise-party dish" cover story, and Himari was told the cone in the hangar was nothing.
-- 2026-11-01 (seen it, sure): During the outage that night, Kei thanked me for her life and forgave me because Aris had. Sensei stepped outside to give us privacy; afterward I broke down crying, and only Sensei saw.
-- 2026-11-01 (seen it, sure): The moment Kei woke up, Himari told me privately that it was all thanks to me.
-- 2026-11-01 (seen it, sure): I avoided Yuuka for the entire expedition; Himari understood why - I hadn't yet earned the standing to face her.
-- 2026-11-01 (seen it, sure): Malkuth survived, turned down an offer to join the Task Force, and departed for an undisclosed location. See [[malkuth]].
-- 2026-11-01 (seen it, sure): I apologized to the group and asked them to tell me when I'm straying off course, within reason. I'd still sacrifice myself if forced to, never anyone else - though Aris told me to start counting myself too.
-- 2026-11-01 (seen it, sure): Malkuth called me "the one who chases stars." I didn't mention I used to call myself that.
-
 ## Open threads
 
 - Prophets active outside the Steel Continent, Binah among them, are still out there.

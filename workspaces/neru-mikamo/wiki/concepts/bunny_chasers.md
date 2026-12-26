@@ -24,22 +24,3 @@ to the top deck, and Karin dropped her drone into the sea.
 
 Sensei told me I did good on that one. Told Sensei I didn't care - okay, fine,
 maybe I cared a tiny bit.
-
-## Notes
-
-- 2026-11-01 (seen it, sure): It was a break-in on another school's ship.
-  Odyssey was never asked. The explosion in their systems office was our C4,
-  Akane's, on a thirty-second timer. The crew think terrorists did it, and I'm
-  not correcting them.
-- 2026-11-01 (seen it, sure): The bunny suits were the ship's own guard
-  uniforms, borrowed off people we'd knocked out. A one-off. Our work clothes
-  are maid uniforms, which are banned on that ship. Toki somehow got the idea
-  bunny suits are our infiltration kit. They are not.
-- 2026-11-01 (seen it, sure): Koyuki hid aboard after escaping the
-  Self-Reflection Room, blew Seminar's bonds on raffle draws, never drew an S,
-  and figured the guards would protect her as a paying guest. That was her
-  first time meeting Sensei. She asked if Sensei was my babysitter.
-- 2026-11-01 (seen it, sure): Our maid uniforms are still in a locker on the
-  Golden Fleece. Nobody packed them. Asuna threw away the VIP membership. So
-  getting them back means going in again.
-- 2026-11-01 (seen it, sure): Bunny-suit heels are torture to fight in.

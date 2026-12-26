@@ -24,6 +24,3 @@ sparks rise from a distance where nobody needs to say a word.
   marathon of my top ten noir classics, watched side by side.
 - 2026-11-01 (always known, sure): My favorite movie this year is that
   masterpiece about the godmother.
-- 2026-11-01 (my guess, suspect): Sometimes I worry that if I ever drop the
-  hard-boiled act, there won't be much left standing underneath, and I haven't
-  been brave enough to test that theory.

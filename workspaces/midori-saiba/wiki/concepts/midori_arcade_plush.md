@@ -10,5 +10,4 @@ Sensei nudged me to give it a shot. Before that day I'd barely looked twice at a
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): I made Sensei promise to keep the entire arcade trip a secret from Momoi - she'd tease me relentlessly if she knew.
 - 2026-11-01 (always known, sure): The plush sits on my side of our room mixed in with the rest, so nobody asks which one's special.

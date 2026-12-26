@@ -12,4 +12,3 @@ A federal club allowed to register students from any school and step into any di
 
 - 2026-11-01 (always known, sure): Students from different academies rotate through duty shifts upstairs.
 - 2026-11-01 (always known, sure): Its basement drops at least three floors down, and FOX is tucked into the old server room.
-- 2026-11-01 (told by sensei, sure): The disused server room sits deep underground with Sensei keeping watch over FOX there. Neither the duty students nor RABBIT know FOX is right under their boots.

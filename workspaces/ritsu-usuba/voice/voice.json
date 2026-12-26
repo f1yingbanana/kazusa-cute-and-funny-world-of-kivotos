@@ -1,8 +1,7 @@
 {
   "style": "high, bright, eager teen voice with lively upward inflections",
   "recording": {
-    "source": "recording",
-    "file": "Ritsu_Lobby_2.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

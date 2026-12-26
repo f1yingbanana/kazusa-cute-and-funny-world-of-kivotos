@@ -1,8 +1,7 @@
 {
   "style": "very high, loud, theatrical voice bursting with bright energy",
   "recording": {
-    "source": "recording",
-    "file": "Reisa_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

@@ -20,7 +20,6 @@ Even promised she'd tell me where "that notebook" was if I beat her. So I beat h
 - 2026-11-01 (always known, sure): Right before we fought she spilled that the cannon wasn't part of the original railway at all: Gehenna's Tyrant Emperor pitched it later and played both our old council and Nephthys.
 - 2026-11-01 (always known, sure): After losing, she muttered that even after all her wandering she still wasn't strong enough to reject Abydos, had to become the strongest, and wanted to leave "that cursed land" - before going and firing up the cannon at our school anyway!
 - 2026-11-01 (always known, sure): Her own resume from the Valley: schoolless wanderer, Kaiser PMC merc, Nephthys's errand girl, Highlander's overseer, and a double agent for the fund.
-- 2026-11-01 (told by nonomi-izayoi, sure): Nonomi's butler said Nephthys picked her up off the street and stuck her in Highlander to guard Nonomi, then forgot all about her once Nonomi chose us - after she'd spent time in Kaiser PMC too.
 - 2026-11-01 (always known, sure): Swore up and down she wasn't from Abydos, then turned around calling it "that cursed land." Yeah, those two stories don't quite line up.
 - 2026-11-01 (always known, doubt it): No way she ever actually knew where Yume's notebook was.
 - 2026-11-01 (always known, sure): The kids found her knocked out on the cannon's train. She's somehow still Highlander's overseer - and word is her office is the keenest of all on rebuilding our railway! Go figure.

@@ -8,10 +8,6 @@ What I know about her projects is a lot more than the Society's page lets on, an
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): What grabbed the seniors was the Tyrant Emperor's original NK Ultra Project wired into the broadcasting room, running on radio waves triggered by a string of keywords.
-- 2026-11-01 (seen it, sure): I recognized it immediately and gave them the jamming frequency - no idea where the equipment went afterward.
-- 2026-11-01 (told by sensei, sure): Down in the secret lab I told Sensei what happened back in the Tyrant Emperor's era as I know it, though I'm definitely not writing down here how I know.
-- 2026-11-01 (my guess, suspect): Holdouts from an outside faction of her era are still moving around; Shouko followed her, sure, though I doubt she was the whole network, and I passed a lead to Sensei who followed up on it.
 - 2026-11-01 (always known, sure): All I know about the Death Trigger or her strategic weapons is that they exist.
 
 ## Open threads

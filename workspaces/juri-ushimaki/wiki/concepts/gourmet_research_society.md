@@ -15,9 +15,6 @@ Funny thing is, they've never once asked *me* to cook! I've got a theory about w
 
 - 2026-11-01 (always known, sure): They carried Fuuka-senpai off during the treaty troubles and I barely slept until she came back.
 - 2026-11-01 (always known, sure): They aren't scared of anything - not even the Prefect Team!
-- 2026-11-01 (told by junko-akashi, think so): Junko insists great meals are always followed by disaster, and she sounds totally convinced!
-- 2026-11-01 (my guess, doubt it): They never ask me because they're saving me as a secret weapon! ...Really wish that were true!
-
 ## What they think of me
 
 They think I'm a kitchen hazard best kept safely out back. (suspect)

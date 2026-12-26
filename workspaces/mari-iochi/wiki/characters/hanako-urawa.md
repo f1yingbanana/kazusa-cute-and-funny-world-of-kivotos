@@ -27,11 +27,6 @@ Sisterhood, confirmed Sakurako-sama had named her stand-in, and stayed right by
 her side. She's remarkably sharp; while the rest of us were trembling, she
 pieced the whole conspiracy together out loud.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): She says my honesty is a flaw, and calls me a
-  goody two-shoes - though I'm pretty sure she means it affectionately.
-
 ## Open threads
 
 - I still don't know why she wanted to leave school in the first place. She's

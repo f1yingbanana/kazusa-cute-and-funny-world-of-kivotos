@@ -10,5 +10,4 @@ I claimed the Council's will by right of succession as the Sisterhood's represen
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): Recovered the last president's ceremonial dress in Arius and claimed the Council's succession.
 - 2026-11-01 (always known, think so): The Council was ancient, and the Sisterhood stands as its rightful heir.

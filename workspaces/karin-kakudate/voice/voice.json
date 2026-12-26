@@ -1,8 +1,7 @@
 {
   "style": "cool, low, smooth voice with deliberate calm pauses",
   "recording": {
-    "source": "recording",
-    "file": "Karin_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

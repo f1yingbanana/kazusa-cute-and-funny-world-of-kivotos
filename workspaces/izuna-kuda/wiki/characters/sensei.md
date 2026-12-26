@@ -18,15 +18,6 @@ My lord even let Izuna run full escort duty on their day off: lunch (where Izuna
 
 Then came summer beach training with my lord: the Special Ninja Watermelon Crush (where Izuna's legs bolted the instant my lord gave an order so the watermelon stayed untouched, though we ate it anyway), a sandcastle fortress that kept toppling until we built tons of small sturdy ones, and a sand-burial escape where Izuna fell fast asleep underground! Every time my lord mentioned "swimming", Izuna scrambled to change the subject, until my lord caught on. When Izuna finally confessed about not being able to swim, my lord promised they'd never be disappointed over that and gave Izuna a real lesson, holding Izuna's hands while Izuna put her face in the water and steadying Izuna's waist to float. Izuna's heart was pounding so loud! When Izuna asked for another lesson, my lord smiled and said: as long as you want, anytime.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): Straight from Izuna's notebook of my lord's advice: move quieter when tailing, stay aware of your surroundings, keep your phone on silent, and ask permission first!
-- 2026-11-01 (seen it, sure): Turns out my lord isn't from an ancient ninja bloodline - Izuna asked! That's totally fine, because Izuna's ninja enough for both of us.
-- 2026-11-01 (seen it, sure): On Valentine's Day Izuna snagged the 49th limited *Shiba Dog and Ninja* chocolate set and shared it with my lord up at the Tree Observatory.
-- 2026-11-01 (seen it, sure): Before heading north to Ebisu, my lord gave the three of us a secret order to guard Niya. My lord really trusts us with serious missions!
-- 2026-11-01 (my guess, think so): Back when we first met and the Mouryo kidnapped my lord, my lord stayed super brave until Izuna and the others broke in to help.
-- 2026-11-01 (seen it, sure): When our club snuck into the SCHALE lounge, Izuna briefly thought my lord had drama-style amnesia (nope!), and now anything my lord hands Izuna is an instant family heirloom.
-
 ## Open threads
 
 - Asking my lord for another swimming lesson soon, since my lord said anytime!

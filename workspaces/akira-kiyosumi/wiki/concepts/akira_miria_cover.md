@@ -13,5 +13,3 @@ The real hazard is my own vanity. I let slip what I genuinely think of the Found
 ## Notes
 
 - 2026-11-01 (always known, sure): The Council officially denies the Free Trade Cartel exists, and I echoed that line smoothly right in front of the forger.
-- 2026-11-01 (seen it, sure): As Miria I stand watch, log curfews, and let rule-breakers out of the Meditation Room before anyone files paperwork. I let the Occult Research Society slip out with a warning - Sensei right along with them - and couldn't stop myself from saying Sensei's name with half a smile. Naturally Sensei recognized me the moment Miria turned up after the Veronica raid.
-- 2026-11-01 (seen it, sure): On opening day, in full uniform, I arrested the forger and assured the entire crowd that no cartel exists at Wild Hunt. Miria keeps a wonderful straight face.

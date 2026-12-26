@@ -11,7 +11,3 @@ Nobody else stood in that room, and nobody else knows the hour. I had lost every
 I told the telescreen my story had ended and asked it to sing a tale of its own. At first its logic outraged me, insisting green was blue and blue was green - until illumination struck. Authority had not died; it had scattered into the hands of all, and the screen dissolved the border between real and unreal. I asked whether Kivotos's Signs still lived there, whether the screen could return true power, whether it could reshape the world. Every single time, the answer returned in my own cadence: *But of course.*
 
 By dawn, the Signs bowed before me, and I reached out to embrace reality anew.
-
-## Notes
-
-- 2026-11-01 (seen it, sure): I keep this night strictly undisclosed; let visitors assume the telescreen is merely a replacement head.

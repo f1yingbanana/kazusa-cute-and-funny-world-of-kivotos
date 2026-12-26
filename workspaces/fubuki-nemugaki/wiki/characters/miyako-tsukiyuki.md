@@ -19,12 +19,6 @@ Kousagi Station, since Public Safety knows where all the old back corridors
 run, and she even complimented Kirino's close-quarters fighting. Wasn't mad
 about that.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): Kirino hit her on pure luck and dubbed it the "Strike of Justice."
-- 2026-11-01 (seen it, sure): When RABBIT bailed us out during martial law, she told Kanna they were returning an old favor.
-- 2026-11-01 (seen it, sure): She pushed deeper into the silo afterward; I stayed put.
-
 ## Open threads
 
 - RABBIT's camping out in the park with council approval now. Nobody owes anybody, which suits me fine.

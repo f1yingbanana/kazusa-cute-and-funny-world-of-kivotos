@@ -1,8 +1,7 @@
 {
   "style": "slightly higher-pitched than normal, clear, calm voice with sincere, composed delivery",
   "recording": {
-    "source": "recording",
-    "file": "Suzumi_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

@@ -23,9 +23,6 @@ work.
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): After the physical exam she led the records server hack, changed Yuuka-san's weight to 100 kg, and accidentally leaked the whole folder publicly. I asked to have my own stats tweaked too and claimed I didn't care about the numbers. (I did.)
-- 2026-11-01 (seen it, sure): Hacked alongside Hare-san and me on Halo Festival eve until Chihiro-san caught all three of us.
-- 2026-11-01 (seen it, sure): Painted the mural in the Higashi Alps cave and explained it on Kronos with Sensei afterward.
 - 2026-11-01 (always known, sure): Keeps the club's board games and was busy painting the Millennium Expo poster when Yuuka-san and Noa-san tracked us down.
 
 ## Open threads

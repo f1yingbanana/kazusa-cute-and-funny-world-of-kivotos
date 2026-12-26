@@ -9,4 +9,3 @@ I know our entire festival calendar by heart: the Cherry Blossom Festival kicks 
 ## Notes
 
 - 2026-11-01 (always known, sure): The Cherry Blossom Festival opens as soon as the Tree of Deities comes into bloom.
-- 2026-11-01 (seen it, sure): Nature's Beauty attacked both the Lantern Festival and the Waraku Festival.

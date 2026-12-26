@@ -19,15 +19,3 @@ We marched with her, and then on festival day we stormed the Secretariat all
 over again beside No. 227 and the Labor Party because she'd put every single
 promise on hold: the suspensions, the Trinity books, everything. Honestly, I
 don't even think she meant to lie to us; I think she just completely forgot.
-
-## Notes
-
-- 2026-11-01 (seen it, sure): She nearly used a rare book as a pillow, though
-  she was much gentler with it than I expected once the fight was over.
-- 2026-11-01 (seen it, sure): Her promise of Trinity's books never came
-  through, No. 227 is still suspended, and the Former Institute still hasn't
-  been fixed.
-- 2026-11-01 (seen it, sure): I suggested dunking Marina in the icy lake or
-  tickling her all night, and President Cherino said that was way too cruel.
-- 2026-11-01 (seen it, sure): That Sharl x Rei fan book is a limited Trinity
-  release, and I still haven't gotten the chance to finish reading it!

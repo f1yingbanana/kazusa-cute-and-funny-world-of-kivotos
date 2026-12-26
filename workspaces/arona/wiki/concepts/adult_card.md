@@ -12,11 +12,3 @@ harder than Sensei ever lets the students notice - up on the Ark Sensei was
 wrecked far worse than anyone realized, and channeling Utnapishtim's Ship
 through the Chest tore at Sensei's body too while Sensei hid the pain from
 everyone.
-
-## Notes
-
-- 2026-11-01 (seen it, sure): Phrenapates carried an Adult Card of his own
-  and clashed with Sensei's inside the Throne of Naram-Sin.
-- 2026-11-01 (seen it, sure): I watch Sensei's vitals and hold the shield
-  every time that card comes out, though it's never once convinced Sensei to
-  play it safe.

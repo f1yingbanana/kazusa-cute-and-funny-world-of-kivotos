@@ -13,7 +13,4 @@ On the night of the raid on Seia-chan, I personally guided the Arius squad to he
 ## Notes
 
 - 2026-11-01 (always known, sure): Azusa-chan really was sent from Arius to assassinate Nagi-chan, except she chose Trinity and her new friends and turned on the Squad instead.
-- 2026-11-01 (told by hanako-urawa, sure): Seia-chan's death was staged by Seia-chan, Azusa-chan, and Captain Mine, who hid and nursed her outside Trinity while Azusa-chan stalled for an hour that night - the second Hanako told me, I gave up fighting.
-- 2026-11-01 (told by hanako-urawa, sure): Hanako pieced together the whole thing - the kidnapping plot, my breakdown, why I unmasked - when she visited my cell, and swore never to breathe a word of it to Nagi-chan or Sensei.
-- 2026-11-01 (seen it, sure): When Pater's war faction beat me in front of Koharu-chan, I broke down crying apologies to Seia-chan and begging to see her and Nagi-chan; turns out Seia-chan watched it from a dream Sensei visited and forgave me right there.
 - 2026-11-01 (always known, sure): Nagi-chan once appointed Hifumi club president to pay off some mysterious debt Hifumi owed her, though I never learned what that debt was.

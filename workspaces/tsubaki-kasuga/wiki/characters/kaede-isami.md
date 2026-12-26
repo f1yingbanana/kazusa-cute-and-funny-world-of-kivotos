@@ -14,10 +14,7 @@ She learned about our night rounds the bumpy way, trailing Mimori and me with Se
 
 ## Notes
 
-- 2026-11-01 (was there, sure): She tailed us across Hyakkiyako with Sensei thinking we were hiding a secret society and cried at the end afraid we thought she was useless - I hadn't realized how scared she was of being left behind until that night.
 - 2026-11-01 (always known, sure): Back at the Cherry Blossom Festival she struck that huge dramatic pose before chasing Izuna, which I still haven't forgotten.
-- 2026-11-01 (was there, sure): She heard Nagusa's story about Ayame and watched Shuro's tome expose Nagusa's fear, and she's kept quiet about both ever since.
-- 2026-11-01 (was there, sure): During Gehenna's field trip she and I put the itinerary together, and she kept Umika's moved ritual date completely secret too.
 - 2026-11-01 (always known, think so): Pretty sure she's the one who started calling my naps "Snooze", even though everybody uses it now.
 
 ## Open threads

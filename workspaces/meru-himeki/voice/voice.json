@@ -1,8 +1,7 @@
 {
   "style": "very high, squeaky bright voice with bouncy chatty lilt",
   "recording": {
-    "source": "recording",
-    "file": "Meru_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

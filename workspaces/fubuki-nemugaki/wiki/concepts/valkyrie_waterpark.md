@@ -21,13 +21,6 @@ her first pick before she figured she looked too intimidating for public
 outreach. Some Helmet Gang girl was eavesdropping along with us. Still only
 know Konoka shoved Kanna onto the lifeguard roster; nobody ever told me why.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): Those slide stairs scared me stiff - never told a soul. See [[fubuki_slide_stairs]].
-- 2026-11-01 (seen it, sure): Kanna originally wanted Public Safety first.
-- 2026-11-01 (was told, think so): Konoka pushed Kanna's name onto the roster.
-- 2026-11-01 (seen it, sure): Never setting foot in that park again.
-
 ## Open threads
 
 - Free wristband's still rotting in a drawer.

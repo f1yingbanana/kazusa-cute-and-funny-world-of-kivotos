@@ -13,10 +13,6 @@ Kanna Ogata of [[valkyrie_police|Valkyrie]]'s Public Peace Bureau keeps an entir
 
 Nobody can argue her down or rush her except herself. When the sky turned red and those guardians closed in on the SCHALE building, she held the front entrance while I guarded the roof and street thugs held the back doors. For one single evening we stood on the same side, and naturally neither of us bothered mentioning it.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): Her bureau never even deployed on Valentine's Day because paperwork tangled them up over a missing stamp, two attachments, and an unwritten letter, which is the only time red tape has ever done me a favor.
-
 ## Open threads
 
 - She still wants me locked back in the Corrections Bureau regardless of the red sky, so I'd rather not get caught perched on the roof the next time she's walking past the gate.

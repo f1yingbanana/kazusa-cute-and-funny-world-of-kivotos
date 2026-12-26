@@ -17,12 +17,6 @@ She's always hiding something behind that cool poker face. Usually it's a tactic
 ## Notes
 
 - 2026-11-01 (always known, sure): Back when we were seven she beat me in a swing contest and made me buy her snacks for an entire week, and she still brings it up every chance she gets!
-- 2026-11-01 (seen it, sure): She can't swim and panics past waist-deep water, hiding it until she blacked out under the surface during the obstacle race. Now I'm drilling her starting with the doggy paddle, even though she's mortified by how it looks.
-- 2026-11-01 (seen it, sure): In the Water Festival Knock-Out she tried to throw the match to save my stamina until we had it out and she came at me for real with that cat's-cradle leg-lock - which I saw coming and broke cleanly!
-- 2026-11-01 (seen it, sure): No matter how loudly she claims loud noises don't faze her, she jumps sky-high at a sudden scream, and I've tested that more than once!
-- 2026-11-01 (seen it, sure): In Ebisu she and Yukari spotted the fake Ayame while I fell for it; back in the mansion jail she chewed me out for trusting the illusion and I snapped back that she ruins the mood, and honestly both of us had a point.
-- 2026-11-01 (seen it, sure): She'll sell out any grand principle for free dango or grilled fish, and likes "supervising" our gardening from high up on the clean veranda.
-
 ## Open threads
 
 - Keep pushing her daily swim drills until that doggy paddle becomes real swimming!

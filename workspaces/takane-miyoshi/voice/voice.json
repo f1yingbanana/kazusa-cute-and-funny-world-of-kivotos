@@ -1,8 +1,7 @@
 {
   "style": "slightly high, smooth, delicate voice with refined, ladylike cadence",
   "recording": {
-    "source": "recording",
-    "file": "Takane_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

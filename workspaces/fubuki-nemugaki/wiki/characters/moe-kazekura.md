@@ -23,11 +23,6 @@ and found out Moe mostly wanted candy, would've ditched the rest happily, and
 only stuck around SRT for the weapons and blasts. So she isn't plotting
 anything deep, and I'm definitely not chasing her across a park over it.
 
-## Notes
-
-- 2026-11-01 (was told, sure): Kirino interrogated her: asked for candy and stated flat out that peace wasn't her priority.
-- 2026-11-01 (seen it, sure): Blew the squad's remaining ammo shooting down Kronos's drone and called it fireworks.
-
 ## Open threads
 
 - Kousagi box keeps getting fireworks calls; nobody's rushing to file anything.

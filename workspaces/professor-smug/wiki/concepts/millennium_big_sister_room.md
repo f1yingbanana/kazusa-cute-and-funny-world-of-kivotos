@@ -12,4 +12,3 @@ A hidden chamber capable of watching and steering nearly all of Millennium, supp
 
 - 2026-11-01 (always known, sure): All I needed was the room's existence and pointing Mirai toward it; the mechanics of opening the door or what sits inside weren't my concern.
 - 2026-11-01 (always known, sure): Houses the Big Sister Algorithm.
-- 2026-11-01 (my guess, suspect): Its owner would probably prefer nobody touch it again, though leaving a piece that powerful unwatched would be such a waste.

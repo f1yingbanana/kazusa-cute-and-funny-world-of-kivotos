@@ -14,5 +14,3 @@ RABBIT refused transfer and dug into Kousagi Park. Watching from a distance, I j
 
 - 2026-11-01 (always known, sure): Kaya pitched herself to Sensei and RABBIT as their sympathetic ally while mapping out the coup with FOX behind closed doors.
 - 2026-11-01 (always known, sure): When Kousagi Park flooded and RABBIT sold off surplus SRT gear for cash, FOX were the masked buyers.
-- 2026-11-01 (seen it, sure): Kaya pocketed a direct Kaiser rebate in the Kousagi Town affair, coerced Kanna into the Kaiser weapons-for-evictions deal with threats, and let Kanna eat the blame while planning the coup with FOX in the Chief of Defense Office the very night the scandal broke - targeting SRT's revival and SCHALE's ruin.
-- 2026-11-01 (seen it, sure): The part-timer staffing the inarizushi stall outside Kousagi Park during the occupation was a FOX senior keeping watch on Sensei; neither Sensei nor RABBIT ever learned it.

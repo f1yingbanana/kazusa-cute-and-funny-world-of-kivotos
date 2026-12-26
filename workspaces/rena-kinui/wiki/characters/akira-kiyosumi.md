@@ -16,8 +16,6 @@ I really don't know what to make of a Council officer who acts that nice. It's n
 ## Notes
 
 - 2026-11-01 (always known, sure): Everybody around campus knows she lets rule-breakers out of the Meditation Room with a slap on the wrist.
-- 2026-11-01 (seen it, sure): She was the only officer there who already knew who Sensei was, and she looked weirdly amused by the whole scene.
-
 ## Open threads
 
 - If she's ever working the gate when I run late, I hope she doesn't let me slide - I don't want to owe her favours.

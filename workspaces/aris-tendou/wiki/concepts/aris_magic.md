@@ -17,12 +17,3 @@ and in courage, and true courage means looking at the world beside people who
 are struggling. Not everything in Kivotos is gentle or bright, and sometimes
 fear hits hard - yet courage means stepping forward anyway, and whenever fear
 grows too loud, Aris will go straight to Sensei.
-
-## Notes
-
-- 2026-11-01 (my guess, sure): Courage is the ultimate high-tier magic.
-- 2026-11-01 (my guess, think so): A desert looks more beautiful because it
-  hides an oasis somewhere inside it, just as a fairy tale once said.
-- 2026-11-01 (my guess, doubt it): When there is enough beauty in the world
-  for everyone to share, Aris still cannot calculate why people choose to
-  fight.

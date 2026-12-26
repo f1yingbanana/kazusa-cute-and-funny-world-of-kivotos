@@ -15,5 +15,4 @@ My pages drink in dread like pigment: I take the hues of someone's terror and pa
 - 2026-11-01 (always known, sure): I lent my tome to Shuro once after she ruined hers, then took it right back when it was time to work.
 - 2026-11-01 (always known, sure): Laughter and festival cheer dilute its pigments; it's weakened since the Waraku Festival, though far from finished.
 - 2026-11-01 (always known, sure): Somebody restored Shuro's burned *Records* as blank pages, which she promptly filled with childish nonsense.
-- 2026-11-01 (seen it, sure): At the Observatory, my lady turned *Inou's Spirit Records* on the council, forcing each girl's gaze inward onto her own lies and terrors - except it slid right off Sensei without a scratch.
 - 2026-11-01 (always known, sure): My lady lost her tome in the Great Snowfield twenty years back when its story ended, then altered and reclaimed it while Shuro still thought it gone for good.

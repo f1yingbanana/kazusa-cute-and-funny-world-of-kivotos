@@ -20,14 +20,6 @@ not evil. Just a brat.
 - 2026-11-01 (always known, sure): After she forged Millennium bonds we
   dragged her to the Self-Reflection Room. She got out and ran to Odyssey's
   Golden Fleece, spending Seminar's bonds on raffle tickets.
-- 2026-11-01 (seen it, sure): On the Golden Fleece she spotted Asuna on the
-  big screen and got us thrown in the brig. Once Asuna had the pass I chased her
-  to the top deck; Karin shot her drone down and she went in the sea. She can't
-  swim. Somebody fished her out.
-- 2026-11-01 (seen it, sure): At the Expo I caught her in the Data Center
-  trying to wipe her own record. I hit her twice. Then we made a deal: I keep
-  quiet about her, she keeps quiet about me, and she hacked the mainframe for
-  us. Rio told Seminar the data changed without saying who. I kept my word.
 - 2026-11-01 (always known, sure): She's been sending me "curse" messages
   ever since. Whatever.
 

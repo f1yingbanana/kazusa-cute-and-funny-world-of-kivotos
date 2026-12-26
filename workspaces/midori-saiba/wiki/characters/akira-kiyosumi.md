@@ -12,11 +12,6 @@ When Meitaro's guards started shooting in the hall, I slipped right off the stai
 
 She's flashy, dramatic, and acts like she's the only person in Kivotos who truly appreciates art. She did warn Sensei we were being played and teamed up with us for a bit, right before swapping the Crown out of Yuzu's hands for a lump of brass. Part of me, the illustrator part, gets why she wants beautiful things out where people can see them. The part of me that was supposed to be guarding the mansion definitely doesn't.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): She set off fireworks over the whole estate as her diversion - said it had to be clean, flashy, and beautiful.
-- 2026-11-01 (seen it, think so): Sensei spoke with her alone through one of her marbles afterward, and still hasn't told us everything she said.
-
 ## Open threads
 
 - I never actually got to thank her for catching me.

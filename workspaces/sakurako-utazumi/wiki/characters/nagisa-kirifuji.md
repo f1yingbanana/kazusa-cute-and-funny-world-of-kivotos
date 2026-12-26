@@ -17,8 +17,6 @@ What stays with me most is hearing her swear, right in front of Seia, Mine, Hasu
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): Suspecting a coup during the Carnival, she brought Mika to confront Mine and me.
-- 2026-11-01 (seen it, sure): She swore in front of us to give up all her authority if Mika were saved.
 - 2026-11-01 (always known, think so): The Tea Party remains uneasy over how the Make-Up Work Club affair played out, though she and Sensei have mended things.
 
 ## Open threads

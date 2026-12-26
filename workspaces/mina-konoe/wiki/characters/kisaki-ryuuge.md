@@ -20,26 +20,6 @@ every word you say. Most of Genryumon rallied around her from the start. I call
 her Madam and never shorten it, though between me and the dark, she's also
 just about the right size for a hug.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): She hates when officers take her ceremonial
-  orders literally, like when our Red Winter guests got tossed in the cells for
-  a "proper greeting" - I nearly made that exact blunder myself, so now I read
-  her wording like a hawk.
-- 2026-11-01 (seen it, sure): Becoming president in her second year after the
-  last third-year lost the seat never sat right with the hardliners, and they
-  proved it the second Kai showed up. I carried Madam out of that fight and I'd
-  do it a hundred times over.
-- 2026-11-01 (my guess, suspect): She's frailer than she lets anyone see,
-  tiring fast in the heat, keeping a strict medicine schedule with Saya, and
-  doing dawn stretches; I haven't asked her directly. See
-  [[mina_madams_health]].
-- 2026-11-01 (seen it, sure): After sending me to Kunlun to watch the
-  Promenade, she stepped up in front of all Genryumon and bowed in apology for
-  our false accusation - the only time I've ever seen her bow to anyone.
-- 2026-11-01 (seen it, sure): At the Promenade's feast afterward she sat down
-  and cleaned every dish on the table, which caught me weirdly off guard.
-
 ## Open threads
 
 - Piece together what's really wrong with her health without cornering her into

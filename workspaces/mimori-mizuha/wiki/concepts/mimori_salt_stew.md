@@ -11,4 +11,3 @@ I reserved Student Dining Hall No. 7 determined to serve Sensei a classic, effor
 ## Notes
 
 - 2026-11-01 (always known, sure): Sensei had told me beforehand that meat-and-potato stew is their favorite dish.
-- 2026-11-01 (my guess, think so): If I hadn't put so much pressure on myself to look flawless, one kitchen slip wouldn't have rattled me half as badly.

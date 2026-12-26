@@ -31,34 +31,6 @@ found empty snow. Nothing excuses what she did to Ayame and Nagusa, yet it's
 easy to see how a girl punished for doing the right thing could decide every
 happy ending is rigged.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): Her tome is the third one, Inou's Spirit
-  Records, and has zero effect on me.
-- 2026-11-01 (seen it, sure): She dotes on Shuro and shut Azami down hard for
-  threatening her; whatever Shuro means to her, the attachment is very real on
-  Shuro's end.
-- 2026-11-01 (seen it, sure): She sees a younger version of herself in Yukari
-  and warned she'd end up the exact same way, which Yukari swore wouldn't
-  happen.
-- 2026-11-01 (told by nagusa-goryou, sure): She found Nagusa and Ayame in the
-  snowfield, sneered that Nagusa was arrogant and incompetent, and walked off
-  with Ayame.
-- 2026-11-01 (seen it, sure): Her family's old northern estate, the Mansion of
-  the Beyond, was abandoned after her disgrace. Yukari found the family crest
-  and her journal in the library before Kokuriko reclaimed the book;
-  [[kikyou-kiryuu|Kikyou]] pieced the rest together and shared it with the
-  council and me.
-- 2026-11-01 (seen it, sure): The scandal happened during a Lantern Festival
-  when she broke off her dance to fight a fire. Her family cast her out,
-  members who called her weak took the presidency and the Hundred Lotus in a
-  succession duel, and after searching the Great Snowfield for
-  [[kuzunoha|Kuzunoha]] and finding nobody, she swore to become a rumour
-  herself.
-- 2026-11-01 (my guess, think so): The mansion's old servants likely know
-  about the miko scandal without knowing what she grew into, and she keeps her
-  own history hidden from her followers.
-
 ## Open threads
 
 - She promised Nagusa she'd consider "an amended direction" for her next

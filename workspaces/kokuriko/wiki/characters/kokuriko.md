@@ -14,6 +14,5 @@ I keep that former life veiled from Shuro and Azami, who know me solely as the m
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): Little Yukari uncovered our family emblem and my journal in the library of the Mansion of the Beyond, and once I claimed it, Kikyou pieced together the remainder so that the council and Sensei share the secret now.
 - 2026-11-01 (always known, sure): The Mansion of the Beyond served as the Kadenokouji family's northern seat until they abandoned it to bury my disgrace.
 - 2026-11-01 (always known, think so): The estate's retainers still whisper of an old miko scandal, likely knowing nothing at all of what that miko became.

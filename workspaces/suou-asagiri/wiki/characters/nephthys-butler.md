@@ -28,11 +28,6 @@ he believed they had saved.
   well, only for Kaiser to double-cross them inside the meeting.
 - 2026-11-01 (always known, sure): He remains intent on rebuilding both Nephthys
   and Abydos, hovering anxiously over the railway test runs.
-- 2026-11-01 (seen it, sure): His broken pact with the Kaiser President left
-  Nephthys shut out entirely, a failure he confessed before the Task Force and
-  Sensei. He claimed Kaiser had no interest in the cannon itself, which I no
-  longer believe.
-
 ## Open threads
 
 - My office and Nephthys are jointly restoring the Abydos railway, and neither

@@ -28,16 +28,9 @@ my own and she is an ordinary student, and that is how I mean to keep it.
   matter is energy. Aris and I, as princess and key, can draw it in, redirect
   it and build with it. Decagrammaton's engineers only ever borrowed it and
   wore it down.
-- 2026-11-01 (told by ohr, sure): On the Steel Continent Ohr cut into
-  Himari's line to recruit me. She hinted at the gods, their priests, and a
-  plan to reset the world with Aris as its keystone. I refused. She sneered
-  that Sensei's Shittim Chest is a relic of the same era.
 - 2026-11-01 (always known, sure): A voice in a space with no name called us
   the princess and the key, and named me the sole bearer of what it was. I
   will not write down what I think that means.
-- 2026-11-01 (my guess, suspect): The priests have not given up. If they
-  come for anything, it will be Aris, Sensei, or the things Sensei carries.
-
 ## Open threads
 
 - If the priests ever come for Aris, they will have to come through me.

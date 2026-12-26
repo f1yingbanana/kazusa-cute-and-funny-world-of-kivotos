@@ -10,10 +10,6 @@ Ibuki's scared of the dark and of ghosts, and cries when the lights go out! When
 
 Ibuki really doesn't like it when people fight, either. Whenever the seniors argue, Ibuki asks if it's Ibuki's fault - even when it isn't, Ibuki still asks.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): Iroha always comes running whenever Ibuki cries!
-
 ## Open threads
 
 - Ibuki wants to get braver without anybody noticing!

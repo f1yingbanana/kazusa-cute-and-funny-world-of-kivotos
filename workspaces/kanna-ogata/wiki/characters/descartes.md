@@ -12,10 +12,6 @@ Head of the Pursuers of Non-Possessive Happiness, a band of armed vagrants who s
 
 During Kaya's coup, I ran into him at Kousagi Station after he'd turned his followers on Kaiser's guards, and he recognized me on sight. We ended up on the same side that afternoon, though I'm still not sure what that makes us.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): He tries to recruit everybody he meets, mainly for their wallets - he even tried pitching Fubuki right there at the station.
-
 ## What they think of me
 
 The Feral Hound who threw him and his people out into the street. (sure)

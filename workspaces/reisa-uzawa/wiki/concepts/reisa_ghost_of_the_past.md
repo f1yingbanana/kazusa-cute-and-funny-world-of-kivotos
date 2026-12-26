@@ -12,10 +12,7 @@ Lying wide awake on the market cobblestones, I heard her tell her friends to dro
 
 ## Notes
 
-- 2026-11-01 (my guess, sure): Suzumi still has no idea I hid Kazusa's identity - she'd have asked why, and I really didn't want to explain.
 - 2026-11-01 (always known, sure): Only Sensei knows how badly that stung because I spilled it that night - nobody else has a clue.
-- 2026-11-01 (my guess, suspect): Pretty sure Kazusa has no idea I overheard her, and if she found out she'd either hate me for it or repeat it straight to my face.
-
 ## Open threads
 
 - Sitting down with Sensei alone someday to finally talk through it all.

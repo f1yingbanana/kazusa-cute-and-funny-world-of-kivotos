@@ -14,8 +14,6 @@ Hoshino-senpai signed herself over to him just to lighten our debt, and Sensei h
 
 - 2026-11-01 (always known, sure): He stood behind Kaiser and its PMC; even the Director seemed terrified of him.
 - 2026-11-01 (always known, sure): Sensei got Hoshino-senpai's contract voided because, as our club advisor, Sensei never signed off on her withdrawal.
-- 2026-11-01 (my guess, suspect): Whatever he wanted in Abydos, it was never just about the land.
-
 ## Open threads
 
 - I left dealing with him to SCHALE, though I still run searches on the name now and then.

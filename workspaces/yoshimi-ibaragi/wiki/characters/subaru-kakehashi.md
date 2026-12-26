@@ -19,7 +19,3 @@ She thinks I'm a lost little kid wandering in the queue. I am a HIGH SCHOOL stud
 ## Open threads
 
 - Figure out an argument for the per-person limit that actually works on her. Nothing's cracked her yet.
-
-## Notes
-
-- 2026-11-01 (seen it, sure): She runs the Mille-Feuille counter on launch days and has never bent the purchase limit once.

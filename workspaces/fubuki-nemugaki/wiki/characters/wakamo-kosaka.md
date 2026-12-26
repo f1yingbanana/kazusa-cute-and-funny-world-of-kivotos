@@ -19,10 +19,7 @@ only means the real one isn't our only headache.
 
 ## Notes
 
-- 2026-11-01 (was told, think so): At least one sighting turned out to be a random thug wearing a copy of her coat.
 - 2026-11-01 (always known, think so): Came into D.U. specifically to stir up trouble.
-- 2026-11-01 (seen it, sure): Walked right through SCHALE's busted front door afterward claiming she was keeping a promise.
-
 ## Open threads
 
 - Still at large.

@@ -14,12 +14,7 @@ While I was gone she managed the books I'd abandoned and kept Seminar running al
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): On Utnapishtim's Ship she recognized the AMAS as me during the briefing, warned me to stay clear of the Game Development Department, and promised we'd talk afterward - "starting with the embezzlement."
-- 2026-11-01 (seen it, sure): In the Ark's final minutes she snapped me out of shock, looking surprised that I had a softer side - almost as surprised as I was.
-- 2026-11-01 (seen it, sure): When she phoned the tundra expedition I hid right alongside everyone else, and meant it when I called that the scariest moment of the trip - I hadn't earned the right to face her yet.
 - 2026-11-01 (always known, sure): She routinely works past midnight. During the Expo I quietly arranged things so she and Noa could actually sleep, though neither noticed.
-- 2026-11-01 (told by sensei, sure): Sensei promised her never to disappear again without telling her first. I ought to make the same promise, though I haven't yet.
-
 ## Open threads
 
 - The financial reckoning isn't settled yet; I'm expecting a formal repayment schedule.

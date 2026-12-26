@@ -12,8 +12,5 @@ Twenty years ago I lost that third tome in the Great Snowfield, leading even Shu
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): Inou's Spirit Records slides off Schale's Sensei without leaving the faintest mark.
-- 2026-11-01 (seen it, sure): Nagusa forced its darkness shut purely by her own resolve, an unprecedented defiance I had never witnessed before.
 - 2026-11-01 (always known, sure): Ordinary gunfire cannot harm a tome's keeper; only the Hundred Lotus pierces that veil.
-- 2026-11-01 (seen it, sure): At the Observatory I opened the Spirit Records upon all four council officers, bending their sight inward onto their private lies and fears while Sensei stood completely untouched.
 - 2026-11-01 (always known, sure): Shuro remained convinced my tome was lost forever, and I saw no reason to spoil the reveal beforehand.

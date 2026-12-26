@@ -16,7 +16,6 @@ I entrusted her with Inou's Phantom Records and she let the Hyakkaryouran reduce
 
 - 2026-11-01 (always known, sure): She delivered Schale's Sensei into my house as a captive and swore fiercely she had captured them for me alone without Azami's help, while staying curiously quiet about how she separated Sensei from the students.
 - 2026-11-01 (always known, sure): She once asked me whether a Phantom Fable can awaken a heart of its own and what becomes of her if her rumor fades; I dismissed the question as pointless and left her beside the cold tea.
-- 2026-11-01 (told by azami-habu, think so): Both Azami and Shuro insist Shuro's terrified weeping at the mansion gate was merely a performance, though watching her face when she said so convinced me neither of them was telling the truth.
 - 2026-11-01 (always known, suspect): After venturing to Kuzunoha's temple she returned bruised and wailing that she would tell me everything, yet she has kept part of what transpired there tucked away.
 - 2026-11-01 (always known, sure): Azami and I share knowledge of the true meaning Shuro holds for Nature's Beauty, a secret Shuro herself does not know - the very reminder I used to silence Azami at the Observatory, and one I have no reason to commit to paper.
 

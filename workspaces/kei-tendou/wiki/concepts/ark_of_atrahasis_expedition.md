@@ -29,10 +29,6 @@ Sea.
   fire into their own body. I knew Sensei was badly hurt and would not last
   much longer, and I told Aris. The crew thought it was motion sickness.
   Sensei came home alive anyway; I do not fully understand how.
-- 2026-11-01 (told by himari-akeboshi, sure): Afterwards Momoi found a
-  two-kilobyte file called Kei.sav on her memory card. Himari could not say if
-  it was me and built it into Aris's little robot, with a key fob, as a small
-  hope. It was me. Barely.
 - 2026-11-01 (always known, sure): Rio came out of hiding for it. Aris
   asked to see her face, saw how thin she had grown, and called her a friend:
   the last game's boss joining the party in the sequel. I was there when she

@@ -19,7 +19,3 @@ sky was not ours; it was a copy someone else raised.
 - 2026-11-01 (always known, sure): The barrier around it held every
   possibility at once. Science could not break it. The princess's own power
   could, at a price, and I paid it.
-- 2026-11-01 (seen it, doubt it): At the altar Decagrammaton
-  told Aris that the world is a lie, a refuge defined as "the Ark", and urged
-  us both to return to our origin. A god losing an argument will say anything.
-  I have not decided whether it was only that.

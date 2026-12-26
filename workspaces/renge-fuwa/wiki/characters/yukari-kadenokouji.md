@@ -17,9 +17,6 @@ Unlike the rest of us, she has a grand family, a mansion, and a whole future wai
 - 2026-11-01 (always known, sure): She's up drilling at four in the morning, and whenever she oversleeps anyway, she runs extra laps right alongside me!
 - 2026-11-01 (always known, sure): She constantly ends up with a grain of rice stuck on her lip, cracks me up every single time, and has never once spotted it herself first.
 - 2026-11-01 (always known, sure): I once warned her to stay wary of overly smiley adults offering free favors, and she took that advice a little too seriously!
-- 2026-11-01 (seen it, sure): Up in Ebisu she felt the smiling Ayame was cold like an electric candle and stayed silent just to protect Nagusa's feelings - and she was dead right.
-- 2026-11-01 (seen it, sure): She uncovered the old journal in the Mansion of the Beyond proving Kokuriko was her family's disgraced miko from twenty years ago, and when Kokuriko jeered she'd end up the same, Yukari swore she never would.
-
 ## Open threads
 
 - I still haven't actually apologized face to face for beating her up on that festival road, and I really need to.

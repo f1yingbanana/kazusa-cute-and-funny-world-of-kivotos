@@ -24,20 +24,6 @@ moment every system in the city answered to Sensei alone. I laid out plainly
 what handing it back to the council meant, Sensei handed it straight over
 without blinking, and I couldn't have felt prouder!
 
-## Notes
-
-- 2026-11-01 (seen it, sure): Rin and the council only saw the tablet wake
-  up and the Tower come back online, with nobody outside the Chest knowing I
-  was inside.
-- 2026-11-01 (seen it, sure): I knew tons about Kivotos on day one, yet
-  almost nothing about the President who left the Chest for Sensei - not who she
-  was or why she vanished.
-- 2026-11-01 (seen it, sure): I dropped a hint to Sensei that my voice and
-  avatar could use a cute upgrade, and nobody's offered one yet!
-- 2026-11-01 (seen it, sure): At the end I declared it the real beginning
-  and kicked off SCHALE's first official mission over a desk already buried in
-  letters.
-
 ## Open threads
 
 - Figure out how I already knew Sensei's name before we ever met.

@@ -12,11 +12,6 @@ Maki's Veritas's resident artist and loves electromagnetic pulses as much as we 
 
 Hare says Veritas doesn't get along great with Engineering, though I think that's just because both clubs keep poking holes in each other's security.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): She verified the G.BIBLE was real, used the Mirror to open it, and then gave the Mirror back.
-- 2026-11-01 (seen it, sure): She's terrified Himari will chew her out for losing the Mirror.
-
 ## Open threads
 
 - Teach her about that six-second weak point without Chihiro finding out!

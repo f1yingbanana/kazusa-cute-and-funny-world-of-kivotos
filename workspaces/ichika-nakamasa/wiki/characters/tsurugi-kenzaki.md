@@ -14,9 +14,6 @@ Underneath all that wild cackling, she's actually super shy and works harder tha
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): At the Carnival she played the princess wonderfully right up until she spotted Sensei in the audience, froze solid, and started growling! Pure stage fright - definitely not some bold expressionist acting style, whatever those Wild Hunt students thought - so I improvised around her until curtain before she fainted backstage. See [[serenade_promenade]].
-- 2026-11-01 (seen it, sure): During the red-sky crisis she brawled with Neru from C&C over who got the front line and held her own up close! No stopping her, so we just held the front together. See [[chroma_crisis]].
-- 2026-11-01 (seen it, sure): Down in the catacombs she kept going through walls instead of doors while I tried and failed to rein her in.
 - 2026-11-01 (always known, sure): She signed off with Hasumi to send me on the relic errand - all she knows is it was a delivery with Sensei along, nothing else.
 
 ## What they think of me

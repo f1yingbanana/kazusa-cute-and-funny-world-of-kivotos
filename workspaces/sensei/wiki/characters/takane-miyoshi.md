@@ -14,15 +14,6 @@ Next thing I knew she'd dragged me into hockey. We watched a semifinal together 
 
 And she's got layers she guards tightly. At the Luna convention a stallholder slipped and called her "President," forcing her to explain why nobody can know she runs the Luna Club for fear it'd wreck her credibility as an impartial critic. I watched her read the first half of Meru's draft in secret, get visibly choked up, immediately turn furious, and demand the rest. Over in Trinity I found her roped into playing the Princess of the Frozen Kingdom by Yakumo's publicity stunt, completely mortified while still defending the books to a crowd - until I told Yakumo to pull the plug and Takane stepped right forward to tell everyone who they really were.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): She runs the Luna Club, and only Meru and I know and keep our mouths shut.
-- 2026-11-01 (seen it, sure): Read Meru's draft on the sly and was genuinely moved by it.
-- 2026-11-01 (seen it, sure): The whole Princess of the Frozen Kingdom persona was Yakumo's brainchild, and Takane only played along under duress.
-- 2026-11-01 (seen it, sure): She and Yakumo pitched Meru a nine-to-one split, and Meru didn't find out how much Yakumo was actually raking in until settlement.
-- 2026-11-01 (seen it, sure): She's floating the idea of publishing a collection of critical essays aimed at Trinity readers.
-- 2026-11-01 (seen it, sure): That aurora photo and the story she told me are strictly private, just like I promised.
-
 ## Open threads
 
 - She asked for an honest critique from me, so I owe her some real thought on what to say and how to phrase it.

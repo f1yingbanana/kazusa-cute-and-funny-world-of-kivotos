@@ -1,8 +1,7 @@
 {
   "style": "punchy, energetic middle voice with brisk spirited enthusiasm",
   "recording": {
-    "source": "recording",
-    "file": "Minori_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

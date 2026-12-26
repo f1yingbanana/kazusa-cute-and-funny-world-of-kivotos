@@ -10,12 +10,6 @@ Two separate schemes in one day, both aimed straight at a weak defence, and both
 
 All I have so far are fragments: a supposed "part-timer" hired as DJ B.o.B's bodyguard who fights and thinks like a seasoned pro, three girls who stepped out beside her at the climax as if they'd been positioned there all day, and the unmistakable signature of someone calling their shots. Not a single real name yet.
 
-## Notes
-
-- 2026-11-01 (my guess, think so): That "part-timer" was definitely no ordinary part-timer.
-- 2026-11-01 (my guess, suspect): Whoever was directing the pieces probably wasn't one of the four girls fighting on the sand.
-- 2026-11-01 (my guess, doubt it): Zero chance the Helmet Gang pulled that off themselves; they simply aren't that sharp.
-
 ## Open threads
 
 - Uncover who they are before they manage to trace the board back to me.

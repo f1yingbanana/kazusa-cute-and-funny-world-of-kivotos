@@ -14,7 +14,6 @@ So far I've shared that little credit with exactly one of them: [[akemi-kurihama
 
 - 2026-11-01 (always known, sure): I engineered the breakout of all seven from the Corrections Bureau.
 - 2026-11-01 (always known, sure): Out of the seven, Akemi is easily the one I get along with best.
-- 2026-11-01 (read it, sure): One of the seven ended up right back behind bars after stirring up trouble in Shanhaijing, though she was never really a piece I expected to keep.
 - 2026-11-01 (always known, sure): On that same radio call I also handed Akemi the exact spot where the Helmet Gang would gather at Outlaw Beach.
 
 ## Open threads

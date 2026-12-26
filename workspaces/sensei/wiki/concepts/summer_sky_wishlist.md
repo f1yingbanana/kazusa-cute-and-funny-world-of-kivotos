@@ -24,29 +24,6 @@ this was just how beach summers always go and loved every second, while
 Hifumi had wanted a normal day, got the exact opposite, and still drove us
 all home in Crusadie while everyone else slept.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): Once the first sandcastle got shot up, I told
-  Tsurugi she'd done a great job protecting everyone, and she looked like she
-  had no idea what to do with being thanked.
-- 2026-11-01 (seen it, sure): Everybody could already swim, so we staged a
-  lesson in knee-deep water with me playing teacher, courtesy of Azusa's
-  loophole.
-- 2026-11-01 (seen it, sure): I tried to head off the orders at
-  [[izumi-shishidou|Izumi]]'s shack and passed out anyway. Izumi thinks the
-  owner had heatstroke, though really it was the black "mango" sauce she got
-  from [[juri-ushimaki|Juri]].
-- 2026-11-01 (seen it, sure): I asked Tsurugi if she'd had fun. She started
-  to tell me her favourite part, got as far as "that you", and got cut off
-  when the others walked back up, so I never heard the rest.
-- 2026-11-01 (seen it, sure): Azusa and Mashiro used the 1/7 scale figure I
-  bought at the souvenir stand for target practice, and my objection came a
-  little too late.
-- 2026-11-01 (told by hasumi-hanekawa, sure): Hasumi confided that the list
-  is from the things she jots down when she's tired, stuff she wishes she
-  could do herself. Only she and I know that, and she thought the photos came
-  out lovely.
-
 ## Open threads
 
 - I passed Hasumi's word along to Hifumi and Azusa: no more checklists

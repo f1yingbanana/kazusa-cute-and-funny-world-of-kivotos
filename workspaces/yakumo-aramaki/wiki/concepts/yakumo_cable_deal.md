@@ -17,12 +17,3 @@ increase the budget, and the whole dorm marched straight on the Office.
 
 Sensei stared at me afterward and called me the scariest person they knew. I
 assured them I'm completely harmless. Mfufu.
-
-## Notes
-
-- 2026-11-01 (did it myself, sure): Roughly a third of the platform's library
-  is cheap licensed material from outside, and the students treat it all like
-  brand-new originals.
-- 2026-11-01 (did it myself, sure): Taking the contract at a loss let me
-  negotiate for long-term operating rights while letting the Office's budget
-  absorb the real hit.

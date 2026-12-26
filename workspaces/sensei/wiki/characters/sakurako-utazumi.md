@@ -26,8 +26,6 @@ She pushes Mari and Hinata pretty hard out of pure good intentions; I had to tal
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): She apologizes for things that weren't her fault, and doubly so for things that were.
-- 2026-11-01 (seen it, sure): She drops "heehee" into messages deliberately on a Sister's advice to seem less intimidating.
 - 2026-11-01 (always known, think so): She's hiding something from me about Arius, and whatever it is, she hates having to keep it.
 
 ## Open threads

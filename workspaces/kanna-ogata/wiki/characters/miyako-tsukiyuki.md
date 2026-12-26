@@ -17,8 +17,6 @@ We got our chance. During the Chroma crisis her squad pulled Sensei and me out o
 ## Notes
 
 - 2026-11-01 (always known, sure): Her interrogation evaluation came back "Decision Postponed", while the other three failed.
-- 2026-11-01 (seen it, sure): RABBIT now holds official council permission to stay in the park and comes and goes through Valkyrie freely.
-
 ## Open threads
 
 - She insists her squad still owes me one, though as far as I'm concerned the ledger is about even.

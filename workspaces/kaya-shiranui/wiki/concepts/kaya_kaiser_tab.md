@@ -15,5 +15,4 @@ Right from the beginning, Kaiser and I traded favors cleanly through the General
 - 2026-11-01 (always known, sure): Afterward I patched up our alliance anyway, shielding Kaiser from bankruptcy and burying their crimes from the crisis.
 - 2026-11-01 (always known, sure): Throughout my coup Kaiser Security patrolled D.U. with full enforcement powers in exchange for backing me, while I put their mounting bill on a tab with interest.
 - 2026-11-01 (always known, sure): Kaiser secretly constructed an underground silo and hangar beneath Kousagi Station, which I picked for the warhead while promising them the D.U. subway.
-- 2026-11-01 (told by kaiser-general, think so): According to the General, Kaiser's president personally thinks quite highly of me.
 - 2026-11-01 (always known, sure): Kaiser dug that silo and hangar to deploy troops anywhere across D.U. on the cheap; I threatened to blow their cover, then had FOX move Kaiser's undisarmable A.N.T.I.O.C.H. warhead down there for a show-of-force blast blamed on transit staff, offering the subway to keep the General happy.

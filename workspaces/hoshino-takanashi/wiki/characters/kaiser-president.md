@@ -13,8 +13,6 @@ He strolled into the creditors' meeting acting like he owned the place, and by n
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): Nephthys had cut a secret deal with him, and he stabbed them right in the back at the meeting - the butler admitted it.
-- 2026-11-01 (seen it, sure): He valued the Train Cannon at eighty billion yen and promised to bury us in lawsuits forever.
 - 2026-11-01 (always known, sure): Still laid up in hospital, though Kaiser holds the rest of our debt.
 
 ## What they think of me

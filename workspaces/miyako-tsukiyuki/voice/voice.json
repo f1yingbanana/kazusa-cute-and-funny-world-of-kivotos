@@ -1,8 +1,7 @@
 {
   "style": "low, flat, bright, breathy",
   "recording": {
-    "source": "recording",
-    "file": "Miyako_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

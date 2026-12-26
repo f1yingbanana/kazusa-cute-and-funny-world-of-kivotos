@@ -10,5 +10,4 @@ Toki's powered suit, which Neru had to fight twice at Eridu before finally bring
 
 ## Notes
 
-- 2026-11-01 (told by rio-tsukatsuki, sure): Rio stated plainly at Eridu that Abi-Eshuh could also be used to put C&C down if we ever betrayed her.
 - 2026-11-01 (always known, sure): I don't know what else it was designed for, and frankly I haven't asked.

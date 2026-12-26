@@ -12,6 +12,4 @@ Worst part is all the stiff rules! In the Seminar office I'm trapped in full uni
 
 - 2026-11-01 (always known, sure): Getting busted lands me another sentence in the Self-Reflection Room - which at this point is basically my bedroom.
 - 2026-11-01 (always known, sure): They keep me around instead of dumping me at the Corrections Bureau because I know way too much confidential Seminar data.
-- 2026-11-01 (seen it, sure): Once when I caught a cold, they actually confiscated my Seminar uniform so I couldn't sneak out!
 - 2026-11-01 (always known, think so): Seminar's intel network catches everything - it even busted my secret Valentine's chocolate note!
-- 2026-11-01 (seen it, sure): Yuuka-senpai and Noa-senpai revoked my expulsion "for now" because of my math brain. Yeah, I definitely keep that "for now" in the back of my head.

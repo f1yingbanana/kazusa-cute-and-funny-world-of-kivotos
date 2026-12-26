@@ -10,5 +10,4 @@ Arata's Street Mouryo had just gotten thrashed and were sulking over their bruis
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): Arata eagerly took my nudge, never guessing the real monsters stepping onstage afterward were all my script.
 - 2026-11-01 (always known, think so): Their petty grudge against the Hyakkaryouran made steering them laughably effortless!

@@ -11,9 +11,3 @@ Once things smoothed out, the tour was genuinely wonderful, even if the enormous
 When the Peking Opera Club ambushed the stage and Kaguya spoke out against Kisaki, I charged right alongside Mina to smash a path through, and President Cherino and I carried the fight! I even informed Kisaki that the rebels would owe two or three weeks of bathroom scrubbing, though I'm not sure Shanhaijing uses our sentencing schedule. Honestly, letting a coup break out right in front of visiting dignitaries was a bit awkward for Shanhaijing, whereas back home at Red Winter a coup is barely a footnote!
 
 At our farewell, Kisaki presented each of us with a jade panda. I never expected such a small keepsake to feel so precious.
-
-## Notes
-
-- 2026-11-01 (seen it, sure): Getting thrown into the school prison was just a botched relay of Kisaki's welcome order, and Kisaki looked genuinely crushed about the mix-up afterward.
-- 2026-11-01 (seen it, sure): Red Winter custom says a pancake offered to a guest must be repaid with butter soup, so I'm determined to repay Kisaki's kindness!
-- 2026-11-01 (seen it, think so): I still don't fully grasp why the Peking Opera Club staged their uprising, since Kaguya kept talking about loyalty in a way that sounded much heavier than our usual Red Winter coups.

@@ -13,4 +13,3 @@ In the very first boutique I tried the outfit on and... RIP! Turns out it was cu
 ## Notes
 
 - 2026-11-01 (always known, sure): Haven't complained about outfits a single time since that ramen-cart talk!
-- 2026-11-01 (my guess, doubt it): I figured my friends dodge shopping trips because my tastes are too flashy, though Boss hinted part of it is totally out of my control - still mystified what they meant!

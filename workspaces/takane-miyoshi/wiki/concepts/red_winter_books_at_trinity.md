@@ -35,25 +35,6 @@ she hoped to dodge trouble. In the Old Library I stated plainly that I do this
 work because I love culture; Yakumo does it out of a stubborn conviction that
 every book deserves at least one fair chance at the market.
 
-## Notes
-
-- 2026-11-01 (told by yakumo-aramaki, sure): The noble persona was pure
-  marketing invented to move stock, and Trinity's fans, Nagisa, and Mashiro all
-  took it at face value.
-- 2026-11-01 (seen it, sure): Meru was informed of the nine-to-one split.
-- 2026-11-01 (seen it, sure): Trinity students shielded us at their Secret Base
-  in the disused gym.
-- 2026-11-01 (seen it, sure): Sensei instructed Yakumo to put an end to the
-  venture.
-- 2026-11-01 (seen it, sure): Ui had read the book before the standoff and
-  found it earnest.
-- 2026-11-01 (seen it, sure): The Library Committee authorized the books, while
-  Cherino appointed Sensei Red Winter's representative for the case and
-  promptly wandered off for a nap.
-- 2026-11-01 (seen it, sure): Mika commissioned a custom book from Yakumo, and
-  Trinity's students asked me for a collection of critical essays, which I am
-  still considering.
-
 ## Open threads
 
 - Decide once and for all whether to accept Trinity's request for an essay

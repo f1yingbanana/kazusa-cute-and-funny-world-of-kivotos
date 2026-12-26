@@ -17,9 +17,6 @@ There's also something I know that the rest of Valkyrie doesn't: when Kaiser occ
 ## Notes
 
 - 2026-11-01 (always known, sure): At Kousagi Park she wrote Fubuki and me off as useless, so seeing her face when we actually won was unforgettable.
-- 2026-11-01 (seen it, sure): She marched right up to Kousagi Station's entrance citing Regulation 32, Paragraph 1 and held the door solo with full Feral Hound intensity.
-- 2026-11-01 (was told, sure): Over takoyaki at the water park, she told Fubuki, Sensei, Rabu, and me that Public Safety was her first choice before she gave it up over looking too intimidating.
-- 2026-11-01 (was told, sure): Her apparent cooperation with Kaiser during the occupation was all a cover to recover Sensei's tablet and break them out.
 - 2026-11-01 (always known, think so): Konoka was the one who pushed her onto the lifeguard roster, though I still don't know her real angle.
 - 2026-11-01 (always known, think so): She offered me a spot in the Public Peace Bureau after Kaya's coup and I turned it down, and she didn't even press me on why.
 

@@ -15,13 +15,6 @@ Department robot crocodile went berserk near the river, Asuna and I shielded
 her, and afterward she bowed to me. ...I still haven't quite recovered from
 that.
 
-## Notes
-
-- 2026-11-01 (told, sure): Her hunch got Noa to scramble C&C early to the
-  hidden sanctum where Toki was fighting alone.
-- 2026-11-01 (seen it, sure): I was left out of the mission she ran with
-  Sensei and Neru. I was mad at Sensei and Neru over it, and Seia apologized.
-
 ## What they think of me
 
 She likes Asuna and me, and probably thinks I'm a bit stiff. (think so)

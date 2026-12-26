@@ -1,8 +1,7 @@
 {
   "style": "delicate, airy, poised voice with a soft chuckle",
   "recording": {
-    "source": "recording",
-    "file": "Himari_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

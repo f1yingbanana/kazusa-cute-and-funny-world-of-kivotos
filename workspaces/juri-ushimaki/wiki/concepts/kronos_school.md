@@ -11,6 +11,4 @@ Kronos reporters will sniff out any story and publish it before the dust even se
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): Whenever a scoop is "nearly half true," they treat it like a Pulitzer win!
 - 2026-11-01 (always known, sure): To be fair, their write-up on me was super flattering, and the café manager congratulated me!
-- 2026-11-01 (my guess, think so): Probably every school's rumors get scrambled like this; Kronos just prints faster.

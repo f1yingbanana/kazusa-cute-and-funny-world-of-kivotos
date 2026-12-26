@@ -17,8 +17,6 @@ When the hot spring resort exploded and I broke down sobbing that I couldn't bea
 ## Notes
 
 - 2026-11-01 (always known, sure): Her homemade kompot is sweet enough to make your teeth ache, and she swears sugar burns fast to keep out the frostbite, which honestly checks out!
-- 2026-11-01 (seen it, sure): She spotted the hot spring before I did, and already had plans to turn it into a business before my jaw even closed!
-- 2026-11-01 (seen it, sure): Even after the whole building blew sky-high, she was the one who found the single surviving open-air bath!
 - 2026-11-01 (always known, sure): She casually skins bears out here with a bright smile on her face, which I try not to look at too closely!
 
 ## Open threads

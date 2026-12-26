@@ -32,19 +32,9 @@ kept my mouth shut to everyone except Sensei, who saw it all anyway.
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): She's the secret president of the Luna Club and
-  adores "Luna", but she's terrified it'll tank her reputation as an impartial
-  critic if word gets out. A club member blurted "President" right in front of
-  Sensei and me, so she got caught red-handed.
-- 2026-11-01 (seen it, sure): She read our Volume 22 and approved it, so the
-  Front and I are official members now with an invite to next year's con.
 - 2026-11-01 (always known, sure): She isn't actually close to Yakumo, no
   matter what their titles look like; she always keeps a careful step away from
   her.
-- 2026-11-01 (seen it, sure): She's the "Princess Takane" from the Trinity book
-  sales. Yakumo cooked up the whole backstory, and Takane looked ready to die
-  of embarrassment the whole time.
-
 ## Open threads
 
 - Corner her someday and find out what she'd actually write. Ten to one she's

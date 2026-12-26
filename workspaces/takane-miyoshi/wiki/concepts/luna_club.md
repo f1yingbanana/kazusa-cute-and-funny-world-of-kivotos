@@ -22,10 +22,6 @@ I'm grateful, though I don't say so.
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): Meru and Sensei both know I run the club. They
-  heard a stallholder call me President at the convention.
-- 2026-11-01 (my guess, suspect): Momiji probably worked it out when the Front
-  became members.
 - 2026-11-01 (always known, sure): If it got out, my name as an impartial critic
   would take the damage.
 - 2026-11-01 (always known, sure): "Luna" stopped at volume 21 because the

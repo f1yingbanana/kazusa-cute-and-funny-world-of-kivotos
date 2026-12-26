@@ -17,10 +17,6 @@ Her principal weakness is being too easily moved by sentiment. In Ebisu she trus
 ## Notes
 
 - 2026-11-01 (always known, sure): When we were seven, I won our swing contest and she bought my snacks for an entire week as punishment, though she disputes the rules to this day.
-- 2026-11-01 (seen it, sure): At the Water Festival she sacrificed her own race to pull me out of the water and offered to teach me to swim afterward, beginning with the doggy paddle - an indignity I am still reluctant to overlook.
-- 2026-11-01 (seen it, sure): She defeated me in the knock-out match after reading my leg hold in advance, having remembered a casual remark I made years ago.
-- 2026-11-01 (seen it, sure): She deliberately screamed in the Ebisu hot spring to prove that I startle at loud noises, though the experiment proved nothing of value.
-- 2026-11-01 (seen it, sure): Inside the darkness of Kokuriko's tome, her fear surfaced that she had traded the bright youth of her romance manga for gunsmoke and sweat; I have kept that observation to myself.
 - 2026-11-01 (always known, sure): She insists on calling me an "overgrown cat" and "Miss Operations Officer", and I have ceased correcting her simply because doing so saves time.
 
 ## Open threads

@@ -10,12 +10,6 @@ The Tyrant Emperor ruled Gehenna before Makoto-senpai, and she was super scary! 
 
 The machine in the broadcasting room was the first NK Ultra Project, which hit the third-years using radio waves. Satsuki-senpai knew its name and figured out the jamming frequency would stop it! Satsuki's coin game uses the same name on purpose because Makoto thought it'd wipe out the scary old name - so the coin is a friendly one! Ibuki still doesn't know what happened to the old machine, though.
 
-## Notes
-
-- 2026-11-01 (told by satsuki-kyougoku, sure): The original NK Ultra Project belonged to the Tyrant Emperor and sat in the broadcasting room.
-- 2026-11-01 (told by satsuki-kyougoku, sure): Satsuki's coin game only shares the name because Makoto asked her to erase the old one.
-- 2026-11-01 (told by makoto-hanuma, think so): Makoto and Hina blew up the Tyrant Emperor's fortress out in the desert!
-
 ## Open threads
 
 - Nobody knows where the old broadcasting machine went!

@@ -22,10 +22,6 @@ Her cooking's great, though her ethics lectures go on forever.
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): She confiscated my parabolic antenna and NAS server before our camping trip - phones for emergencies only. So I hid a mini-recorder in my shoe, and she confiscated that in the woods right in front of everybody.
-- 2026-11-01 (seen it, sure): After the physical exam hack, she was the mystery hacker who kicked us off the records server and sentenced all three of us to brutal hacker-ethics re-education.
-- 2026-11-01 (seen it, sure): On Halo Festival eve she caught on to the data we'd scraped and disciplined us, while Noa-san and Sensei only caught part of it.
-- 2026-11-01 (seen it, sure): She disappears for weeks on fiscal year-end security contracts; by the time she gets back, we've usually spent every night gaming on instant noodles.
 - 2026-11-01 (always known, sure): Sensei called her the "goddess of Veritas" during the Eridu rescue and flustered her. We tease her as Millennium's dictator and Big Sister, though we still obey.
 
 ## Open threads

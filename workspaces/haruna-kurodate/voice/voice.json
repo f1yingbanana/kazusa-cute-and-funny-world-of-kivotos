@@ -1,8 +1,7 @@
 {
   "style": "very high-pitched voice, much higher than normal, graceful, bright, refined voice with inviting poised lilt",
   "recording": {
-    "source": "recording",
-    "file": "Haruna_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

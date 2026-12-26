@@ -1,8 +1,7 @@
 {
   "style": "very high, expressive, slightly low, raspy, punchy voice with sharp exasperation",
   "recording": {
-    "source": "recording",
-    "file": "Neru_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

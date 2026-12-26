@@ -19,7 +19,6 @@ Lately, though, a strange fluttering feeling has taken root in my chest that I s
 ## Notes
 
 - 2026-11-01 (always known, sure): We first met when I recovered a stolen wallet from two thugs along the lantern-lit street; giving only my given name, I proudly toured Sensei around the theater, Movie Village, and the Tree Observatory.
-- 2026-11-01 (told by shizuko-kawawa, sure): After Kikyou defeated me, Sensei stood up to her directly, saying I have every right to choose my own path and that lying to shield someone is still lying.
 - 2026-11-01 (always known, sure): Sensei witnessed both of my succession contests - the harsh defeat to Kikyou and the joyful one-second defeat to Nagusa!
 - 2026-11-01 (always known, sure): For my very first "breather" - which I'd mistaken for code for a covert mission! - Sensei whisked me off to the arcade. See [[yukari_first_breather]].
 - 2026-11-01 (always known, sure): Sensei revealed that snacks need not be sweet and enrolled me in an honors course in junk food. See [[yukari_junk_food_lessons]].

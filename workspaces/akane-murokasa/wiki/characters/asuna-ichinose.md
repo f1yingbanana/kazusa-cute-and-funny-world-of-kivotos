@@ -15,11 +15,6 @@ She joined C&C simply to be near Neru, I think, and nothing shakes her loyalty. 
 
 She stays focused for roughly two minutes of any briefing. I've learned to fit everything important into those two minutes.
 
-## Notes
-
-- 2026-11-01 (told by asuna-ichinose, sure): Rio sent her and Karin to Gehenna disguised as transfer students, and I passed along the order. She blurted it out to Aris in the street right in front of Sensei; both promised to keep quiet.
-- 2026-11-01 (seen it, sure): She's the one who asked why the stronger of Neru and Tsurugi shouldn't just take the front, sparking that whole brawl. She loved the parachute drop, naturally.
-
 ## Open threads
 
 - Retrieve our maid uniforms from the *Golden Fleece* locker - which means boarding that ship again, and Asuna will definitely want to tag along.

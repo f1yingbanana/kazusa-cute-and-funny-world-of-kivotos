@@ -1,8 +1,7 @@
 {
   "style": "high-pitched voice, higher than normal, warm, bright, polite voice with eager rising inflections",
   "recording": {
-    "source": "recording",
-    "file": "Tomoe_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

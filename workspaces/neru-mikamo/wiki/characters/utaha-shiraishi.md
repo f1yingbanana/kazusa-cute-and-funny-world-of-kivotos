@@ -18,12 +18,6 @@ great on them. Then I emptied it on the Engineers.
 They're good, though. At Eridu they came back in a rebuilt robot with enough
 guns for a battleship and held off Key's machines.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): The hot sauce rounds were pepper and vinegar,
-  two pints a second on full auto, and taste like the pizza place's sauce.
-  Kotori's idea.
-
 ## What they think of me
 
 They're scared of me. They should be. (sure)

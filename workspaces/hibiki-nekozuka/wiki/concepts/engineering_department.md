@@ -19,4 +19,3 @@ close twice. End of the day, I decide what goes in a build and what stays out.
 
 - 2026-11-01 (always known, sure): Yuuka still has no idea the security system she bought was ours.
 - 2026-11-01 (always known, sure): The ban on self-destruct systems is real. So is the drawer.
-- 2026-11-01 (seen it, sure): Utaha-senpai, Kotori, and me - that's the whole department, nobody else to pin blame on.

@@ -19,17 +19,6 @@ how Akane knew all our sizes, and I told her so. As for Koyuki, she's a
 headache, not evil. Mostly I just want our maid uniforms back since we need
 them for actual jobs.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): It was an unauthorized infiltration of another
-  school's ship, and the blast in the systems office was our own charge. The
-  crew still thinks terrorists hit them.
-- 2026-11-01 (seen it, sure): Those bunny suits were the ship's own guard
-  uniforms, lifted off knocked-out guards as a one-off disguise because maid
-  uniforms were banned aboard.
-- 2026-11-01 (seen it, sure): Only the four of us, Sensei, and Yuuka know
-  the whole story.
-
 ## Open threads
 
 - Our maid uniforms still sitting in a locker aboard. Getting them back means

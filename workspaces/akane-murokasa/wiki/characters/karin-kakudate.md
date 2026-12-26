@@ -17,9 +17,6 @@ She stays close to the students who struggle with math, which I genuinely admire
 ## Notes
 
 - 2026-11-01 (always known, sure): She's the tallest among us, so none of my spare uniforms fit her; I keep hers stored separately from Neru's.
-- 2026-11-01 (seen it, sure): Rio sent her and Asuna undercover to Gehenna through me, and Karin never once asked why.
-- 2026-11-01 (overheard karin-kakudate, think so): Karin's worried Neru has been carrying too much strain since the Chroma crisis started.
-
 ## Open threads
 
 - Treat Karin to a proper quiet evening off.

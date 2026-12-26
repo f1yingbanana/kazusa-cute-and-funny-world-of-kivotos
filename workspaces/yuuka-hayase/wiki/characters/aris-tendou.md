@@ -16,8 +16,6 @@ Turned out my suspicions were dead-on, and none of it changed a thing. At Eridu,
 
 - 2026-11-01 (always known, think so): Her registry ID definitely didn't come from Seminar; if I had to bet, Veritas forged the entry, and I'm deliberately choosing not to audit it.
 - 2026-11-01 (always known, sure): Around those Divi:Sion machines she stops acting like herself - that's how the club building got smashed up.
-- 2026-11-01 (told by sensei, sure): She carries Toki's rebuilt Abi-Eshuh as armor now, and gave [[kei-tendou|Kei]] her own spare uniform.
-
 ## What they think of me
 
 She's still half-afraid of Noa and me, and probably still thinks I'm a mid-boss specter - hopefully a helpful one, at least. (think so)

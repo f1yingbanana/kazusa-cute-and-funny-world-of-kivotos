@@ -26,46 +26,6 @@ as a vessel. I told them I wanted them to live and get a happy ending, and
 right on the altar they pulled the sword back out of their sister and died for
 it.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): I kept Aris outside in the snow while the rest
-  carried [[kei-tendou|Kei]] back as 2 KB on a keychain, and Rio's legs
-  nearly gave out from under her.
-- 2026-11-01 (seen it, sure): Kei thanked Rio and forgave her while I stayed
-  nearby on purpose; afterward Rio broke down crying, and only I saw it.
-- 2026-11-01 (seen it, sure): Rio and Kei kept a side plan hidden from me and
-  claimed it was a surprise-party dish. I decided to trust Rio, and still have
-  no clue what it actually was.
-- 2026-11-01 (seen it, sure): Decagrammaton offered to make me its oracle with
-  enough power to shield my students, and I told it my current contract wasn't
-  up yet. When it crushed us down I knelt, hit my forehead to the ground, and
-  begged it just to send the students home.
-- 2026-11-01 (seen it, sure): Inside a white space, three small voices asked
-  why I put students ahead of my own life. I apologised for failing to show
-  them a world worth living in, and a small cold hand took mine - only Kei
-  knows that happened.
-- 2026-11-01 (seen it, sure): The Super Phenomenon Task Force is the real
-  deal. Alongside Rio, Toki, and the Game Development Department, we fought the
-  prophets and the three engineers across the Steel Continent. Decagrammaton
-  turned out to be a vending machine's AI and got deleted, and Kei finally has
-  a body of her own. The public only heard that metal terrain had spread in
-  the polar sea, travel got closed off, and it stopped; I told
-  [[yuuka-hayase|Yuuka]] everything, while [[noa-ushio|Noa]] only got the dry
-  official report.
-- 2026-11-01 (seen it, sure): [[malkuth|Malkuth]] survived as the last prophet
-  standing, turned down a spot in the Task Force, and is hiding out somewhere
-  she didn't name to figure out how to live her own life. Yuuka knows because
-  I told her; no other student does.
-- 2026-11-01 (seen it, sure): Inside Tiphareth's vault ARONA and Plana
-  shielded me from the sleeping gas and then from Malkuth's blast, and they're
-  the only ones I told about my doubts over marching students into danger.
-- 2026-11-01 (seen it, think so): Ohr taunted Aris that she'd forgotten how
-  she was really made and that Kei was hiding it from her - that's all I
-  heard, and I haven't asked Kei what she meant.
-- 2026-11-01 (told by rio-tsukatsuki, think so): As far as Rio and Kei are
-  willing to tell me, their secret really was just a dish for a surprise
-  party, and I'm letting it stand at that.
-
 ## Open threads
 
 - Did my stepping in cost those three sisters precious seconds? Kei insists

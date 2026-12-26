@@ -1,8 +1,7 @@
 {
   "style": "slightly lower-pitched than normal, relaxed, playful -range voice with breezy casual banter",
   "recording": {
-    "source": "recording",
-    "file": "Konoka_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

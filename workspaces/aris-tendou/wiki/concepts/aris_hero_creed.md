@@ -18,11 +18,6 @@ called herself a failed hero when it looked risky - yet Kei returned anyway.
 
 ## Notes
 
-- 2026-11-01 (my guess, think so): Every RPG ends with the hero battling the
-  demon lord, so Aris wonders whether a secret route exists where nobody has
-  to fight.
-- 2026-11-01 (my guess, sure): Someone has to stock the treasure chests inside
-  dungeons, and Aris wants to be someone who fills them for others too.
 - 2026-11-01 (always known, sure): Aris wishes for a world where everyone is
   happy, and until an apprentice can manage that, Aris will guard the friends
   standing closest.

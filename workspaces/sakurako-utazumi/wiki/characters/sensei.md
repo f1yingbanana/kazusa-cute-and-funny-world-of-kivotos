@@ -23,9 +23,6 @@ I still owe Sensei a favor `"from last time"` that I mean to repay, and I pray f
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): As far as I can tell, Sensei has never once found me frightening.
-- 2026-11-01 (seen it, sure): At my request they addressed the entire Sisterhood to vouch for me - unfortunately making things worse.
-- 2026-11-01 (seen it, sure): They told me that remaining steady and unchanging is reassuring.
 - 2026-11-01 (always known, sure): I still haven't told Sensei what I found inside Beatrice's sanctum.
 
 ## Open threads

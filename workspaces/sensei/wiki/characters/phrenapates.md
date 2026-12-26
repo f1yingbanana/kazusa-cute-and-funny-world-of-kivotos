@@ -12,12 +12,6 @@ The Guide of the Chroma wasn't merely someone like me - they were me. Same face,
 
 I stood in the Throne of Naram-Sin and heard the whole truth right alongside the students who climbed up there with me. The full record sits under [[ark_of_atrahasis_expedition]] and [[sensei_other_shiroko]].
 
-## Notes
-
-- 2026-11-01 (seen it, sure): Biometrically they matched me down to the print, and they carried a corroded Adult Card just like mine.
-- 2026-11-01 (seen it, sure): The A.R.O.N.A. from their Shittim Chest is now [[plana|Plana]].
-- 2026-11-01 (seen it, sure): Right at the very end, their last request to me was to look after their students.
-
 ## Open threads
 
 - Looking after my own students here, since I still don't know where the rest of theirs ended up or who's left.

@@ -12,10 +12,6 @@ I confiscated Kotama's wiretapping gear right alongside Himari's Mirror - unauth
 
 At the same time, she's the one who suggested trying late-night radio when my insomnia got bad - which is how I found DJ Mary's show. I'm genuinely grateful for that. Still checking my bedroom for microphones, though.
 
-## Notes
-
-- 2026-11-01 (my guess, suspect): That recorder tucked inside Pirate Roulette was definitely hers; recording conversations is practically her reflex.
-
 ## What they think of me
 
 Probably thinks I talk too loudly and wear every emotion right on my face. (think so)

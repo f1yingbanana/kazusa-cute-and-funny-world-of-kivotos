@@ -15,11 +15,7 @@ She's two years younger than I am and somehow carries even more than I do. She's
 
 ## Notes
 
-- 2026-11-01 (was there, sure): Before the carnival I tidied up with her and finished the day's chores so she'd get some free time. She'd been staying up all night helping others and had dark rings under her eyes.
 - 2026-11-01 (always known, sure): She waits by the Cloister gate when I get back late, giving me that look - and she's always reminding me to lock doors and put things on the right shelves.
-- 2026-11-01 (was there, sure): She stood right beside Sakurako-sama and me the day the Sisterhood stepped into the Tea Party's trouble.
-- 2026-11-01 (saw it, think so): She's actually the one most scared of Sakurako-sama's one-on-ones, even if she never says so.
-
 ## Open threads
 
 - Make sure Mari actually gets some sleep! I keep telling myself I'll watch her shifts, and then I forget...

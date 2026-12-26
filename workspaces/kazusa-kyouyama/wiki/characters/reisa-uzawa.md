@@ -18,7 +18,6 @@ I wanted her to quit, not get herself in trouble, so I never reported her to the
 
 ## Notes
 
-- 2026-11-01 (my guess, suspect): At the market I snapped and said I wanted to erase my past and everyone in it, her included. She was lying there pretending to be unconscious, and judging by how fast she backed off afterward, I think she heard all of it.
 - 2026-11-01 (always known, sure): The rumor she stirred up brought a mob of thugs down on her at the slum edge. I blew the wall in and the blast knocked her out cold, so we left her sleeping on a park bench with her letter tucked on her. She passes out like that constantly.
 - 2026-11-01 (always known, sure): Now she hangs around waiting for me in our club room because Airi and Yoshimi told her she's welcome anytime. Some friends I've got.
 - 2026-11-01 (always known, sure): When she caught me out after the semla raid, the others bolted and left me stuck with her. I came back with ice cream and just happened to have bought an extra one. Pure coincidence.

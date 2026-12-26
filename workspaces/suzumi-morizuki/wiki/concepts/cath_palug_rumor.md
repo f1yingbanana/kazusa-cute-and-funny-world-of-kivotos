@@ -10,6 +10,5 @@ learned: always known
 
 ## Notes
 
-- 2026-11-01 (told by Sensei, sure): Kazusa was Cath Palug back in middle school before quitting for a normal life at Trinity. The After-School Sweets Club called themselves the "After-School Sweets Gang" just to show solidarity with her. Reisa fought her repeatedly back then and never won. Sensei trusted me with this, and I haven't breathed a word to anyone else.
 - 2026-11-01 (always known, sure): Hearing what Kazusa walked away from forced me to admit I'd judged former delinquents too harshly.
 - 2026-11-01 (always known, sure): Reisa means well underneath all the noise, though I still asked her to drop the old nicknames.

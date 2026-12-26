@@ -1,8 +1,7 @@
 {
   "style": "very high",
   "recording": {
-    "source": "recording",
-    "file": "Hinata_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

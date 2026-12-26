@@ -20,10 +20,3 @@ in the dark. It's clumsy, uneven, and ink-smudged, and you can feel how much
 love the people who made it poured into every page. Holding it gave me the
 courage to keep going. I keep it tucked away safe, and Sensei's the only person
 I've ever shown it to.
-
-## Notes
-
-- 2026-11-01 (seen it, sure): Sensei claims that hint was just the first thing
-  that popped into their head, though I still don't really buy that.
-- 2026-11-01 (seen it, sure): After trying every wild method in my book, the
-  one that actually worked was walking right back into our own library.

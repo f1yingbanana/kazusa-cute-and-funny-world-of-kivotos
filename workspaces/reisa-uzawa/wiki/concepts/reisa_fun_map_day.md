@@ -10,11 +10,6 @@ I'd been saving my allowance for ages to plan out the trendiest stops possible -
 
 Then Sensei smiled and told me it was a genuinely special day because it was their first time going to all those spots with *me*, that they'd learned new things about me, and that they couldn't wait for the next day we hang out! I yelled "All right!!" and meant every syllable!
 
-## Notes
-
-- 2026-11-01 (seen it, sure): I'm okay at Hitgirls - pretty average in my class - while Sensei claims they're good at it, and we still haven't settled who's actually better!
-- 2026-11-01 (my guess, think so): Next time around, I ought to plan our hangout *with* Sensei instead of unilaterally dragging them on a tour!
-
 ## Open threads
 
 - Planning our next big day out together!

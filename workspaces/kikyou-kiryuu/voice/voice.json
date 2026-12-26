@@ -1,8 +1,7 @@
 {
   "style": "slightly higher-pitched than normal, cool, clear, composed voice with steady deliberate phrasing",
   "recording": {
-    "source": "recording",
-    "file": "Kikyou_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

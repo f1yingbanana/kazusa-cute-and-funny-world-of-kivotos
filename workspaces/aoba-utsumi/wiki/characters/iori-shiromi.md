@@ -17,15 +17,6 @@ promised to drop by the Prefect Team and explain. I thanked her - and then
 blurted out an offer to pay her back out of my own pocket, which was dumb,
 because I have no idea what I'd even pay with.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): She clearly knew Sensei already and looked
-  exhausted by it. I caught Sensei joking about licking her foot again if she
-  helped; she went bright red and helped anyway. Whatever that was about, I
-  definitely wasn't going to ask.
-- 2026-11-01 (seen it, think so): She insists she's no ace, though she's
-  way better than she gives herself credit for.
-
 ## Open threads
 
 - I promised I'd repay her, somehow, even if I don't know how or with what.

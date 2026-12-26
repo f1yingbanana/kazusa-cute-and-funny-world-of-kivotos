@@ -14,15 +14,6 @@ When Nephthys bought up our bonds, I called him for the first time since leaving
 
 The hardest part is that I actually understand him. He couldn't let go of the old dream of Nephthys and Abydos together, and convinced himself he could buy that past back with a superweapon and a hostage. I told him straight that what he'd done was terrible even if I understood why, then left to stop Hoshino-senpai - and though he told us how to reach the junction and apologized at the end, I haven't gone back to him.
 
-## Notes
-
-- 2026-11-01 (told by nephthys-butler, sure): His true plan, which he confessed to me alone in that back alley, was letting SCHALE and the fund bleed each other dry before wiping out both with Nephthys's allies and claiming the Train Cannon - though Suou caught wind and tipped off the fund.
-- 2026-11-01 (told by nephthys-butler, sure): He swore the railway came first and the cannon was added later at someone else's urging - who turned out to be Gehenna's Tyrant Emperor.
-- 2026-11-01 (seen it, sure): He cut a secret deal with the Kaiser President, only for Kaiser to stab him in the back at the creditors' meeting.
-- 2026-11-01 (seen it, sure): He stood right inside our club room and offered me re-enrollment at Highlander as its student council president in front of everybody.
-- 2026-11-01 (told by nephthys-butler, sure): Before we headed for the Valley, he finally told us everything about Suou's past - see [[suou-asagiri]].
-- 2026-11-01 (told by hoshino-takanashi, think so): Apparently he oversees the restored railway for Nephthys now, fretting nonstop that the line won't turn a profit.
-
 ## Open threads
 
 - I said goodbye to him, and I honestly don't know if that goodbye is permanent.

@@ -17,10 +17,6 @@ The Secretariat mails us another Mustache Labor Medal something like seven times
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): Before Marina seized the Office, I had Cherino tied straight to the festival firewood pyre, and when Tomoe and Sensei arrived to untie her I warned Sensei not to interfere! Say what you will, my crew built an outstanding pyre.
-- 2026-11-01 (seen it, sure): Cherino swore grand rewards to every faction that helped put her back in the chair and immediately broke every last promise, leaving us no choice but to rise again on festival day, because the Labor Party never accepts wages on credit!
-- 2026-11-01 (seen it, sure): After the hot spring resort came down and everyone packed into the one surviving open-air bath, Cherino sat calmly letting Tomoe wash her back.
-- 2026-11-01 (seen it, sure): Right in the middle of the red-sky crisis Cherino marched off telling Tomoe she had business to handle, leaving Tomoe visibly rattled, and while I wouldn't say so over a megaphone, I was a bit uneasy too.
 - 2026-11-01 (always known, sure): Her armored tank, the Purginator No. 1, routed us at the hot spring resort, so next time we're disabling that tank before anything else!
 - 2026-11-01 (always known, think so): Down in D.U. I denounced Kaya as a second Cherino, and trust me, I meant that as a stinging insult to Kaya!
 

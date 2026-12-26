@@ -12,4 +12,3 @@ Then I got caught, and the Office sent me straight to No. 183 Special Class.
 ## Notes
 
 - 2026-11-01 (always known, sure): I still remember exactly how I did it. I've never told anyone the whole method, not even Anna.
-- 2026-11-01 (my guess, think so): I'm supposed to feel worse about it than I do. But if I hadn't done it, I'd never have met Anna and Erina.

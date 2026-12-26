@@ -14,7 +14,3 @@ I stretched out there for two straight hours with Sensei just to prove it
 beat working. Right until the manager phoned my cell to summon me to the
 lounge and thank me for skipping my break. Missed the free donuts and
 everything.
-
-## Notes
-
-- 2026-11-01 (seen it, sure): Walkie-talkies die in that far corner, so anything urgent goes straight to my personal phone.

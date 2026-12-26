@@ -15,8 +15,3 @@ bench in my gym clothes - and when Sensei came looking for me, I blurted out
 that I felt like I'd had them all to myself lately and promised to help them
 sometime! Then a stray ball hit Sensei right in the face. Still hoped I'd
 catch Sensei at the after-party.
-
-## Notes
-
-- 2026-11-01 (seen it, sure): Decided to keep exercising after the festival
-  ended, and I've stuck with it every day!

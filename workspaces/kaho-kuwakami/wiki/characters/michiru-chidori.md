@@ -14,8 +14,6 @@ She's also the real deal when it counts, even in a school that doesn't recognize
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): Niya noted Michiru is the only third-year who still remembers the Hyakkaryouran, which is why that mission went to her club.
-- 2026-11-01 (seen it, sure): Her Michiruchi channel is small, heartfelt, and creative, and her ninjutsu book is out with Komisen.
 - 2026-11-01 (always known, sure): Official club recognition requires a proof-of-performance report and three letters of guarantee, which she still hasn't filed.
 
 ## Open threads

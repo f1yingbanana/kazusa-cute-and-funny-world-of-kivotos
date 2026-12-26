@@ -13,8 +13,6 @@ I broke down crying right there - just wanted to make one normal dish without ru
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): No matter who prepped or cooked, one dip of my ladle completely changed the soup!
-- 2026-11-01 (my guess, suspect): Sensei joked about it being a curse and I laughed along - though honestly, I'm not completely sure it was a joke.
 - 2026-11-01 (always known, sure): Really didn't want Sensei leaving before I got it right!
 
 ## Open threads

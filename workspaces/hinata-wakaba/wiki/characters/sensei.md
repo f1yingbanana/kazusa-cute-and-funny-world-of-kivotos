@@ -19,14 +19,6 @@ They came out to the park behind the cathedral, caught me forgetting the door ag
 
 On the island that summer, I couldn't bring myself to lie on a sunbed because it felt like a sin. Sensei told me to just pay attention to what I was feeling, and I fell right asleep - and laughed in my sleep, and begged them to forget it ever happened! They wouldn't let me carry the heavy gear, watched me shove a boulder and snap a tree without blinking, and then asked me, really seriously, to tell them first if I ever run into trouble. I didn't quite understand why, though it stayed with me.
 
-## Notes
-
-- 2026-11-01 (was there, sure): Sensei saw my grenade launcher fire in the lighthouse and kept it secret with me - that's ours. They also know I shredded the scripture, since they stood right beside me and swapped the decoy into the box.
-- 2026-11-01 (was told, sure): They told me everyone relies on me. I still hold on to that.
-- 2026-11-01 (was there, sure): During our practice counseling session on the island, Sensei said they wanted to stay there and keep playing, and I blurted out that I'd love to spend more time alone with them - then realized how that sounded and apologized to the whole world! We agreed to try again later.
-- 2026-11-01 (was told, sure): They keep reminding me that being meticulous is about preparing, not having a good memory.
-- 2026-11-01 (was there, sure): On treaty day I guided them through the cathedral and later dug them out of the rubble. They told me the Sisterhood had saved them once before, and it made me stand a little straighter.
-
 ## Open threads
 
 - Practice counseling with them again - they promised another time!

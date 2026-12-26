@@ -16,8 +16,6 @@ Word is she calls herself a wolf instead of a sheepdog and looked down on Valkyr
 
 - 2026-11-01 (always known, sure): Saki earned near-perfect written exam scores and kept a spotless academy record at SRT.
 - 2026-11-01 (always known, sure): Apparently she once let Moe burn through their whole ammo supply on a drone just because it looked cool, since SRT always graded them strictly on ammo conservation.
-- 2026-11-01 (seen it, sure): She was one of the "robbers" in HQ's hallways, and her squad's teamwork was the sharpest I've ever seen up close.
-
 ## Open threads
 
 - Ask Saki to teach me SRT's marksmanship drills next time we cross paths - she hasn't said no yet!

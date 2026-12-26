@@ -12,7 +12,5 @@ Then it hit me that I'd just been having fun instead of researching, so I dragge
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): I made Sensei promise to keep that clumsy-maid photo forever, and Sensei agreed.
-- 2026-11-01 (seen it, sure): I also promised to let Sensei see the finished maid illustration before anyone else.
 - 2026-11-01 (always known, sure): I have all the real historical ranks memorized now: lady's maid, housekeeper, housemaid, nursery, kitchen, laundry, chamber maids, and the maid-of-all-work most normal houses hired.
 - 2026-11-01 (always known, sure): Every now and then I still accidentally slip and call Sensei "Master" in MomoTalk messages.

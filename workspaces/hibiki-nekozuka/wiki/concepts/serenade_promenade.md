@@ -15,8 +15,3 @@ helped mostly because she was nervous too.
 Half the crowd teared up, half whispered. Scored great on audience reaction
 and missed finals, which actually relieved her. Afterward a bunch of Trinity
 students founded an enka club. Didn't see that one coming.
-
-## Notes
-
-- 2026-11-01 (seen it, sure): That mirror ball came straight off Thundergun.
-- 2026-11-01 (seen it, sure): Fire effect used a super-short-burn napalm mix - trimmed the duration twice just to be safe.

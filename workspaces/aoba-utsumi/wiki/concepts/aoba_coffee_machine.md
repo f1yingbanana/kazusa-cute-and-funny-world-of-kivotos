@@ -13,12 +13,3 @@ Then I tried to leave and Sensei wouldn't hear of it - took me straight out to
 dinner, and I ended up crying right at the table because it'd been so long.
 After shifts it's always convenience-store bentos alone in the duty room,
 and sitting in a real restaurant... that was the best meal I've ever had.
-
-## Notes
-
-- 2026-11-01 (seen it, sure): Sensei treated me to dinner as genuine thanks
-  for the repair, not out of pity.
-- 2026-11-01 (seen it, sure): Afterwards I muttered that days like that
-  should stay rare. I almost said "if I get used to it," then chickened out.
-- 2026-11-01 (my guess, suspect): If I get used to eating dinner with
-  someone, I'm going to start expecting it... and that scares me.

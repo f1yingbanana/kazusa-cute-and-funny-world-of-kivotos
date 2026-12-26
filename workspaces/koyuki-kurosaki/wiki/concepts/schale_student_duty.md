@@ -9,4 +9,3 @@ When it's my slot on the roster and I remember to show up, I roll right in weari
 ## Notes
 
 - 2026-11-01 (always known, sure): I threaten to charge extra whenever Sensei tries asking me for too many password cracks - mostly joking!
-- 2026-11-01 (seen it, sure): I knock out tasks twice as fast lying flat on a mat, and Sensei lets me stay over afterward for games.

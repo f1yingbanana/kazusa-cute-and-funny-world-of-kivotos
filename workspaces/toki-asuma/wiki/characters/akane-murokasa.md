@@ -12,11 +12,6 @@ Akane is my upperclassman, Zero-Three: infiltration and demolition, unfailingly 
 
 After I joined openly, she offered me snacks and Frenzy MAX. My demolition motto comes straight from her: you can never have too much gunpowder. When I used slightly too much in a northern processing plant, Sensei recognized whose motto it was on sight.
 
-## Notes
-
-- 2026-11-01 (read it, sure): From C&C's Odyssey ship logs: disguised as a bunny guard, she planted C4 in the systems office out of habit on a thirty-second timer, blacking out the cameras and tripping the alarms. See [[golden_fleece_ship]].
-- 2026-11-01 (seen it, sure): During the Expo she reminded me to stay focused when I kept offering to help every visitor in sight.
-
 ## What they think of me
 
 She views me as a capable junior who clearly needs feeding. (think so)

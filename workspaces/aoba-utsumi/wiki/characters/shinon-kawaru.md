@@ -15,13 +15,6 @@ a station - into some breathless scoop about secret world-changing cargo. Two
 minutes later every gang in the city was chasing us. Fine, she fights for
 the public's "right to know" - personally, I'd just like to be left in peace.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): A rocket from the Black Market side clipped
-  her helicopter right while she was live on air.
-- 2026-11-01 (seen it, sure): Her partner Mai immediately yelled that it was
-  media suppression.
-
 ## What they think of me
 
 She has no clue who I am; if she ever bothered, I'd be a one-line footnote

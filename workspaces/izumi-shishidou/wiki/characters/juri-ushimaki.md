@@ -12,12 +12,6 @@ Juri's the other half of the Lunch Club - a first-year, and a whole head taller 
 
 She even gifted me a jar of "special sauce" she swore was made out of mangoes! Came out ink-black and smelled like black sesame - which sounded awesome to me! Brought it to the beach shack owner after he fed me when I was starving, then the poor guy collapsed from the summer heat (pretty sure it was heatstroke!) so I ran his shop for him!
 
-## Notes
-
-- 2026-11-01 (told by juri-ushimaki, think so): That pitch-black sauce is supposedly made from mangoes!
-- 2026-11-01 (my guess, sure): The beach shack owner definitely just caught heatstroke - it was blazing hot! No way it was the sauce, Juri's sauces are delicious!
-- 2026-11-01 (seen it, sure): She handled ingredient buying for Sparrow because she's got such a sharp eye for produce.
-
 ## Open threads
 
 - Gotta remember to ask her where on earth she buys black mangoes!

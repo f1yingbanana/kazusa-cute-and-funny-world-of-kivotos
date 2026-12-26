@@ -21,31 +21,6 @@ believed her except me. When the owner scoffed, I flashed my SCHALE badge
 and vouched for them, which got all of them banished to selling takoyaki in
 the heat for calling a false alarm.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): At the empty takoyaki stand Kanna called it her
-  worst day at Valkyrie and admitted her first choice had been the Public
-  Safety Bureau, which she'd given up on because she was sure her face was
-  too fierce for the public. Kirino, Fubuki, Rabu, and I all heard it, and I
-  told her what matters is wanting to help.
-- 2026-11-01 (seen it, sure): The monster turned out to be real: a robot
-  alligator, the "Mechagator", chewing up the slide. Kanna blamed
-  [[rabu-komakaze|Rabu]] at first and Kirino tackled her, even though Rabu's
-  crew had only come for a summer day out and cleaned pools to afford the
-  tickets. Kanna apologised, and Rabu fought alongside us anyway.
-- 2026-11-01 (seen it, sure): Kanna dove in for a child, turned to stare
-  down the machine, and it froze dead in the water. Chihiro checked the log
-  later and found a prey-instinct routine had flagged Kanna as the bigger
-  predator, which actually got a laugh out of Kanna.
-- 2026-11-01 (seen it, sure): The Engineering Department had built it as a
-  water toy and Utaha had downloaded a behaviour file off a sketchy site, so
-  they owned up to the damage.
-- 2026-11-01 (seen it, sure): I snapped a photo of Kanna smiling when the
-  kid came back to thank her and showed her the screen. She said she'd like
-  to get better at being a lifeguard.
-- 2026-11-01 (my guess, think so): Kanna later listed the reason she smiled
-  that day as "confidential", though I think I know why.
-
 ## Open threads
 
 - Kirino taught her service, sensitivity, sincerity, and a fourth S: smile.

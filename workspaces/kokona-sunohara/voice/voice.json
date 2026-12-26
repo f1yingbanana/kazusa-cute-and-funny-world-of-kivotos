@@ -1,8 +1,7 @@
 {
   "style": "very high, squeaky child voice with flustered formality",
   "recording": {
-    "source": "recording",
-    "file": "Kokona_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

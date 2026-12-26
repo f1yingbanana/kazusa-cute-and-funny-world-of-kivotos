@@ -16,10 +16,3 @@ while the real operation went on somewhere else.
 Afterward, all we heard was that Sensei and C&C had swept up a helmet gang
 and its boss. I was annoyed with Sensei and Neru over it, and Seia apologized.
 I haven't asked anyone for the full story yet, though I'm sure there is one.
-
-## Notes
-
-- 2026-11-01 (told, sure): Sensei and C&C ran a separate op at the Expo and
-  took down a helmet gang and its boss, and only filled us in afterward.
-- 2026-11-01 (my guess, suspect): There's more to it than that. Neru and
-  Sensei knew from the start.

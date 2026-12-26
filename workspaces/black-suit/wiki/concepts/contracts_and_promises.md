@@ -11,4 +11,3 @@ Inside Kivotos, a signed document carries real binding weight, even over outside
 ## Notes
 
 - 2026-11-01 (always known, sure): Sensei, acting as Hoshino's club advisor, had never signed her withdrawal, rendering the contract void under Kivotos's rules - which I conceded without argument.
-- 2026-11-01 (told by sensei, think so): [[seia-yurizono|Seia]] apparently pieced together from her dreams a parallel between Maestro's leverage over the Eden Treaty and my Abydos contract breaking once voided, arguing that contracts and commandments form Kivotos's bedrock; I'd rather like to sit down with her someday.

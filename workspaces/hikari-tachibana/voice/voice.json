@@ -1,7 +1,6 @@
 {
   "recording": {
-    "source": "recording",
-    "file": "Hikari_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

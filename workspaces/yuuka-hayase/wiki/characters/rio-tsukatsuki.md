@@ -20,7 +20,6 @@ Once she finally came home after the Steel Continent, I laid into her for the em
 
 - 2026-11-01 (always known, sure): Rio had a standing ban forbidding Seminar from backing Himari - which I quietly bypassed once out of my own pocket.
 - 2026-11-01 (always known, sure): She used Toki as her bodyguard at Eridu, and rode Utnapishtim's Ship as an AMAS drone the whole way; Noa and the rest of Millennium never knew she was aboard.
-- 2026-11-01 (my guess, suspect): She put off facing me for far longer than necessary after coming back - honestly, I think she was scared of my scolding. Good.
 - 2026-11-01 (always known, sure): At Eridu she called Aris the princess of the Nameless Gods and meant to destroy her halo; she was wrong, and Sensei says she's apologized to them since.
 
 ## Open threads

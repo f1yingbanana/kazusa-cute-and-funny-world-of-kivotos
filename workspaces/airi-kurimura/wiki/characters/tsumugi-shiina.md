@@ -22,8 +22,3 @@ I first saw her busking in the station plaza, and her guitar is what planted the
 
 She seemed to like what I wrote, though maybe she was just being nice. (suspect)
 She calls me the "protagonist," which makes me turn red every time! (think so)
-
-## Notes
-
-- 2026-11-01 (seen it, sure): She helped pick songs for us and said something about music being like a horse. I didn't totally get it, so I wrote it down.
-- 2026-11-01 (seen it, sure): The club went to her concert later. She screamed at the crowd and Natsu looked genuinely shaken.

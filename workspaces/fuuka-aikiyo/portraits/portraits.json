@@ -1,1 +1,288 @@
-{"size":[806,1527],"eyeline":0.171,"placement":{"":{"centre":0.569,"eyes":0.171,"scale":1.019},"casual":{"centre":0.503,"eyes":0.195,"scale":1.049},"newyear":{"centre":0.472,"eyes":0.186,"scale":1.033}}}
+{
+  "size": [
+    806,
+    1527
+  ],
+  "eyeline": 0.171,
+  "placement": {
+    "": {
+      "centre": 0.569,
+      "eyes": 0.171,
+      "scale": 1.019,
+      "sticker": [
+        318,
+        116,
+        281
+      ]
+    },
+    "casual": {
+      "centre": 0.503,
+      "eyes": 0.195,
+      "scale": 1.049,
+      "sticker": [
+        188,
+        135,
+        317
+      ]
+    },
+    "newyear": {
+      "centre": 0.472,
+      "eyes": 0.186,
+      "scale": 1.033,
+      "sticker": [
+        373,
+        149,
+        264
+      ]
+    }
+  },
+  "patches": {
+    "neutral": {
+      "on": "neutral"
+    },
+    "happy": {
+      "on": "neutral",
+      "at": [
+        384,
+        240
+      ]
+    },
+    "annoyed": {
+      "on": "neutral",
+      "at": [
+        384,
+        216
+      ]
+    },
+    "deadpan": {
+      "on": "neutral",
+      "at": [
+        384,
+        216
+      ]
+    },
+    "dismayed": {
+      "on": "neutral",
+      "at": [
+        384,
+        216
+      ]
+    },
+    "laughing": {
+      "on": "neutral",
+      "at": [
+        384,
+        216
+      ]
+    },
+    "shy": {
+      "on": "neutral",
+      "at": [
+        384,
+        216
+      ]
+    },
+    "sighing": {
+      "on": "neutral",
+      "at": [
+        384,
+        216
+      ]
+    },
+    "casual-neutral": {
+      "on": "casual-neutral"
+    },
+    "casual-content": {
+      "on": "casual-neutral",
+      "at": [
+        264,
+        264
+      ]
+    },
+    "casual-happy": {
+      "on": "casual-neutral",
+      "at": [
+        264,
+        240
+      ]
+    },
+    "casual-deadpan": {
+      "on": "casual-neutral",
+      "at": [
+        264,
+        240
+      ]
+    },
+    "casual-dismayed": {
+      "on": "casual-neutral",
+      "at": [
+        264,
+        240
+      ]
+    },
+    "casual-flustered": {
+      "on": "casual-neutral",
+      "at": [
+        272,
+        232
+      ]
+    },
+    "casual-laughing": {
+      "on": "casual-neutral",
+      "at": [
+        264,
+        240
+      ]
+    },
+    "casual-pouting": {
+      "on": "casual-neutral",
+      "at": [
+        264,
+        240
+      ]
+    },
+    "casual-sad": {
+      "on": "casual-neutral",
+      "at": [
+        264,
+        240
+      ]
+    },
+    "casual-sheepish": {
+      "on": "casual-neutral",
+      "at": [
+        272,
+        232
+      ]
+    },
+    "casual-shocked": {
+      "on": "casual-neutral",
+      "at": [
+        264,
+        240
+      ]
+    },
+    "casual-sighing": {
+      "on": "casual-neutral",
+      "at": [
+        264,
+        240
+      ]
+    },
+    "casual-sleepy": {
+      "on": "casual-neutral",
+      "at": [
+        264,
+        240
+      ]
+    },
+    "casual-surprised": {
+      "on": "casual-neutral",
+      "at": [
+        272,
+        232
+      ]
+    },
+    "newyear-neutral": {
+      "on": "newyear-neutral"
+    },
+    "newyear-content": {
+      "on": "newyear-neutral",
+      "at": [
+        440,
+        264
+      ]
+    },
+    "newyear-happy": {
+      "on": "newyear-neutral",
+      "at": [
+        440,
+        248
+      ]
+    },
+    "newyear-deadpan": {
+      "on": "newyear-neutral",
+      "at": [
+        440,
+        248
+      ]
+    },
+    "newyear-dismayed": {
+      "on": "newyear-neutral",
+      "at": [
+        440,
+        248
+      ]
+    },
+    "newyear-flustered": {
+      "on": "newyear-neutral",
+      "at": [
+        456,
+        240
+      ]
+    },
+    "newyear-laughing": {
+      "on": "newyear-neutral",
+      "at": [
+        440,
+        248
+      ]
+    },
+    "newyear-pouting": {
+      "on": "newyear-neutral",
+      "at": [
+        440,
+        248
+      ]
+    },
+    "newyear-sad": {
+      "on": "newyear-neutral",
+      "at": [
+        440,
+        248
+      ]
+    },
+    "newyear-sheepish": {
+      "on": "newyear-neutral",
+      "at": [
+        448,
+        240
+      ]
+    },
+    "newyear-shocked": {
+      "on": "newyear-neutral",
+      "at": [
+        440,
+        248
+      ]
+    },
+    "newyear-sighing": {
+      "on": "newyear-neutral",
+      "at": [
+        440,
+        248
+      ]
+    },
+    "newyear-sleepy": {
+      "on": "newyear-neutral",
+      "at": [
+        440,
+        248
+      ]
+    },
+    "newyear-surprised": {
+      "on": "newyear-neutral",
+      "at": [
+        456,
+        240
+      ]
+    },
+    "newyear-worried": {
+      "on": "newyear-neutral",
+      "at": [
+        440,
+        248
+      ]
+    }
+  }
+}

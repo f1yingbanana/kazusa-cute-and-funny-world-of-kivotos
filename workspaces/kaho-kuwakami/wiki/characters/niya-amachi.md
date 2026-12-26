@@ -12,12 +12,6 @@ President Niya understands Hyakkiyako better than almost anyone alive, and she d
 
 When things actually get dire, though, she has far more nerve than I ever admit aloud. Even after an apparition of Ayame captured her at the club building, she still got word out insisting the Waraku Festival had to go on, and that single order kept me from shutting everything down. Not that I'll ever tell her that to her face. What frustrates me is how often she leaves me completely out of the loop, like at Movie Village, where I still suspect she orchestrated part of the mess without breathing a word to me, or when she "trusted" me with Gehenna's field trip after forgetting to prepare anything. At least when I insisted she check into the hospital for tests afterward, she finally obeyed without a fight.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): On the red-sky day, Niya and I briefed Sensei and Seia that Kuzunoha appears on no official register.
-- 2026-11-01 (my guess, suspect): I suspect she nudged the Movie Village trouble along to test Sensei, keeping me completely in the dark as usual.
-- 2026-11-01 (seen it, sure): She now oversees Ebisu entirely through my desk while mourning her lost free time.
-
 ## Open threads
 
 - She owes me at least one sincere thank-you, even if I'm not holding my breath waiting for it.

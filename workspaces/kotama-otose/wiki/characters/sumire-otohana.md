@@ -15,7 +15,6 @@ helped Chihiro-san slip into Seminar's contraband storage to recover the Mirror.
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): She and Rei-san were out on winter training and watched Chihiro-san confiscate my shoe recorder.
 - 2026-11-01 (always known, sure): Apparently she can slip straight past Rio-san's security cameras on sheer physical skill alone, helping Chihiro-san reach the Mirror.
 
 ## What they think of me

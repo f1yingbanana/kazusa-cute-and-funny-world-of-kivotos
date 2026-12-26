@@ -11,5 +11,4 @@ Naturally, it wasn't an authorized visit - we never asked Odyssey's permission. 
 ## Notes
 
 - 2026-11-01 (always known, sure): Boarding that ship was an unauthorized infiltration of another academy's vessel on my orders; Seminar keeps friendly relations with Odyssey, and I'd very much like to keep it that way.
-- 2026-11-01 (my guess, suspect): Knowing C&C, *"small expenses"* means something exploded. The itemized invoice hasn't hit my desk yet, and I'm genuinely dreading it.
 - 2026-11-01 (always known, sure): Afterward I told Sensei - and *only* Sensei - how Koyuki's confined now: a ten-meter glass room with zero electronics, zero phones, just paperwork and live guards.

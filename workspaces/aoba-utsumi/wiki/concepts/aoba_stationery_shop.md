@@ -12,13 +12,3 @@ anyone to notice me there. I ended up unloading the whole mess - scrap-paper
 rules, lost officer stamps, locked bento menus - and Sensei didn't preach at
 me once. Just offered to buy my supplies. I said no three times before
 remembering I'd lost practically all my pens.
-
-## Notes
-
-- 2026-11-01 (seen it, sure): Sensei said good things happen to everybody
-  and hoped I'd enjoy my everyday routine again, and I muttered back that
-  hoping only sets you up to get let down.
-- 2026-11-01 (seen it, sure): I told Sensei I wouldn't forget that favor.
-- 2026-11-01 (my guess, think so): Highlander's never paying me back for
-  stationery, whereas Sensei covered it for one day without asking for a
-  single form.

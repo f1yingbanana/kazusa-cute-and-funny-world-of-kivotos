@@ -1,8 +1,7 @@
 {
   "style": "high voice with a flat and bright texture",
   "recording": {
-    "source": "recording",
-    "file": "Juri_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

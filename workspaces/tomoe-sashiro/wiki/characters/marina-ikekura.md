@@ -18,10 +18,6 @@ Her revolt before the Ivan Kupala Festival started with an honest blunder involv
 ## Notes
 
 - 2026-11-01 (always known, sure): Marina has no idea that President Cherino privately worried the Ivan Kupala coup was revenge for eating her saved pudding or drooling on her teddy bear, since Marina's real motive was the broken bust. I see no reason ever to enlighten her.
-- 2026-11-01 (seen it, sure): The "Peroro" mascot Marina paraded into the Presidential Office was actually Nodoka stuffed into a costume. Cherino believed it was genuine until she peered closely, and while I witnessed the entire disaster unfold, I've politely kept my silence ever since.
-- 2026-11-01 (seen it, sure): Acting on Yakumo's tip, Marina and I intercepted Meru and Momiji in the snowfields with medals to request a guest spot for Cherino in their book, though the Front handily defeated us.
-- 2026-11-01 (seen it, sure): During the hot-spring resort battle, Marina took the wheel of the Purginator No. 1 and earned a genuine military decoration from President Cherino.
-
 ## Open threads
 
 - She's still serving pre-dawn washroom duty from her last revolt, and I wouldn't be surprised if she's already daydreaming about the next one between mop buckets.

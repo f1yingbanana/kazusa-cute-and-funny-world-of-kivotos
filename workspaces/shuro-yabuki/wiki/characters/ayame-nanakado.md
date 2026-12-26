@@ -16,9 +16,6 @@ Up in Ebisu I thought some blue-haori girl shot me out of nowhere and figured it
 
 - 2026-11-01 (always known, think so): Word is Nagusa actually beat her in a succession contest atop the Tenshukaku.
 - 2026-11-01 (always known, sure): The Hyakkaryouran told all of Hyakkiyako that the Ayame in the attack was a Nature's Beauty fake - just another shiny lie to shield her name.
-- 2026-11-01 (told by kokuriko, sure): For years she smiled for everyone while loathing them behind her president's mask; once she hit her limit she trekked north seeking power from Kuzunoha, found only rumors, took up a tome with Miss Kokuriko instead, and served as the core of Azami's swarm of eyes.
-- 2026-11-01 (seen it, sure): Not a single person on her council ever guessed how exhausted and spiteful she was, and afterward the Yin-Yang Club and Hyakkaryouran spun their fake-Ayame cover story for all of Kivotos to swallow.
-
 ## What they think of me
 
 Honestly, I doubt she has ever spared me even half a thought. (think so)

@@ -15,6 +15,4 @@ Since then the line has shifted toward domestic utility at Sensei's suggestion. 
 - 2026-11-01 (always known, sure): The cooking Avant Guard follows online recipes; its first stew tasted remarkably like Sensei's, and newer components have improved the seasoning slightly.
 - 2026-11-01 (always known, sure): The Housekeeper Avant Guard maintains my apartment now - and if a robot I engineered does the cleaning, that counts as me cleaning. I intend to bring it to campus and possibly mass-produce it in a maid uniform. See [[rio_maid_robot]].
 - 2026-11-01 (always known, sure): For Valentine's Day I built a Chocolate Avant Guard and tempered Criollo beans into the shape of Millennium's emblem. See [[rio_chocolate_avant_guard]].
-- 2026-11-01 (seen it, sure): On the Steel Continent, the Neo-Avant Guard served as my hidden backup with Yuzu piloting it. See [[decagrammaton_crisis]].
-- 2026-11-01 (seen it, sure): Kei's first chassis came from spare AMAS parts and could only be described as avant-garde; she still hasn't forgiven me for it.
 - 2026-11-01 (always known, sure): I built a VR avatar once - naturally an Avant Guard, complete with a maid uniform.

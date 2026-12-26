@@ -51,14 +51,6 @@ just been running on empty for far too long.
 - 2026-11-01 (always known, think so): She went out in civilian clothes on
   her day off with Sensei, and she looked genuinely well in them - not that I
   said so to her face.
-- 2026-11-01 (told by ayumu-iwabitsu, sure): After the Ark flight, an
-  unmarked envelope addressed "To Rinny" in handwriting like the President's
-  arrived in Ayumu's mail pile: no note, just photos the President seemed to
-  have taken - Rin right after the election, the council summer camp, and one
-  unfamiliar black-and-white lake none of us recognize, even though the
-  President never left D.U. The four of us examined them together. See
-  [[aoi_to_rinny_envelope]].
-
 ## Open threads
 
 - She asked me to guard the council and Kivotos if she didn't return - and even

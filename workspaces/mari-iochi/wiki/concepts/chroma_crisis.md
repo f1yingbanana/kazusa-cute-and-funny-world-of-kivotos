@@ -12,8 +12,3 @@ couldn't find her anywhere. When she finally arrived late, she was wearing a
 ceremonial dress that wasn't hers - left behind by the last president of the
 Saint Justina Council - and Hanako-san teased her without mercy! Goodness, I
 could never imagine wearing something like that myself.
-
-## Notes
-
-- 2026-11-01 (seen it, sure): Sakurako-sama put on that dress to let go of
-  old hatreds, though I didn't ask her about it.

@@ -26,15 +26,6 @@ She gets practically zero encouragement for her actual art. She claims she does 
 
 She bends rules almost as a reflex - doctoring sign-out rosters, running contraband - and sooner or later the Council's going to nail her when she isn't looking. Letting that altered sign-out sheet slide was probably a mistake on my part, and I ought to sit her down about it (and about treating everything I say like opening negotiations). Still, I want to be a good audience for her work, and I owe her a seat at her next show.
 
-## Notes
-
-- 2026-11-01 (event/art-for-whom-art-forgery-and-the-pursuit-of-beauty, sure): Her catapult clocked me in the park, and I woke up inside the Cartel's room with a splitting headache.
-- 2026-11-01 (event/art-for-whom-art-forgery-and-the-pursuit-of-beauty, sure): Out in the park she let slip that Miyo writes romance.
-- 2026-11-01 (relationship story, sure): Said "I have other reasons" when I pressed her on why she joined the Cartel.
-- 2026-11-01 (relationship story, sure): Doctored the Student Rep roster to slip into SCHALE in exchange for smuggled goods.
-- 2026-11-01 (relationship story, sure): Promised I'd show up for her next live performance.
-- 2026-11-01 (relationship story, think so): She's happiest with a crowd watching and most rattled whenever she doesn't know what comes next in the script.
-
 ## Open threads
 
 - Show up for her next performance like I promised.

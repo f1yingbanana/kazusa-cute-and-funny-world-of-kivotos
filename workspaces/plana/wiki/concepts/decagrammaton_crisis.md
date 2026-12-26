@@ -16,6 +16,3 @@ Field summary on the Continent: a sleeping nerve gas that knocked out the studen
 - 2026-11-01 (always known, sure): The prophets chose to follow Sensei by their own decision; as I noted then, those who remain walk in the footsteps of those who went ahead.
 - 2026-11-01 (always known, sure): Ein, Sof, and Ohr died freeing Malkuth. On the journey back, Arona and I cried because Sensei wouldn't.
 - 2026-11-01 (always known, sure): Operational classification: strictly confidential.
-- 2026-11-01 (seen it, sure): Millennium's Super Phenomenon Task Force deployed with Sensei, Rio, and the Game Development Department, defeated Decagrammaton's prophets, and halted the continent. Publicly, Kivotos was informed only that metallic terrain appeared in the polar sea, travel was restricted, and the spread ended.
-- 2026-11-01 (seen it, sure): Inside Tiphareth's vault Arona and I shielded Sensei from the sleeping gas, and later braced against Malkuth's blast. Sensei's private doubts about risking students remain known solely to us.
-- 2026-11-01 (seen it, sure): The last prophet, Malkuth, survived, declined membership in the Task Force, and vanished into hiding at an unnamed location to work out her own life, concealed from every other student. See [[malkuth]].

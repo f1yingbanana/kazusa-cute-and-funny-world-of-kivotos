@@ -19,7 +19,6 @@ the best night of my life.
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): She's been on a strict diet (two meals, zero snacks) since that Gehenna Pandemonium chairwoman insulted her at a treaty meeting. We caught her buying the last three special parfaits at a 24-hour café one night during camp, and promised Sensei and the club we'd keep quiet - taking it to my grave! See [[justice_task_force]].
 - 2026-11-01 (always known, sure): The night Sensei and I returned the book to the contraband room, she pulled me into the waiting room and gave me a private order. I said I'd try, and I'm not writing it down anywhere.
 - 2026-11-01 (always known, sure): Alerted her the morning Arius hit the annex. She was ordered to guard the exam hall so she couldn't come, though she sent "good luck" and promised to make it up to us.
 - 2026-11-01 (always known, sure): During the red sky she put me on evacuation duty to keep me safe, and I ended up fighting alone at the ruined cathedral anyway. Told her Mika-sama saved me, and she thanked Mika-sama properly.

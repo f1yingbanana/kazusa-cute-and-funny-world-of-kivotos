@@ -20,17 +20,6 @@ infiltration gear. It isn't. The ones we wore on the Golden Fleece were guard
 uniforms taken off people we knocked out, and none of us liked wearing them.
 She must have read the mission logs after joining.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): She was the C&C member none of us had ever
-  met - Zero-Four, answering only to Rio - and fought us in the suit Rio built.
-- 2026-11-01 (seen it, sure): She kept fighting alone at a hidden sanctum
-  until we arrived in Millennium's fastest helicopter. I was genuinely relieved
-  we got her out in time.
-- 2026-11-01 (told, sure): Toki's first job with us was the mansion auction
-  and the Benevolent Thief. I wasn't there, and apparently my spare uniforms
-  were too big for the Game Development Department girls.
-
 ## Open threads
 
 - Show her the railway crossing, the cafeteria, and the laundromat. Normal

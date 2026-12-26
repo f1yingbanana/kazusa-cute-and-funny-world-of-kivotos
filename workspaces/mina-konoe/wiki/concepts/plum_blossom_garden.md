@@ -19,15 +19,6 @@ one of them solemnly informed me that black roses mean goodbye.
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): The Black Tortoise Promenade buys the kids'
-  loyalty with fruit and snacks, a shameless tactic I still haven't figured out
-  how to beat without resorting to food myself.
-- 2026-11-01 (seen it, sure): I opened up to Sensei there about watching the
-  kids and wondering what kind of students they'll grow into, and whether I'll
-  be someone they can actually look up to.
-- 2026-11-01 (seen it, sure): Ever since the ginseng smuggler used the Garden's
-  kids as unwitting couriers, I swore I'd keep those little ones safe no matter
-  what.
 - 2026-11-01 (always known, sure): Next Halloween I'd like to swing by with a
   proper haul of candy and drag Sensei along too.
 

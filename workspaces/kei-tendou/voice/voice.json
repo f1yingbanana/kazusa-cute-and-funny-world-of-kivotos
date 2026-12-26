@@ -1,8 +1,7 @@
 {
   "style": "crisp, composed, clear young voice with cool formality",
   "recording": {
-    "source": "recording",
-    "file": "Kei_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

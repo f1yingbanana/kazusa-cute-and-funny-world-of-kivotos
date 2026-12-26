@@ -12,7 +12,6 @@ Chise speaks in haiku and brief, unhurried phrases, and she has far more courage
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): She won the Water Festival the year before we entered and reached the semi-finals again the year we competed.
 - 2026-11-01 (always known, sure): Her Waraku Festival song spread across all of Kivotos afterward.
 
 ## What they think of me

@@ -14,7 +14,6 @@ The day before the Waraku Festival, "Ayame" strolled straight into my club room 
 
 ## Notes
 
-- 2026-11-01 (told by nagusa-goryou, sure): The real Ayame turned on Hyakkiyako willingly. Smiling behind the president's mask while hating everyone leaning on her finally broke her; she went north chasing rumors of Kuzunoha for power and picked up a Nature's Beauty tome instead, becoming the heart of the spectral eyes at the festival.
 - 2026-11-01 (always known, sure): Both our club and the Hyakkaryouran signed off on the public story calling the festival's Ayame a Nature's Beauty fake. Nobody else had sensed what she was carrying, and I was the one who looked away.
 - 2026-11-01 (always known, sure): After losing a succession duel to Nagusa atop the Tenshukaku and naming Nagusa president, she returned and hasn't woken since, even though doctors find nothing physically wrong.
 

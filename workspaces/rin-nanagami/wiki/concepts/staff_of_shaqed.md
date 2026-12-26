@@ -15,5 +15,4 @@ Standing alone in her empty office, I found myself asking whether only an adult 
 - 2026-11-01 (always known, sure): Mr. Orwell referred to it as "the branch" and claimed the one Sensei carries is a replication.
 - 2026-11-01 (always known, doubt it): I don't believe for a moment it's merely a watch - the Shittim Chest looked inert to every council officer too.
 - 2026-11-01 (always known, sure): The sealed chest sits in the President's Sanctum Tower storage room and responds to her emblem, the spoken motto, and the voiceprint of a President or acting President.
-- 2026-11-01 (told by kaya-shiranui, sure): During our visit to Special Camp A-Wing, Kaya explained she'd tracked down records of the Staff while searching for another tower-control artifact and suspected the Shittim Chest's user might unlock what she couldn't.
 - 2026-11-01 (always known, sure): Sensei now holds the watch, ARONA and Plana examined it inside the Chest, and Mr. Orwell already knew it existed.

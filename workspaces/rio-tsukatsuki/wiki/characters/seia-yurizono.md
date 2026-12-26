@@ -14,9 +14,6 @@ When I told her she wouldn't be much help in a fight and sent Neru instead, it w
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): Even without her foresight she retains a sharp intuition - her hunch put C&C in the air for Toki during the Chroma crisis. She told me then that a convenient choice can still be mercy for people who've suffered.
-- 2026-11-01 (my guess, think so): She came to Millennium to prove something to herself. I didn't ask what, though I can guess the outline.
-- 2026-11-01 (seen it, sure): She hands out a phone number that doesn't officially exist - a method I genuinely respect.
 - 2026-11-01 (always known, sure): The foreign chip and my malware stay strictly between us. See [[millennium_expo_incident]].
 
 ## Open threads

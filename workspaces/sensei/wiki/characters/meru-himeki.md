@@ -14,13 +14,6 @@ When her tablet pen broke I bought her a new one, and she immediately tried to p
 
 In her workroom she let slip that drawing is the only thing she's good at and that I'm helping her change, right before ordering me to forget she ever said it. Fat chance of that.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): She's just as brutal on other people's drafts as she is on her own, and her blunt critique once drove Momiji straight out of the room.
-- 2026-11-01 (seen it, sure): She signed a contract with Yakumo putting her tablet and pen up as collateral against an owed manuscript, so I offered Yakumo an interview in her place and got told my price would be named later.
-- 2026-11-01 (seen it, sure): Both Meru and I know Takane secretly runs the Luna Club, and neither of us says a word.
-- 2026-11-01 (seen it, sure): Nodoka busted into the private bath and confiscated Meru's sketch pages - with titles I'd rather not repeat - right in front of me before they struck their quiet truce.
-
 ## Open threads
 
 - Collecting the portrait she promised me for that pen.

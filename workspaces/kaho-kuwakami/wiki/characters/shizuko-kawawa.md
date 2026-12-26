@@ -14,7 +14,6 @@ When the giant eyes swarmed the Waraku Festival, Shizuko was livid at the though
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): She and her department kept both the Lantern Festival and the Waraku Festival standing right through the attacks.
 - 2026-11-01 (always known, sure): Momoyodou is closed on Wednesdays, and her matcha is genuinely outstanding.
 
 ## Open threads

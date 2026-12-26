@@ -17,8 +17,6 @@ On festival night she strolled into my cell announcing herself as the evening's 
 - 2026-11-01 (always known, sure): My grand Kuzunoha festival-rites speech was pure bluster, and only Sensei knows it was a bluff.
 - 2026-11-01 (always known, sure): Because her fake committee left a hole, the Yin-Yang Club got stuck administering Ebisu, which I hold against her far more personally than the kidnapping.
 - 2026-11-01 (always known, sure): She slipped away alongside Kokuriko and Shuro afterward.
-- 2026-11-01 (told by sensei, sure): I'd casually included that wild rumor about Sensei streaking across a field in one of my old letters to "the committee", and she actually opened with it when greeting Sensei at the way station.
-
 ## What they think of me
 
 An irritatingly talkative prisoner who somehow bluffed her way lucky. (think so)

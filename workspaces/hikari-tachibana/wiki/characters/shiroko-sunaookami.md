@@ -15,11 +15,6 @@ to fight her right there, which Hikari would've paid snacks to watch! Later she
 rode quietly on our bullet train, and after the cannon stopped she didn't even
 need the Overseer explained to her.
 
-## Notes
-
-- 2026-11-01 (was there, sure): Beat us with the rest of 'em. Didn't mind - she's
-  really fast!
-
 ## Open threads
 
 - Wanna see that bike race down a siding sometime. Haven't asked yet.

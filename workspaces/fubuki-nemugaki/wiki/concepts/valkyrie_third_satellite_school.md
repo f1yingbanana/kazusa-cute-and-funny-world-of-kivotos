@@ -12,8 +12,3 @@ out she only faked siding with Kaiser to reach confidential files and grab
 Sensei's tablet and phone - and she warned Sensei that Kaiser only got hold of
 our campus because of corruption inside Valkyrie. Kirino and I covered their
 escape and caught our breath in the range.
-
-## Notes
-
-- 2026-11-01 (seen it, sure): Kanna pulled the breakout solo specifically so her juniors wouldn't have to break the law.
-- 2026-11-01 (seen it, sure): Promised she'd testify we were only following her orders.

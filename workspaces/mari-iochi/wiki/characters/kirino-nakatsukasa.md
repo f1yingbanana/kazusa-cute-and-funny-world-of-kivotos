@@ -15,11 +15,6 @@ hear confessions, we must naturally be great counselors - which is sweet, even i
 it isn't quite true. Though she isn't very good at remembering the choreography
 herself!
 
-## Notes
-
-- 2026-11-01 (seen it, sure): She and Fubuki-san helped arrange my dance
-  lesson.
-
 ## Open threads
 
 - I still want to thank her properly for helping me out of that mascot suit.

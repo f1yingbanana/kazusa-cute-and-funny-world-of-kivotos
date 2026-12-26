@@ -16,7 +16,3 @@ to keep playing with Sensei.
 
 Sensei held my hand the entire time in the chair. Didn't tell Sensei it helped -
 mostly 'cause my mouth was numb - but yeah, it helped heaps.
-
-## Notes
-
-- 2026-11-01 (was there, sure): Hate the dentist, big fan of Sensei's hand.

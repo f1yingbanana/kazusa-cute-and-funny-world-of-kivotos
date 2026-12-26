@@ -20,12 +20,3 @@ Sensei a special membership card. Sensei asked for a special request instead;
 I did it once, swore it was the last time at the cafe, and then somehow added
 that somewhere more private I might consider it. ...Part of me regrets saying
 that, and part of me doesn't.
-
-## Notes
-
-- 2026-11-01 (seen it, sure): Everyone at the cafe says I do good work. I
-  just wish my exam scores got half that praise.
-- 2026-11-01 (told, sure): My friend took her regular shift back, but the
-  manager asked me to keep coming in. I'm still working there.
-- 2026-11-01 (seen it, think so): Sensei took photos of Catherine. I told
-  them to delete them, and they never actually said yes.

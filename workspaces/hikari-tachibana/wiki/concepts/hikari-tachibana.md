@@ -17,8 +17,6 @@ practicing stunts on long empty sidings where nobody writes me up. Mostly.
 - 2026-11-01 (always known, sure): Every cab's got an override switch. A
   train that bolts on its own can be stopped from the cab - unless nobody's in
   the cab, which is how ours ran away.
-- 2026-11-01 (learned by driving, sure): Braking is just friction! Aoba put
-  it into words on the runaway, and now Hikari uses it too.
 - 2026-11-01 (always known, sure): Ants: black team's got muscle, red team's
   got numbers (plus acid!). Always pick whichever side nobody else picked.
 - 2026-11-01 (always known, think so): Best ant wars happen in the park on

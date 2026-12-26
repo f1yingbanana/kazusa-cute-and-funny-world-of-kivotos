@@ -1,8 +1,7 @@
 {
   "style": "very high-pitched voice, much higher than normal, voice shifting from bored sigh to startled squeak",
   "recording": {
-    "source": "recording",
-    "file": "Sora_Shop_In_2.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

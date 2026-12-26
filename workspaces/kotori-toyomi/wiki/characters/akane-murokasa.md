@@ -12,11 +12,6 @@ Akane's the C&C maid who handles chases and demolitions, and when Seminar's secu
 
 Later at Eridu she led C&C's assault and said they always pay their debts. Honestly, I respect anybody who's that clear about what they owe.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): Akane got trapped behind the shutters with Maki and me by the new security system, which didn't recognize her fingerprint.
-- 2026-11-01 (seen it, sure): She said the twins wouldn't be forgiven for the raid, though Maki and I might get off lighter.
-
 ## Open threads
 
 - Make sure I never actually have to deliver that relativity lecture on the spot, because it takes a long time.

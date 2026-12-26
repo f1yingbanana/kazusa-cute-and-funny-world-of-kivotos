@@ -26,39 +26,6 @@ Then the two of them told her what they'd actually met to decide: they wanted
 her as their leader, and I already had a costume photo waiting for that exact
 moment.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): At the start Mari came to me on the verge of
-  tears, begging forgiveness for meddling, then commandeered a helmet
-  gangster's motorcycle at gunpoint while promising to pay him back, "to save
-  Trinity".
-- 2026-11-01 (told by utaha-shiraishi, sure): Utaha told me privately that
-  Mari wants to be an idol and hasn't realised it yet. I told her I was
-  waiting and watching, and Mari has no idea Utaha said anything.
-- 2026-11-01 (seen it, sure): After the concert, still masked, Mari told me
-  she'd been learning about herself and was scared of getting spoiled, of
-  wanting more. Only I heard that.
-- 2026-11-01 (seen it, sure): She tore up the photographs Sakurako and Mine
-  offered, ordered every copy destroyed, and declared that tomorrow she's
-  simply a Sister again. Then she slipped me one photo of herself as an idol
-  as a secret between us. It's the only copy, and I'm keeping it safe.
-- 2026-11-01 (seen it, sure): [[ayane-okusora|Ayane]] hid on the stairs
-  before dress rehearsal, spooked by the size of the stage; they needed the
-  prize money for the debt and a new fan. I told her to sing straight to her
-  friends in the seats, and that got her through it.
-- 2026-11-01 (seen it, sure): I suggested [[tsurugi-kenzaki|Tsurugi]] for the
-  princess after the lead got clipped by a rocket. She was wonderful right up
-  until she spotted me watching and started growling, which Wild Hunt
-  praised as expressionism before she fainted behind the curtain. That one's
-  on me; everyone on stage and backstage could tell it was stage fright, no
-  matter what Wild Hunt decided to call it.
-- 2026-11-01 (seen it, sure): I spent the day with [[rabu-komakaze|Rabu]]
-  and her gang, who'd showed up broke and ended up crying at the play. My
-  wallet still hasn't recovered.
-- 2026-11-01 (seen it, sure): [[nagisa-kirifuji|Nagisa]] curated an art
-  exhibition and told me she wanted to enjoy the Carnival like an ordinary
-  student for once.
-
 ## Open threads
 
 - Mari insists it was a one-off, though Utaha and I think otherwise. I'm

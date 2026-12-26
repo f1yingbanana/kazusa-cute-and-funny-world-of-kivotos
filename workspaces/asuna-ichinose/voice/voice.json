@@ -1,8 +1,7 @@
 {
   "style": "very high voice with a expressive and bright texture",
   "recording": {
-    "source": "recording",
-    "file": "Asuna_Growup_4.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

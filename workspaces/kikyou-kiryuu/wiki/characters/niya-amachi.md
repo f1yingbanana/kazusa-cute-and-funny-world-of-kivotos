@@ -15,8 +15,6 @@ Even so, she is less detached than she pretends to be. She admitted to us that s
 ## Notes
 
 - 2026-11-01 (always known, sure): On the day the sky turned red, the Yin-Yang Club covertly dispatched the Ninjutsu club into the Great Snowfield, where they found Nagusa. My intelligence network uncovered it, and Niya later confirmed it to Yukari.
-- 2026-11-01 (seen it, sure): She reads Shuro's web novels published under the pen name Kuchiki Shura and openly announced that fact to the entire room.
-- 2026-11-01 (seen it, sure): She produced Shuro's burned tome completely restored with blank pages, and I have yet to extract from her who restored it.
 - 2026-11-01 (always known, sure): Her club now administers Ebisu since its local committee disbanded decades ago. She resents the added paperwork, which affords me a modest degree of satisfaction.
 
 ## Open threads

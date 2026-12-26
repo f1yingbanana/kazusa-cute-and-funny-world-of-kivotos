@@ -15,8 +15,3 @@ radio codenames.
 
 I tagged along behind them for a day, I keep their secret, and I flatly
 refused to let them drag me into food smuggling.
-
-## Notes
-
-- 2026-11-01 (seen it, sure): One of their falling parcels knocked me flat
-  out, so they hauled me back to their dorm room and asked me to audit them.

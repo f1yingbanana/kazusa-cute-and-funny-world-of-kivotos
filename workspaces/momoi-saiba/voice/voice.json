@@ -1,8 +1,7 @@
 {
   "style": "very high, bright anime girl voice",
   "recording": {
-    "source": "recording",
-    "file": "Momoi_Lobby_1.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

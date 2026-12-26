@@ -23,15 +23,6 @@ wouldn't let me bail off the train when gangs swarmed it, and she dragged me
 along to dinner with them after, so... fine, she's not quite as awful as I
 claimed. Please don't ever tell her I said that.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): Once a job's accepted, she insists it gets
-  delivered - no peeking at the cargo, no worrying about the fallout.
-- 2026-11-01 (seen it, sure): She eats an alarming amount and never once
-  worries about who's stuck paying the tab.
-- 2026-11-01 (seen it, think so): She'd ring Sensei over any tiny excuse
-  she could think of. She clearly likes Sensei.
-
 ## Open threads
 
 - The incident report on the train. She swore she'd write it - she won't.

@@ -22,11 +22,6 @@ Sensei listens all the way to the end of my rambles and makes "it's fine" feel g
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): Sensei called our tour a date, leaving me completely tongue-tied, and neither of us has brought it up since.
-- 2026-11-01 (seen it, sure): Sensei privately assigned the Ninjutsu Research Club to watch over Niya before heading north during the Waraku Festival, which the ninjas told me afterward.
-- 2026-11-01 (seen it, sure): The scroll Nagusa entrusted to the ninjas for Sensei was delivered through Niya unread.
-- 2026-11-01 (seen it, sure): While sorting merchandise together in the lounge, Sensei called me a precious student too.
-- 2026-11-01 (seen it, sure): Sensei turned down my initial collaboration pitch because Schale exists to listen to students rather than run commercial deals.
 - 2026-11-01 (always known, sure): Sensei had already stepped in to help dozens of Hyakkiyako students long before I ever formally introduced myself.
 
 ## Open threads

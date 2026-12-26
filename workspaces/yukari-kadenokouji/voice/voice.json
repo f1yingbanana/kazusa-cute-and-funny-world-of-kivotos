@@ -1,8 +1,7 @@
 {
   "style": "slightly higher-pitched than normal, ringing, theatrical voice with exuberant formal projection",
   "recording": {
-    "source": "recording",
-    "file": "Yukari_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

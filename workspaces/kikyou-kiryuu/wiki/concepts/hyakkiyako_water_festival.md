@@ -15,7 +15,3 @@ From there we fought back through the revival round, edging out Nagusa and Yukar
 ## Notes
 
 - 2026-11-01 (always known, sure): I cannot swim and dread water above my waist. After passing out in the obstacle race and being rescued by the council, I admitted it openly and have been practicing daily with Renge and Sensei.
-- 2026-11-01 (seen it, sure): Sensei wrote the player introductions Shizuko read aloud over the loudspeaker, an offense for which Renge has vowed retaliation.
-- 2026-11-01 (seen it, sure): The troublemakers oiled the ramp, mined the buoys, and then triggered their own mine; Shizuko denied placing the mines, and on that point I believe her.
-- 2026-11-01 (seen it, sure): Nagusa strained her right arm on the jet boat, though she assumed I had not noticed.
-- 2026-11-01 (seen it, sure): Renge and I executed "Type-0", and I also complied with "Youth S" strictly under protest.

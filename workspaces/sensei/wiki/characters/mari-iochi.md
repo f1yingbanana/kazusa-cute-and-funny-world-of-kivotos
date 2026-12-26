@@ -26,10 +26,6 @@ She also once stole a Helmet Gang member's motorbike right in front of me, cryin
 
 She'll keep insisting "it's nothing" right up until she drops, and I can't always make it out to the cathedral in time to stop her. She acts like kindness is a debt she has to pay back, which leaves that promise I made on the field day bench - letting her know one way she can help me - still sitting unpaid. There's also the look she sometimes gives me, the one she calls "undivine" trouble, and all I can do is stay steady and honest so she doesn't end up even more afraid of her own feelings.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): Whenever she's unwell, her automatic answer is "it's really nothing."
-
 ## Open threads
 
 - Going for that jog together in the cathedral shade in gym clothes, like she brought up.

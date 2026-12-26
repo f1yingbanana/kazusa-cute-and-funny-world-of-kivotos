@@ -9,8 +9,3 @@ Two kids walked right up to the mountain entrance asking to become Peeps! Kiki c
 We played Mortar Pitch-Pot, Clay MANPADS, and Marbles with 'em all afternoon, easily the most fun we've ever had! Next morning they dragged in late and sleepy, which was fine 'cause kids gots to get their sleep, and we kept 'em out of the shooting since they were still on probation.
 
 Next thing I know, our guns are gone and those two are standing over on the enemy's side! What in tarnation happened?! I yelled that they betrayed us. Maybe they belonged to that Plum Blossom place from the start, sent by Shun to spy on us, or maybe the Madam's bunch got to 'em. Either way, they heard every single plan I spilled!
-
-## Notes
-
-- 2026-11-01 (seen it, suspect): Reckon they might've been spies from the very beginning.
-- 2026-11-01 (seen it, doubt it): Still, maybe they'd come back if we asked nice, 'cause they sure looked like they were having a blast playing with us.

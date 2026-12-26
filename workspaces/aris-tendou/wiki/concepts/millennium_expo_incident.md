@@ -16,8 +16,3 @@ sage was.
 After hours, the party hid inside the Exhibition Hall to polish the game even
 further. The Thief King caught everyone and let the party go, and Neru caught
 everyone too and delivered a long lecture - which Aris considers completely fair.
-
-## Notes
-
-- 2026-11-01 (seen it, sure): Once the bug was patched, players actually
-  enjoyed the game!

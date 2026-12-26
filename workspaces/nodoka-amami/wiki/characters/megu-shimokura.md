@@ -12,12 +12,6 @@ Megu just stomped out of the snow claiming President Kasumi sent her, pretended 
 
 She never once mentioned planting explosives under the building, so I only found out the exact second the floor exploded beneath our feet!
 
-## Notes
-
-- 2026-11-01 (seen it, sure): She breezily declared that since the land belonged to Red Winter I could run the resort however I pleased, without bothering to ask Cherino first!
-- 2026-11-01 (seen it, sure): She warned that the water pressure was dropping and the baths could run dry, which I totally refused to believe at the time.
-- 2026-11-01 (seen it, sure): She detonated the resort right in front of all of us and acted like blowing up a ryokan was just a normal Tuesday!
-
 ## Open threads
 
 - Never, EVER let Gehenna's Hot Spring Department lay a single brick near me again!

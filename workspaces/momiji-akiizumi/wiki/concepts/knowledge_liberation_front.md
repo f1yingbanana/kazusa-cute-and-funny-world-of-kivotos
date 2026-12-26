@@ -20,14 +20,3 @@ Every year there's the book festival, where I buy; the Luna convention, where
 we sell; and Comic Center, where we take a bulletin when we can. On paper we're
 one of the three biggest clubs at school, which means nothing when there are two
 of us.
-
-## Notes
-
-- 2026-11-01 (seen it, sure): The library stands on a hill, so every coup
-  wants it.
-- 2026-11-01 (seen it, sure): The Labor Party borrows our books and comes in to
-  read them, and I value that more than they know.
-- 2026-11-01 (seen it, sure): An earlier Front made a legendary fanzine. I
-  found it, and I believe in what it stood for.
-- 2026-11-01 (seen it, sure): I suspect the Secretariat thinks of us as a thorn
-  in its side. I don't mind.

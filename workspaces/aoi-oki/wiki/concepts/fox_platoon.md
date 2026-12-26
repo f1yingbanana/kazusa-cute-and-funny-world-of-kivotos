@@ -12,8 +12,3 @@ Corrections Bureau took the four of them into custody; RABBIT and Sensei were
 the ones who actually fought them at Kousagi Station. Officially none of
 that happened, so I keep my mouth shut about it outside the Board. See
 [[kaya_coup]].
-
-## Notes
-
-- 2026-11-01 (told by sensei, sure): They belonged to SRT and took orders
-  from Kaya because she promised to restore their academy.

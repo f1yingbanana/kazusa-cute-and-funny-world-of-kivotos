@@ -12,5 +12,4 @@ He sat there laughing through the whole creditors' meeting. Nephthys had cut a s
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): He slapped an 80-billion-yen price tag on the Train Cannon and declared all-out war by all of Kaiser against Abydos.
 - 2026-11-01 (always known, sure): He's stuck in the hospital now, though Kaiser still holds the rest of our school debt.

@@ -10,6 +10,4 @@ People constantly stare at me, and they often start laughing whenever I speak pl
 
 ## Notes
 
-- 2026-11-01 (my guess, think so): I stand out far too easily as it is - in a swimsuit I genuinely worried I might dazzle someone by accident.
-- 2026-11-01 (my guess, suspect): Perhaps I'm not quite as subtle as I imagined, considering even the Mouryo never believed my haori was cosplay.
 - 2026-11-01 (always known, sure): Since I'm always trying to live up to the person I wish I were, I'm always in costume in a way, which makes Halloween feel strangely natural.

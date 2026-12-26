@@ -11,4 +11,3 @@ When it comes to desserts, I know everything: which shops cap purchases, which c
 ## Notes
 
 - 2026-11-01 (always known, sure): Roll call starts on my floor, and the dorm doors lock at 22:00 sharp.
-- 2026-11-01 (my guess, suspect): The Tea Party definitely looks down on clubs like ours for eating cake instead of drilling.

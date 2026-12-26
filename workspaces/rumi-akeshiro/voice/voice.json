@@ -1,8 +1,7 @@
 {
   "style": "low voice with a husky texture",
   "recording": {
-    "source": "recording",
-    "file": "Rumi_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

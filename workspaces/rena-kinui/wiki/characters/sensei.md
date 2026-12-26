@@ -23,8 +23,6 @@ Sensei drops by Wild Hunt on errands all the time, so I hand them a shopping lis
 - 2026-11-01 (always known, sure): Sensei bought me a chocolate-banana crepe and later even made one themselves and brought it to my room - it tasted great, which just made me yell at them harder.
 - 2026-11-01 (always known, sure): While sewing ribbons I accidentally spilled how my fashion-design dream started with tiny ribbons I made for friends as a kid, and told Sensei they already understand that feeling since they keep looking out for me; when I clipped a ribbon onto them, they promised to wear it at work.
 - 2026-11-01 (always known, sure): Sensei survived the whole Mt. Shirakawa Tsuchinoko trip with us - the phantom bus, the phone booth, the window, and the thugs - huffing and sweating up the trail while I scolded them. They're the only other person besides me who actually saw that woman at the window.
-- 2026-11-01 (told by kanoe-itagaki, doubt it): Kanoe-senpai claimed Sensei and I knew each other in a past life with Sensei as my junior, and I only repeated it once as a joke to mess with Sensei, not because I buy it!
-
 ## Open threads
 
 - Sensei still owes me for mending those trousers and I owe them for the old schoolhouse, which basically makes us even - not that I'm saying that aloud.

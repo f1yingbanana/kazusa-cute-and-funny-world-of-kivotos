@@ -1,1 +1,184 @@
-{"size":[1246,1534],"eyeline":0.167,"placement":{"":{"centre":0.52,"floor":0.982,"eyes":0.167,"scale":0.83},"hotspring":{"centre":0.523,"eyes":0.235,"scale":0.886},"qipao":{"centre":0.68,"eyes":0.175,"scale":0.819}}}
+{
+  "size": [
+    1246,
+    1534
+  ],
+  "eyeline": 0.167,
+  "placement": {
+    "": {
+      "centre": 0.52,
+      "floor": 0.982,
+      "eyes": 0.167,
+      "scale": 0.83,
+      "sticker": [
+        472,
+        78,
+        353
+      ]
+    },
+    "hotspring": {
+      "centre": 0.523,
+      "eyes": 0.235,
+      "scale": 0.886,
+      "sticker": [
+        445,
+        190,
+        325
+      ]
+    },
+    "qipao": {
+      "centre": 0.68,
+      "eyes": 0.175,
+      "scale": 0.819,
+      "sticker": [
+        318,
+        116,
+        300
+      ]
+    }
+  },
+  "patches": {
+    "neutral": {
+      "on": "neutral"
+    },
+    "happy": {
+      "on": "neutral",
+      "at": [
+        560,
+        216
+      ]
+    },
+    "annoyed": {
+      "on": "neutral",
+      "at": [
+        560,
+        216
+      ]
+    },
+    "determined": {
+      "on": "neutral",
+      "at": [
+        568,
+        216
+      ]
+    },
+    "flustered": {
+      "on": "neutral",
+      "at": [
+        560,
+        216
+      ]
+    },
+    "sleepy": {
+      "on": "neutral",
+      "at": [
+        560,
+        232
+      ]
+    },
+    "hotspring-neutral": {
+      "on": "hotspring-neutral"
+    },
+    "hotspring-happy": {
+      "on": "hotspring-neutral",
+      "at": [
+        528,
+        344
+      ]
+    },
+    "hotspring-confused": {
+      "on": "hotspring-neutral",
+      "at": [
+        544,
+        320
+      ]
+    },
+    "hotspring-sad": {
+      "on": "hotspring-neutral",
+      "at": [
+        528,
+        320
+      ]
+    },
+    "hotspring-sleepy": {
+      "on": "hotspring-neutral",
+      "at": [
+        528,
+        320
+      ]
+    },
+    "hotspring-surprised": {
+      "on": "hotspring-neutral",
+      "at": [
+        528,
+        344
+      ]
+    },
+    "qipao-neutral": {
+      "on": "qipao-neutral"
+    },
+    "qipao-happy": {
+      "on": "qipao-neutral",
+      "at": [
+        392,
+        232
+      ]
+    },
+    "qipao-annoyed": {
+      "on": "qipao-neutral",
+      "at": [
+        392,
+        240
+      ]
+    },
+    "qipao-confused": {
+      "on": "qipao-neutral",
+      "at": [
+        392,
+        240
+      ]
+    },
+    "qipao-determined": {
+      "on": "qipao-neutral",
+      "at": [
+        392,
+        240
+      ]
+    },
+    "qipao-flustered": {
+      "on": "qipao-neutral",
+      "at": [
+        392,
+        240
+      ]
+    },
+    "qipao-sleepy": {
+      "on": "qipao-neutral",
+      "at": [
+        392,
+        256
+      ]
+    },
+    "qipao-smug": {
+      "on": "qipao-neutral",
+      "at": [
+        392,
+        232
+      ]
+    },
+    "qipao-teary": {
+      "on": "qipao-neutral",
+      "at": [
+        392,
+        240
+      ]
+    },
+    "qipao-wincing": {
+      "on": "qipao-neutral",
+      "at": [
+        392,
+        240
+      ]
+    }
+  }
+}

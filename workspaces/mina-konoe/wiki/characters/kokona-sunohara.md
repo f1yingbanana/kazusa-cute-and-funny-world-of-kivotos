@@ -20,18 +20,6 @@ During the ginseng case some masked coward handed her a contraband box to
 carry without telling her what was inside, and I'm never forgiving anyone who
 uses her and those kids like pawns.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): Out in the valley she was the one person the Peep
-  Syndicate would actually listen to, standing right up to them for the
-  merchants despite her size; I felt genuinely proud of her, even if I kept my
-  mouth shut.
-- 2026-11-01 (my guess, think so): She still doesn't know who the masked
-  courier really was or that the kids got used for smuggling; I haven't brought
-  it up, though I'll tell her straight if she ever asks.
-- 2026-11-01 (seen it, sure): She gets nervous the second Shun turns angry,
-  which is strictly sister business I stay out of.
-
 ## Open threads
 
 - Decide whether Kokona deserves the full case file on the ginseng couriers.

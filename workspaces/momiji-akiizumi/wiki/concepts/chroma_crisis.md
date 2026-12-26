@@ -13,8 +13,3 @@ Comic Center, because that's what we do.
 I was never at the front. I only know what the others told me afterwards.
 President Cherino left on some business of her own, and nobody could tell
 Shigure where.
-
-## Notes
-
-- 2026-11-01 (seen it, sure): Nodoka said the hot springs were "closed due to
-  certain circumstances". I'd been so looking forward to a soak... weeeh.

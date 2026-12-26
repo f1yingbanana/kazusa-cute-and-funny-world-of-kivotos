@@ -1,8 +1,7 @@
 {
   "style": "high, bright, breathy, high, flustered voice shifting from shy to defensive",
   "recording": {
-    "source": "recording",
-    "file": "Koharu_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

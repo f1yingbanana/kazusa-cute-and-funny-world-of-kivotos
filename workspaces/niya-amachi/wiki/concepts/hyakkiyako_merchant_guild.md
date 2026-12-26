@@ -10,5 +10,4 @@ The merchants' guild once threw everything they had into a huge kabuki festival 
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): When the Lantern Festival caught fire and our lines went dead, the merchants' guild stepped up right alongside Kaho to coordinate the emergency response.
 - 2026-11-01 (always known, sure): Their staff once mistook the Extra Club for random Mouryo troublemakers and stiffed them on festival wages, though that eventually got smoothed out with full back pay.

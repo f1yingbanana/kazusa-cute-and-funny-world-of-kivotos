@@ -23,8 +23,6 @@ What completely baffles me is how little Sensei cares about appearances. They ta
 - 2026-11-01 (always known, sure): Sensei never lectures me to act more like a proper student or less like a hoodlum, treating me like somebody's student after all these years - even when I snap at them for standing too close.
 - 2026-11-01 (always known, sure): They swallowed the Borderland barbecue bill without complaining and spent the entire Trinity Carnival walking my girls around every stall and play until my eyes stung from all that stage dust.
 - 2026-11-01 (always known, sure): At Aegir Water Park they stood up for me when Valkyrie tried pinning the robot alligator on us, and I was too busy sprinting away to say thanks properly.
-- 2026-11-01 (my guess, think so): They clearly worry I'm going to get myself hurt one of these days - which isn't wrong, even if I'd still jump in anyway.
-
 ## Open threads
 
 - I owe Sensei a proper drink - something better than a twenty-yen vending machine can - even if I keep chickening out on saying it.

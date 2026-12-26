@@ -15,13 +15,6 @@ procedure, and later admitted she'd begun reading beyond justice and wanted to
 know when the next volume was out. I have never received a better review, and I
 have received a great many.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): She sent out everyone she had, until students hid
-  every book that wasn't a textbook.
-- 2026-11-01 (seen it, sure): She wants the next volume. Yakumo will oblige,
-  naturally.
-
 ## Open threads
 
 - A visit to Trinity with no hunt behind it.

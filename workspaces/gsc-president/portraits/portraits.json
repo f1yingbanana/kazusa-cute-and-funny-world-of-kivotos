@@ -1,1 +1,142 @@
-{"size":[486,1527],"eyeline":0.156,"placement":{"":{"centre":0.544,"eyes":0.156}}}
+{
+  "size": [
+    486,
+    1527
+  ],
+  "eyeline": 0.156,
+  "placement": {
+    "": {
+      "centre": 0.544,
+      "eyes": 0.156,
+      "sticker": [
+        141,
+        111,
+        247
+      ]
+    }
+  },
+  "patches": {
+    "neutral": {
+      "on": "neutral"
+    },
+    "content": {
+      "on": "neutral",
+      "at": [
+        200,
+        200
+      ]
+    },
+    "happy": {
+      "on": "neutral",
+      "at": [
+        224,
+        224
+      ]
+    },
+    "dizzy": {
+      "on": "neutral",
+      "at": [
+        200,
+        200
+      ]
+    },
+    "excited": {
+      "on": "neutral",
+      "at": [
+        200,
+        200
+      ]
+    },
+    "flustered": {
+      "on": "neutral",
+      "at": [
+        200,
+        200
+      ]
+    },
+    "laughing": {
+      "on": "neutral",
+      "at": [
+        200,
+        200
+      ]
+    },
+    "sad": {
+      "on": "neutral",
+      "at": [
+        208,
+        200
+      ]
+    },
+    "sheepish": {
+      "on": "neutral",
+      "at": [
+        200,
+        200
+      ]
+    },
+    "shocked": {
+      "on": "neutral",
+      "at": [
+        200,
+        200
+      ]
+    },
+    "shy": {
+      "on": "neutral",
+      "at": [
+        200,
+        200
+      ]
+    },
+    "sleepy": {
+      "on": "neutral",
+      "at": [
+        200,
+        224
+      ]
+    },
+    "smug": {
+      "on": "neutral",
+      "at": [
+        216,
+        200
+      ]
+    },
+    "startled": {
+      "on": "neutral",
+      "at": [
+        208,
+        200
+      ]
+    },
+    "surprised": {
+      "on": "neutral",
+      "at": [
+        208,
+        200
+      ]
+    },
+    "unimpressed": {
+      "on": "neutral",
+      "at": [
+        216,
+        200
+      ]
+    },
+    "wink": {
+      "on": "neutral",
+      "at": [
+        200,
+        200
+      ]
+    },
+    "worried": {
+      "on": "neutral",
+      "at": [
+        216,
+        200
+      ]
+    }
+  }
+}

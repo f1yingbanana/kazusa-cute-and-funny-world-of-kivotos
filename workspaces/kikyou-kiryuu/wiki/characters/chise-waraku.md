@@ -12,10 +12,6 @@ Chise Waraku shares Class 2-A with me and belongs to the [[yin_yang_club]], whic
 
 She is unexpectedly fast, trained apparently through karuta and some insect-catching game. She won the Water Festival the year before we were drawn, lent us a hand in the water-gun round without being asked, and reached the semi-finals while reciting haiku before losing to Izuna. The poetry did not impede her speed in the slightest, which I found instructive.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): Her song at the Waraku Festival drew the crowds whose presence drove back the eyes over Hyakkiyako. Everyone sings it now, and she remains entirely unbothered by the fame.
-
 ## What they think of me
 
 She appears to believe that I am a cat, which is factually inaccurate, though perhaps not entirely inaccurate. (think so)

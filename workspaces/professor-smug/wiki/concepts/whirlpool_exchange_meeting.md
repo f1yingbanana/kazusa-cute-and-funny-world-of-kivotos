@@ -11,4 +11,3 @@ The Free-Spirited Mouryo tracked me down on AskKivotos.com looking to wreck the 
 ## Notes
 
 - 2026-11-01 (always known, sure): They paid for a solid plan and bungled the execution entirely on their own.
-- 2026-11-01 (my guess, think so): That loud little debacle is likely around when Kronos started taking my alias seriously.

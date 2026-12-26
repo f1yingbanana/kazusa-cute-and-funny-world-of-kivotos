@@ -13,9 +13,5 @@ scary.
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): Kotama wiretapped Sensei's text messages
-  during the club's crisis out of "scientific curiosity" and let it slip in
-  front of Veritas and the club; Aris has not told Sensei yet, though perhaps
-  Aris ought to report that bug.
 - 2026-11-01 (always known, sure): Their clubroom got demolished during
   Aris's frenzy, and Aris still apologizes whenever thinking about it.

@@ -10,12 +10,6 @@ Sensei and I were walking by the river and I actually opened up about how much m
 
 I yanked it right off and bolted into the park! Later I looked it up - storm drains carry rainwater, NOT sewage - and texted Sensei three separate times to make sure they got the difference!
 
-## Notes
-
-- 2026-11-01 (seen it, sure): Sensei claimed I looked cool doing it and even offered to wade into the "sewer" themselves until I told them to stop using that word!
-- 2026-11-01 (seen it, sure): I made them promise not to tell a soul about what happened, and they swore they hadn't breathed a word.
-- 2026-11-01 (my guess, think so): When Sensei called me "not a typical student," I bristled thinking it was an insult until realizing they meant leading a gang like rescuing ducklings - and I still can't tell if they said it on purpose.
-
 ## Open threads
 
 - If word of this ever reaches my crew, I'm packing up and moving to another ward.

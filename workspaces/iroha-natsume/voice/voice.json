@@ -1,8 +1,7 @@
 {
   "style": "slightly low, languid, smooth voice with heavy sighs",
   "recording": {
-    "source": "recording",
-    "file": "Iroha_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

@@ -12,7 +12,6 @@ because my brain assumed it had caffeine.
 
 ## Notes
 
-- 2026-11-01 (told by sensei, sure): That thermos coffee was decaf. Felt better anyway, so I asked Sensei to brew it anytime I look glassy-eyed.
 - 2026-11-01 (always known, sure): Doctor warned me a month ago about my gut health and caffeine load. One of the main reasons I keep trying to cut back.
 - 2026-11-01 (always known, sure): Asked Sensei to act as my detox sponsor, and they agreed.
 

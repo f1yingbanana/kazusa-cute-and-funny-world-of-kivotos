@@ -38,21 +38,6 @@ working, and asked me to keep it quiet. She also took in thirty Roly Poly Gang
 girls simply because they had nowhere to go, which no Sisterhood committee
 would ever have signed off on.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): She can't rest without feeling like she's
-  sinning, though on the island sunbed she actually managed it and laughed in
-  her sleep.
-- 2026-11-01 (seen it, sure): She forgets to shut doors and carries a thick
-  Management Ledger because she doesn't trust her memory; once she packed it
-  instead of lunch, and luckily I'd brought a spare box.
-- 2026-11-01 (seen it, sure): Her grenade launcher lives in that suitcase, and
-  she fired it in the island's underground halls and at the lighthouse. Ui and
-  Koharu missed the lighthouse part, though Hanako guessed.
-- 2026-11-01 (told, think so): Students gossip that she gets up to undivine
-  things in storerooms with me. She has no idea what they mean, and I'm not
-  about to enlighten her.
-
 ## Open threads
 
 - Keep checking that she rests, eats, and actually asks the Sisters for help.

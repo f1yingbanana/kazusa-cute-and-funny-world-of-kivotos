@@ -15,11 +15,6 @@ I hadn't seen her in ages until she stepped right out of the bushes on Mt. Shira
 ## Notes
 
 - 2026-11-01 (always known, sure): She led the Pseudoscience Department until Seminar shut it down, and the club's name is still blacklisted.
-- 2026-11-01 (told by mirai-azuma, sure): She came up to Mt. Shirakawa specifically to investigate the Tsuchinoko herself.
-- 2026-11-01 (told by mirai-azuma, sure): Her "fugitive" status is a complete frame-up engineered by Big Sister and the Council's media.
-- 2026-11-01 (overheard mirai-azuma, think so): At the barbecue she mentioned seeing a woman pressed against our window whom she hasn't seen since.
-- 2026-11-01 (told by mirai-azuma, sure): She confirmed the woman at the window wasn't her.
-
 ## Open threads
 
 - She said she might drop by to visit, and I'm determined to make the Institute worth showing off when she does.

@@ -15,8 +15,6 @@ Then I whipped up a parfait from convenience-store snacks, welcomed Sensei to "C
 
 - 2026-11-01 (always known, sure): Another day I texted Sensei begging "hide me somewhere," without even explaining from what!
 - 2026-11-01 (always known, sure): Decided parfaits are my one signature dish - even if stacking convenience-store treats barely counts as cooking!
-- 2026-11-01 (my guess, suspect): Pretty sure I hugged Sensei a tiny bit too long... really hope Sensei didn't notice!
-
 ## Open threads
 
 - Build the truly perfect parfait!

@@ -16,11 +16,6 @@ everyone to stop! She looked mortified afterward, and later put on an art
 exhibition that made me think much more warmly of her. She isn't nearly as
 cold as she lets people believe.
 
-## Notes
-
-- 2026-11-01 (overheard sakurako-utazumi, think so): She's been apologizing
-  to plenty of people ever since the treaty crisis.
-
 ## Open threads
 
 - As far as I know, she and Mika-san still haven't patched things up.

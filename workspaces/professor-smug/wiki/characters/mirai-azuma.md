@@ -14,10 +14,7 @@ C&C swept her and her crew up in the end, of course, and judging by her mood aft
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): She played her part at the Expo cleanly; she did ask whether there was a bigger scheme behind it, though I kept the answer to myself.
 - 2026-11-01 (always known, sure): Her hired helmet gangsters came out genuinely loyal to her, which only raises her value as an asset.
-- 2026-11-01 (seen it, sure): After plucking her and her crew off the Valkyrie transport, I greeted her underground in my safe spot, though she still can't put a real identity to my face.
-
 ## Open threads
 
 - Worth keeping on call for another job down the line, since she knows nothing beyond my voice and alias.

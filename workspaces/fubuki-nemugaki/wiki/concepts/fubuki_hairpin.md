@@ -19,5 +19,4 @@ go out of my way for people, I'll never get another nap.
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): The girl never found out I was the one who tracked it down.
 - 2026-11-01 (always known, sure): Sensei knows, and somehow hasn't blabbed to Kirino.

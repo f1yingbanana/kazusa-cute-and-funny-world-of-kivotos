@@ -12,7 +12,6 @@ Shigure is the calmer half of the Former Institute pair, and somehow that puts m
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): After a brutal day and a fierce battle at the resort, she wore my guard down with a single glass of mors, and before I knew it I was soaking peacefully in the open-air bath right beside the Former Institute exiles.
 - 2026-11-01 (always known, sure): She and Nodoka remain stuck at the Former Institute until President Cherino formally lifts their suspension, which the President keeps forgetting to do. It really isn't my place as Security Chair to poke that hornet's nest.
 
 ## Open threads

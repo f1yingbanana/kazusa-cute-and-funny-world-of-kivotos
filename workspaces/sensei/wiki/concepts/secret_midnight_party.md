@@ -23,34 +23,6 @@ pajamas. Turns out Yuuka had planned a surprise party so Koyuki wouldn't
 spend New Year's Eve alone, and we wound up crammed into the Self-Reflection
 Room playing board games after all.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): [[kotama-otose|Kotama]] and
-  [[hare-omagari|Hare]] let me out of the locked room for a price: Kotama
-  threatened to tell Seminar I hadn't filed SCHALE's year-end report and was
-  playing around in the Self-Reflection Room instead. I owe her ten recorded
-  morning greetings, and only the three of us know about that deal.
-- 2026-11-01 (seen it, sure): They'd hidden a recorder inside Pirate Roulette
-  to catch screams, hoping for mine, until Noa confiscated the game.
-- 2026-11-01 (seen it, sure): I wouldn't let them smash Seminar's windows,
-  doors, or drones, so Hare dismantled the drones by hand after promising not
-  to hack.
-- 2026-11-01 (seen it, sure): In the dark passage I flipped the lights on
-  rather than leave Koyuki in the pitch black, which set off the control
-  room. Then [[chihiro-kagami|Chihiro]] sprang her trap and Koyuki shoved me
-  into the shadows to take the fall herself.
-- 2026-11-01 (seen it, sure): [[noa-ushio|Noa]] had known I was in the closet
-  from minute one and let the whole chase play out because it looked fun. She
-  even remembered the exact minute anyone had last stepped into that locker
-  room.
-- 2026-11-01 (seen it, sure): At midnight in the corridor Noa told me the
-  first and last days of the year are just excuses to have fun together and
-  stick in someone's memory. She said she chooses her words carefully, which
-  is why she's hard to read, and admitted she'd wanted me to herself. I told
-  her that was natural, and I've kept that talk between us like she asked.
-- 2026-11-01 (seen it, sure): Koyuki burst into tears after losing three
-  games in a row.
-
 ## Open threads
 
 - Ten morning greetings for Kotama, and I still haven't recorded them all.

@@ -10,10 +10,3 @@ who negotiates with her. When we were hungry she fed us, took our unsold book
 and sold it at Trinity on a nine to one split in her favour. She's a good
 negotiator, and I'm not sure I'm a good enough one. Takane reviews for the Red
 Bear and has an opinion on every book we make.
-
-## Notes
-
-- 2026-11-01 (seen it, sure): Yakumo reported our Volume 22 project to the
-  Secretariat. That's how they were waiting for us in the snow.
-- 2026-11-01 (seen it, sure): They print the President's praise and the flyers
-  against her side by side, because it doubles sales.

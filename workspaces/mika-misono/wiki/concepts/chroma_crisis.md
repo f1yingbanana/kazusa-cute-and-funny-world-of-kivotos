@@ -8,6 +8,4 @@ My probation verdict had barely settled when the whole sky went crazy. At the Sa
 
 ## Notes
 
-- 2026-11-01 (told by seia-yurizono, sure): Seia-chan lost her prophetic dreams because of whatever deal she struck, though she keeps quiet about the details.
-- 2026-11-01 (seen it, sure): Bystanders still yelled "traitor" and "witch" at me even while I was pulling them out of trouble, though Hasumi thanked me afterward - felt pretty good not having done anything wrong for once!
 - 2026-11-01 (always known, sure): I can't even picture Kivotos without Sensei, and I refuse to try.

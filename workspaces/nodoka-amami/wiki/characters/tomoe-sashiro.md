@@ -12,12 +12,6 @@ Tomoe is the one Secretariat officer who actually treks out to the Former Instit
 
 Back at the Former Institute I figured out Cherino's mustache is fake, and I'd bet my telescope Tomoe has known all along, though I haven't breathed a word about it to her. Oh, and I also happen to know that one of Meru's confiscated sketch pages was titled "Chief Secretary T's Secret Mustache Collection", and I still haven't decided what on earth to do with that information!
 
-## Notes
-
-- 2026-11-01 (seen it, sure): She runs around fetching Cherino's coffee milk and is somehow the only person who can steer Cherino into calling off a demolition when it counts.
-- 2026-11-01 (seen it, sure): She was standing right there in the Presidential Office when my cover blew inside that awful Peroro costume! Ugh, don't remind me!
-- 2026-11-01 (seen it, sure): "Chief Secretary T's Secret Mustache Collection" was right there on one of the sketch pages I seized from Meru, and I doubt Tomoe has any clue it exists!
-
 ## Open threads
 
 - Keep my mouth shut about that sketch title so I don't break my art deal with Meru!

@@ -13,7 +13,5 @@ on wheels goes wrong, Highlander catches the blame.
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): That northbound bus wrecked my stomach even
-  with a cheerful driver keeping it smooth; the road alone did me in.
 - 2026-11-01 (always known, sure): I keep motion-sickness pills in my
   pocket at all times, not that they help much.

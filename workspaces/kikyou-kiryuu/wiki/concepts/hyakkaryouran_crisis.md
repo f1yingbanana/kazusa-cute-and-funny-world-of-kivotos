@@ -16,10 +16,4 @@ On the plaza stage I ordered Shuro to surrender, cut off her retreat, and droppe
 
 ## Notes
 
-- 2026-11-01 (told by nagusa-goryou, sure): During the festival, Nagusa told Renge, Sensei, the Etiquette Training Society trio, and me that in the Great Snowfield Kokuriko turned Ayame into a Phantom Fable and drew her into the spirit realm while Nagusa watched. At the Waraku Festival we learned Ayame had gone willingly.
-- 2026-11-01 (told by nagusa-goryou, sure): Nagusa reached into the spirit realm after Ayame and lost her grip, costing her right arm, which burned every night thereafter. Shuro exposed it on stage, Nagusa confessed the rest at the Kadenokouji estate, and the arm returned whole at the Waraku Festival.
-- 2026-11-01 (seen it, sure): Shuro's tome revealed Nagusa's hidden terror that she had always been an impostor beside Ayame and fled rather than be exposed without her.
-- 2026-11-01 (seen it, sure): Shuro boasted that she seeded the rumors behind Yukari's contest, Renge's youth quest, and my urge to send Yukari home, and that she sent the Nature's Beauty letter to summon Sensei; all three of us now know how we were steered.
-- 2026-11-01 (seen it, sure): Nagusa left the Hundred Lotus with me two seasons after departing, and I safeguarded it until that night.
-- 2026-11-01 (seen it, sure): Immediately afterward, Yukari challenged Nagusa to a succession contest with Sensei officiating and lost in roughly a second, smiling the entire time.
 - 2026-11-01 (always known, sure): Rank-and-file members still believe Ayame either met Kuzunoha and vanished or simply walked away.

@@ -27,15 +27,3 @@ sections are already open, and the construction work itself is solid.
   the start.
 - 2026-11-01 (always known, sure): Their staff fret that the restored line will
   fail to turn a profit, though construction is moving ahead regardless.
-- 2026-11-01 (seen it, sure): Nephthys struck a secret alliance with the Kaiser
-  President only to be betrayed at the creditors' meeting, where Kaiser PMC
-  crushed the fund, the President bought every fund company for a thousand yen
-  apiece, and Nephthys was locked out while he priced the cannon at eighty
-  billion yen. I stood beside the officer as he confessed the whole fiasco to the
-  Task Force and Sensei.
-- 2026-11-01 (seen it, sure): Nonomi is the family's daughter, raised by the
-  officer and educated at Nephthys's elite middle school before severing ties to
-  attend Abydos; her gold card unlocks company infrastructure including the
-  Sector 35-9 junction. She disclosed this to the Task Force early in the affair
-  (Ayane had already deduced it, while Serika and Shiroko were caught off guard),
-  whereas I had known ever since being enrolled as her bodyguard.

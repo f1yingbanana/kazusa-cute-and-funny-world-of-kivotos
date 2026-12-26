@@ -23,9 +23,6 @@ She can be cruel, and she has a terrifying knack for spotting exactly where peop
 - 2026-11-01 (always known, sure): Only the Hundred Lotus or Kuzunoha can touch her while she's holding a tome, and Kuzunoha hinted she might end up with a tome of her own someday.
 - 2026-11-01 (always known, think so): There's a good chance she still holds the restored Inou's Phantom Records.
 - 2026-11-01 (always known, suspect): Azami wants her out of the picture, while Kokuriko keeps shielding her for reasons of her own.
-- 2026-11-01 (seen it, sure): Her web novels are all overpowered bard heroes and villains who run home bawling; the council actually read her notebook story aloud while she was captive, and Niya spilled her pen name to all of us.
-- 2026-11-01 (seen it, suspect): Whatever she claimed afterward, I'm convinced those tears at the mansion gate were real.
-
 ## Open threads
 
 - She's still out there somewhere with Kokuriko and Azami, which means her next story is only a matter of time.

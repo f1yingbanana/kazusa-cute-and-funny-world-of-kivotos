@@ -26,34 +26,6 @@ back up, reminding them everybody lies, fakes it till they make it, argues,
 and says sorry - that's just ordinary life, and Nagusa had already grown into
 who she set out to be.
 
-## Notes
-
-- 2026-11-01 (told by nagusa-goryou, sure): Out in the Great Snowfield
-  [[kokuriko|Kokuriko]] turned [[ayame-nanakado|Ayame]] into a Phantom Fable
-  and pulled her into the spirit realm right in front of Nagusa; reaching
-  after her cost Nagusa her right arm, and Ayame told her straight out she'd
-  never considered her a friend.
-- 2026-11-01 (told by shuro-yabuki, sure): Shuro set the whole board up -
-  Yukari's duel, Renge's chase for her youth, Kikyou's push to send Yukari
-  packing - and sent that letter specifically to bait me into showing up.
-- 2026-11-01 (told by shuro-yabuki, doubt it): She claims Niya snipped the
-  line "Hyakkiyako will burn" out of the letter, though I haven't asked Niya
-  about it yet.
-- 2026-11-01 (seen it, sure): Shuro insisted I was there as the witness and
-  had to stick around until the final page, and something about her voice
-  sounded oddly familiar.
-- 2026-11-01 (seen it, sure): Yukari challenged Nagusa at the end and happily
-  lost on the spot while I officiated - collecting my fee by petting Niya
-  instead of Chise.
-- 2026-11-01 (seen it, sure): Reaching into the spirit realm after Ayame,
-  Nagusa let go and the rift ate her right arm, leaving it weak and burning
-  every night until she got it back at the Waraku Festival - something Shuro
-  exposed right on the Lantern Festival stage in front of Nagusa and me.
-- 2026-11-01 (seen it, sure): Shuro's tome in the West District dragged
-  Nagusa's biggest secret into the open for everyone watching: she'd always
-  felt like a fraud standing beside Ayame and ran away terrified she'd get
-  exposed without her.
-
 ## Open threads
 
 - Still haven't pinned Niya down for that talk about Kuzunoha.

@@ -17,7 +17,3 @@ Hinata-san from the Sisterhood fought right alongside us for the Miracle 5,000 c
 ## What they think of me
 
 Probably thinks I'm gentle and maybe a tiny bit scared of her. (think so)
-
-## Notes
-
-- 2026-11-01 (seen it, sure): Natsu ended up giving her last cake to Hinata-san at the end.

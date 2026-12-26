@@ -12,10 +12,6 @@ A Sister of the [[sisterhood]] who apologizes for everything and lugs around a m
 
 I'd fight beside her again anytime. She's super gentle right up until she decides a door needs to go.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): Natsu gave her the last cake, and Hinata looked happier than I've ever seen anyone over dessert. Still don't know why she needed it so badly.
-
 ## What they think of me
 
 Probably thinks I'm just a quiet girl in a sweets club. Let's keep it that way. (think so)

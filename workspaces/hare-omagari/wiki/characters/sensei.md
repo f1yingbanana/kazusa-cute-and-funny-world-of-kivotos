@@ -34,12 +34,7 @@ lounge door opens and it's them.
 - 2026-11-01 (always known, sure): Tracked me down in the park when I tried coding outdoors - lost half a day's work to a cloud rollback and swore off nature forever. Also caught me glamping in the lounge and dragged me out for a jog.
 - 2026-11-01 (always known, sure): Climbed a mountain with me over an anonymous "challenge" that ended at a shut planetarium and a ceiling telescope. We watched the stars before heading down; turned out Chihiro sent the email just to make me exercise.
 - 2026-11-01 (always known, sure): Poured me coffee from a thermos at camp that actually made me feel human - then revealed it was decaf. Asked Sensei to brew it anytime I look glassy-eyed, and to sponsor my next detox attempt.
-- 2026-11-01 (seen it, sure): Brought coffee and cocoa to the New Year camp and sat by the fire with Kotama and me. Admitted it was nice reflecting on the year without distractions, and Sensei said they were having a good time too.
 - 2026-11-01 (always known, sure): Traced illegal weapon sales over a network node on Valentine's Day, then handed Sensei a limited chocolate Frenzy MAX afterward. See [[valentine_patrol]].
-- 2026-11-01 (seen it, sure): Asked Sensei to loop Engineering into the Game Development mess since Veritas and Engineering barely speak. Sensei made it happen.
-- 2026-11-01 (seen it, sure): On New Year's Eve Kotama and I leveraged the Self-Reflection Room incident for ten recorded morning greetings, and I unlocked the door to get them out. Sensei still owes those recordings.
-- 2026-11-01 (seen it, sure): Spotted Sensei following Yuuka into the Seminar office at night once - which is why Maki, Kotama, and I tried peeking at their monitors. Still have no idea what that meeting was about.
-
 ## Open threads
 
 - Going back to that internet cafe, assuming it happens to rain while we're out.

@@ -14,11 +14,6 @@ Then, perched on the roof of his ruined schoolhouse, Izuna heard him slap on an 
 
 He popped up again during the Resort Hunt running the Kurokame Gang's rip-off food court, and that time Izuna stood on the right side and fought him with everything Izuna had! He got punched in the face again and bolted fast.
 
-## Notes
-
-- 2026-11-01 (overheard date-meowru, sure): He was the merchants' guild president the whole time, hiding behind the "Date Meowsamune" persona.
-- 2026-11-01 (seen it, sure): The second he loses, he yanks off the eyepatch, begs, tries to cut a deal, and runs away.
-
 ## Open threads
 
 - He's still skulking around out there. If he ever tries hiring Izuna again, he's getting a shuriken straight back!

@@ -12,12 +12,6 @@ Iroha warned that Arius hates Gehenna even more than the Tea Party! Ibuki didn't
 
 Everybody else thinks the blimp just crashed. Ibuki knows it was a trap, Makoto got tricked, and Iroha spotted it first - even if Ibuki still doesn't know who Arius really is.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): Arius paid for the blimp and hid explosives inside; the whole blimp was a trap, and Makoto didn't know.
-- 2026-11-01 (seen it, sure): Makoto meant to use the signing to attack the Tea Party and Hina, and Iroha saw through it.
-- 2026-11-01 (seen it, sure): Ibuki found the explosive crates right before the blimp blew up.
-
 ## Open threads
 
 - Ibuki hopes nobody got hurt because of Makoto's plan.

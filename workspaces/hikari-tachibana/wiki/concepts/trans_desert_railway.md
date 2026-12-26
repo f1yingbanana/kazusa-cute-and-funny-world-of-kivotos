@@ -18,15 +18,6 @@ head. No idea who left the power on, just know it routes out to the oasis,
 downtown Abydos, and all the way to Gehenna. Pulling a stunt up there would be
 killer!
 
-## Notes
-
-- 2026-11-01 (was there, sure): Task Force told us to quit digging. We didn't,
-  so they beat us, and then we quit.
-- 2026-11-01 (was there, sure): Told 'em out in the desert - together, in sync -
-  that Highlander owns over half the railway's bonds.
-- 2026-11-01 (was there, think so): The Overseer cares way more about this
-  line than anyone else at the CCC. No clue why.
-
 ## Open threads
 
 - Abydos Central line's supposed to reopen by winter. If they need a driver,

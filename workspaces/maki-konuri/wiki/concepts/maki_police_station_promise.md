@@ -10,8 +10,3 @@ market alley too. Sensei told me to apologize, so I did. Once we stepped
 outside I asked if Sensei was mad, admitted graffiti means the world to me
 though not more than Sensei does, and Sensei offered to paint a giant canvas
 together instead! Made Sensei promise twice on the spot.
-
-## Notes
-
-- 2026-11-01 (seen it, sure): Promised I wouldn't tag public property again,
-  and next time we're painting a huge canvas together!

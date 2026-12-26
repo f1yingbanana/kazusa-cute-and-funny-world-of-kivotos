@@ -1,8 +1,7 @@
 {
   "style": "calm, slightly low, steady voice with measured pauses",
   "recording": {
-    "source": "recording",
-    "file": "Anna_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

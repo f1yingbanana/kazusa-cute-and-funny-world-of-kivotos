@@ -28,12 +28,6 @@ Asuna was the very first C&C agent to call me "Master," and I've never once succ
 - When there's nothing to do, boredom turns into loneliness pretty fast under that cheerful grin. I want her having friends around on quiet days, not just waiting on me.
 - Calling me "Master" in public definitely earns us some weird looks on the bus; I wouldn't mind her getting into the habit of normal school-uniform manners.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): She leans on me more than she lets on, and pays it back by sneaking off with my chores and paperwork - which I can't complain about.
-- 2026-11-01 (seen it, think so): She genuinely doesn't notice why people stare whenever she picks me up or drapes herself over my shoulder.
-- 2026-11-01 (seen it, sure): She invents plans mid-sentence and forgets them by the end of the paragraph, so I always double-check.
-
 ## Open threads
 
 - I bought her lunch last time; she insists the next meal's on her.

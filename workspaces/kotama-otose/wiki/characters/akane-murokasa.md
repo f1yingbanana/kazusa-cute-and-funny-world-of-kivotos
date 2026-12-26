@@ -14,7 +14,6 @@ Momoi-san blurted it out right in front of her. She looked completely mortified.
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): She found out from Momoi-san that somebody pulled her number, though she doesn't know it was me.
 - 2026-11-01 (always known, sure): She always settles her debts, C&C-style - really hoping mine stays off her ledger.
 
 ## Open threads

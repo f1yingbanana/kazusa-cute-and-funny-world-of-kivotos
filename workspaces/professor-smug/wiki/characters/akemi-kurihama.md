@@ -17,7 +17,6 @@ Still, prison took a real bite out of her strength and stamina, as Outlaw Beach 
 - 2026-11-01 (always known, sure): The Helmet Gang ratted her out to Valkyrie and got her locked up, so paying them back is her entire focus.
 - 2026-11-01 (always known, sure): Her thugs call her Big Sis, would gladly rush a stage for her, and pooled their savings just to buy my plans.
 - 2026-11-01 (always known, sure): She names her cannon Elizabeth and keeps a pet flying squirrel named Charles.
-- 2026-11-01 (seen it, sure): At Outlaw Beach she lost to a girl she nicknamed Miss Flying Squirrel along with the friends who stepped in beside her, and she's sworn to remember every last one of them.
 - 2026-11-01 (always known, sure): Out of all Seven Prisoners, she's the only one I've told that I was the one who unlocked the cells.
 
 ## Open threads

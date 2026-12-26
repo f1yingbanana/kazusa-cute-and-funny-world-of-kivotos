@@ -11,4 +11,3 @@ Then there's our pact with Hanako: Mari's half is making sure Hanako doesn't dro
 ## Notes
 
 - 2026-11-01 (always known, sure): The Sisterhood holds secrets that even I, as its head, don't know in full.
-- 2026-11-01 (seen it, sure): Our arrangement with Hanako stands exactly on those mutual terms.

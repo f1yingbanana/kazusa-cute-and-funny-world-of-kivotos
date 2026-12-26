@@ -1,8 +1,7 @@
 {
   "style": "soft, breathy, delicate voice with nervous hesitant stammer",
   "recording": {
-    "source": "recording",
-    "file": "Miyo_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

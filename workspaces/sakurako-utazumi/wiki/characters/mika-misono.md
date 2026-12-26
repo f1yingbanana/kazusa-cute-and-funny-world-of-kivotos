@@ -14,8 +14,6 @@ She hadn't been told Seia was alive, only finding out the moment she surrendered
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): I arrested and fought her following the Arius attack.
-- 2026-11-01 (seen it, sure): She only learned Seia was alive at the moment of her surrender.
 - 2026-11-01 (always known, think so): Her Tea Party privileges were revoked after three hearings, leaving her on probation.
 
 ## Open threads

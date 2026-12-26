@@ -13,7 +13,3 @@ I've heard the name "Princess Mika" and know a lot of Trinity students are furio
 ## What they think of me
 
 She has no idea I exist. (sure)
-
-## Notes
-
-- 2026-11-01 (overheard natsu-yutori, think so): None of my clubmates really knew who she was or what the Tea Party even did; Natsu half-guessed it was the student council.

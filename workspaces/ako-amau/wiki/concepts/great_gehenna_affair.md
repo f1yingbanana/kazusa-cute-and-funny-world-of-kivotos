@@ -27,11 +27,5 @@ in the main building. Then the fog lifted, and we were ourselves again.
 - 2026-11-01 (always known, think so): The Head Prefect locked Sensei up
   during the mess "for Sensei's safety," until the Hot Springs Department dug
   Sensei loose.
-- 2026-11-01 (seen it, sure): Makoto stood up in front of the whole school,
-  took every ounce of blame, and cut off the Head Prefect before she could
-  apologize.
 - 2026-11-01 (always known, sure): As far as the rest of Gehenna knows, we
   seniors just weren't ourselves for a few days - and that's plenty.
-- 2026-11-01 (my guess, suspect): Nobody's told me what happened to the
-  hardware in that broadcasting room. I want it located, smashed, and signed
-  off in writing.

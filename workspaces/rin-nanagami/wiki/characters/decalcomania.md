@@ -16,8 +16,6 @@ I want the truth badly, yet I have zero wish to owe it to that thing. Sensei acc
 
 - 2026-11-01 (always known, sure): It referred to the Staff of Shaqed as "the branch" and claimed the one in Sensei's possession is a replication.
 - 2026-11-01 (always known, sure): It passed Sensei a tool for monitoring social media and advised keeping everything strictly anonymous.
-- 2026-11-01 (seen it, sure): Its plan laid out at the Triad Drink Bar is to log contradictions across social media before they vanish and let the Staff of Shaqed weigh them; Sensei agreed solely to protect a student, taking Orwell's local instance into the Chest after consulting ARONA and Plana.
-
 ## What they think of me
 
 An intriguing anomaly to observe from afar, rather than a human being. (think so)

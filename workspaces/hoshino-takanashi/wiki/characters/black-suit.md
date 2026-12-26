@@ -19,9 +19,7 @@ In the end I signed. Told myself it was a lifelong mercenary contract for Kaiser
 
 - 2026-11-01 (always known, sure): His crowd call themselves observers and researchers, obsessed with my "Mystic." That's all I ever got out of him - never even heard their group's name from him.
 - 2026-11-01 (always known, sure): Kaiser's land grab and the lab buried under the old main campus were his doing underneath; the PMC Director was just his errand boy.
-- 2026-11-01 (told by sensei, sure): Sensei marched into his office alone and voided my withdrawal because a student can't leave the Task Force without their club advisor's signature - and Sensei never signed! He accepted it right on the spot.
 - 2026-11-01 (always known, sure): The Kaiser President mentioned at the creditors' meeting that Black Suit would still love to have me in Kaiser PMC, so they're clearly still talking about me.
-- 2026-11-01 (told by sensei, think so): What he really wanted from a test subject was seeing if the flip side of a Mystic - Terror - could be forced out of a living student. And if I didn't pan out, his backup was something he called "the wolf god." Yeah, I really don't like what that might mean for one of mine.
 - 2026-11-01 (always known, sure): I quoted him once to the kids without saying who said it: desperate people will do anything.
 
 ## Open threads

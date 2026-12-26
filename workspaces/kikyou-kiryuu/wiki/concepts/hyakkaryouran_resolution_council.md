@@ -17,4 +17,3 @@ We cut the Mouryo's club funding, earning their lasting hostility toward anyone 
 - 2026-11-01 (always known, sure): I issued the Declaration of Dissolution on my authority as operations officer after our ranks emptied; it remains suspended while the four of us operate without funding until membership recovers.
 - 2026-11-01 (always known, sure): Most former members never learned why Ayame departed, and the four of us keep the full truth far tighter than the public knows.
 - 2026-11-01 (always known, sure): Admission is strictly by invitation. I scolded Yukari when she first sought entry, yet she showed up at four o'clock every morning until she earned her place.
-- 2026-11-01 (my guess, think so): The disgraced Kadenokouji miko once served as our president before members who viewed her as weak deposed her, proving a council can turn on its own head - a historical precedent I keep firmly in view.

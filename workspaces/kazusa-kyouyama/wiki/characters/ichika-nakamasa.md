@@ -12,10 +12,6 @@ A [[justice_task_force]] officer who's always smiling and always busy. When Yosh
 
 She was also there when we brawled with the protesters, radioing for backup while we took off running.
 
-## Notes
-
-- 2026-11-01 (told by sensei, think so): She told Sensei the Tea Party would probably bury the semla raid rather than make a scene. Hopefully "probably" means definitely.
-
 ## What they think of me
 
 Probably remembers me as the one who did all the fighting in the raid - she's got my face on file now either way. (suspect)

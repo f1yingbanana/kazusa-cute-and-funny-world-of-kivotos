@@ -16,8 +16,3 @@ Sensei needed an umbrella. Offered one guaranteed to revolutionize
 umbrellas; Sensei asked for a regular one. Only had my own, so we shared.
 Sensei's shoulder got soaked. Told Sensei that was psychology in action - my
 behavior affecting somebody's heart. Didn't specify whose.
-
-## Notes
-
-- 2026-11-01 (seen it, sure): Whenever it rains, I head to the library instead of the workshop.
-- 2026-11-01 (my guess, suspect): Pretty sure that book isn't actually going to teach me what I want to know.

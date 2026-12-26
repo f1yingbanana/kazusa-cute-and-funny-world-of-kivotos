@@ -1,8 +1,7 @@
 {
   "style": "low, flat, clinical voice with calm, deadpan formality",
   "recording": {
-    "source": "recording",
-    "file": "Sena_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

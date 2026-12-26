@@ -1,8 +1,7 @@
 {
   "style": "high voice, breathy, silky, teasing voice with slow, playful lilt",
   "recording": {
-    "source": "recording",
-    "file": "Satsuki_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

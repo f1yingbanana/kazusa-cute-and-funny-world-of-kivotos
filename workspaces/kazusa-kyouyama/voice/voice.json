@@ -1,8 +1,7 @@
 {
   "style": "slightly low voice with a raspy texture",
   "recording": {
-    "source": "recording",
-    "file": "Kazusa_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

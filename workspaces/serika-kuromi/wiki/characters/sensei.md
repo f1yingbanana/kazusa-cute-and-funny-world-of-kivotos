@@ -64,10 +64,6 @@ probably for the best.
   back for that.
 - 2026-11-01 (always known, sure): Sensei sent back a bath photo I accidentally
   texted them and swears it's deleted. I'm still checking that phone myself.
-- 2026-11-01 (told by hoshino-takanashi, sure): When I got kidnapped,
-  Hoshino-senpai bowed her head to Sensei, and Sensei actually hacked into the
-  General Student Council's network to trace my phone. Nobody at the council
-  knows, and nobody's going to.
 - 2026-11-01 (always known, sure): Sensei told me to blame the con men, not
   the people they tricked. I still think about that sometimes.
 

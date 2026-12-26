@@ -16,16 +16,6 @@ into the sea; she can't swim, so she had to be fished out. I don't feel guilty
 about the drone. I do feel responsible for the guard who fainted because of
 me, and I told Koyuki that part was on her.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): She hid aboard the Golden Fleece after
-  breaking out of the Self-Reflection Room, blew Seminar's bonds on raffle
-  draws without ever hitting an S, and expected the guards to protect her as a
-  paying guest. She spotted Asuna on the lounge monitor and had us thrown in
-  the brig, which is where she met Sensei.
-- 2026-11-01 (seen it, sure): She calls us Senpai whenever she wants a
-  favor.
-
 ## What they think of me
 
 She's terrified of Neru, not me - though I think she finds me scary in a

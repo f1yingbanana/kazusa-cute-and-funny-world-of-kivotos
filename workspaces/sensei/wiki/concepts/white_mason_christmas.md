@@ -18,33 +18,6 @@ the time we caught up she'd already floored [[mashiro-shizuyama|Mashiro]]
 and [[tsurugi-kenzaki|Tsurugi]], with [[hasumi-hanekawa|Hasumi]] next in
 line.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): Hanae still believes in Santa Claus. Serina
-  knows and wants to get her a present, maybe with my help. When the thugs
-  sneered that Santa isn't real, Serina snapped at them in genuine anger,
-  and I backed her up. Hanae still doesn't know, and I'm keeping it that
-  way.
-- 2026-11-01 (seen it, sure): Serina and Hanae automatically prep stretchers
-  whenever the Justice Task Force deploys because they tend to hit too hard.
-- 2026-11-01 (seen it, sure): Tsurugi collapsed flat the moment I said hello.
-  Hasumi claims she gets flustered in front of me, though Tsurugi would never
-  admit it.
-- 2026-11-01 (seen it, sure): Hasumi had booked the cafe using Tsurugi's name
-  as leverage, which Mine called manipulative, right before they started
-  trading barbs over a pound cake and a pudding from their first year. I
-  never did get the full backstory on those.
-- 2026-11-01 (seen it, sure): The chicken turned out to be "Hellfire
-  Chicken", 2.2 million Scoville, which the thugs had been shoving on
-  passers-by until the Justice Task Force seized it as hazardous waste. The
-  thugs had just weaponised the Knights' kindness to pit the two clubs
-  against each other.
-- 2026-11-01 (seen it, sure): Serina chose to stand behind her captain and
-  patch up both sides. Once Mine learned the truth she offered her life in
-  penance, Hasumi turned it down, and I pointed out the Remedial Knights had
-  meant well, which they had. Hasumi invited them all inside, and both clubs
-  shared one party.
-
 ## Open threads
 
 - Those two thugs slipped away swearing they'd be back.

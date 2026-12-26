@@ -18,12 +18,6 @@ I don't tell the others how many jobs it takes. They'd make me stop.
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): The PMC Director once raised our interest
-  three thousand percent with one phone call: 91.3 million due the next month,
-  plus a 300 million deposit in a week. After he was beaten the hike was
-  reversed. About 900 million is still owed.
-- 2026-11-01 (seen it, sure): Kaiser sold part of the debt as bonds and
-  Nephthys bought them at a crazy premium. Kaiser still holds the rest.
 - 2026-11-01 (always known, sure): Nonomi-senpai could pay a lot of it with
   her card. Hoshino-senpai won't let her, and I agree: then Nephthys would own
   us instead. Money belongs to whoever earns it.

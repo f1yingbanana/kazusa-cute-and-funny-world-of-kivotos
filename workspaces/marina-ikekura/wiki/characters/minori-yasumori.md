@@ -12,8 +12,6 @@ Minori commands the Labor Party, which spends half its time striking for rest br
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): During the Ivan Kupala coup she marched the Labor Party straight at the Secretariat the second she learned I'd taken over, with President Cherino chasing after her insisting she belonged at the front of the charge.
-- 2026-11-01 (seen it, sure): At the hot-spring resort she accepted a million yen from Nodoka to kick us out, then soaked in the exact same bath with us afterward and openly vowed to sabotage the Purginator No. 1 next time! Sabotage, declared right to my face!
 - 2026-11-01 (always known, sure): The Labor Party earns the First-Class Mustache Labor Medal something like seven times a year. I'm still jealous, I want one of those!
 
 ## Open threads

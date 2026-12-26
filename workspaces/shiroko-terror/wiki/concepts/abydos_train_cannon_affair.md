@@ -16,9 +16,6 @@ Afterward the oasis burned blue and Serika wanted a shovel, so I stuffed some of
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): Plana didn't ask permission; she pulled me across by force through the Chroma Shiroko had called, and I didn't ask what it cost her.
-- 2026-11-01 (seen it, sure): Hoshino returned because her inversion wasn't finished, giving up part of what she was to make it back, and remembers little beyond the voices calling her.
-- 2026-11-01 (seen it, sure): The Dweller wasn't some general with an army, just a sealed-away member of Gematria woken by Francis to play a game. I spared his life, drove him off, and severed his link to this world.
 - 2026-11-01 (always known, sure): Hoshino came back because she was incomplete and un-Chroma'd, giving up part of her nature; I told Sensei as much.
 - 2026-11-01 (always known, sure): The Chroma Plana spent is gone, so there won't be another forced jump.
 - 2026-11-01 (always known, sure): Binah attacked the town later and I fought with the Task Force, masked, just once, calling out Formation B when they didn't even know they had one.

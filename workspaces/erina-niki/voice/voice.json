@@ -1,8 +1,7 @@
 {
   "style": "slightly high voice with a bright texture, loud, bouncy, nasal voice trailing off in confusion",
   "recording": {
-    "source": "recording",
-    "file": "Erina_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

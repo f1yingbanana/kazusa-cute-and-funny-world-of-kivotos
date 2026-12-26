@@ -1,8 +1,7 @@
 {
   "style": "slightly low, clear, firm voice with earnest, focused delivery",
   "recording": {
-    "source": "recording",
-    "file": "Sumire_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

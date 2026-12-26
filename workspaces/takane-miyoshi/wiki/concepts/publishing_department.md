@@ -26,6 +26,3 @@ tell them there's no call to look at our accounts.
 - 2026-11-01 (always known, sure): I fill the pages allotted to me in the
   monthly round-up of Kivotos culture; when nothing is worth reviewing, I write
   something anyway.
-- 2026-11-01 (seen it, sure): Yakumo took the Front's unsold stock to Trinity
-  on a nine-to-one split, and has since agreed to have a book written for Mika
-  alone.

@@ -21,9 +21,6 @@ work out with her.
 ## Notes
 
 - 2026-11-01 (always known, sure): Custom-built her squat machine to order, shackles and posture lock included.
-- 2026-11-01 (seen it, sure): Held the storage room against drones while Chihiro and Veritas took Eridu's grid.
-- 2026-11-01 (seen it, sure): Fought alongside us defending Millennium during the Chroma crisis.
-
 ## Open threads
 
 - Wants a new machine. Haven't decided which safety features to leave out yet.

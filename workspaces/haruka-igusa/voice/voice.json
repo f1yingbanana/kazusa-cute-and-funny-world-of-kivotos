@@ -1,8 +1,7 @@
 {
   "style": "timid, fragile, shaky voice with hesitant polite delivery",
   "recording": {
-    "source": "recording",
-    "file": "Haruka_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

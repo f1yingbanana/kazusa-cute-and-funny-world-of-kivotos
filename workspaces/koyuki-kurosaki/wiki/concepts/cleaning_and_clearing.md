@@ -10,5 +10,4 @@ Neru-senpai's the boss and chases the hardest - I've had to bolt from her more t
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): Chased me all over the Golden Fleece alongside Sensei. See [[bunny_chasers]].
 - 2026-11-01 (always known, sure): They're basically Seminar's go-to muscle whenever I slip the locks and need hauling back.

@@ -14,12 +14,6 @@ Everything I know about how the gang runs comes from [[shun-sunohara|Shun]], who
 
 Once their setup collapsed and [[kisaki-ryuuge|Kisaki]] started coughing, Suiko panicked and took her hostage. Her two friends wanted to call it quits, yet she kept digging in because she was the boss and scared out of her wits - until Shun hauled her over and spanked her. She bawled out an apology, swore she'd get revenge the second it was over, and bolted. Nobody knows who's actually bankrolling the Peeps, and I doubt Suiko knows either.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): Can't stand bell peppers or sour yogurt, and goes straight for corn sticks and sweet milk.
-- 2026-11-01 (told by shun-sunohara, sure): Ordered heavy weapons, ammo, and armed guards from the hotel butler to be delivered by morning, threatening his job when he pushed back.
-- 2026-11-01 (seen it, sure): She's convinced Kiki and Shunling sold her out, with zero clue who those two actually were.
-
 ## Open threads
 
 - The Peeps slipped away, which means somewhere out there a kindergartener with a mortar is plotting payback on Shun, Mina, Kokona, and probably me.

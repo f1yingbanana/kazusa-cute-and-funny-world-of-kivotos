@@ -13,4 +13,3 @@ On the Tenshukaku, Nagusa formally charged Ayame with abandoning her post, and I
 ## Notes
 
 - 2026-11-01 (always known, sure): Ayame explained that the president's Authority derives from Kuzunoha and transfers formally only through a succession contest, though most presidents simply designate a successor, making contests rare.
-- 2026-11-01 (seen it, sure): Yukari's challenge against Nagusa after the Lantern Festival concluded in approximately one second, without a single objection raised.

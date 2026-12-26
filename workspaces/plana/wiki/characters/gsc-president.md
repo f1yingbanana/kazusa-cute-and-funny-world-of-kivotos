@@ -17,9 +17,6 @@ Arona argues she might simply have lost her memory and deserves a face-to-face m
 - 2026-11-01 (always known, sure): She appeared overnight, and everyone except Rin and Sensei now remembers her as the missing President who simply returned.
 - 2026-11-01 (always known, sure): She had no recollection of founding SCHALE, yet kept it operating because the charter bears her signature.
 - 2026-11-01 (always known, sure): Orwell likewise classifies her as a simulacrum.
-- 2026-11-01 (my guess, think so): There is a real possibility she doesn't know what she is herself.
-- 2026-11-01 (told by sensei, sure): The President Rin and Sensei remember had blue hair and blue eyes and called Rin "Rinny". Overnight a platinum-blonde, purple-eyed woman replaced her at the desk, and every officer's memory, record, and photograph shifted to match, including Rin's personal photo with her. Her origin, the real one's whereabouts, and why only those two retained their memories remain unknown.
-- 2026-11-01 (told by sensei, sure): Rin found the stranger at the desk the night of the rewrite, and Sensei did not recognise her face. Orwell claimed the story was rewritten the night before. Kaya, who served alongside the real President, told the new one to her face that she is an impostor, though nobody believed her.
 - 2026-11-01 (always known, sure): After analysing her through the Chest, I classified her as a Mimesis-like fake. Arona initially objected.
 
 ## Open threads

@@ -16,4 +16,3 @@ and in the Affair they and the Prefects got hit together.
 ## Notes
 
 - 2026-11-01 (always known, sure): They control the broadcasting room and who gets keys to it - that's how the Heritage League got permission to use it.
-- 2026-11-01 (seen it, think so): The Society and Prefect Team bicker over literally everything. Staying out of it is just safer.

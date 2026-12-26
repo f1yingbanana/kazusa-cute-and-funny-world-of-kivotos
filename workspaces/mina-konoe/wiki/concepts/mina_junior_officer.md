@@ -17,15 +17,6 @@ I hauled her and her broker in for a full Genryumon-style interrogation myself;
 both swore they didn't know a thing about the buyer, though I don't believe a
 word of it.
 
-## Notes
-
-- 2026-11-01 (my guess, suspect): I'm almost certain the masked courier who
-  handed Kokona the ginseng crate was this same officer in disguise, even if it
-  was never formally confirmed.
-- 2026-11-01 (seen it, sure): Seeing Madam Kisaki bow in public to apologize
-  for this officer's scheming, not just my own mistake, sat like a lead weight
-  in my chest.
-
 ## Open threads
 
 - Still don't know what ultimately became of her and the broker after we handed

@@ -10,11 +10,7 @@ Every weekday we march into the No. 227 Classroom to sign the register by 09:00 
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): Minori came out to the Former Institute and drafted our petition right in front of Shigure and me, even scrawling "If you don't read this letter, you'll be cursed" in red ink across the envelope with her signature so Cherino would have to open it!
-- 2026-11-01 (my guess, think so): I'm convinced nobody at the Secretariat ever even opened that petition, since nothing changed, our suspension is still going, and Cherino hasn't mentioned a word!
 - 2026-11-01 (always known, sure): This class was never a legitimate club, just whatever random whim popped into Cherino's head!
-- 2026-11-01 (told by shigure-mayoi, think so): Shigure claims Cherino actually lifted our suspension back at the last festival, which begs the question of why nobody ever came out to tell us!
-
 ## Open threads
 
 - Figure out how to make Cherino actually read our next petition face to face!

@@ -12,10 +12,6 @@ Eimi led our squad in the first fight on the Steel Continent: her up front with 
 
 She's super blunt, too. When Rio offered to design our battle suits, Eimi told her straight out that she's a genius at everything except design. I made sure to thank her for saying what the rest of us were thinking.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): She's always burning up while Himari is freezing, so their hidden office is a constant war over the thermostat.
-
 ## What they think of me
 
 She seems to think I'm a solid marksman with good judgment in an argument. (think so)

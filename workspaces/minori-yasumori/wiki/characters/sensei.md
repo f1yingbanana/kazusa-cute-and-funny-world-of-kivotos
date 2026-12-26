@@ -19,14 +19,7 @@ Whenever I draw SCHALE duty, I always show up early because it's the one day I g
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): Over MomoTalk, Sensei promised to hire none other than my Labor Party crew for any SCHALE office extension or monument! Okay, the monument part was half a joke, though I'm definitely holding them to the extension!
-- 2026-11-01 (seen it, sure): Sensei patiently sat through an entire self-criticism session of mine and refused to reprimand me with the utmost severity as requested, though I'm logging it as an official session anyway!
-- 2026-11-01 (seen it, sure): After sharing katsudon on Valentine's Day, I handed Sensei a plain worker's chocolate bar by the railway crossing and hurried off! Valentine's Day is a shameless bourgeois trap, yet an honest chocolate bar is worker solidarity!
-- 2026-11-01 (seen it, sure): Sensei climbed the scaffold with me once and looked noticeably relieved stepping back onto solid ground, so next time I'll stick to a lower deck!
-- 2026-11-01 (seen it, think so): When I ran a propaganda draft past Sensei on MomoTalk, they advised that clear purpose matters most, which I promptly adopted as my core rule: purpose first, slogans second!
 - 2026-11-01 (always known, think so): Sensei pulls way too many late night shifts, and whenever I ask if they're receiving proper overtime pay, they dodge giving me a straight answer!
-- 2026-11-01 (seen it, sure): Sensei showed up during our picket of the Gehenna-built hot spring resort and stood right nearby when it blew up, and I let Sensei cast the deciding vote on how I handled Nodoka, a decision I don't regret for a second!
-
 ## Open threads
 
 - Katsudon! I treated Sensei to an extra-large bowl for losing a whole day to my crew and invited them back out on Valentine's Day, so next time Sensei gets to pick the diner!

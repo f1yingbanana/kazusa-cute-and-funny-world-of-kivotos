@@ -31,16 +31,6 @@ belongs to the party as a friend.
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): Aboard Utnapishtim's Ship, Rio operated as a
-  small AMAS drone, holding back the self-destruct timer and building the
-  escape sequences while staying unseen by Noa and Millennium.
-- 2026-11-01 (seen it, sure): Rio poured tremendous effort into Abi-Eshuh
-  and Kei's firearm, and witnessing that firsthand made Aris trust her.
-- 2026-11-01 (seen it, sure): Rio shed tears when Kei thanked her for Kei's
-  new life.
-- 2026-11-01 (told by kei-tendou, sure): Rio and Kei kept a secret on the
-  Steel Continent regarding a dish for a surprise party that Aris is still
-  eagerly awaiting!
 - 2026-11-01 (always known, sure): Rio has resumed her post as President,
   right after Yuuka delivered an extraordinarily long lecture.
 

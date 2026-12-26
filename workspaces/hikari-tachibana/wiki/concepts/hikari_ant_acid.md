@@ -16,8 +16,3 @@ Sensei knew it, bought the yum-yums anyway!
 
 Still kinda wanna teach those ants a lesson so they don't look down on me.
 Those yum-yums hit the spot though.
-
-## Notes
-
-- 2026-11-01 (was there, sure): Just one tiny drop, didn't even sting. Said
-  500 million damage per second 'cause it sounded way cooler.

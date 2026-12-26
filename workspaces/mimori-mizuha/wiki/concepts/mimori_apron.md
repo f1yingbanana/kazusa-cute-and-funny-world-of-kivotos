@@ -11,4 +11,3 @@ Inspired by a shoujo manga when I was little, I bought this apron the very day I
 ## Notes
 
 - 2026-11-01 (always known, sure): I accidentally slipped "mind reading" right next to cleaning, cooking, and sewing, then hurried to take it back!
-- 2026-11-01 (my guess, doubt it): Younger Mimori didn't ask for grand perfection, so maybe she really would smile at me now.

@@ -12,6 +12,4 @@ During exile, AMAS made up my entire household - recon drones repurposed into fa
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): Twice I spoke through a compact AMAS unit instead of appearing in person: as the "calculation support AI" aboard Utnapishtim's Ship, and as a base assistant at the Glacial Sea - where Aris saw through it immediately.
 - 2026-11-01 (always known, sure): I update its algorithms whenever field data outpaces them and service the units in batches. Maintenance is tedious, though it went noticeably faster the day Sensei sat and watched.
-- 2026-11-01 (my guess, doubt it): During the Chroma crisis, a lone AMAS unit fought alongside the Engineering Department on campus and nobody claimed responsibility. I've checked my logs thoroughly and have no record of deploying it.

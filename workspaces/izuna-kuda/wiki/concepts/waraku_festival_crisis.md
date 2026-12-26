@@ -9,9 +9,3 @@ Before heading north to Ebisu, my lord handed our club a secret order: guard Niy
 Then the crowd burst out laughing at some goofy horned lion-cat, and an unbelievable surge of power flooded through Izuna! Suddenly all three of us could zip around fast enough to strike the spirits head-on, right up until it faded away afterward. President said she likes us better as our ordinary selves because a ninja's real strength is her bonds - though Izuna still wants to try sprinting across wet paper screens like the 77 Wandering Ninjas someday!
 
 As for the Ayame people saw attacking, that was a Nature's Beauty fake. Bad people tricked Izuna into nearly ruining a festival back when Izuna had nobody to confide in, so Izuna knows those dirty tricks. President Ayame would never do something like that with Nagusa beside her!
-
-## Notes
-
-- 2026-11-01 (seen it, sure): My lord secretly ordered our club to guard Niya; we watched Ayame's shadow ambush her without jumping in, then found her captured where she refused rescue and sent word to Kaho to keep the festival going.
-- 2026-11-01 (read it, sure): Both the Yin-Yang Club and the Hyakkaryouran confirmed the attacking Ayame was a Nature's Beauty fake.
-- 2026-11-01 (told by sensei, sure): My lord invited all three of us over to watch *The Lonely 77 Wandering Ninjas* in SCHALE's theater room!

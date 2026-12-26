@@ -19,13 +19,6 @@ could've deflected that shot even if I'd tried, because my tank was bone dry.
 Of course Sensei ignored doctor's orders, marched straight back into the
 crossfire, and pulled Trinity, Gehenna, and Abydos together to finish it.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): Blocking a disaster that massive drains almost
-  everything I have - I learned my exact ceiling that afternoon.
-- 2026-11-01 (seen it, sure): Nobody at the ceremony figured out how Sensei
-  walked out of a caved-in cathedral, and Sensei never breathed a word of it.
-
 ## Open threads
 
 - Build up way more reserve strength so there's plenty left for the second hit

@@ -1,8 +1,7 @@
 {
   "style": "high, bright",
   "recording": {
-    "source": "recording",
-    "file": "Umika_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

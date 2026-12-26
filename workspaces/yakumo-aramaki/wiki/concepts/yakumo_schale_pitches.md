@@ -14,11 +14,3 @@ the sheer joy of seeing where a scenario could go whether it pans out or not,
 and that around money you exaggerate within reason without outright lying.
 Sensei asked if that tactic had ever actually worked, and well, there's always
 a first time!
-
-## Notes
-
-- 2026-11-01 (seen it, sure): Schale sits in a neutral zone where no academy
-  holds sovereignty, making it the ideal amplifier for Red Winter's quiet voice.
-- 2026-11-01 (seen it, sure): Schale's extrajudicial authority is strictly for
-  emergencies, though I did try floating "for the common good" as a helpful
-  category.

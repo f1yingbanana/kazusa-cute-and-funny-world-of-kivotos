@@ -16,17 +16,6 @@ of her, which I wouldn't say in front of Meru.
 At the Luna convention I knew Meru wouldn't finish a volume without her, and I
 said so. I was right, and it gave me no pleasure.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): She and Meru fell out over "Luna" and made it up
-  by writing Volume 22 together. I judged it myself.
-- 2026-11-01 (seen it, sure): She had no time to edit Meru's hurried book, and
-  it showed. I gave it a star and a half.
-- 2026-11-01 (seen it, sure): She talked Meru into the nine-to-one deal when
-  the Front was starving.
-- 2026-11-01 (told by sensei, think so): She knows Meru owes Yakumo a
-  manuscript.
-
 ## Open threads
 
 - Next year's Luna convention. She and Meru are members now.

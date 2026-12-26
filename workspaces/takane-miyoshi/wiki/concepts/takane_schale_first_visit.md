@@ -13,10 +13,3 @@ cultural critique along with a firm warning to skip Meruri's pages, declared
 that I had already uncovered two truths - that those gifts clearly carry weight,
 and that Sensei has something to hide - and invited Sensei to watch an ice
 hockey match with me.
-
-## Notes
-
-- 2026-11-01 (seen it, sure): I spotted a book tucked under Sensei's desk and
-  was told, with striking urgency, that I was not allowed to read it.
-- 2026-11-01 (my guess, suspect): I have my own suspicion about what Sensei is
-  hiding from the students, though I have kept my conclusions to myself.

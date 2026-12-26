@@ -18,14 +18,6 @@ One of these days I want to offer Sensei something real instead of telescope sna
 ## Notes
 
 - 2026-11-01 (always known, sure): Sensei's favorite bath bomb is the Futsu Futsu Company lavender fizzy one from the general store, which I only know because I happened to watch them buy it, along with their usual bath time and preferred water temperature! ...P-please forget I wrote that!
-- 2026-11-01 (seen it, sure): Even knowing I watch through my telescope, Sensei has never once yelled at me to stop and just keeps forgiving me anyway.
-- 2026-11-01 (seen it, sure): I accidentally blurted out at the resort entrance that I use "bath maintenance" as cover to peek through my telescope, and Sensei STILL trusted me enough to visit the private bath!
-- 2026-11-01 (seen it, sure): After catching Meru sketching Sensei in the private bath and beating her for the pages, I let her walk in exchange for her drawing of Sensei plus future poses, so long as nothing ever traces back to Red Winter.
-- 2026-11-01 (my guess, suspect): Right after Sensei caught me on that rooftop across from SCHALE, my detention in Spec Ops mysteriously got extended! I'm pretty sure Sensei tipped off the Office to watch me closer, and okay, maybe I'm just a tiny bit sulky about it!
-- 2026-11-01 (seen it, sure): When I worried about sneaking onto the SCHALE rooftop after hours for the meteor shower, Sensei told me to leave Rin to them!
-- 2026-11-01 (seen it, sure): For Valentine's Day all I could scrape together were raw cacao beans, and Sensei actually chewed one without complaining while I apologized for being a total disappointment!
-- 2026-11-01 (seen it, sure): During the Ivan Kupala coup Sensei gave Cherino a piggyback ride for nearly an hour! I have NEVER been so wildly jealous of that tiny tyrant!
-
 ## Open threads
 
 - Show Sensei a truly stunning sight shoulder to shoulder someday instead of only texting photos on [[momotalk]]!

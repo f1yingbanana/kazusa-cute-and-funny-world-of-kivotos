@@ -25,12 +25,6 @@ She also writes. Fuyu spilled it in the park, and Ritsu calls Miyo her favorite 
 
 She always seems to know exactly where I am, popping up with shortcuts to whatever building I'm heading toward and joking that my nightmares are karma for not calling her enough - a joke I only half-believe. She keeps promising "just one more job," and I worry what happens when she finally runs out of excuses, or when the Cartel refuses to let her step down.
 
-## Notes
-
-- 2026-11-01 (event/art-for-whom-art-forgery-and-the-pursuit-of-beauty, sure): Miyo writes romance fiction; Fuyu told me over cake in the park, and Ritsu swears Miyo is her favorite author.
-- 2026-11-01 (event/art-for-whom-art-forgery-and-the-pursuit-of-beauty, sure): She genuinely wants the Cartel disbanded.
-- 2026-11-01 (relationship story, sure): She believes crime is her only real talent, and I flat-out disagreed with her.
-
 ## Open threads
 
 - Getting to read the ending of her novel on purpose instead of catching it through a lounge doorway.

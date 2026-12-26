@@ -1,8 +1,7 @@
 {
   "style": "expressive, husky voice",
   "recording": {
-    "source": "recording",
-    "file": "Renge_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

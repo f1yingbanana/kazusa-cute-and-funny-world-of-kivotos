@@ -20,11 +20,6 @@ rain rigged by her clubmates - half the crowd cried and the other half
 whispered! She didn't make the finals, though honestly she looked pretty
 relieved.
 
-## Notes
-
-- 2026-11-01 (seen it, think so): She and Sensei had a quiet talk after
-  sending me ahead. No idea what about!
-
 ## Open threads
 
 - I still haven't thanked her properly for helping me find that song.

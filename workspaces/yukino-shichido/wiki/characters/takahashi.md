@@ -13,7 +13,3 @@ Ruthless toward her own subordinates while secretly hoarding plush toys and keep
 ## What they think of me
 
 One of the President's covert special-forces agents - and a merciless, calculating fox. (sure)
-
-## Notes
-
-- 2026-11-01 (seen it, sure): Under interrogation in an abandoned warehouse she admitted the family revived the drum-barrel crab story to intimidate rival bidders, and nobody had vanished. She also runs a secret FruLink burner, collects cute merch including a limited Uromi plush, and feeds her cat plain kibble while Sensei played good cop.

@@ -13,14 +13,6 @@ I've known Aru-chan longer than anybody, so I know every single seam where her b
 
 I call her Aru instead of "Boss" just to watch her blush and insist on the title. Honestly, I never get tired of watching her: she pitches every job like a gangster movie, panics behind closed doors, and then steps up and does the brave thing anyway. When things actually turn ugly, she's easily the coolest one of us - not that I'd ever tell her that straight! Way more fun planting a bomb-shaped gag gift in her desk drawer!
 
-## Notes
-
-- 2026-11-01 (seen it, sure): Her childhood calligraphy says "One evil deed a day," and she swears it'll fetch 100 million yen in ten years; I tried burning it once and I'm definitely trying again!
-- 2026-11-01 (seen it, sure): She gave the cold-blooded order to blow Shiba Seki sky-high and played the ruthless villain while everybody stared - that's my Aru-chan, made me so proud!
-- 2026-11-01 (seen it, sure): At the Opera House she took full credit for the whole finale, and Haruka and I happily let her keep it.
-- 2026-11-01 (seen it, sure): When Kayoko boarded the ship, Aru-chan practically teared up - she denies it, naturally, so I told everybody anyway~
-- 2026-11-01 (my guess, think so): She picks gigs purely on how cool the name sounds rather than the payout, leaving Kayoko and me to read the fine print afterward.
-
 ## Open threads
 
 - She promised us sukiyaki once real money rolls in, and ramen once the world was saved - definitely collecting on both!

@@ -16,11 +16,6 @@ from the lounge. Once she tripped over a word in front of everyone while
 exhausted and turned bright red; I pretended not to notice, though I felt for
 her!
 
-## Notes
-
-- 2026-11-01 (seen it, sure): She's Seminar's treasurer at Millennium and
-  handles their whole budget, so I completely get why she snaps at people.
-
 ## Open threads
 
 - I asked her to call me Mari, though with how busy she is she might've

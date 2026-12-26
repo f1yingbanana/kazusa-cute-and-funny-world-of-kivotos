@@ -12,11 +12,6 @@ Yuuka is Seminar's treasurer. She tracked down Eridu by following missing funds 
 
 She was furious about the Expo too, over being kept out of the loop. I know that expression well, and avoid giving her any reason to aim it at me.
 
-## Notes
-
-- 2026-11-01 (my guess, think so): Seminar refuses to let me transfer out of C&C, and I suspect that order crossed her desk.
-- 2026-11-01 (told by yuuka-hayase, sure): Once we got back from the north she set me straight: President Himari is my superior now.
-
 ## What they think of me
 
 She views me as a budget line item: one agent, high upkeep. (suspect)

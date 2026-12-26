@@ -9,5 +9,4 @@ Veritas is undeniably talented, and that's precisely the problem. They broke Him
 ## Notes
 
 - 2026-11-01 (always known, sure): Right after physical exams, someone breached the student records server, altered my weight to 100 kg, and leaked the entire student folder online until half of Millennium saw it. It is completely forged, I said so publicly, and I *will* catch whoever did it!
-- 2026-11-01 (my guess, suspect): Whoever pulled that prank knew our server inside out - which puts Veritas right near the top of my suspect list, even if I don't have airtight proof yet (and the Game Development Department had motive too).
 - 2026-11-01 (always known, sure): Officially, Seminar still doesn't recognize Veritas as a sanctioned club, no matter how useful they occasionally make themselves.

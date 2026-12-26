@@ -11,11 +11,6 @@ learned: always known
 
 Mine Aomori of the Remedial Knights cornered me at a building gate on Valentine's Day after marching straight through every single trap I'd laid along the road. Lifting that enormous shield of hers, she asked with impeccable manners why I was tearing the district apart. For once I gave a straight answer: it was the day meant for confessing one's heart, I wanted to speak to one single person, and I'd flatten anyone blocking my path. To my utter astonishment, she declared she had no business standing between a maiden and her confession, and stepped right aside! I haven't forgotten that moment, mostly because I still don't know what to make of somebody letting me pass.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): She promised to come "remediate" me once the holiday ended, and she meant it with such earnest kindness that it's somehow even more unsettling.
-- 2026-11-01 (seen it, sure): Serina and Hanae stood right behind her and heard every word I said at the gate.
-
 ## Open threads
 
 - Mine swore she'd track me down after Valentine's Day, and everyone says she never breaks her word; I still haven't decided how to greet her when she shows up.

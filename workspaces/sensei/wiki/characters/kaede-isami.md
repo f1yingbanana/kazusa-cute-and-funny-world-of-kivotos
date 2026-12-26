@@ -44,12 +44,6 @@ haven't brought it up and hope I won't need to.
   alone. During the Valentine patrol she couldn't chip the chocolate fossils
   out of a block intact and assembled an "Ultimate Chocosaur" out of the
   pieces instead.
-- 2026-11-01 (was there, sure): She was at the Lantern Festival when Nagusa
-  told us what happened to Ayame, and again when Shuro's tome exposed
-  Nagusa's fear, though she hasn't mentioned either since.
-- 2026-11-01 (was there, sure): On Gehenna's field trip she knew - along with
-  Umika, Pina and Tsubaki - that the ritual date had been moved up while the
-  Gehenna students had no idea.
 - 2026-11-01 (always known, sure): She lost to the Ninjutsu Research Club as
   the Trick House's fourth gatekeeper, then rode out inside Iroha's tank.
 

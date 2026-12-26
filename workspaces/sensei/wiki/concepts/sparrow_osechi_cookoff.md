@@ -16,34 +16,6 @@ only distributor around, was choking out independents with high prices while
 discounting its own franchises, and its helmeted gangsters were leaning on
 Sparrow to pack up.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): Fuuka found Sparrow's kitchen spotless and
-  Nyao's produce dismal, so she got [[gehenna_chirp_supermarket|Chirp Supermarket]]
-  to supply Sparrow on her word and mine, and coached the owner on technique.
-- 2026-11-01 (seen it, sure): Those gangsters were Nyao's enforcers and
-  logistics crew. [[kan-nyaomoto|Kan Nyaomoto]], "Chairman Nyao", cuts corners
-  with low-grade stock and buries it under synthetic seasoning.
-- 2026-11-01 (seen it, sure): The cooking itself was solid; pricing was the
-  bottleneck. I suggested leaning into quantity and quality, and Haruna put
-  together a set menu plus a regulars' menu.
-- 2026-11-01 (seen it, sure): At [[gehenna_nyao_foods|Nyao's HQ]] Haruna
-  accepted an osechi cook-off before the Merchants Guild without consulting
-  Fuuka, then turned around and apologised to her properly, which I'd never
-  seen her do before.
-- 2026-11-01 (seen it, sure): Nyao sent the street's ingredients back
-  ruined. Fuuka worked herself into the ground, and Haruna and I found her
-  up on the School Lunch Club's roof worrying the gangsters would lose their
-  jobs if we beat them. I told Haruna she understands Fuuka better than I
-  do, and she talked Fuuka back downstairs.
-- 2026-11-01 (seen it, sure): Sparrow turned out all hundred stacks and won
-  by a landslide live on [[shinon-kawaru|Shinon]]'s broadcast. Nyaomoto
-  sicced his gang on us, lost that too, and bolted.
-- 2026-11-01 (seen it, sure): The owner offered the gangsters part-time
-  shifts. I told him correcting beats punishing, and I meant it.
-- 2026-11-01 (seen it, sure): At the celebration afterward Juri's grilled
-  snapper came back to life, and the Society opened fire on it.
-
 ## Open threads
 
 - Nyaomoto swore he'd be back, and the public still views Nyao as a friendly

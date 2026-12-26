@@ -20,8 +20,3 @@ When we reached the campus it was locked up for the holiday, and somehow the
 quiet felt completely normal. Sensei said they'd learned things about me that
 only the two of us know. *Just Sensei and me,* I thought - and then we walked
 back together.
-
-## Notes
-
-- 2026-11-01 (seen it, sure): Only Sensei knows about the shortcut and the
-  humming. None of that's going in a report.

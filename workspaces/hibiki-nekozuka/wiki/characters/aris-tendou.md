@@ -20,8 +20,6 @@ in. Started keeping a list of what that gun does to roofs.
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): Picked up a 140-kilogram railgun without breaking a sweat on the first try.
-- 2026-11-01 (seen it, sure): During the raid she fired from offstage and dropped Asuna plus half the bots. Later Rio took her to Eridu, so we went after her.
 - 2026-11-01 (always known, sure): The strap and grips I rigged are still on Supernova. I check them regularly.
 
 ## Open threads

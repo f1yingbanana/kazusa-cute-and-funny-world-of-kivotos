@@ -9,4 +9,3 @@ Seminar ran the Millennium Expo on a shortened timeline with too few hands, leav
 ## Notes
 
 - 2026-11-01 (always known, sure): Mid-Expo, word arrived from Rio - from wherever she was hiding - that someone had altered files inside the Data Center, though without naming a culprit.
-- 2026-11-01 (my guess, suspect): Data rewriting itself at Millennium usually has a codebreaker's fingerprints on it, even if I don't have hard proof on file yet.

@@ -10,7 +10,6 @@ When the real crisis broke, Director Kanna was on "community service" with us, a
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): Sensei arrived at Kousagi Station alongside RABBIT Platoon and headed below.
 - 2026-11-01 (always known, sure): Under Article 32, Paragraph 1, the Public Safety Bureau has full authority to arrest anyone interfering with public transport.
 - 2026-11-01 (always known, sure): Director Kanna was publicly credited afterward and reinstated early!
 - 2026-11-01 (always known, think so): RABBIT now has permission to stay right where they are in Kousagi Park.

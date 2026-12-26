@@ -20,8 +20,6 @@ On my day off I went to visit her at the Corrections Bureau. Held alone with no 
 - 2026-11-01 (always known, sure): She accepted Kaiser's money, and RABBIT arrested her on charges of terror conspiracy, bribery, and selling council data.
 - 2026-11-01 (always known, sure): The "students in unfamiliar uniforms" carrying out her coup were FOX Platoon acting on her promise to revive SRT - a fact the council keeps off the public record.
 - 2026-11-01 (always known, sure): Both Sensei's role in her arrest and the council's quiet appeal to RABBIT remain strictly internal, since relying on an academy we shuttered is politically delicate.
-- 2026-11-01 (seen it, sure): Inside Special Camp A-Wing she's kept isolated from FOX in near-solitary with little news and no visitors; she admitted to feeling lonely right before boasting about staging another coup.
-
 ## Open threads
 
 - Her pending chess rematch, alongside her upcoming trial.

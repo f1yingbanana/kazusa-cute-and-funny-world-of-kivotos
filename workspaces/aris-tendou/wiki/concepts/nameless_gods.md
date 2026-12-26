@@ -23,9 +23,3 @@ princess.
   dormant beneath Millennium whom Rio labeled princess of the Nameless Gods,
   while Kei began as Key, the hostile program tasked with guiding the princess
   to her throne - before Kei gained her own name and body.
-- 2026-11-01 (seen it, sure): When Kei and Aris join hands, they channel the
-  Nameless Gods' power to reshape matter out of nothing, which Aris happily
-  uses to craft gifts for friends.
-- 2026-11-01 (my guess, suspect): The nameless priests probably remain furious
-  that their princess refused to come home, and Aris has zero intention of
-  visiting.

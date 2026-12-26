@@ -13,4 +13,3 @@ I asked Sensei whether, if the world's final moment came right then, I could be 
 - 2026-11-01 (always known, sure): I warned Sensei the others might wake up and see us. Nobody woke.
 - 2026-11-01 (always known, sure): Afterward I texted Sensei that I haven't dropped the world's-final-moment request, and to remember that the perfect maid and recon agent will be standing right there.
 - 2026-11-01 (always known, sure): I've already decided what I'll do if the world ever ends, and I'm keeping it to myself. A secret or two never hurts.
-- 2026-11-01 (seen it, sure): On another patrol, three metal animals - equal parts cat, puppy, and lamb - charged the ship and rolled over for belly rubs. I nearly fainted, then logged them as repelled.

@@ -17,15 +17,6 @@ Pretty sure Sensei works way too much, which is why I drop by to drag them out t
 ## Notes
 
 - 2026-11-01 (always known, sure): Kept me on Student Rep duty until nightfall after the boulder incident - "a journey of paperwork", definitely not my favorite adventure.
-- 2026-11-01 (saw it, sure): My carved boulder still sits right in SCHALE's front yard because Sensei said people walking past ought to see it!
-- 2026-11-01 (saw it, sure): Stopped me from breaking their office window because it's bulletproof and crazy expensive. Noted!
-- 2026-11-01 (saw it, sure): Wore the fresh shirt my Fashion friend made and looked great in it, except it clashed with their pants and shoes, so we've gotta shop for the rest!
-- 2026-11-01 (saw it, sure): Got cornered by a super pushy shop clerk right by the Black Market entrance until I rescued them and told them to always bring me somewhere new.
-- 2026-11-01 (saw it, sure): Only Sensei and I know about the hidden cistern! I pried the bars off a little wall door, we crawled down the tunnel, and we sat cooling our feet in the water.
-- 2026-11-01 (told by Sensei, sure): Shadowed the Cartel for a day from the sidelines, brought us cake, and never reported us, though they stamped "Denied" on helping smuggle food.
-- 2026-11-01 (told by Sensei, sure): Knows Thiefster and called her one of their own students.
-- 2026-11-01 (heard it, doubt it): There's a rumor around Wild Hunt that Sensei once sprinted naked across a field holding a tablet. I'd totally race them!
-
 ## Open threads
 
 - Go hang out in our secret cistern again!

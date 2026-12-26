@@ -19,7 +19,3 @@ When the Ark broke up, Sensei gave up the last escape to catch me as I fell. Aro
 - 2026-11-01 (always known, sure): Their Shiroko told me to shut my lying mouth when I claimed she would end worlds, and she meant it.
 - 2026-11-01 (always known, sure): Rin and a weapon forged from Aris's sword finished Phrenapates.
 - 2026-11-01 (always known, sure): Afterward, on a forest road at night, Shiroko gave me her mask ([[shiroko-sunaookami]]).
-- 2026-11-01 (seen it, sure): On that road Shiroko and I talked about going cycling one day before I went off on my own; only Sensei, Shiroko, Arona, and Plana know where.
-- 2026-11-01 (seen it, sure): In the Throne I spilled the whole story of how my world ended in front of all of them: the scarf, and the days ticking down as I lost everyone one by one with Sensei last.
-- 2026-11-01 (seen it, sure): Phrenapates was my Sensei, killed by me and turned into the Guide of Chroma by the nameless priests; Arona checked the Throne's readings and confirmed its body matched this Sensei's exactly.
-- 2026-11-01 (seen it, sure): Sensei drew the Adult Card in the Throne against Phrenapates's own ([[adult_card]]).

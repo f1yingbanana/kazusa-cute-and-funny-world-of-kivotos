@@ -16,8 +16,6 @@ Of course, she teases me mercilessly - I completely lose my composure whenever s
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): She summoned the Sisterhood under our pact the night Arius struck and took command while I was incapacitated.
-- 2026-11-01 (seen it, sure): She and Sensei gave me a suspiciously tidy report about the island, claiming she only went there on a whim.
 - 2026-11-01 (always known, think so): She purposely fails exams so she can remain in the Make-Up Work Club.
 
 ## Open threads

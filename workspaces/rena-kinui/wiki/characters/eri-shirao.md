@@ -16,9 +16,6 @@ She started the club, cooks up every reckless "operation," lectures anyone who s
 ## Notes
 
 - 2026-11-01 (always known, sure): She's always the one dragging us into ghost tours, rituals, and "operations," and the second I tell her no she tries to pull tarot cards on me instead.
-- 2026-11-01 (told by eri-shirao, sure): Up in the attic she admitted she's failing her classes and feels outclassed by the other painters, which is why she turned to the occult hoping to paint something on par with the Portrait of Genesis; I stayed quiet and kept it to myself.
-- 2026-11-01 (seen it, sure): Around her own classmates she gets super awkward - when they invited her for tea she panicked and offered them a tarot reading instead.
-- 2026-11-01 (seen it, think so): Those canvases stacked under black cloth in the corner are her old paintings, kept around so she remembers where she started.
 - 2026-11-01 (always known, sure): She insists on calling Sensei "Master."
 
 ## Open threads

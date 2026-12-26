@@ -1,7 +1,6 @@
 {
   "recording": {
-    "source": "recording",
-    "file": "Eimi_Lobby_4.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

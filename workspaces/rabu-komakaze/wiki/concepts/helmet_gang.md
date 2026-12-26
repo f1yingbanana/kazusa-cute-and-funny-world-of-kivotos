@@ -10,11 +10,6 @@ Every Helmet Gang crew runs its own turf under its own name. Mine is Splash; the
 
 I take HQ work when the money's decent and ignore it when it stinks; we get hired on as muscle, security, and extra guns, and I'd always rather guard a place than rob it.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): HQ invited me to the Grand Alliance beach party while deliberately leaving my two officers off the list - and there's no way I'd ever be the kind of captain who ditches her crew to party solo, so HQ hasn't gotten a polite reply from me since.
-- 2026-11-01 (my guess, suspect): Whoever typed up that guest list knew damn well what they were doing.
-
 ## What they think of me
 
 HQ probably writes me off as just one loud captain among dozens. (think so)

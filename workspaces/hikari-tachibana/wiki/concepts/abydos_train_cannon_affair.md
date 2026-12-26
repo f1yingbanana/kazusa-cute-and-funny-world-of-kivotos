@@ -32,19 +32,6 @@ the crash hit, then kinda sad. The Train Cannon was still a train, y'know?
 Did it anyway. Found the Overseer lying flat on top, asleep or knocked out, no
 idea which. At dawn we walked the wrecked line calling for her.
 
-## Notes
-
-- 2026-11-01 (was there, sure): The Overseer started the cannon train and
-  rode down the line out cold on it until we stopped it.
-- 2026-11-01 (was there, sure): Offered our bullet train to the Task Force
-  for the Valley run. Mostly just wanted to drive real fast!
-- 2026-11-01 (was there, sure): Kaiser PMC soldiers gave me tea and zero
-  cookies. Counting that as half credit.
-- 2026-11-01 (was there, think so): Hoshino went to the Valley alone and the
-  cannon was her business. Didn't get all of it, didn't need to just to drive.
-- 2026-11-01 (overheard, sure): The Nephthys guy shouted out what Suou was
-  to Nephthys. Put it on my page about her - not for repeating.
-
 ## Open threads
 
 - Where was the Overseer even taking that train? No idea. She's back at her

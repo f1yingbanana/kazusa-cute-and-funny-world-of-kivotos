@@ -17,9 +17,6 @@ She only calls herself president when cornered and apologizes right after. Even 
 ## Notes
 
 - 2026-11-01 (always known, sure): Secretly writes romance novels. Fuyu and I know, and Fuyu spilled it to Sensei in the park, while Hiromi, the Council, and almost everyone else at Wild Hunt have no idea.
-- 2026-11-01 (told by Miyo, sure): Wants a Cutey Berry 87 typewriter more than anything and can't afford it, which is why she agreed to the Veronica job.
-- 2026-11-01 (saw it, sure): Feels awful about helping Thiefster against her friend Hiromi after Hiromi secretly showed her the calling card for help and Miyo solved it without telling her back.
-- 2026-11-01 (saw it, sure): Me calling the fake painting "pretty" sparked her whole wager idea - she told us at the dessert cafe afterward!
 - 2026-11-01 (always known, think so): Swears every job is her last and then signs on for the next one, though she almost blurted out "disband" at the cafe.
 
 ## Open threads

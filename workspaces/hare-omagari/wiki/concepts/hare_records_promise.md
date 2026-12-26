@@ -9,7 +9,3 @@ disabled security drones manually by hand so I could honestly say I hadn't
 touched a terminal. Granted, the promise develops a few loopholes whenever
 something genuinely unfair pops up - though the real reason I stick to it is
 knowing Chihiro beat me fair and square.
-
-## Notes
-
-- 2026-11-01 (seen it, sure): Maki never promised anything. Honestly think somebody should make her.

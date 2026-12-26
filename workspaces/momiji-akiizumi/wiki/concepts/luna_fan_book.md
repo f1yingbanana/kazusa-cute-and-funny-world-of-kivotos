@@ -28,20 +28,3 @@ one of them! At the convention Yakumo asked to borrow Meru's volume for a film,
 we fought off the Secretariat again, and then Takane read it and called it a
 modern classic. Meru and I are official Luna Club members now, with an invite
 to next year's convention!
-
-## Notes
-
-- 2026-11-01 (seen it, sure): Tomoe and Marina admitted out in the snow that
-  Yakumo tipped off the Secretariat about our volume, which is how they knew to
-  ambush us on the mountain road with medals and demands to write President
-  Cherino into the story.
-- 2026-11-01 (told by Meru, sure): Meru signed a contract with Yakumo for the
-  convention clue, owing the Publishing Department a future manuscript with her
-  tablet and pen forfeit if she fails. Sensei offered an interview instead and
-  Yakumo said their price would be settled later. I didn't find out until
-  Yakumo showed up at the convention, and I was really mad Meru kept it from
-  me.
-- 2026-11-01 (seen it, sure): Yakumo swore she'd come back with an offer Meru
-  can't refuse.
-- 2026-11-01 (seen it, sure): On the walk home Meru and I were already arguing
-  again, and Sensei smiled and called it a peaceful day.

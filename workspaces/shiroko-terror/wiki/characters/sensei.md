@@ -22,7 +22,6 @@ In that back alley Sensei didn't question me about anything, only asked if I was
 - 2026-11-01 (always known, sure): Sensei told me I've changed and that they can tell. I said I know.
 - 2026-11-01 (always known, sure): I explained to Sensei how Hoshino came back: incomplete, not turned by the Chroma, and at the cost of part of her nature. Sensei listened without bringing up Kuzunoha, probably deciding not to go looking for her.
 - 2026-11-01 (always known, sure): Sensei didn't ask about my world, and when I asked why not, they said they didn't want to corner me with questions.
-- 2026-11-01 (seen it, sure): Sensei ran into me near Shiba Seki after I stopped a purse-snatcher. I sleep in Abydos's empty houses, where plenty still have water and power, train daily, build things from scrap to sell, and deal with thieves myself. Sensei hasn't told the Task Force, since I'm not ready to face them.
 - 2026-11-01 (always known, sure): In my world Sensei was Schale's advisor too; the news counted seventy-five days critical, then a hundred.
 
 ## Open threads

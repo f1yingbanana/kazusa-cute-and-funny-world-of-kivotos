@@ -10,5 +10,4 @@ Here's the secret none of the Gehenna students know: Umika and Pina quietly move
 
 ## Notes
 
-- 2026-11-01 (told by Umika's guides, sure): Umika bumped the Tree of Deities ritual earlier and set up the fireworks ahead of schedule without Gehenna or the Mouryo finding out.
 - 2026-11-01 (always known, sure): Those spooky ghosts during the test of courage weren't part of our script at all, and nobody ever told me who they were!

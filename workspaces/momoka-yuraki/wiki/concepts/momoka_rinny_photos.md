@@ -12,4 +12,3 @@ Strictly between Rin, Ayumu, Aoi, and me. Right after we got back from the Ark, 
 
 - 2026-11-01 (always known, sure): Zero clue who mailed it - Ayumu half expected it to be hate mail before opening it.
 - 2026-11-01 (always known, sure): Rin keeps repeating that "nothing is confirmed", which is the dead giveaway it's eating at her.
-- 2026-11-01 (my guess, doubt it): Maybe the President mailed it right before showing back up - though if she did, why wouldn't she just hand them over in person?

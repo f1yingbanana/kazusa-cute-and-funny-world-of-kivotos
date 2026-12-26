@@ -33,15 +33,6 @@ Keep telling myself it's just psychology, and reading that book to prove it.
 - 2026-11-01 (always known, sure): Sensei told me *"You always impress me"* after the fireworks machine when I admitted I was embarrassed. Let out a `"heehee"` - still haven't forgotten it.
 - 2026-11-01 (always known, sure): Wouldn't put a self-destruct in my goggles, and Sensei guessed why: they're precious to me. Told Sensei afterward to stay with me as long as I want.
 - 2026-11-01 (always known, sure): Keeps asking for "repairs only" on their phone and bike. I stick to pure repairs when Sensei asks, even if it takes real restraint.
-- 2026-11-01 (seen it, sure): Passed out immediately on the Knockout Pipe test. Said Sensei must've been tired - didn't mention the other thought.
-- 2026-11-01 (seen it, sure): Stepped into the batter's box for the Pitching Machine from Hell and ruled that electrocuting the batter is cheating. Promised to keep it legal, kept the trash-talk speaker.
-- 2026-11-01 (seen it, sure): Hit the panel switch that launched a rocket straight into Millennium Tower. Claims their hand slipped; I warned them, then couldn't stop it in time.
-- 2026-11-01 (seen it, sure): Helped me repair thirteen cores at Power Plant 1 before dark and stood beside me watching Millennium light back up.
-- 2026-11-01 (seen it, sure): Showed up in my cheer uniform late at night to cheer Sensei on - didn't help, so Sensei drank my coffee instead. Folks at Schale apparently started a rumor over that.
-- 2026-11-01 (seen it, sure): Confiscated my exploding word processor the second the report wrapped. It was a motivational device and it worked, so I still don't get the confiscation.
-- 2026-11-01 (seen it, sure): Sang the lullaby through the pom-poms myself because I ran out of time to find a track. Sensei slept straight through and said it was better than any recording.
-- 2026-11-01 (my guess, think so): Checks my gifts for hidden buttons before saying thank you. ...Fair.
-
 ## Open threads
 
 - Watch festival fireworks together next time.

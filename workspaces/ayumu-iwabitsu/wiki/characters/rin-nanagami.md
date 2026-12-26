@@ -24,8 +24,6 @@ Lately she keeps asking whether the President looks different somehow. She doesn
 - 2026-11-01 (always known, sure): Kaya had her arrested over an alleged "secret letter" from the President; Rin was framed, plain and simple.
 - 2026-11-01 (always known, sure): Aoi literally had to confiscate her uniforms to force her onto a weekend off, so I covered her Trinity meeting for her.
 - 2026-11-01 (always known, think so): She hasn't had a real, uninterrupted night's sleep in ages.
-- 2026-11-01 (seen it, sure): I left the unsigned "To Rinny" envelope on her desk after the Ark, full of photographs and no letter; we looked through them together (see [[ayumu_to_rinny_envelope]]).
-
 ## Open threads
 
 - Make sure she actually takes her weekly day off without smuggling files home.

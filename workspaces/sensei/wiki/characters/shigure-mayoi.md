@@ -24,14 +24,6 @@ She's also ridiculously capable out in the wild: builds fires, forages, traps an
 - At the No. 227 Hot Spring Resort she ran the drinks and manju counter while Nodoka played hostess, pouring mors for the Labor Party, Marina, and me. I strongly suspect that mors had alcohol in it, even if I couldn't prove it.
 - One Valentine's Day she mixed me a chocolate cocktail with a piece of unsweetened chocolate dropped in at the end, and asked me to keep the recipe between us.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): At the end of our dinner she told me she doesn't need anything special, just stars in the dark and a drink with someone she cares about. That stayed with me for a long time.
-- 2026-11-01 (seen it, sure): She swore the mors in the hot-water bottle couldn't possibly have fermented in one day with no yeast or sugar, yet after finishing my cup I could smell the booze and definitely felt it.
-- 2026-11-01 (my guess, think so): She doesn't really believe she deserves the time I spend with her, so she turns it into a joke before either of us can say it out loud.
-- 2026-11-01 (seen it, sure): After the resort blew up, she was the very first one to locate an open-air bath that was still intact.
-- 2026-11-01 (seen it, sure): She wants me to let her know whenever I head to Red Winter so she can act as my guide - I keep forgetting to text ahead, and she never forgets to remind me.
-
 ## Open threads
 
 - Taking her and the whole Spec Ops crew out to dinner in town like I promised.

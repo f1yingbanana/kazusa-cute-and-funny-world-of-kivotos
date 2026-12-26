@@ -25,21 +25,6 @@ of data and supply they asked for, and sent Hina caffeine pills and digestive
 medicine. She even talked Cherino out of a pudding protest by praising her
 moustache. Her staff adore her, and watching her work, I can see why.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): She whispered to Momoka that she'd still get
-  her pastry samples, right after scolding her for queueing at a pop-up shop.
-- 2026-11-01 (seen it, sure): D.U. still suffers power and water cuts
-  because the Tower's rebuilt, yet only the old President understood its
-  system. Crowds keep demanding to know where she was, and Valkyrie warned us
-  the streets would stay busy.
-- 2026-11-01 (seen it, sure): She pulled FOX out of the Corrections Bureau
-  for a covert job and placed them under SCHALE since she can't back them in
-  public, pointing me to a disused server room in our basement to house them.
-  See [[mission_lore_pursuit|Mission Lore Pursuit]].
-- 2026-11-01 (told by rin-nanagami, sure): Rin takes one day off a week now,
-  saying any more would throw off her routine.
-
 ## Open threads
 
 - She isn't the President Rin and I remember. I keep that in the

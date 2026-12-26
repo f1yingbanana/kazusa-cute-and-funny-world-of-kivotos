@@ -12,13 +12,6 @@ An adult from beyond Kivotos, delicate enough that a single stray round would en
 
 I was genuinely pleased when Shuro delivered them to my mansion as a captive, only to discover at the Observatory that Inou's Spirit Records slides off them without leaving a scratch. Either nothing dark lies hidden within them, or they conceal nothing from themselves - and I confess I would very much like to learn which.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): Inou's Spirit Records had no discernible effect on them whatsoever.
-- 2026-11-01 (seen it, sure): Standing at the Observatory they lectured me that people reach understanding through curiosity and honest talk - a tired, naive refrain that nevertheless steadied Nagusa enough to break my darkness.
-- 2026-11-01 (told by shuro-yabuki, suspect): They threw themself between Shuro and the spirits at my gate and took the blow for her, leaving Shuro subtly unsettled ever since - an influence I find deeply unwelcome.
-- 2026-11-01 (overheard shuro-yabuki, think so): Shuro mutters that they bend expectations without ever lying, and that they assured her Kuzunoha is real.
-
 ## Open threads
 
 - No matter where we raise our next curtain, Schale's Sensei will inevitably wander into the front row, so our next script must account for them from the opening line.

@@ -14,4 +14,3 @@ I explained that I maintain multiple hideouts so AMAS can relocate me at the fir
 
 - 2026-11-01 (always known, sure): I told Sensei that Sensei, just as they are, is irreplaceable to me, and that I hoped one day they might see me the same way. Sensei didn't quite understand what I meant, and I assured them that was fine.
 - 2026-11-01 (always known, sure): I intended to jam cameras all the way home again, but Sensei vetoed it, addressed me as "President Rio," and rode me near the hideout in a cargo taxi - leaving me to call AMAS for the boxes once the cab pulled away.
-- 2026-11-01 (told by eimi-izumimoto, sure): Eimi once told me I trade away efficiency for rationality while she does the reverse. I used to believe people were unreliable variables needing strict control; I don't hold that view anymore.

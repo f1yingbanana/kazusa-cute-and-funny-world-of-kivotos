@@ -11,4 +11,3 @@ We were operating under Kaya's directives when Kaiser struck. While Kaiser held 
 ## Notes
 
 - 2026-11-01 (always known, think so): Never learned the full inventory of the President's basement belongings, only that Kaya's "secret letter" came from there.
-- 2026-11-01 (seen it, sure): Chief of Defense Kaya colluded with Kaiser to cripple Rin's emergency committee and dismantle SCHALE until the General knocked her out once Kaiser finished using her. FOX extracted her, and after the crisis she renewed her deal with the General for her coup.

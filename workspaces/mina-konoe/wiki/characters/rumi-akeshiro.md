@@ -18,21 +18,6 @@ Still, I'm naturally suspicious of anyone who cooks food this good. She also
 has some unspoken history with Madam and teases her like a little sister when
 nobody else is looking, though I keep my sunglasses down and stay out of it.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): She offered to shut the Promenade down by her own
-  hand if I proved they were behind the ginseng smuggling, and I haven't
-  forgotten that grit.
-- 2026-11-01 (seen it, sure): She cooked up the valley audit as a cover to make
-  Madam rest and roped Kanae in over the phone, admitting it openly in front of
-  me right after Madam left the room; I still went as bodyguard because Madam
-  needed it. See [[shanhaijing_valley_trip]].
-- 2026-11-01 (seen it, sure): Even after Tyke Syndrome shrunk her into a kid,
-  she recognized Madam in disguise right away, though I didn't know her well
-  enough then to pry.
-- 2026-11-01 (my guess, suspect): She and Madam go way back, and since neither
-  of them brings it up, I leave it alone.
-
 ## Open threads
 
 - Whether Genryumon and the Promenade can ever actually settle into a real

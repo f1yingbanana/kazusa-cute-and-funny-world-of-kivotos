@@ -12,8 +12,6 @@ ten more boxes during the crisis, which honestly kept me alive.
 ## Notes
 
 - 2026-11-01 (always known, sure): The campus store restocks the cold case by two in the morning.
-- 2026-11-01 (told by chihiro-kagami, sure): Chihiro insists it doesn't count as a real diet. Annoyingly, she's right.
-
 ## Open threads
 
 - Gamju-flavored Frenzy MAX - still not dropping that pitch.

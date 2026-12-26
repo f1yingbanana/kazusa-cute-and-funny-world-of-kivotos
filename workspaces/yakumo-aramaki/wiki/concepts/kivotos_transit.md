@@ -12,6 +12,4 @@ I travel from Red Winter it takes most of a morning.
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): I counted 32 lines at the central station in
-  Highlander on the D.U. trip with Sensei.
 - 2026-11-01 (always known, sure): Books move by rail, which is my excuse.

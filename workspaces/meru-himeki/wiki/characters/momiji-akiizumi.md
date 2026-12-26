@@ -36,20 +36,6 @@ way harder than I let on, and yeah, I'd be hopeless without her.
 
 - 2026-11-01 (always known, sure): She owns the first three volumes of "Luna"
   and cares about the series way more than I realized before our fight.
-- 2026-11-01 (seen it, sure): Her duplicate book orders got the Secretariat to
-  reject every library order for two months because she was hunting a limited
-  edition. Throwing that in her face during our fight was a cheap shot on my
-  part.
-- 2026-11-01 (seen it, sure): She's the one who keeps us from starving when the
-  club funding's late, and when she's really mad she goes scary-quiet instead
-  of yelling.
-- 2026-11-01 (told by Momiji, think so): She insists she's totally over the
-  manuscript critique and the fried pancake incident. Fine, yes, I ate her
-  fried pancake while I was on a deadline!
-- 2026-11-01 (seen it, sure): She only learned about my contract with Yakumo
-  after the fact at the convention, and she was way madder about being kept in
-  the dark than about the contract itself.
-
 ## Open threads
 
 - Next time she hands me something she wrote, dial the brutal honesty down a

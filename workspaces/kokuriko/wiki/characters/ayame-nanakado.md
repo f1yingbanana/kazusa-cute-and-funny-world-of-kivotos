@@ -14,10 +14,6 @@ Inside the dark of my tome I turned her gaze inward, and she folded gracefully, 
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): Out in the snowfield she told Nagusa plainly that she had never considered her a friend, without a single prompt from me.
-- 2026-11-01 (seen it, sure): Once Nagusa forced my tome shut, I told her Ayame waited atop the Tenshukaku, where Nagusa went and claimed victory.
-- 2026-11-01 (my guess, think so): Should she ever awaken after that duel, she will be neither the flower I gathered nor the smiling president they fondly recall.
-- 2026-11-01 (seen it, sure): She did not come to me broken by tricks; years of smiling while despising those around her drove her north for Kuzunoha's power until she found only rumors and accepted a tome with me. Her own council remained oblivious to her contempt until she spoke it straight to their faces in my cellar jail.
 - 2026-11-01 (always known, think so): Afterward the Yin-Yang Club and Hyakkaryouran assured the public that the Ayame seen during the attack was merely a Nature's Beauty illusion - a wonderfully tidy fiction they are welcome to keep.
 - 2026-11-01 (always known, suspect): The Yin-Yang Club's president sensed something brittle beneath Ayame's poise and let it pass, before Ayame's own shadow held her captive and laid the truth bare.
 - 2026-11-01 (always known, think so): Word reached me that she repeated in the mansion jail that she had never regarded Nagusa as a friend - twice spoken before the crybaby, and Ayame is not a girl who repeats what she does not mean.

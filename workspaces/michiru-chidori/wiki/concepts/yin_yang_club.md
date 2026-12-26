@@ -8,6 +8,4 @@ To regular students, the Yin-Yang Club is Hyakkiyako's glamorous public face: fe
 
 ## Notes
 
-- 2026-11-01 (told by kaho-kuwakami, sure): On the day the sky turned red they secretly sent us into the Great Snowfield to locate the missing Hyakkaryouran president, where we met Nagusa, carried Kuzunoha's scroll back for Sensei, and kept her location secret.
-- 2026-11-01 (told by niya-amachi, sure): Niya tapped me specifically because I'm the only third-year she trusts who still remembers the old Hyakkaryouran.
 - 2026-11-01 (always known, sure): They love lending out spare cameras and formal dresses on 9,999-year loans, and our club's hanging onto both!

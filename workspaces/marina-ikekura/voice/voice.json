@@ -1,8 +1,7 @@
 {
   "style": "low, firm, commanding voice with brisk clipped authority",
   "recording": {
-    "source": "recording",
-    "file": "Marina_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

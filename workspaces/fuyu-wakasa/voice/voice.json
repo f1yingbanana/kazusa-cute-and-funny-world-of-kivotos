@@ -1,8 +1,7 @@
 {
   "style": "poised, articulate, teasing voice with polite theatrical cadence",
   "recording": {
-    "source": "recording",
-    "file": "Fuyu_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

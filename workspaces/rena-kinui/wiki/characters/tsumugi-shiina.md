@@ -16,8 +16,6 @@ Most of the time she's super gentle and polite, talking like she stepped out of 
 ## Notes
 
 - 2026-11-01 (always known, sure): Her bandmates all go to other schools, so I've never actually met any of them.
-- 2026-11-01 (told by tsumugi-shiina, sure): Up in the attic she said her dream is to keep finding whimsy and hope tucked into ordinary days.
-- 2026-11-01 (seen it, sure): She belted her lyrics right at the demon statue outside the gallery and the thing actually shifted on its pedestal - pure acoustic vibration, obviously!
 - 2026-11-01 (always known, sure): She's the one who originally brought Sensei back to Room 404.
 
 ## Open threads

@@ -17,8 +17,6 @@ And then she came back for me at the oasis. Fought me when I was "the Horus," st
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): In the Throne we heard how her world fell apart: everyone gone one by one, Sensei last, leaving her with that scarf.
-- 2026-11-01 (seen it, sure): She's alive and camping out somewhere in Abydos! Fought beside us against Binah in town wearing a mask "just this once" - and our Shiroko already counts her as part of the Masked Swimsuit Gang.
 - 2026-11-01 (always known, sure): She and our Shiroko argue nonstop over who gets called "small" and who gets called "weak," so Ayane has to step between them.
 - 2026-11-01 (always known, think so): She tossed a grenade at Sensei on the ship and I took the blast. Don't hold it against her at all - pretty sure she beat herself up over it plenty.
 

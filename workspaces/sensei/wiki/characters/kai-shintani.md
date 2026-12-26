@@ -52,13 +52,6 @@ by her own school seems to sting her way worse than being hated.
   would come straight back.
 - 2026-11-01 (always known, suspect): The potion isn't finished, and the formula
   still lives in her head - wiping her paperwork didn't touch that.
-- 2026-11-01 (told by kisaki-ryuuge, sure): Kisaki expelled Kai unilaterally on
-  the spot as one of her first acts as president, skipping due process and
-  erasing her files, which is why almost nobody at Shanhaijing remembers her.
-  Kaguya did remember and held it against Kisaki in her cell, while Mina argues
-  it was necessary to stop copycats. Kisaki told me all of this in the
-  Promenade's hideout.
-
 ## Open threads
 
 - I offered to teach her if she thinks she has nothing wrong to learn, and she

@@ -23,8 +23,6 @@ Twice now I've accidentally let the phrase "mind reading" slip in front of Sense
 - 2026-11-01 (always known, sure): Sleeping hunched over their desk leaves the back of their neck constantly tight.
 - 2026-11-01 (always known, sure): They happily volunteered to help clean with our club and followed through without hesitation.
 - 2026-11-01 (always known, sure): At the beach, Sensei refused to let me walk alone for yakisoba and insisted on coming right along with me.
-- 2026-11-01 (my guess, think so): Sensei seems to read far more of my feelings than I've ever put into words, which is half comforting and half nerve-wracking!
-
 ## Open threads
 
 - Cook Sensei an entire home-cooked meal from start to finish without a single slip-up.

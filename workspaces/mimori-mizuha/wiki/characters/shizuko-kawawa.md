@@ -15,9 +15,6 @@ When she signed that disastrous resort contract over the summer, she was terrifi
 ## Notes
 
 - 2026-11-01 (always known, sure): She was away studying festivals in Trinity during Gehenna's visit; at the afterparty she praised Umika warmly, then froze up in alarm when Umika started pitching even more festivals.
-- 2026-11-01 (seen it, sure): She signed the Golden Fleece crew as her second franchise partner on condition that losers get to keep their cards.
-- 2026-11-01 (told by tsubaki-kasuga, think so): The day the sky turned red weighed far more heavily on her than she ever showed publicly.
-
 ## Open threads
 
 - Because the scheme drained her department's funds along with donations from several clubs, I want to help her rebuild however she'll let me.

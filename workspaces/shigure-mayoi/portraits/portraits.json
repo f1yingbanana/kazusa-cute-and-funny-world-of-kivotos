@@ -1,1 +1,170 @@
-{"size":[772,1536],"eyeline":0.175,"placement":{"":{"centre":0.352,"eyes":0.175,"scale":0.998},"yukata":{"centre":0.462,"eyes":0.141,"scale":0.96}}}
+{
+  "size": [
+    772,
+    1536
+  ],
+  "eyeline": 0.175,
+  "placement": {
+    "": {
+      "centre": 0.352,
+      "eyes": 0.175,
+      "scale": 0.998,
+      "sticker": [
+        114,
+        105,
+        315
+      ]
+    },
+    "yukata": {
+      "centre": 0.462,
+      "eyes": 0.141,
+      "scale": 0.96,
+      "sticker": [
+        341,
+        79,
+        266
+      ]
+    }
+  },
+  "patches": {
+    "neutral": {
+      "on": "neutral"
+    },
+    "content": {
+      "on": "neutral",
+      "at": [
+        200,
+        232
+      ]
+    },
+    "happy": {
+      "on": "neutral",
+      "at": [
+        200,
+        224
+      ]
+    },
+    "annoyed": {
+      "on": "neutral",
+      "at": [
+        208,
+        216
+      ]
+    },
+    "excited": {
+      "on": "neutral",
+      "at": [
+        208,
+        224
+      ]
+    },
+    "laughing": {
+      "on": "neutral",
+      "at": [
+        200,
+        224
+      ]
+    },
+    "sad": {
+      "on": "neutral",
+      "at": [
+        200,
+        224
+      ]
+    },
+    "sleepy": {
+      "on": "neutral",
+      "at": [
+        200,
+        232
+      ]
+    },
+    "stunned": {
+      "on": "neutral",
+      "at": [
+        208,
+        216
+      ]
+    },
+    "surprised": {
+      "on": "neutral",
+      "at": [
+        208,
+        248
+      ]
+    },
+    "worried": {
+      "on": "neutral",
+      "at": [
+        208,
+        224
+      ]
+    },
+    "yukata-neutral": {
+      "on": "yukata-neutral"
+    },
+    "yukata-content": {
+      "on": "yukata-neutral",
+      "at": [
+        400,
+        176
+      ]
+    },
+    "yukata-happy": {
+      "on": "yukata-neutral",
+      "at": [
+        464,
+        248
+      ]
+    },
+    "yukata-flustered": {
+      "on": "yukata-neutral",
+      "at": [
+        400,
+        168
+      ]
+    },
+    "yukata-laughing": {
+      "on": "yukata-neutral",
+      "at": [
+        400,
+        160
+      ]
+    },
+    "yukata-nervous": {
+      "on": "yukata-neutral",
+      "at": [
+        408,
+        176
+      ]
+    },
+    "yukata-sleepy": {
+      "on": "yukata-neutral",
+      "at": [
+        400,
+        176
+      ]
+    },
+    "yukata-smug": {
+      "on": "yukata-neutral",
+      "at": [
+        408,
+        168
+      ]
+    },
+    "yukata-surprised": {
+      "on": "yukata-neutral",
+      "at": [
+        464,
+        256
+      ]
+    },
+    "yukata-worried": {
+      "on": "yukata-neutral",
+      "at": [
+        400,
+        168
+      ]
+    }
+  }
+}

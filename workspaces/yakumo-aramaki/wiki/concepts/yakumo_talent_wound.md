@@ -12,10 +12,3 @@ books.
 
 Takane knows. She hinted at it, then said it to Sensei at the Old Library. I let
 it be said.
-
-## Notes
-
-- 2026-11-01 (did it myself, sure): At the Old Library I told Sensei that
-  culture lives on money and every work deserves one chance in the market.
-- 2026-11-01 (seen it, sure): I didn't call Sensei sooner, because I didn't want
-  to get in trouble. I said so at the Terrace.

@@ -21,8 +21,6 @@ loud.
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): She and the Great Leader tore right through the
-  front line against the Peking Opera Club while I handled the arrests.
 - 2026-11-01 (always known, sure): She's the one managing her president's wild
   moods day in and day out, and I know exactly how much energy that takes.
 

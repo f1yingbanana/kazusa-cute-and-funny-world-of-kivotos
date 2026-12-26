@@ -22,15 +22,6 @@ honestly there's nobody else I'd rather have standing there.
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): Over at the Plum Blossom Garden she cornered me
-  into promising a formal apology to the Promenade, and I bolted out of sheer
-  embarrassment even though she was right and I followed through.
-- 2026-11-01 (seen it, sure): On the night of the Tyke Syndrome outbreak we got
-  stuck defending the gate together till sunrise; both of us were running on
-  fumes and too stubborn to admit it, especially me.
-- 2026-11-01 (told by reijo-kayama, sure): She tipped us off that Genryumon's
-  hardliners were questioning Madam's legitimacy and thought the whole mess
-  belonged swept under the rug, which I completely agree with.
 - 2026-11-01 (always known, sure): She hates our gate inspections on Promenade
   deliveries, yet even she admits Shanhaijing needs Genryumon standing watch.
 

@@ -16,10 +16,3 @@ was Toki herself: she was silently handling all the legwork and stared at
 everyone because she did not know how to say thank you. Aris recruited Toki on
 the spot and refused to let her walk away solo, because Team Toki never
 abandons a party member!
-
-## Notes
-
-- 2026-11-01 (seen it, sure): Neru saw through the disguise from minute one
-  and held zero anger, even telling Toki "Good job" and apologizing.
-- 2026-11-01 (seen it, sure): The reward for recovering the stolen art
-  funded the club's next project while Seminar's budget sat near zero.

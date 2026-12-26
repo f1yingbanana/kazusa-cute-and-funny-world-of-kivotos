@@ -11,4 +11,3 @@ Earnest, overworked, and positively obsessed with confiscating caffeine, unautho
 ## Notes
 
 - 2026-11-01 (always known, think so): Extension 666 is the Council's actual secret hotline, though regular students treat it like a campus ghost story.
-- 2026-11-01 (seen it, sure): Extension 666 really connects straight to Communications Security - the rumor about dialing it and summoning a specialist is dead accurate. Council officers use it routinely, myself included.

@@ -13,10 +13,6 @@ during a power failure, the isolated system opens briefly to the outside, and
 her EMP pulse buys about six seconds. Veritas and Engineering barely speak - I
 know the drill - so Sensei had to play middleman to get us in the same room.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): Synced up her EMP with my hack to black out the tower during the contraband storage raid.
-
 ## Open threads
 
 - Whether Veritas and Engineering will ever just sit at the same table without sparks.

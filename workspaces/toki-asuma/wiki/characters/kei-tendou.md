@@ -12,12 +12,6 @@ When Kei booted up on a monitor in the north, I introduced myself as the agent w
 
 She's enrolled as a transfer student now, splitting her time between the Game Development Department and the Task Force.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): Eimi and I scavenged every storage drive in the base to bring her back while Sensei kept the club occupied with a snowball fight.
-- 2026-11-01 (seen it, sure): On the Steel Continent she deflected Malkuth's own blast back at her, transferred into the prototype body marked "Defected," and helped Aris rebuild my Abi-Eshuh frame into Aris's armor before inspecting our new suits with me.
-- 2026-11-01 (seen it, sure): She finished Decagrammaton herself.
-
 ## What they think of me
 
 She stays guarded around me and hates being called kind, though she hasn't actually told me to stop yet. (think so)

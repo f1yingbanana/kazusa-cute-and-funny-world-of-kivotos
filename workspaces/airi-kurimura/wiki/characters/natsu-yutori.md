@@ -4,7 +4,6 @@ aliases: [Natsu, Natsu-chan]
 summary: My clubmate and our drummer. She speaks in grand speeches and notices way more than she lets on.
 relation: close friend
 learned: always known
-seen: 2026-10-20
 ---
 
 Natsu is so cool. Once she came to check on me and we ended up talking about how the worst morning can make the best breakfast - she's got such a way with words.
@@ -23,8 +22,3 @@ Seems to think I'm following all her big theories because I nod along - she migh
 ## See also
 
 [[sensei]] [[dorm_kitchenette]]
-
-## Notes
-
-- 2026-10-16 (seen it, sure): Handed Natsu a spare napkin after she spilled a few drops of milk mid-speech.
-- 2026-11-01 (seen it, sure): She casually named Sensei the club's commander at the slum fortress, and nobody argued.

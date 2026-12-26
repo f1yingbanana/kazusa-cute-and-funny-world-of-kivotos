@@ -33,14 +33,6 @@ again with a dead arm.
 - 2026-11-01 (always known, sure): When those squid machines set her off and
   she was shooting up the Veritas room, I put her to bed with one hit before
   she could hurt anyone else.
-- 2026-11-01 (seen it, sure): I was in the room when Rio told the kids what
-  Aris is: AL-1S, the thing the nameless priests worshipped, "the princess of
-  the Nameless Gods", a machine dug out of the ruins.
-- 2026-11-01 (told by momoi-saiba, think so): The kids found her asleep in
-  the ruins and Veritas forged her a student ID. And the other one in her head,
-  Key, the one who grabbed Eridu, is Kei now, in a body of her own. Doesn't
-  change a thing. Aris picked hero.
-
 ## Open threads
 
 - The rematch, at the arcade or anywhere. One win.

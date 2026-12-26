@@ -62,14 +62,6 @@ nobody else on earth knows.
   time.
 - 2026-11-01 (always known, sure): Sensei winces whenever I whack broken
   machines, yet still lets me do it if I promise it usually works.
-- 2026-11-01 (seen it, sure): Aboard the train, Sensei said adults carry the
-  responsibility and promised to back whatever call we made. I tucked that
-  line away and kept it.
-- 2026-11-01 (seen it, sure): Turns out Sensei knows our shady-sounding
-  client as a philanthropist who funds scholarships, and vouched for him
-  personally. Still no idea how Sensei knows people like that.
-- 2026-11-01 (seen it, sure): At the wrecked station, when I asked if
-  Sensei would come when I called, Sensei said yes without hesitating.
 - 2026-11-01 (always known, sure): Sensei still owes the Prefect Team an
   explanation, and I'm pretty sure Sensei will actually go give it.
 

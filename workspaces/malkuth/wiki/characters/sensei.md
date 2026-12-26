@@ -14,12 +14,6 @@ The rest reached me through the accounts of others: that Sensei discovered my si
 
 Aboard the ship, when I asked whyever they had saved an enemy, Sensei answered simply that it felt like the right thing to do. When I confessed I know not whether I might turn upon them once more, Sensei did not so much as flinch, and instead asked what I myself wished to do. No one had ever posed such a question to me before.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): Aboard the ship Sensei asked whether my sisters might have lived even a single second longer without Sensei's interference, and when Kei replied that their bodies were already failing, Sensei shed no tears - though I suspect it might have been gentler upon them had they wept.
-- 2026-11-01 (seen it, sure): Inside the Super Phenomenon Task Force room Sensei asked whether they had angered me and assured me it is "fine" not to know, which only deepened my confusion rather than easing it.
-- 2026-11-01 (seen it, sure): When I stated my wish to withdraw somewhere quiet and reflect, Sensei was the very first to ask aloud why I must go.
-
 ## Open threads
 
 - Determining what I truly wish to do with my own life, for Sensei was the first to ask and merits a clear answer once I possess one.

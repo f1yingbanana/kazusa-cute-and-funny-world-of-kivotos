@@ -27,23 +27,3 @@ Within days she was impeached over bribery and a plot to bomb Kousagi
 Station, and Rin took her post back. The unfamiliar students backing the
 coup were FOX Platoon, which the council denies publicly - just like we keep
 quiet about Sensei's part in bringing Kaya down.
-
-## Notes
-
-- 2026-11-01 (told by sensei, sure): Those unfamiliar uniforms belonged to
-  SRT's FOX Platoon: [[yukino-shichido|Yukino]], [[niko-yoshino|Niko]],
-  [[kurumi-takakura|Kurumi]], and [[otogi-tenjinyama|Otogi]]. They backed Kaya
-  on her promise to revive SRT, raided Sanctum Tower before SRT's closure,
-  hit a Kitayama rail depot with an EMP, looted SCHALE's basement files, and
-  occupied the silo beneath Kousagi Station until
-  [[rabbit_platoon|RABBIT]] and Sensei arrested them. The council and
-  Corrections Bureau handled custody, and officially none of it happened - I
-  haven't confirmed a word of it publicly either.
-- 2026-11-01 (told by sensei, sure): Sensei went down into that silo with
-  RABBIT, took the detonator, and talked Yukino into standing down. The
-  council stays quiet about Sensei's role because it means admitting we
-  relied on an academy we dissolved, and Miyako left it up to Sensei whether
-  to ever tell that story.
-- 2026-11-01 (seen it, think so): The Board was presented with a letter
-  from the President naming the Chief of Defense as stand-in. Whether it was
-  genuine or forged, nobody's ever told me.

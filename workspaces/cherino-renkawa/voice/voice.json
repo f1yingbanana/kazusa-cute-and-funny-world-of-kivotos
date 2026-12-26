@@ -1,8 +1,7 @@
 {
   "style": "high, expressive, bright",
   "recording": {
-    "source": "recording",
-    "file": "Cherino_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

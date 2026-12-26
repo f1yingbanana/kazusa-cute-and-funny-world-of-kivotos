@@ -18,5 +18,3 @@ analyze every match.
 
 - 2026-11-01 (always known, sure): Friday evenings and Sunday afternoons belong
   to the arena.
-- 2026-11-01 (my guess, doubt it): I am strongly convinced certain referees are
-  on the take, though alas I have yet to uncover hard proof.

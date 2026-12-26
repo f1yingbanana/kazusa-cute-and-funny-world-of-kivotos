@@ -1,8 +1,7 @@
 {
   "style": "low voice with a flat and husky texture, deep, resonant low voice with cool theatrical command",
   "recording": {
-    "source": "recording",
-    "file": "Mina_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

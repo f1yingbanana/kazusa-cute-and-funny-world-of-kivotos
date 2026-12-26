@@ -12,12 +12,6 @@ Out in the Great Snowfield she seemed nothing more than a weeping child chasing 
 
 At the Observatory I bent her gaze inward as I have broken so many others, expecting her to crumble beneath her own frailty. Instead she looked squarely upon every weakness she carried, named them aloud without flinching, forced my darkness shut, and drew her lost hand straight back from the spirit realm. I confess freely - something I scarcely ever admit - that I do not understand her at all.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): She refused to acknowledge me as her senior, insisting she could not save Ayame on her own and could only clasp her hand until Ayame chose to rise.
-- 2026-11-01 (seen it, sure): Her right arm returned whole from the spirit realm right before our eyes, leaving Azami gasping that it was impossible.
-- 2026-11-01 (told by shuro-yabuki, think so): According to Shuro, it was Kuzunoha who spared her out in the snow - meaning if the fox truly exists, she answers certain travelers and deliberately ignored me.
-
 ## Open threads
 
 - Having told her where Ayame waited and promised to consider an amended direction for our next story if she succeeded, I find myself bound by my own sense of elegance to weigh what that chapter might look like.

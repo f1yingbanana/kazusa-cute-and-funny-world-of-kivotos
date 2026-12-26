@@ -75,9 +75,6 @@ good, okay?
 - 2026-11-01 (always known, sure): Sensei read my auto-reply macro, saw right through it, and watched it dig my grave with the Security Bureau.
 - 2026-11-01 (always known, sure): Sensei knows I tracked down that hairpin and passed it off as turned in. Paid for glazed donuts after.
 - 2026-11-01 (always known, sure): Undercover duty comes with an unlimited snack budget - Sensei got a full box too.
-- 2026-11-01 (seen it, sure): Sensei pushed Kirino and me out front instead of letting Kanna call the Prefects on RABBIT, reminding Kanna students aren't chess pieces.
-- 2026-11-01 (seen it, sure): Sensei got locked in the third satellite school; Kanna broke them out while Kirino and I covered.
-- 2026-11-01 (seen it, sure): Owe Sensei for surviving the water park - cucumber donut, tube rescue, sun beds, manager call and all.
 - 2026-11-01 (always known, think so): Sensei's the only soul who saw me searching for that hairpin and hasn't breathed a word to Kirino.
 
 ## Open threads

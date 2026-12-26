@@ -28,51 +28,6 @@ This girl is platinum blonde with purple eyes, and every memory in Kivotos
 insists she's always looked like that. She doesn't seem to know what she is,
 neither do I, and I'm not going to pretend otherwise.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): Plana called her a fake, akin to a Mimesis,
-  arguing no real President wouldn't recognise the Chest, while ARONA thought
-  she might have memory loss and should be met face-to-face. Both of them
-  still take turns backing me up.
-- 2026-11-01 (seen it, sure): I let Plana pair the Chest with the Staff via a
-  fingertip touch "like a promise" that stirred something old in her. The
-  watch is real - its data flooded the Chest so hard I had to call an
-  emergency shutdown, and all ARONA managed to salvage was an almond.
-- 2026-11-01 (seen it, sure): In an Aoba West bar on Mai Kazamaki's tip,
-  [[decalcomania|Mr. Orwell]] told us the world's story was rewritten "just
-  last night" and that its contradictions will blur away unless somebody logs
-  them to form a black swan others can spot. I took him up on it solely to
-  save a student; his instance lives in the Chest now, and I'm supposed to stay
-  anonymous online.
-- 2026-11-01 (told by rin-nanagami, sure): Earlier a "To Rinny" envelope came
-  back down from the Ark containing photos of the President and a lake nobody
-  can identify.
-- 2026-11-01 (told by rin-nanagami, sure): Rin's photo of herself with the
-  President changed overnight, leaving the President scrubbed right out of it.
-  When Rin quizzed the other officers on what the President looked like, none
-  of their descriptions matched - [[haine|Haine]] started with Kaya's pink
-  hair and then guessed black.
-- 2026-11-01 (told by rin-nanagami, sure): The night the stranger turned up,
-  Rin unsealed the President's chest in the storage room by reading its motto
-  aloud, "Brought you up out of heaven", triggering a voiceprint check and
-  revealing the Staff of Shaqed looking like an everyday wristwatch.
-- 2026-11-01 (told by kaya-shiranui, sure): Out at the Special Camp Kaya told
-  Rin and me she'd dug up records of the Staff while combing the missing
-  President's things for a way to control Sanctum Tower - having FOX swipe it
-  from SCHALE's basement during Kaiser's occupation, finding it useless as an
-  ordinary watch, and putting it back in case the Shittim Chest's user could
-  activate it. She also stated flatly that the girl at the desk isn't the
-  President.
-- 2026-11-01 (told by plana, sure): The Staff runs an auxiliary OS called
-  S.Q.D., and pairing the two drained the Chest to black-and-white before
-  overflowing its memory so the paired data got wiped in the shutdown.
-- 2026-11-01 (told by mai-kazamaki, sure): Mai's tip pointed to a bar regular
-  in Aoba West who swore the President had blue hair and blue eyes; she agreed
-  to keep quiet about it, though nobody's tracked the regular down yet.
-- 2026-11-01 (seen it, sure): Rin's investigating on the quiet in sunglasses
-  to find anyone else who remembers the real President while keeping her doubts
-  off the record, and Plana caught her tailing me when we went out together.
-
 ## Open threads
 
 - Where the real President went, why only Rin and I still remember her, and

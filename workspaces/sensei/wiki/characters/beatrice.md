@@ -12,10 +12,6 @@ She offered me an alliance and all the truth about Kivotos in exchange for Atsuk
 
 What sticks with me is that she's an adult, just like me - and she used a kid's hatred as a tool and called it teaching. Still haven't decided whether anything she did deserves the word "tragic" she kept throwing around.
 
-## Notes
-
-- 2026-11-01 (told by golconde, think so): When he showed up to drag her off, Golconde claimed the halo-destroying bomb Arius held over [[atsuko-hakari|Atsuko]] was his own invention and had never actually been tested on a halo - that's all I know about where it came from.
-
 ## Open threads
 
 - Where Golconde took her, and what Gematria does with one of their own who blew a project.

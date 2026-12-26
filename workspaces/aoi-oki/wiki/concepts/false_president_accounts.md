@@ -24,4 +24,3 @@ to doubts about the President herself. See [[aoi_to_rinny_envelope]].
 
 - 2026-11-01 (always known, sure): The President sitting in that chair is
   the same one everyone remembers, looking exactly as she always did.
-- 2026-11-01 (seen it, sure): Nobody's identified who sent that envelope.

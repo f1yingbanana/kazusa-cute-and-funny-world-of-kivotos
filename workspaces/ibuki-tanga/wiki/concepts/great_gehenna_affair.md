@@ -14,13 +14,6 @@ When Mayumi and Caren tried talking to Makoto and she refused, Iroha announced s
 
 Afterwards Ibuki heard the underclassmen teamed up with Sensei, fought the seniors in the main building, and sent out the jamming from the broadcasting room until the seniors came back to normal! Then Makoto stopped Hina from apologizing and took the blame herself.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): The seniors who weren't acting like themselves were under mind control - it started with weird keywords on the speakers during Makoto's address and broke when the underclassmen broadcast a jamming frequency from the broadcasting room.
-- 2026-11-01 (told by satsuki-kyougoku, sure): It was the Tyrant Emperor's NK Ultra Project in the broadcasting room, hitting third-years through radio waves.
-- 2026-11-01 (seen it, sure): Iroha left the Society and asked Ibuki to go with her, and Ibuki said no.
-- 2026-11-01 (told by sensei, think so): Shouko's in prison over the broadcast now, though Ibuki doesn't know who was behind her.
-
 ## Open threads
 
 - Is Iroha all the way back in the Society? Ibuki doesn't know yet!

@@ -10,5 +10,4 @@ We hunted down solid clothes at fair prices. Then I left Sensei standing near th
 
 ## Notes
 
-- 2026-11-01 (saw it, sure): The clerk who calls me "big sis" runs the shop right next to the Black Market entrance and loves pushing hard sales - now they know better than to try it on my friends!
 - 2026-11-01 (always known, sure): Sensei always clocks what I'm doing whenever I ask for a minute, and never once reports it.

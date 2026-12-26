@@ -1,8 +1,7 @@
 {
   "style": "high voice with a expressive and bright texture, high, exuberant bright voice with playful singsong rises",
   "recording": {
-    "source": "recording",
-    "file": "Megu_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

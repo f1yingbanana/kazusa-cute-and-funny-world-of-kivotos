@@ -21,22 +21,6 @@ When push comes to shove, her courage is completely straightforward: if somebody
 - She's locked so tightly into the idea that nothing changes that if she ever actually beats Kazusa in a duel, neither of them is going to know what to do with themselves next.
 - She works overtime hiding how badly she just wants a friend who sticks around.
 
-## Notes
-
-- 2026-11-01 (told by reisa-uzawa, sure): Reisa never ratted Kazusa out to the Vigilante Crew, the Justice Task Force, or even Suzumi, admitting to me on the playground after the market that Kazusa was her archrival and hers alone to beat - while clearly caring what happens to her even if she won't phrase it that way.
-- 2026-11-01 (told by reisa-uzawa, sure): Lying awake on the market ground, she overheard Kazusa say she wanted to erase her past and everyone in it; it stung badly to realize she's just a ghost from that past, and whenever she finally asks to talk alone about it I'm clearing my schedule.
-- 2026-11-01 (seen it, sure): She and Kazusa went to the same middle school without Reisa ever winning once; she still slips and calls Kazusa "Cath Palug" despite promising to use her real name, and mostly keeps losing chases because she can't scale walls.
-- 2026-11-01 (seen it, sure): She actually buys Yoshimi and Natsu's story that Kazusa "sealed" Cath Palug away, and neither Kazusa nor I has bothered correcting her.
-- 2026-11-01 (told by reisa-uzawa, sure): Panicking because she couldn't text her classmates back fast enough without sounding awkward, she took my bus-stop advice to practice messing up over text with me first.
-- 2026-11-01 (seen it, sure): After four days on almost zero sleep she wandered into the lounge begging for a trick to beat exhaustion, turning down Suzumi's offer to cover her patrols until I told her to trust her teammates - at which point she passed out instantly on the spot.
-- 2026-11-01 (seen it, sure): She spent an entire day treating me around spots I already knew and worried she'd failed to make it special until I assured her it genuinely was.
-- 2026-11-01 (seen it, sure): Joining her on a solo slum night patrol after finding her nodding off on post, we stayed up watching sunrise together - what she called the longest stretch she'd ever spent with someone - before I carried her back to SCHALE on my back.
-- 2026-11-01 (seen it, sure): Her costume zipper snapped twice until she swapped it for buttons she couldn't reach to fasten herself, so I keep a button hook handy just in case.
-- 2026-11-01 (seen it, sure): At the Magical Girl Convention she panicked over getting photographed making awkward faces - the same anxiety that trips her up in gym class - until striking a proper magical-girl pose settled her nerves.
-- 2026-11-01 (seen it, sure): At Borderland she pitched the costume plan as Thermite Pink and yelled sense into Suzumi until Suzumi agreed to stay in the Crew.
-- 2026-11-01 (seen it, sure): On the Arius field trip she proudly showed off patrol snapshots hoping to help, right before getting totally stumped by a question about love and peace.
-- 2026-11-01 (seen it, sure): On Valentine's Day she tackled me to deliver chocolate wrapped in a sticker-covered challenge letter, convinced everyone else's gifts would beat hers until we sat down and split it together.
-
 ## Open threads
 
 - Making time whenever she's ready for that private talk about Kazusa and feeling left behind by Kazusa's new life.

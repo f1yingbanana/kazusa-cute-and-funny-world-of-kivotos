@@ -12,13 +12,6 @@ Sof was the one who set our course. Loud of voice, swift to flare with temper, s
 
 When at last she came to ask me to take the field, I already knew what weighed upon her mind and why her tongue refused to utter it. As her elder sister, I assured her she need never bear such burdens in silence.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): When one of Tiphareth's seed boxes lost its seal and left Sof fretting, I proposed we bury that seed together inside the Sanctuary beneath the Continent - the sole patch of real soil - and keep it strictly between us as our one shared "bad deed" as sisters.
-- 2026-11-01 (seen it, sure): When Yesod fell and Sof broke down in despair, I held her close until her circuits grew calm once more.
-- 2026-11-01 (seen it, sure): She proposed issuing a formal declaration of war, to which both Ein and I gave our assent.
-- 2026-11-01 (seen it, sure): In their final breaths, the three of them apologized for seeking to ruin Kivotos and entreated the students to grant me a small place within it.
-
 ## Open threads
 
 - The seed we buried together; since the Steel Continent has crumbled away, I know not whether the Sanctuary or our small secret survives anywhere at all.

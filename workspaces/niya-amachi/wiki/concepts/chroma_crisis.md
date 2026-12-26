@@ -12,5 +12,3 @@ When SCHALE's emergency summit invitation arrived, Kaho and I exchanged looks an
 
 - 2026-11-01 (always known, sure): The snowfield play was my idea, and Kaho briefed Michiru's club under strict secrecy to check the Twilight Temple for the missing president. They found Nagusa instead, who gave them a scroll for Sensei and begged them to keep her location secret.
 - 2026-11-01 (always known, sure): Once the sky cleared I delivered that scroll - signed by Kuzunoha - straight to SCHALE unread, and invited Sensei back for our next festival.
-- 2026-11-01 (seen it, sure): When the sky turned red a second time, Kaho and I watched it together from Hyakkiyako.
-- 2026-11-01 (told by kikyou-kiryuu, sure): Kikyou's intelligence work still sniffed out the snowfield mission afterward, so I confirmed it openly to Yukari.

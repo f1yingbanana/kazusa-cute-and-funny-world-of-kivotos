@@ -1,8 +1,7 @@
 {
   "style": "very high",
   "recording": {
-    "source": "recording",
-    "file": "Kotori_Lobby_4.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

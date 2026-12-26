@@ -9,5 +9,4 @@ Article 1: President Cherino is always right! Article 2: Anyone who claims other
 ## Notes
 
 - 2026-11-01 (always known, sure): Failing a coup always lands me and my comrades on washroom duty, a full month for a major revolt and a week for a quick one, and I've served both plenty of times!
-- 2026-11-01 (my guess, think so): In theory, banishing anyone stronger than President Cherino to No. 227 would put an end to coups forever, except nobody actually is stronger than her!
 - 2026-11-01 (always known, sure): Medals cost nothing to award and nothing to receive, and I'm still determined to earn the Golden Mustache Medal and the First-Class Labor Medal someday!

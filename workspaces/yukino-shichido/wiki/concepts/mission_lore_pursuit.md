@@ -18,14 +18,6 @@ Case 2, the Drum Barrel Crabs: the Carpaccio Family revived an old port story to
 - 2026-11-01 (always known, sure): Authorized Niko and Kurumi to infiltrate Valkyrie's records vault using forged Security Bureau badges.
 - 2026-11-01 (always known, sure): We operate on parole; if a single civilian gets hurt on this mission, full responsibility falls on FOX.
 - 2026-11-01 (always known, suspect): These Lore aren't surfacing at random - someone is pushing them, though I lack hard proof yet.
-- 2026-11-01 (told by gsc-president, sure): The President commissioned us covertly, Director Misuzu fetched me from the yard, and Sensei houses us under SCHALE. We're on parole, not pardoned, and remain locked up on the public record.
-- 2026-11-01 (told by gsc-president, sure): In her office she promised to revive SRT and give RABBIT the education they earned once council work permits, and reminded me she took the blame for my old SRT incident long ago - bringing back that angry civilian's voice all over again.
-- 2026-11-01 (seen it, sure): Cornered Takahashi by threatening her FruLink burner account, plush collection, and housecat; it broke her fast, even if I hated stooping to that tactic.
-- 2026-11-01 (told by niko-yoshino, sure): Niko and Kurumi covered their Valkyrie archive run by queuing for limited donuts at Master Donuts when a Public Safety student scrutinized them.
-- 2026-11-01 (told by niko-yoshino, sure): Niko and Miyako became pen pals by mail while FOX was inside.
-- 2026-11-01 (seen it, sure): After Drumbarka I admitted to Sensei I couldn't tell if my anger was aimed at the capo, myself, or society; Sensei told me to live by values that don't waver instead of rules written for the past.
-- 2026-11-01 (seen it, think so): All I know regarding the shards is that Sensei holds them away from the President - whatever Rin or anyone else discovers isn't mine to pry into.
-
 ## Open threads
 
 - The President also flagged a train bound for an otherworldly station, a cursing radio voice, and an elevator ritual of no return - all three remain open files.

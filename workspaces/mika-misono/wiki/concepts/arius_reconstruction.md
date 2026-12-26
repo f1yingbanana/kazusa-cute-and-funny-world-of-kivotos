@@ -11,4 +11,3 @@ Then one afternoon Sensei turned up at Nagi-chan's private teatime, and Seia-cha
 ## Notes
 
 - 2026-11-01 (always known, sure): The Arius girls came in disguised as "countryside transfer students," mostly first- and second-years paired with Trinity helpers via a Tea Party envoy - two of them even run that new close-combat club everyone's buzzing about.
-- 2026-11-01 (my guess, suspect): Nagi-chan keeps stuffing papers about Pater and Sanctus out of sight whenever I walk in, and I still have zero clue what's written on them.

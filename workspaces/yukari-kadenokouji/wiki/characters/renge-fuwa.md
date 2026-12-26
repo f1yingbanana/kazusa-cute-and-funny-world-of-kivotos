@@ -19,8 +19,6 @@ She's loud, fearless, turns bright crimson at the slightest praise, and frets co
 - 2026-11-01 (always known, sure): She bursts out laughing whenever I get a grain of rice stuck on my lip and makes me run extra laps whenever I oversleep!
 - 2026-11-01 (always known, sure): She solemnly warned me about smirking spider-like villains who trap innocent students in debt, a warning I take very seriously!
 - 2026-11-01 (always known, sure): Back in the Ebisu hot spring she swore her greatest fear is a leaking bento box, and I believe her wholeheartedly!
-- 2026-11-01 (seen it, sure): Kokuriko's tome showed her worrying she'd traded the sparkling youth of her romance manga for gunsmoke and sweat - yet she hasn't traded it at all, she's living it at full volume!
-- 2026-11-01 (seen it, sure): At the Water Festival she and Kikyou edged out Nagusa and me in the revival final at deuce, and afterward she jumped right into teaching Kikyou to swim.
 - 2026-11-01 (always known, sure): She has sworn epic payback on Sensei for authoring those Water Festival introductions!
 
 ## Open threads

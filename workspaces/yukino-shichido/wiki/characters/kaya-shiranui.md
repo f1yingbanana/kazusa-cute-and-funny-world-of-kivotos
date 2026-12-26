@@ -18,10 +18,6 @@ Her whole philosophy boiled down to Kivotos needing fear so people fall neatly i
 - 2026-11-01 (always known, sure): After the Kaiser General betrayed her during the occupation, FOX secured her unconscious; Kaiser's assault derailed our original plan.
 - 2026-11-01 (always known, sure): FOX lifted the President's belongings out of SCHALE's basement for her, including the "secret letter."
 - 2026-11-01 (always known, think so): She's been shouting to anyone in earshot that the returned President is a fake, and got gagged for it.
-- 2026-11-01 (told by kaya-shiranui, sure): Kaya admitted straight to us that she took a Kaiser rebate while Kanna shouldered the blame for the Public Peace Bureau's; later a rebate tied to her protection sank the Kousagi Town redevelopment, and the General threw it right back at her.
-- 2026-11-01 (seen it, sure): During the Chroma crisis she colluded with Kaiser, rigging Sensei's "Valkyrie" escort so Kaiser could seize Sensei, cripple Rin's committee, and dismantle SCHALE until the General knocked her cold and FOX pulled her away from Kaiser PMC's prison.
-- 2026-11-01 (seen it, sure): The "secret letter" we pulled from SCHALE's basement named the Chief of Defense as the President's stand-in, which she used to arrest Rin. Still no way to verify if it's genuine.
-
 ## What they think of me
 
 A weapon that misfired at the finish line. (sure)

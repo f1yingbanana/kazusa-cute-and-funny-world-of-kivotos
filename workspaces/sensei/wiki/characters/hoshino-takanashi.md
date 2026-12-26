@@ -46,44 +46,6 @@ was asleep, so I leave it there.
   when she found Shiroko at the bike shelter - Nonomi noticed first. Before
   that she was sharp, angry, and ready to fight anyone, and when it counts she
   still fights just like that: front line, shield up, zero thought for herself.
-- 2026-11-01 (seen it, sure): She bowed her head and begged me to find Serika.
-  She almost never asks me for anything, and never for herself.
-- 2026-11-01 (seen it, sure): On Utnapishtim's Ship she stepped in front of a
-  grenade meant for me and blamed it on "old bones and a sturdy shield".
-- 2026-11-01 (seen it, sure): She patrols Abydos way later at night than she
-  admits. When a shopkeeper thanked her in front of me for saving her rent from
-  thugs, Hoshino went bright red, grabbed my arm, pretended to get "dizzy" and
-  made me walk her home. She asked me to keep it quiet, so I do.
-- 2026-11-01 (seen it, sure): At the resort island she stopped dead in front of
-  an old Abydos festival poster in the back rec room; the barbecue gear she'd
-  packed had been for the Desert Festival. The others don't know because she
-  didn't want to worry them.
-- 2026-11-01 (seen it, sure): She actually enjoys hard work and hides it so her
-  juniors won't expect it, as she confessed while we hauled abalone on a beach.
-- 2026-11-01 (seen it, sure): When a school of grey mullet jumped at sunset she
-  shrieked like a little kid and told me to forget it. Whales jump far out at
-  sea too, and she wants us to go see that together.
-- 2026-11-01 (seen it, sure): The president's paperwork buried her in weeks. I
-  cleared three days of it in an afternoon and charged her a week in her old
-  combat uniform; when the Helmet Gang dug up the school's bulletin board and
-  she sorted them out, I called her the Hero of Abydos and the name stuck. Now
-  I'm her sidekick until Abydos has proper security.
-- 2026-11-01 (seen it, sure): We waited out a night in an abandoned desert
-  train after a patrol under one blanket, and she was very strict afterwards
-  about making sure I didn't phrase it the wrong way.
-- 2026-11-01 (seen it, sure): The glowing fish stickers from Old Schoolhouse 3
-  are stuck to her ceiling now - finders keepers, and I gave them to her. She
-  sent me a photo that night.
-- 2026-11-01 (seen it, sure): On Valentine's Day outside the D.U. Maritime
-  Museum she bought fish-shaped chocolates and handed me the whale.
-- 2026-11-01 (told by black-suit, sure): Black Suit wanted her as a test
-  subject to see if the Terror behind a Mystic could be pulled out of a living
-  student, and named "the wolf god" as his backup plan. I haven't told Hoshino
-  that part, and I keep a close eye on Shiroko.
-- 2026-11-01 (seen it, sure): In the vision of her past I saw Black Suit offer
-  to cover half the debt right after Yume died, and saw her turn him down for
-  two straight years.
-
 ## Open threads
 
 - She still blames herself for Yume every day, even while choosing to keep

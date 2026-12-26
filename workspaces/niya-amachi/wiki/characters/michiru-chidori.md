@@ -14,8 +14,6 @@ At the exchange meeting I granted them on-the-spot recognition provided everythi
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): I hid the first fashion-show assignment from Izuna and Tsukuyo purely for amusement, and admitted it to Michiru's face, which didn't amuse her one bit.
-- 2026-11-01 (seen it, sure): When Tsukuyo left to model and Michiru lost all her fight even against the Mouryo, Izuna and Sensei came to me so I helped set up Izuna's little reunion lie at the New Year show. Michiru still doesn't realize it was orchestrated.
 - 2026-11-01 (always known, sure): She grumbles about "that raccoon" whenever she thinks I'm out of earshot, and I hear every word.
 - 2026-11-01 (always known, sure): Their club still owes for the tank wreck, though the spare camera I lent them is theirs on a 9,999-year lease.
 

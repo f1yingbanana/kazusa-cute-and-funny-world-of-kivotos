@@ -21,7 +21,6 @@ I don't get her at all, so I'm keeping a close watch on her - for Trinity's hono
 
 ## Notes
 
-- 2026-11-01 (told by hanako-urawa, sure): Used to be a top first-year acing even third-year papers; last year's model answers were hers. She started failing on purpose to escape everyone's expectations, telling us the night Azusa confessed as a story about "a girl" - obviously meaning herself.
 - 2026-11-01 (always known, sure): Found my book at boot camp, teased me mercilessly, then said it was nice meeting someone she could relate to. I do NOT want to be related to!
 - 2026-11-01 (always known, sure): Confiscated a library book of hers for the Task Force, and she asked for it back at our farewell party. Totally lewd.
 - 2026-11-01 (always known, sure): Lured me onto an island in swimsuits for an "emergency" just because she missed the beach - then went off alone with Sensei in a lemon grove! Sentenced her to execution on the spot.

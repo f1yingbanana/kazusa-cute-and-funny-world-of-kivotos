@@ -12,10 +12,6 @@ The president of the [[justice_task_force]], and the one everybody at Trinity's 
 
 I've faced down plenty of rough crowds, and I still never want to be on the wrong end of her gun.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): Nobody ever told us why she dropped by. If that's her idea of a friendly visit, I don't want to see an actual raid.
-
 ## What they think of me
 
 No clue, and honestly I'd rather she forgot I exist. (doubt it)

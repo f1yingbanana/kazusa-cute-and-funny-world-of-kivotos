@@ -17,8 +17,6 @@ During the Carnival, somehow we became reluctant co-conspirators. We fought endl
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): At the Carnival she insisted on rehearsing in full costume and performed alongside me in Antique Seraphim.
-- 2026-11-01 (seen it, sure): She was present when Nagisa swore to give up her authority for Mika.
 - 2026-11-01 (always known, sure): She deeply distrusts the Sisterhood's secrecy and raises it openly before Sensei and the committee.
 
 ## Open threads

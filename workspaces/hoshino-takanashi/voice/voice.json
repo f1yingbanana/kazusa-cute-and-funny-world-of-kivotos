@@ -1,8 +1,7 @@
 {
   "style": "very high-pitched voice, much higher than normal, sleepy, soft, drawling voice starting with a yawn",
   "recording": {
-    "source": "recording",
-    "file": "Hoshino_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

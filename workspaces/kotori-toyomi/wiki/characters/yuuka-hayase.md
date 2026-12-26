@@ -12,11 +12,6 @@ Yuuka's Seminar's treasurer - she signs off on budgets, counts every single repa
 
 She confiscated the Mirror and Kotama's wiretaps, then threatened the twins with a week's confinement and a stern letter to SCHALE. Really hoping she never checks the model number on that security hardware!
 
-## Notes
-
-- 2026-11-01 (seen it, sure): The replacement security system she bought for Seminar's tower was Engineering's own system, six-second flaw included.
-- 2026-11-01 (seen it, sure): She threatened Utaha-senpai and Hibiki-chan with a week's confinement or suspension after the raid.
-
 ## Open threads
 
 - If our repair bills ever push her to do a full line-by-line audit, honestly we'll have earned it.

@@ -29,10 +29,6 @@ naturally we had to step in!
 - 2026-11-01 (always known, sure): Madam would never agree to a vacation "just
   to rest" because of her pride as president, so framing the trip as an audit
   gave her the excuse she needed.
-- 2026-11-01 (seen it, sure): When Madam returned from the valley she looked
-  healthier and brighter than I'd seen her in ages, right up until she laid
-  eyes on the campus brawl!
-
 ## Open threads
 
 - Keep an eye on her schedule so she actually keeps resting now that the trip's

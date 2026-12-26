@@ -22,16 +22,6 @@ decided whether to thank her or scream. Then at the ruined station she asked
 if I wanted to be friends, deadpan enough I assumed she was messing with me.
 Except I don't think she was... and I still haven't given her an answer.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): She smacked me right on the platform after
-  overhearing me mutter about spoiled silver-spoon officers. Honestly, it
-  didn't even hurt that much.
-- 2026-11-01 (seen it, sure): She swiped a walkie-talkie to radio ahead,
-  and thanks to Nozomi the whole call went out live across Kivotos.
-- 2026-11-01 (seen it, think so): She turns completely floppy when she's
-  hungry, and fake-cries the second she hits a snag.
-
 ## Open threads
 
 - She asked if I'd be friends with her, and I still haven't answered.

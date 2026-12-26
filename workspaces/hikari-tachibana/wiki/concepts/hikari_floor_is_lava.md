@@ -19,8 +19,3 @@ block turned the same color: omni-directional death! Sensei scooped me up and
 carried me right into the office. Total hero!
 
 Forgot where I was originally headed by the time we started. Zero regrets.
-
-## Notes
-
-- 2026-11-01 (was there, sure): Completely forgot where I'd been walking,
-  told Sensei straight up `"Hikari forgot,"` and stopped anyway.

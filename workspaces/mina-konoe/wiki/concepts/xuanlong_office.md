@@ -29,13 +29,6 @@ well-guarded door.
 - 2026-11-01 (always known, sure): Genryumon controls the ginseng permits and
   the school prison, though I'd hand off both posts tomorrow before ever giving
   up my watch outside Madam's door.
-- 2026-11-01 (seen it, sure): After the Tyke Syndrome mess, the hardliners who
-  backed the coup got assigned re-education and community service, which felt
-  squarely fair.
-- 2026-11-01 (my guess, think so): We aren't winning any popularity contests on
-  the Promenade with our delivery inspections, as Reijo loves reminding me, yet
-  I'm not apologizing for doing my job unless Madam orders it.
-
 ## Open threads
 
 - The hardliners are lying low for now, not gone for good.

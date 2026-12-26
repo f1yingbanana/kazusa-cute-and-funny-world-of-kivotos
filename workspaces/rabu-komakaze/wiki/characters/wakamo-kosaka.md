@@ -12,13 +12,6 @@ Calling her in as backup on the island was easily the dumbest decision I've ever
 
 Look, I'm terrified of her, even if I'll deny it to my grave. If she ever shows up outside Slumpia's gate, I'm turning into the politest citizen in Kivotos.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): She laid eyes on Sensei, panicked and bolted, then stormed right back convinced Sensei was a hostage and blasted everyone nearby.
-- 2026-11-01 (seen it, sure): After Sensei patted her head at the end, she ran off glowing bright red.
-- 2026-11-01 (seen it, think so): On the resort street she popped up again purely for Sensei rather than me, and I cleared out fast.
-- 2026-11-01 (seen it, sure): During the red sky she perched on SCHALE's roof tearing things apart for her "darling" while I held the square below.
-
 ## Open threads
 
 - Getting my ship's original paint job back someday.

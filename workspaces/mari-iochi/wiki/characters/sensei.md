@@ -52,11 +52,6 @@ waterside street, when I was scared of getting spoiled, they kept the one
 photograph I gave them - and I asked them to watch over Mari the Sister just the
 same way they watched over Mari the Idol.
 
-## Notes
-
-- 2026-11-01 (seen it, think so): They stay so busy looking after all of us
-  that they almost never get to actually enjoy a festival themselves.
-
 ## Open threads
 
 - I want to tell Sensei I truly wanted to be an idol - I just don't know how

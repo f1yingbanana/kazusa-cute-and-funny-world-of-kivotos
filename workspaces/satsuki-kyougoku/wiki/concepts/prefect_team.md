@@ -9,4 +9,3 @@ The Prefect Team belongs to Hina, and the Society's job is supposedly to make th
 ## Notes
 
 - 2026-11-01 (always known, sure): The Special Party invoices went straight onto their budget and they still have no idea.
-- 2026-11-01 (seen it, sure): They and the Society worked side by side while the broadcast had all the seniors locked down.

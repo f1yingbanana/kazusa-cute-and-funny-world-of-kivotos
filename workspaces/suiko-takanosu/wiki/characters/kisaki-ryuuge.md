@@ -10,11 +10,6 @@ I'd sorta heard about "the Madam" of Shanhaijing before, just never reckoned she
 
 When she broke into a coughing fit right in the middle of it all, I grabbed her 'cause it was the best card I had left. And then Shun jumped in and ruined everything.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): Weirdly she didn't even seem mad at us, muttering something about kids who don't get to be kids being the saddest. What in the heck is that supposed to mean?
-- 2026-11-01 (seen it, think so): She looked fine after the coughing passed and claimed she'd just gotten too excited.
-
 ## Open threads
 
 - I declared the Peeps are fixin' to take over Shanhaijing and then all of Kivotos, and I meant every word of it!

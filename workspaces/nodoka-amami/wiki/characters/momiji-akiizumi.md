@@ -10,11 +10,6 @@ learned: always known
 
 Momiji is Meru's partner over at the Knowledge Liberation Front, a quiet bookworm who turns terrifying the second anyone threatens her books! When I heard the Luna volume she, Meru, and Sensei were hauling toward the convention was worth serious cash, Shigure and I jumped them on the snowfield road to grab the manuscript, and they handed us a pretty thorough defeat!
 
-## Notes
-
-- 2026-11-01 (seen it, sure): With Sensei pitching in, she and Meru somehow cranked out an entire fan volume in four days flat to make the convention deadline!
-- 2026-11-01 (seen it, sure): She's crazy about romance novels and rare books, enough to stand right up to Cherino over a single volume.
-
 ## Open threads
 
 - Note to self: really, genuinely stop ambushing fellow students for their manuscripts!

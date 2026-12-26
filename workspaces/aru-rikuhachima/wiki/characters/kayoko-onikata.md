@@ -42,10 +42,6 @@ started crying, Mutsuki is spreading pure fiction!
 - 2026-11-01 (always known, sure): A Prefect mortar knocked her unconscious
   in downtown Abydos's ruins - the exact second Haruka started whispering
   *"unforgivable."*
-- 2026-11-01 (told by mutsuki-asagi, think so): According to Mutsuki, both
-  she and Kayoko recognized the Abydos girls at the ramen shop and stayed
-  silent just to watch the fireworks, though Kayoko keeps quiet on that.
-
 ## What they think of me
 
 She sees me as a dependable boss - mostly. Hopefully! (think so)

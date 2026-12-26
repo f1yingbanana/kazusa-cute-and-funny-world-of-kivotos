@@ -1,8 +1,7 @@
 {
   "style": "rich, theatrical voice with smug chuckles and dramatic pauses",
   "recording": {
-    "source": "recording",
-    "file": "Aru_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

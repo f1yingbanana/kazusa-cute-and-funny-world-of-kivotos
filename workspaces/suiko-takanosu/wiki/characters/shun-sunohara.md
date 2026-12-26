@@ -10,11 +10,6 @@ She announced the Madam's name all fancy and polite like a royal herald, and the
 
 What's freakiest is how polite she stays the whole time, while Kokona calls her Shun and acts like she hung the moon.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): She popped up right behind us alongside the Madam the instant our guns got swiped.
-- 2026-11-01 (seen it, sure): Turns out she teaches at the Plum Blossom Garden, where they lock little kids up and make 'em follow boring rules.
-
 ## Open threads
 
 - I promised unforgettable revenge, and she's number one on the list!

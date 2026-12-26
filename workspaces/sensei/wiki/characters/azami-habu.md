@@ -20,8 +20,6 @@ She's courteous down to her fingertips and cold-blooded underneath. She talks ab
 - 2026-11-01 (always known, sure): She offered to guard me when the spirits appeared and promised to grab me and run if things went south; I seriously doubt she meant a word of it.
 - 2026-11-01 (always known, sure): She has zero affection for Shuro, saying straight out the girl might belong in the spirit realm.
 - 2026-11-01 (always known, think so): Kokuriko's approval seems to matter to her way more than actually winning.
-- 2026-11-01 (seen it, sure): She was never an Ebisu student - the committee she claimed to lead had been defunct for decades, and no local knew her. She intercepted the Yin-Yang Club's letters as its sole officer and, on Kokuriko's orders, walked us straight into the Mansion of the Beyond trap until Kikyou called her bluff and Niya checked Ebisu's records afterward.
-
 ## Open threads
 
 - She's still loose somewhere with Toutei's Phantom Illustrations, and Hitotsume only faded out - she's convinced fear always comes back around.

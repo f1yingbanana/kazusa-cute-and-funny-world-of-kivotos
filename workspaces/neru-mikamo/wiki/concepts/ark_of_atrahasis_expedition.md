@@ -15,9 +15,3 @@ in time, hauled her out, and I told her to quit hogging her seniors' spotlight.
 
 Then we watched the sanctums collapse and the sky clear, waiting for Sensei to
 drop back down. Never doubted we'd pull it off for a second!
-
-## Notes
-
-- 2026-11-01 (told by noa-ushio, sure): We went early because Seia from
-  Trinity had a bad feeling, told Noa, and Noa trusted it. Seia can't see the
-  future anymore. Her gut's still good.

@@ -13,8 +13,6 @@ Shizuko-san marched into the council hall searching for the Kadenokouji miko to 
 ## Notes
 
 - 2026-11-01 (always known, sure): She only knows that "something went wrong with the ceremony" twenty years ago, and I've kept the deeper truth to myself.
-- 2026-11-01 (seen it, sure): At the Water Festival she emceed with a cheerful "nyan" tucked into practically every sentence!
-
 ## What they think of me
 
 She seems to feel guilty for nudging me toward the miko role as though she owes me a debt - though she truly doesn't! (think so)

@@ -15,15 +15,6 @@ I once called her an "excellent tool" right to her face, and built Abi-Eshuh par
 
 During the Expo she stepped into my operation anyway: broke into the Data Center using my key, cleared out the gangsters at the Fitness Center, and entered the Big Sister Room in my place. She insists she was never my right hand, yet she let me call the shots regardless.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): She brought Seia to my hideout during the Expo, bringing her into the circle. I didn't object; operationally it was the rational move.
-- 2026-11-01 (seen it, sure): Over two weeks before the Expo, she'd already briefed Sensei and had C&C round up Mirai's agents without telling me. I was annoyed by how long she kept me in the dark, not by the strategy itself.
-- 2026-11-01 (seen it, sure): She caught Koyuki inside the Data Center and struck a deal of mutual silence. I only reported to Seminar that data had been altered, keeping her end of the bargain intact. See [[millennium_expo_incident]].
-- 2026-11-01 (seen it, sure): She kept using the silent knee pads and stun device I built for her. I'll count that as an approval rating.
-- 2026-11-01 (seen it, sure): She's acutely touchy about her height - something I brought up once during Expo week and promptly logged as a hazard.
-- 2026-11-01 (seen it, sure): After I spoke bluntly to Seia and worried aloud that Seia might dislike me, Neru pointed out I never worry whether *she* dislikes me. Calling her "socially simple" didn't help. Later I asked her outright if she dislikes me, and didn't get a straight answer.
-
 ## Open threads
 
 - Before entering the Data Center she mentioned wanting to talk to me about something "later," never brought it up again, and I haven't asked.

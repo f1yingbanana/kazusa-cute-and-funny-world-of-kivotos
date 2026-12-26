@@ -15,7 +15,4 @@ was lying about who she was.
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): Our track team trains along the river path by the station. One runner collapsed around noon and couldn't speak, and the Medical Emergency Club found nothing wrong.
-- 2026-11-01 (seen it, think so): Rumor says a jealous teammate cursed her, which is why the track girls shut up the second you ask. Don't really buy it, though I wouldn't say that to their faces.
-- 2026-11-01 (seen it, sure): The Hyperade girl and her group were digging into the collapses and clearly hiding something. Never learned who they were or what they turned up.
 - 2026-11-01 (always known, think so): The collapses eventually stopped and I never got the real answer. Made for weeks of fun guessing, though.

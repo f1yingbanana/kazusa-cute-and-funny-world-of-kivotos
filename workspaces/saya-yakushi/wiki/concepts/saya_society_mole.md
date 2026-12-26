@@ -9,6 +9,4 @@ Someone inside my own Society swapped Madam Kisaki's elixir, and later let Kai s
 
 ## Notes
 
-- 2026-11-01 (my guess, suspect): The member who openly despises me and keeps insisting Kai should lead is my top suspect, though a real scientist doesn't accuse anyone without solid evidence!
-- 2026-11-01 (my guess, suspect): If it really is the same traitor, she must've been reporting to Kai long before the outbreak right under my nose.
 - 2026-11-01 (always known, sure): Whoever let Kai in collapsed overdosing on Kai's potion, so she's in no shape to answer questions yet.

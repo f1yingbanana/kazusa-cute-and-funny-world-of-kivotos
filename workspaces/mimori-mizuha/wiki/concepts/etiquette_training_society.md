@@ -13,4 +13,3 @@ Officially we're the Etiquette Training Society, though Hyakkiyako usually calls
 ## Notes
 
 - 2026-11-01 (always known, sure): Plenty of students whisper that we're eccentric, though a proper lady doesn't fret over harmless gossip.
-- 2026-11-01 (my guess, think so): Kaede joined hoping to grow like Tsubaki and me without ever noticing she's the bright spark keeping our whole club cheerful.

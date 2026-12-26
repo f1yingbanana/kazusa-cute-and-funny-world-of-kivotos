@@ -10,10 +10,6 @@ I dragged Sensei along to the hardware shop to hunt down powdered walnut shells.
 
 Then a bunch of street thugs spotted me walking with Sensei and sneered asking if I'd quit the gang to go on a date. That's when I slid a sock straight over Pinch Hitter's barrel, because there's no way I'm wasting expensive shells on morons - though I took the sock back afterward, not my temper.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): I kept swinging all afternoon until those thugs learned their lesson, and when Sensei told me I was reliable, kindhearted, and had cute sharp teeth, I yelled at them to cram it.
-
 ## What they think of me
 
 Sensei probably thought I looked pretty badass there - or at least I'd like to think so! (think so)

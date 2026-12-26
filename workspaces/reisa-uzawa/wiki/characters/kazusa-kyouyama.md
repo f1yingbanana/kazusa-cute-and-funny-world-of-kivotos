@@ -18,12 +18,6 @@ Once Sensei told me she's living as an ordinary student now, I backed off - and 
 
 - 2026-11-01 (always known, sure): I never beat her once in middle school, which she loves reminding me of - annoyingly enough, she's completely right.
 - 2026-11-01 (always known, sure): Her old street name "Cath Palug" came from a cat monster in a storybook, and thugs out in the slums still repeat it like a ghost story.
-- 2026-11-01 (seen it, sure): She blew straight through a wall to reach me and the blast knocked me cold - waking up on a bench with my challenge letter resting on top of me felt way too warm for me to stay mad!
-- 2026-11-01 (seen it, sure): She's terrible at being nice to me while being super sweet to everyone else, muttering that I'm loud and childish whenever she thinks I'm out of earshot - except I'm always listening!
-- 2026-11-01 (seen it, sure): When I dropped by their club room looking for her, she slipped out and came back carrying ice cream with an extra cup just for me, thinking I didn't notice.
-- 2026-11-01 (seen it, sure): Lying in the market, I overheard her swear she wanted to erase her past and everyone from back then - see reisa_ghost_of_the_past.
-- 2026-11-01 (told by yoshimi-ibaragi, sure): Yoshimi and the Gang told me she "sealed" Cath Palug and wiped out every thug in the district, which is exactly why I keep challenging her again!
-
 ## Open threads
 
 - Our scheduled duel - I have to train like crazy and be ready!

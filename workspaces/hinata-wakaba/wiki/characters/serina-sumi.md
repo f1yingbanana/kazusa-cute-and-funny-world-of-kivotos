@@ -13,8 +13,6 @@ Serina-san does her rounds in the evening and always catches me hauling somethin
 
 ## Notes
 
-- 2026-11-01 (was there, sure): She had two bottles of holy tonic ready for me and took care of the paperwork, almost like she'd been expecting us.
-- 2026-11-01 (was there, sure): I helped on her ward while Sensei tracked down the tonic, and she told me all about the patients thugs and Helmet Gang members bring in.
 - 2026-11-01 (always known, think so): She doesn't really believe me when I say I've rested.
 
 ## Open threads

@@ -13,16 +13,6 @@ and the Arius students the Tea Party took in once Madame vanished. Most of
 my time there is in [[summer_sky_promise]], [[magical_girl_investigation]],
 and [[arius_reconstruction]].
 
-## Notes
-
-- 2026-11-01 (seen it, sure): Those "transfer students from the
-  countryside" that ordinary Trinity students gossip about are Arius first-
-  and second-years, brought over through the Tea Party's secret transfer
-  programme after Madame disappeared, each paired with a Trinity helper
-  student. The Tea Party runs it, the Squad and I were told, and the
-  transfers themselves know. Everyone else at Trinity still buys the
-  countryside story, and I haven't corrected them.
-
 ## Open threads
 
 - How long that countryside cover will hold, and what happens to the

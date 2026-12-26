@@ -16,7 +16,6 @@ She's also the one person who genuinely scares me when her temper flares up. We 
 
 - 2026-11-01 (always known, sure): Having grown up together, I know firsthand that "Mad Mimori" is worse than my scariest nightmare - which always makes Kaede laugh whenever I'm awake enough to admit it.
 - 2026-11-01 (always known, sure): She walks almost every midnight patrol beside me - inspecting locks, feeding stray cats, taking the quiet long loop around Hyakkiyako without needing to say a word.
-- 2026-11-01 (was there, sure): During the Lantern Festival she gently reminded Renge how childhood bonds survive fights while I ended Renge's trial so she could go home to her friends.
 - 2026-11-01 (always known, sure): She cooks all our club meals, and her curry is easily the best dish in Hyakkiyako (even counting the time Kaede sabotaged it with sugar).
 
 ## Open threads

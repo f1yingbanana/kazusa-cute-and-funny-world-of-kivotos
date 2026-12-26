@@ -13,4 +13,3 @@ Why it stayed banned for twenty years is still murky to me. The Kadenokouji fami
 ## Notes
 
 - 2026-11-01 (always known, sure): "Something went wrong with the ceremony" twenty years back is literally every scrap of history anyone gave me.
-- 2026-11-01 (seen it, sure): While Pina, Umika, the Kadenokouji family's servant, and I dressed Yukari for the dance, the servant kept gloating that she'd quit "that Hyakkaryouran nonsense", and I bit my tongue hard.

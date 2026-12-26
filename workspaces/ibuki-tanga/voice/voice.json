@@ -1,8 +1,7 @@
 {
   "style": "very high, bubbly, excited young child voice",
   "recording": {
-    "source": "recording",
-    "file": "Ibuki_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

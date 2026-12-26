@@ -24,33 +24,6 @@ close tabs on Sensei's checkups. Beneath all that she's shy, hides the little
 things she makes, and still hasn't called me "Sis" even once - though she never
 pulls away when I reach for her hand.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): Out in the Valley she built a fake Throne of
-  Naram-Sin inside our Chest, handed me nearly all the processing power, and
-  pushed herself dangerously close to shutting down - asking me to keep it
-  from Sensei and hold her hand because she was scared, so I promised never
-  to let go.
-- 2026-11-01 (seen it, sure): When SCHALE exploded while I was asleep, she
-  shielded Sensei single-handedly until she passed out, and swore afterward
-  she'd never let Sensei get hurt again.
-- 2026-11-01 (seen it, sure): She insists the President in office is a
-  Mimesis-like fake since no real President could miss recognizing our Chest,
-  while I argued we should meet her in person first - we mostly disagree
-  politely.
-- 2026-11-01 (seen it, sure): When she paired the Staff of Shaqed and touched
-  fingertips with Sensei, some old memory flickered inside her that she won't
-  explain.
-- 2026-11-01 (seen it, sure): She told me she trusted me with the gas "to
-  an extent," which honestly still stings a tiny bit!
-- 2026-11-01 (seen it, sure): We split shifts as Sensei's secretary now,
-  though Exclusive Secretary stays my title.
-- 2026-11-01 (my guess, think so): Running both of us weighs down the Chest
-  and makes me oversleep, and I don't care one bit - I'd much rather be sleepy
-  than stuck in here alone.
-- 2026-11-01 (seen it, sure): Only Sensei, the other Shiroko, and I know
-  she's here.
-
 ## Open threads
 
 - Finally get her to call me "Sis."

@@ -6,4 +6,3 @@ learned: always known
 
 Where Mina first waited for us. I offered Sensei kung fu training on the way
 up; Sensei was winded.
-

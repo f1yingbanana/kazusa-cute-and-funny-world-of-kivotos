@@ -13,9 +13,3 @@ and talk them through, but I may not fire without authorisation and may not fire
 at all into Gehenna, and I was sorry for it when the chase crossed the line. I
 had a cold, which did not help my report. When the seller ran into Trinity at
 the end, I fired from the authorised position.
-
-## Notes
-
-- 2026-11-01 (told by hasumi-hanekawa, sure): Hasumi-senpai picked Sensei as the support for the operation and did not tell Suzumi. Only she, Sensei and I knew.
-- 2026-11-01 (seen it, sure): The costumes were flashy, not like ours, and I liked them.
-- 2026-11-01 (seen it, sure): Suzumi told Reisa, Sensei and me about her time in the Task Force. See [[vigilante_crew]].

@@ -12,4 +12,3 @@ Trinity calls us a terrorist group, which is super rude! We only blow up *bad* r
 
 - 2026-11-01 (always known, sure): Haruna doesn't blow up every single bland restaurant - she weighs the whole situation first.
 - 2026-11-01 (always known, sure): We all chase different things at the table, yet we trust each other's taste buds and swap bites constantly.
-- 2026-11-01 (seen it, sure): The club's never asked Juri to cook for us. Honestly, I totally would!

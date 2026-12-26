@@ -12,8 +12,6 @@ Kikyou is the one member of the Hyakkaryouran I always keep an eye on. She gathe
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): After my rescue, she explained to the rest of the group that a lone white firework above the Tenshukaku is our club's old call for aid that the Hyakkaryouran is sworn to answer.
-- 2026-11-01 (seen it, sure): When I handed Shuro the restored tome and Renge protested, Kikyou immediately hushed her because she grasped the play.
 - 2026-11-01 (always known, sure): She was the one who declared the council's dissolution before returning; the dissolution is currently suspended rather than lifted.
 
 ## What they think of me

@@ -10,5 +10,4 @@ Even so, I stand firmly by my position that a spoonful of jam or a good sugar cu
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): Shanhaijing's tea is remarkably pure and fragrant, though it's still missing that essential kick of sweetness!
 - 2026-11-01 (always known, sure): Sensei actually praised me for using the proverb "putting the cart before the horse" correctly!

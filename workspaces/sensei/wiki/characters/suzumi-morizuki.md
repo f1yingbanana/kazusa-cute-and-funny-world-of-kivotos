@@ -14,18 +14,6 @@ She puts on a tough, chilly front, though underneath she's shy, formal, painfull
 
 What sticks with me is how fast she softens the second she's off duty - shoulders dropping, making hesitant small talk, then apologizing for being boring. She admitted she dreams about having one day with zero obligations, and sheepishly asked if we could ride the Ferris wheel at the border amusement park just to look at the stars.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): On our first night she bailed me out of a convenience-store holdup, hog-tied the robbers to a pillar, and walked me back to SCHALE mostly in silence before admitting she'd actually enjoyed the walk.
-- 2026-11-01 (seen it, sure): She kept "guarding" me from ordinary mall shoppers by lobbing flashbangs down the concourse until I told her I'd just wanted to hang out, and she asked me to say so plainly next time.
-- 2026-11-01 (seen it, sure): She doesn't love the Vigilante Crew's grind and hopes Trinity eventually won't need them anymore; when I told her she has a kind heart she didn't quite know where to look.
-- 2026-11-01 (seen it, sure): Caught her in the locker room wearing a magical-girl costume, told her she looked cute, and got sworn to secrecy - a promise I've mostly kept.
-- 2026-11-01 (seen it, sure): When thugs chased her into a park I pulled out my phone and filmed her in that costume as a distraction; she demanded I delete the clip, and it's still sitting on my phone.
-- 2026-11-01 (seen it, sure): Out at Borderland she had no idea Hasumi had sent me as backup and threw herself in front of Mirai's grenade for me. Afterward she confided that she used to be in the Justice Task Force, left because she never fit in, and had nearly quit the Crew too before deciding to stick around.
-- 2026-11-01 (told by her, sure): She's told me straight out she doesn't actually enjoy vigilante work.
-- 2026-11-01 (seen it, sure): Extremely ticklish, especially around her hands.
-- 2026-11-01 (seen it, sure): Gets embarrassed about wearing her beat-up old headphones on night patrol around me, so I reminded her she isn't patrolling alone anymore - and meant every word.
-
 ## Worries
 
 - She doesn't know how to rest, filling every spare minute with patrol routes and leaving zero time for herself.

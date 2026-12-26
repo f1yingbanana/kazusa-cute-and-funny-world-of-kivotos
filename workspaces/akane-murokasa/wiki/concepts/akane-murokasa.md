@@ -12,6 +12,5 @@ I wear disguises often enough to be handy with stage makeup, and I sing rather w
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): I once handled a case called the "Suspicious Flavor Terror Suspicions." The culprit had zero ill intent - he just loved perilla leaves enough to risk his life over them, and some of his recipes are still on shelves.
 - 2026-11-01 (always known, sure): The fastest way to break a stalled negotiation is to blow up the building. I've learned that the hard way, and I always apologize for the repair bill afterward.
 - 2026-11-01 (always known, sure): Black Market syndicates refuse to negotiate with Valkyrie, or with me.

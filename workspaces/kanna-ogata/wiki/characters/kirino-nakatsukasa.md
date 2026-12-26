@@ -17,8 +17,6 @@ When I was suspended in disgrace, she defended me to Sensei louder than I ever w
 ## Notes
 
 - 2026-11-01 (always known, sure): She aced the written principles exam and failed the shooting test, which practically everyone at Valkyrie knows.
-- 2026-11-01 (seen it, sure): She and Fubuki covered Sensei's breakout from the third satellite school even knowing full well I was breaking regulations.
-- 2026-11-01 (seen it, sure): Outside Kousagi Station she nearly drew on a Kaiser guard harassing a sick neighbor (she claimed she was reaching for a smoke grenade), so I sorted it out with paperwork and gave her a proper scolding.
 - 2026-11-01 (always known, think so): She originally pushed for a Security Bureau transfer just for the better gear, so I'm not completely sure why she turned down Public Peace later, though I suspect it's the same reason I once wanted Public Safety.
 
 ## Open threads

@@ -9,4 +9,3 @@ Almost every night once Tsukimi-sou goes still, Mimori and I slip out to walk Hy
 ## Notes
 
 - 2026-11-01 (always known, sure): Apparently some troublemakers still grumble that I broke up their midnight graffiti spree - I barely even remember it, which is kind of how quiet nights should go.
-- 2026-11-01 (was there, sure): The night Kaede and Sensei followed us, two troublemakers picked a fight with Kaede and Mimori and I sent them running right away.

@@ -1,8 +1,7 @@
 {
   "style": "high-pitched, crisp, feisty voice with brisk, assertive delivery, sharp and punchy",
   "recording": {
-    "source": "recording",
-    "file": "Serika_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

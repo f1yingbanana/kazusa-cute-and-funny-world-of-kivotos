@@ -12,6 +12,4 @@ The public record only repeats what strangers whisper about the Monkey of the Se
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): Kisaki expelled me on her own authority as one of her first acts as president, without a hearing, and wiped my records so Shanhaijing forgot me; Kaguya remembered and resented her for it, though I've no idea how the rest took it.
-- 2026-11-01 (seen it, sure): The transcendence potion isn't finished yet; the first dose surged through me cleanly while the second felled my follower, and the complete formula exists only in my memory.
 - 2026-11-01 (always known, sure): Both Tyke Syndrome and its cure spread with remarkable ease, a parting gift I shared with Kisaki as they marched me off.

@@ -17,4 +17,3 @@ I still don't know who built that equipment, only that it ran through our campus
 - 2026-11-01 (always known, sure): I know it was done to us rather than chosen, yet I'd still like verification that nobody got hurt while it lasted.
 - 2026-11-01 (always known, sure): Satsuki was the only third-year unaffected, and I still don't know why since I haven't asked her.
 - 2026-11-01 (always known, sure): Chinatsu, Iori, Kirara, Erika, and Chiaki were among the juniors who shut it down while the Hot Springs Department dug Sensei out; I thanked everyone I could track down.
-- 2026-11-01 (think so, think so): The equipment is probably still stored somewhere on campus, though nobody's volunteering where.

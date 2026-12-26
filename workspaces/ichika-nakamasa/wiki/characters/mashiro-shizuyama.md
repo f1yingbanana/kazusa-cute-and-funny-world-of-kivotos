@@ -12,7 +12,6 @@ Mashiro's exactly what people picture when they hear Justice Task Force: earnest
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): During exam week the two of us got stuck on moral relativism together - she sweated over it way harder than I did!
 - 2026-11-01 (always known, sure): She talks up Sensei constantly, which is half the reason I wanted to work with them.
 
 ## What they think of me

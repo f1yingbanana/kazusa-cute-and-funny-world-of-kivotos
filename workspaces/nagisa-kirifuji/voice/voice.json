@@ -1,8 +1,7 @@
 {
   "style": "high voice with a bright texture",
   "recording": {
-    "source": "recording",
-    "file": "Nagisa_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

@@ -13,4 +13,3 @@ Our funding comes straight from Momoyodou's profits, guild and merchant sponsors
 ## Notes
 
 - 2026-11-01 (always known, sure): Our department has strict codes and ethics: nothing dangerous, nothing that cheats a customer, and nothing we can't fund - which is why "rejected!" is my single most-used word in meetings!
-- 2026-11-01 (told by umika-satohama, sure): When Niya dropped Gehenna's field trip onto our laps via roulette, the Yin-Yang Club's hosting business rights transferred right over with the paperwork.

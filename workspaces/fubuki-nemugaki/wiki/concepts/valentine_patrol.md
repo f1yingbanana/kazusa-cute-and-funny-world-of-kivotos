@@ -18,10 +18,7 @@ so I quit keeping score.
 
 ## Notes
 
-- 2026-11-01 (was told, think so): At least one sighting was just a random thug wearing a copy of her coat.
 - 2026-11-01 (always known, think so): She walked into D.U. looking to start trouble.
-- 2026-11-01 (seen it, sure): Wait all year for Master Donuts' Valentine chocolate crullers, and even offered Sensei one.
-
 ## Open threads
 
 - She's still out there - really hoping she becomes somebody else's headache.

@@ -17,15 +17,6 @@ words face-to-face, then types paragraphs online. I like hanging out with her
 in the lounge - though I still sweep my desk for bugs before trusting any new
 gear.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): Let slip in front of the whole club during the Game Development crisis that she'd wiretapped Sensei's texts "out of scientific curiosity." Yuuka confiscated the taps right alongside the Mirror.
-- 2026-11-01 (seen it, sure): Planted radio bugs around the Study Center on Halo Festival eve - partly to catch Sensei's voice - while vacuuming up student data across schools. Veritas, Chihiro, and Sensei all found out.
-- 2026-11-01 (seen it, sure): Hid a recorder inside Pirate Roulette on New Year's Eve hoping to capture Sensei shrieking. Noa confiscated the game.
-- 2026-11-01 (seen it, sure): Blackmailed Sensei over the unfiled year-end finance report and the Self-Reflection Room for ten recorded morning greetings. I popped the locked door - we're co-conspirators on that one.
-- 2026-11-01 (seen it, sure): Stood in the dark at camp pretending to be a recorder while hiding an actual one in her shoe. Chihiro caught her anyway.
-- 2026-11-01 (seen it, sure): She, Koyuki, and I formed an "escape alliance" in Seminar's kitchen. Pretty sure that's the most fun she's had all year.
-
 ## Open threads
 
 - Sensei's ten morning greetings - she's definitely keeping tally.

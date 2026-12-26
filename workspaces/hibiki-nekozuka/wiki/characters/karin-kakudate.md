@@ -18,12 +18,6 @@ She's cool, blunt, and her rifle honestly scares me. Don't think she hates us,
 though. Called the Game Development kids selfish brats before Utaha-senpai
 made an argument I never could've put into words.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): Stayed right next to Utaha-senpai so I wouldn't drop live rounds. Smart move - it stopped me cold.
-- 2026-11-01 (seen it, sure): Flash shells blinded her since I couldn't risk real shells with Utaha-senpai right there.
-- 2026-11-01 (seen it, think so): Mentioned she doesn't rely on sight alone. Took that as a warning.
-
 ## Open threads
 
 - Tune a flash shell that doesn't linger quite so long.

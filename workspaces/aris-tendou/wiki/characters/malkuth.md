@@ -21,14 +21,6 @@ from Decagrammaton, Aris, Toki, and Eimi carried Malkuth back. On the flight
 home she wept for them, and Aris and Kei reminded her that she can choose who
 she becomes from here on - earning a quiet *"thank you"* to everyone.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): Malkuth survived and is free because Ein, Sof,
-  and Ohr pulled the sword of sacrifice out of Decagrammaton to restore her.
-- 2026-11-01 (seen it, sure): She declined Himari's invitation to the Task
-  Force for now and departed to an unnamed place to figure out her own life;
-  only expedition members know she lives, and Aris keeps that secret locked.
-
 ## Open threads
 
 - Help create the small, peaceful place in Kivotos that her three sisters asked

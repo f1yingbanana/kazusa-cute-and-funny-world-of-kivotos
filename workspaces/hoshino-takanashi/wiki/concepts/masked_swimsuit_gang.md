@@ -13,5 +13,3 @@ Outside, Problem Solver's boss ran up starry-eyed asking who we were - Nonomi bl
 ## Notes
 
 - 2026-11-01 (always known, sure): Problem Solver 68 eventually pieced together who we really were during the crisis.
-- 2026-11-01 (seen it, sure): At the treaty battle Hifumi stood up for her friend Azusa as Faust, so we rolled in masked behind her, recited the motto, listed Faust's "crimes," and unmasked - letting the Make-Up Work Club and the Arius kids in on it while everyone else only has the rumor.
-- 2026-11-01 (seen it, sure): Put the masks back on against Binah in town too, and the other Shiroko wore hers - Shiroko says she's officially a member now!

@@ -17,10 +17,6 @@ suit out of sheer stage fright, she and Kirino-san helped pull me out of it.
 Right before her own stage turn she looked terribly queasy, so I stayed and
 talked with her until her nerves settled.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): She grumbles nonstop about unpaid extra shifts.
-
 ## Open threads
 
 - I still haven't thanked her properly for the dance lesson - maybe I can pray for

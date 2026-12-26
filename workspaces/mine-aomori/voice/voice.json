@@ -1,8 +1,7 @@
 {
   "style": "bright",
   "recording": {
-    "source": "recording",
-    "file": "Mine_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

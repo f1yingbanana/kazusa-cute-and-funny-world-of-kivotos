@@ -12,5 +12,4 @@ The one genuinely weird piece is that photo envelope: turned up in the council m
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): The envelope showed up right after our return from the Ark, though I don't see how it connects to the President walking back into her office.
 - 2026-11-01 (always known, think so): Practically everybody remembers her platinum hair the same way I do, so Rin's definitely the one mixing things up from burnout.

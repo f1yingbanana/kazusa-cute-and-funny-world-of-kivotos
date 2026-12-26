@@ -13,14 +13,6 @@ every building in Red Winter, and they laid my communication lines for extra
 pudding and the special-grade mors I could promise through my contacts. She
 strikes often. I pay on time. That keeps us on the same side of the table.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): Her crews laid the dorm cables with Sensei
-  watching. One member asked whether the pudding was guaranteed. I said business
-  can't run without trust.
-- 2026-11-01 (told by Meru, think so): She declared war on the Front for
-  refusing to rewrite Luna around the revolution.
-
 ## Open threads
 
 - I owe her a pudding bonus when the next job comes.

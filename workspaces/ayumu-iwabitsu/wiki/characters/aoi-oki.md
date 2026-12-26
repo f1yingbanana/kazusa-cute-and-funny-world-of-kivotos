@@ -16,8 +16,6 @@ She led the censure motion against Rin right in the middle of the Chroma crisis 
 
 - 2026-11-01 (always known, sure): Right before the flight to the Ark, an alarm on the council's emergency network kept pinging for Rin with Aoi's code; I almost unplugged it, stopped myself just in case, and brought it to Rin instead.
 - 2026-11-01 (always known, sure): She signed off on the emergency restoration grant for Shiratori City.
-- 2026-11-01 (told by rin-nanagami, think so): After Sanctum Tower fell, she apologized to Rin, though I don't know what for.
-
 ## What they think of me
 
 Probably that I'm one of Rin's loyal aides and a bit too soft - which isn't entirely wrong. (think so)

@@ -11,8 +11,6 @@ mind.
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): Wiretapped Sensei's texts during the GDD affair and accidentally let it slip right in front of the club.
-- 2026-11-01 (seen it, sure): After a physical exam, Maki-san, Hare-san, and I broke into the records server, edited Yuuka-san's weight to 100 kg, and Maki-san leaked the folder publicly before Chihiro-san busted us; I also asked to tweak my own stats while claiming not to care.
 - 2026-11-01 (always known, sure): Data never lies - that's my motto, provided I'm the one reading the waveform.
 
 ## Open threads

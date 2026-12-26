@@ -10,12 +10,6 @@ That summer I was a Resort Hunter, and the Resort Hunt was easily the sharpest s
 
 Yeah, well - they tossed us straight out of a rec room, beat us again down on the fishing rocks, and the backup I called in turned out to be my worst mistake ever: Wakamo. She took one look at Sensei standing beside the Abydos crew, decided Sensei was a hostage, laid me out flat in one punch, and hijacked my crew and ship. By the end I was vanishing behind a smoke bomb yelling that I'd unite every resort across the archipelago - and honestly, on good days, I still mean it!
 
-## Notes
-
-- 2026-11-01 (seen it, sure): Turns out the contract covers the entire archipelago rather than one island, though every holder assumes theirs is the only prize - which is why everyone's brawling over resorts.
-- 2026-11-01 (seen it, sure): My own gangsters clipped me during the retreat - by accident, mostly.
-- 2026-11-01 (my guess, think so): Those Abydos girls have to be another Resort Hunter crew with way better luck than mine.
-
 ## Open threads
 
 - Never did claim my island, so that vow still stands.

@@ -30,14 +30,7 @@ and now she eats there more than I do.
 ## Notes
 
 - 2026-11-01 (always known, sure): She dreams of transferring to the Security Bureau. I'd miss having her next door, though I wouldn't stand in her way.
-- 2026-11-01 (seen it, sure): Master Donuts hold-up: she insisted on beating Security there. I spotted the flour-sack barricade and suggested shooting it - shop blew up, half the block shook, and both of us got suspended. She says she'd do it again; I definitely wouldn't.
 - 2026-11-01 (always known, sure): Introduced her to the donut café by Kousagi Station - bittersweet chocolate donuts and coffee. Total convert.
-- 2026-11-01 (seen it, sure): Promised me a robot donut at the Halo Festival while I was stuck patrolling in the shade. Still owed one.
-- 2026-11-01 (seen it, sure): Let her take full credit for arresting Wakamo on Valentine's Day. Neither of us really knew if her shot did it.
-- 2026-11-01 (seen it, sure): Hit Miyako with a completely stray shot and christened it the "Strike of Justice." Genuinely thinks it was skill.
-- 2026-11-01 (was told, think so): Turned down a spot in the Public Peace Bureau after Kaya's coup. Good call, honestly.
-- 2026-11-01 (seen it, think so): Was terrified at the top of the water slide - had no idea I was sweating bullets just climbing the stairs.
-
 ## Open threads
 
 - The robot donut she still owes me from the Halo Festival.

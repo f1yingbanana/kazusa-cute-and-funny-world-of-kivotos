@@ -14,10 +14,6 @@ She's changed a lot since then, I'll give her that. Aboard the Ark she piloted a
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): At Eridu she stated openly that Toki's armor was also built to put C&C down if they ever turned on her, which showed us just how cold she used to be.
-- 2026-11-01 (seen it, sure): On Utnapishtim's Ship she operated as a small AMAS unit, froze the 800-second countdown, built our escape sequences, and held the Ark down; when Aris asked to see her face, she looked shockingly thin.
-- 2026-11-01 (told by sensei, think so): She used Toki at Eridu the exact same way she tried to use Aris - like a disposable tool - and Himari hasn't let her live it down.
-- 2026-11-01 (seen it, sure): On the Steel Continent she volunteered to design our battle suits, and Momoi, Yuzu, Kei, and I yelled "no" in unison so I took over the designs instead.
 - 2026-11-01 (always known, sure): She's back as Seminar's President again, though Yuuka gave her a proper lecture first.
 
 ## Open threads

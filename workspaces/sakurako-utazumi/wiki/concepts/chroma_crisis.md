@@ -10,5 +10,4 @@ Our own scriptures describe the Chroma as light that drives people to madness; w
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): Wore the Saint Justina Council's ceremonial dress to the fourth sanctum assault.
 - 2026-11-01 (always known, sure): Uncovered traces of Beatrice's ritual in her sanctum and called in Sisterhood scholars.

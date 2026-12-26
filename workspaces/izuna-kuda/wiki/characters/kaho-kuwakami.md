@@ -12,10 +12,6 @@ Kaho handles all the Yin-Yang Club's real work. She gave the three of us our sec
 
 At the exchange meeting she blocked us outside the trick house and called our club an unofficial ragtag bunch, which almost made President quit, until we beat her anyway. Turns out she cries super easily and frets over Chise nonstop.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): Official club recognition stays on hold until we pay off that Movie Village bill.
-
 ## What they think of me
 
 She probably thinks our ninja club buries her in paperwork, which is honestly pretty fair! (think so)

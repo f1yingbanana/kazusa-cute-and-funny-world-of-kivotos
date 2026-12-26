@@ -15,4 +15,3 @@ It really isn't magic at all - I just pay close attention to ruffled hair, muddy
 ## Notes
 
 - 2026-11-01 (always known, sure): Tsubaki and I walk our nighttime patrols on foot and have never once been caught off guard.
-- 2026-11-01 (my guess, think so): People tend to confide in me because they sense their secrets are safe with me, and I never break that trust.

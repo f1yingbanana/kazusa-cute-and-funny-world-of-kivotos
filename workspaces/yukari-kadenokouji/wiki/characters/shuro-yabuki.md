@@ -12,13 +12,6 @@ Everything I did at the Lantern Festival began with a subtle rumor Shuro whisper
 
 Up in Ebisu she ended up tied up as our prisoner, furious and tearful while we read her secret notebook novel aloud, which honestly made me feel a tiny twinge of pity. Even after she tricked Sensei at the mansion, Sensei threw themself forward to protect her anyway, rattling her badly - and afterward she cut us loose to reach Kuzunoha and scribbled something so hilariously silly into her blank tome that the entire festival laughed the fear away! I still don't forgive her for manipulating me, even while suspecting she barely grasped the weight of what she was doing - and Sensei says holding both feelings at once is completely ordinary.
 
-## Notes
-
-- 2026-11-01 (told by shuro-yabuki, sure): She bragged right on stage that she seeded the rumors driving my contest, Renge's youth quest, and Kikyou's push to send me home, plus sent the Nature's Beauty letter to summon Sensei.
-- 2026-11-01 (told by niya-amachi, sure): She posts weekly web novels on "Let's Write Novels" as Kuchiki Shura starring invincible bards and villains who flee home crying, and Niya reads every single one and told her she liked them!
-- 2026-11-01 (seen it, sure): She passionately despises green onions.
-- 2026-11-01 (seen it, sure): Beneath all her bravado, she adores Kokuriko and is terrified of being cast aside by her.
-
 ## Open threads
 
 - She remains at large alongside Kokuriko and Azami, and the next time our paths cross I intend to arrest her properly!

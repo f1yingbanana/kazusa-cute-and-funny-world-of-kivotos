@@ -12,11 +12,6 @@ Then some people dressed as staff grabbed Ibuki and carried Ibuki away - it wasn
 
 Everybody else still thinks it was just a game because Niya announced on the loudspeaker that a cabal kidnapped Ibuki and everyone should join the rescue! Ibuki knows it was real, and the ninja sisters, Iroha, and Sensei know too - and Ibuki went home hugging a ninja plush telling Makoto that ninjas are 100% real!
 
-## Notes
-
-- 2026-11-01 (seen it, sure): The people who grabbed Ibuki were actual bad guys, not actors - the kidnapping was real!
-- 2026-11-01 (seen it, sure): Most people still think the rescue was part of the show because of Niya's announcement from the blimp.
-
 ## Open threads
 
 - The ninja sisters made a promise and kept it, so Ibuki wants to thank them properly with pudding!

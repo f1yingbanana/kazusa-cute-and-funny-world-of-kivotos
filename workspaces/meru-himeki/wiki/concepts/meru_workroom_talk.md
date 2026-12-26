@@ -15,10 +15,3 @@ meant every word. Instead of laughing, they just asked me to explain, so I
 told them I'm noticing way more lately and want to draw a wider range of
 things. Then I ordered them to take responsibility for it, and they actually
 stayed the rest of the day helping on my manuscript.
-
-## Notes
-
-- 2026-11-01 (seen it, sure): I ordered them to forget what I said, they
-  clearly haven't, and honestly I'd be mad if they did.
-- 2026-11-01 (seen it, sure): My workroom's the only place in Red Winter I
-  could've ever blurted that out.

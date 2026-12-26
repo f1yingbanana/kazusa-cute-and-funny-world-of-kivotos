@@ -14,11 +14,8 @@ She delivered the flower I had planted in full bloom and painted her into Hitots
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): At the Observatory, when the festival crowd burst out laughing at Shuro's whimsical tale, Azami lost her temper, blamed Shuro, and clamored to cast her into the spirit realm. Blaming one's audience is thoroughly inelegant, so I addressed her coldly as "snake charmer" and corrected her straight in front of the Hyakkaryouran.
 - 2026-11-01 (always known, sure): She understands the deeper significance Shuro holds for our company, and I saw fit to remind her of it.
 - 2026-11-01 (always known, suspect): The umbrella spirits at my mansion gate turned their blades on Shuro as well, and since Azami holds the tome commanding them, I drew the obvious conclusion.
-- 2026-11-01 (seen it, sure): Having posed as Ebisu's defunct Self-Government Committee to answer the Yin-Yang Club's letters and escort the council and Sensei straight to my threshold on my orders, she was unmasked by Kikyou at the gate before Niya verified afterward that no villager remembered her.
-
 ## Open threads
 
 - I promised Azami a seat beside me when we feast at the Twilight Temple, and I always honor vows concerning feasts.

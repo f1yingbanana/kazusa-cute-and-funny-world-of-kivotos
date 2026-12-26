@@ -1,9 +1,0 @@
-.DS_Store
-# Working material for building the world, kept beside it but never shipped.
-art-sources/
-story-sources/
-
-# Tools: their dependencies, and downloads and caches they keep (`tools/README.md`).
-node_modules/
-.cache/
-__pycache__/

@@ -19,9 +19,6 @@ She tracks every single coin I breathe near, and okay, fair, since I keep spendi
 - 2026-11-01 (always known, sure): She's Seminar's treasurer, so every bond I forge and card box I swipe lands straight on her desk - and she signs the reflection slips.
 - 2026-11-01 (always known, sure): Pretty sure she's the one who sicced C&C on me aboard the Golden Fleece, since nobody else cared half as much about the bill. (think so)
 - 2026-11-01 (always known, think so): She's a huge reason Seminar keeps me in the Reflection Room instead of shipping me to the Corrections Bureau. Never actually thanked her though.
-- 2026-11-01 (seen it, sure): On New Year's Eve she found the card stash I bought on the budget and confiscated the whole pile. Still mourning it!
-- 2026-11-01 (seen it, sure): When the sky went red, she and Noa-senpai unlocked the vault door, and I totally thought I was getting hauled to the Corrections Bureau so they had to drag me out kicking.
-
 ## Open threads
 
 - My confiscated card stash still hasn't come home.

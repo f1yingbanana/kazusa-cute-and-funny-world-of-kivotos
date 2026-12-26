@@ -21,42 +21,6 @@ her and meant it - and sure enough, I spent the night watching four
 self-styled outlaws clear out a building rigged with bombs and hitmen mostly
 because Aru couldn't stand the thought of ordinary guests getting hurt.
 
-## Notes
-
-- 2026-11-01 (told by aru-rikuhachima, sure): The contract came from inside
-  the [[arancino_family|Arancino family]] - a relative wanting the Don pulled
-  for the family's own good, paying four times the deposit on delivery. Aru
-  took the gig before figuring out who the Arancinos even were while the
-  other three already knew, and Valkyrie never caught wind of any of it and
-  definitely won't hear it from me.
-- 2026-11-01 (seen it, sure): Kayoko slipped me a spare radio "just in case",
-  admitting she had a bad feeling about the job - and as usual, her instincts
-  were dead on.
-- 2026-11-01 (seen it, sure): The Don's ace in the hole was
-  [[saori-joumae|Saori]], hired as his bodyguard in a dress she insisted she'd
-  picked strictly for professional reasons. She went bright red the moment she
-  spotted me and still refused to back down because her rep was all she had,
-  stuffing the Don in a sack to haul him out faster.
-- 2026-11-01 (seen it, sure): His own men mistook the sack for a kidnapping
-  and turned their guns on her, leaving her thinking yet another client had
-  sold her out until Aru jumped in on her side - officially to steal the
-  target. Saori called them "the best of the best", and Aru positively glowed
-  for the next hour.
-- 2026-11-01 (seen it, sure): Aru fretted that she'd pulled me away from my
-  real work, and I told her students always come before paperwork. She swore
-  Problem Solver 68 would pay me back, though I really don't want it repaid.
-- 2026-11-01 (seen it, sure): Haruka had tossed every confiscated bomb into a
-  dumpster in the back alley, Saori happened to duck behind that exact
-  dumpster for cover, and a stray grenade landed right inside - which pretty
-  much ended the opera house along with my educational video.
-- 2026-11-01 (my guess, sure): Mutsuki and Haruka are convinced Aru
-  masterminded that explosion and she happily let them believe it, though I
-  was standing right beside her when it blew and she definitely didn't.
-- 2026-11-01 (seen it, sure): When Aru teamed up with Saori in the parking
-  garage, her actual play was swiping Don Arancino for herself to finish the
-  contract - the rest of the agency and I were in on it, while Saori didn't
-  catch on until the curtain dropped.
-
 ## Open threads
 
 - Ended the night filthy and unpaid over oden and tempura at a street stall

@@ -14,5 +14,4 @@ That SCHALE scoop is still my favorite part. The new events didn't rely on brute
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): Sensei of SCHALE suggested the new non-strength events; Kronos's own reporting turned it up and I broke it on air, though nobody's ever confirmed it to me directly.
 - 2026-11-01 (always known, sure): Our clip of everyone throwing up during the sea cucumber soda contest is still the channel's most-liked post ever, which is ridiculous and honestly kind of awesome.

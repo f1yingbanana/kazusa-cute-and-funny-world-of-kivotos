@@ -22,14 +22,5 @@ west fail-safe with *"Blinding Light!"*.
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): Kei erased herself to grant Aris the output
-  needed to shatter the Ark's barrier, leaving behind a tiny file named
-  Kei.sav that Momoi later found so Kei could return.
-- 2026-11-01 (seen it, sure): Rio rode aboard Utnapishtim's Ship disguised as
-  a small AMAS drone, stalling the 800-second countdown, programming escape
-  sequences, and anchoring the Ark unseen by Noa or the rest of Millennium.
-- 2026-11-01 (told by kei-tendou, sure): Sensei absorbed brutal strain from
-  the ship's power; Kei warned Sensei would not last long, though Sensei
-  claimed it was just motion sickness - an excuse Aris no longer buys.
 - 2026-11-01 (always known, sure): Himari christened Aris's massive weapon
   from that day "Sword of Light: Atrahasis Super Nova".

@@ -14,8 +14,6 @@ Apparently she keeps telling Reisa to knock it off with the nicknames. Never sti
 
 ## Notes
 
-- 2026-11-01 (told by sensei, think so): She told Sensei the Vigilante Crew doesn't run background checks and nobody there pries into anyone's past. Handy for Reisa - and honestly, handy for people like me too.
-- 2026-11-01 (told by sensei, think so): She apparently said hearing about me made her realize her view of delinquents had been too narrow.
 - 2026-11-01 (always known, sure): Hasumi put her and me down for the early legs in the Halo Festival relay.
 
 ## What they think of me

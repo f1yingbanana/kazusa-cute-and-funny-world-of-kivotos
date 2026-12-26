@@ -14,8 +14,6 @@ I was busy digging pits when her squads came sprinting straight toward us in the
 
 ## Notes
 
-- 2026-11-01 (told by Miyo, sure): Showed Miyo the Thief's calling card in secret in the Literature Seminar Room because nobody on the Council could crack it. Miyo solved it and never told her back.
-- 2026-11-01 (saw it, sure): Her squads dropped straight into my pits and smoke outside Art Storage on raid night, and the Council seems convinced the Thief pulled it off solo.
 - 2026-11-01 (always known, think so): Super overworked, and their Fraud Department is short-handed too.
 
 ## Open threads

@@ -17,13 +17,6 @@ into her again outside the council building and told her I knew, she apologized.
 Wasn't even mad - a lie takes a lot of dedication, right? Plus I got weeks of
 guessing out of it.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): The runner who collapsed was an inter-high contender who practiced alone even on weekends. The Medical Emergency Club found nothing wrong, and rumor says a teammate cursed her, which is why the team clams up.
-- 2026-11-01 (seen it, sure): There's no Private Hyacinth Academy, no student ID, no Hyperade drink, and no real account behind that MomoTalk.
-- 2026-11-01 (seen it, think so): She's rolling with a group that's hiding something. No clue who they are, and I didn't pry.
-- 2026-11-01 (seen it, sure): Treated her crew to lemonade at a café near the council plaza. One of them almost spilled the secret recipe - literally water and a vitamin tablet.
-
 ## Open threads
 
 - If she ever messages me from a real account, I'll write back.

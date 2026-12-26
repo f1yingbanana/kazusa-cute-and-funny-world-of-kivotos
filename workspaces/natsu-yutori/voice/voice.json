@@ -1,8 +1,7 @@
 {
   "style": "slightly high, airy voice with dreamy, stretched vowels",
   "recording": {
-    "source": "recording",
-    "file": "Natsu_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

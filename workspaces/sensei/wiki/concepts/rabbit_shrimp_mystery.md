@@ -23,27 +23,6 @@ kusaya, broken streetlights, and a man who tripped in the dark. I apologised
 for them, told them they'd been running on empty and spooky stories, and
 sent them to rest.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): The next morning they quietly fixed up the
-  workshop, the dock lights, and the supports. The old fisherman admitted
-  they'd kept the scary stories going to scare off tourists, and that fear
-  was eating the village too; Miyako apologised, and he accepted.
-- 2026-11-01 (seen it, sure): I already knew what kusaya smelled like. Moe and
-  Saki didn't, and looked thoroughly horrified.
-- 2026-11-01 (seen it, sure): [[saki-sorai|Saki]] swam under the barge to
-  plant C4 on its propeller. Only the squad, the crew aboard, and I know
-  about that part.
-- 2026-11-01 (seen it, sure): [[moe-kazekura|Moe]] bought a torpedo from
-  Odyssey under the table, and the council's tax team found it once. She's
-  more terrified of the Treasurer's Office than of any sea god.
-- 2026-11-01 (seen it, sure): The friendly shipping agent turned out to be
-  Red Hook Express's boss, dumping shrimp and smuggling luxury goods behind
-  the legend. Miyako arrested him "in the name of SRT", showing the village
-  that SRT still exists.
-- 2026-11-01 (seen it, sure): [[miyu-kasumizawa|Miyu]] somehow ended up
-  teaching the streamer angler how to fish, and now he calls her Master.
-
 ## Open threads
 
 - SRT is still closed, and Miyako still looks up to the FOX upperclassmen.

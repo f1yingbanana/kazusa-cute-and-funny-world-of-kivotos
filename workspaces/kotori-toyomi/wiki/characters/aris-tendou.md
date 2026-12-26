@@ -12,13 +12,6 @@ Aris is the only person who could lift Supernova - the 140 kg railgun we built f
 
 I also know what she actually is. Back at Eridu I heard Rio say it: Aris is AL-1S, a humanoid machine they found asleep in the Millennium Ruins, the "princess" of the Nameless Gods, enrolled with an ID Veritas forged. Everyone else at Millennium thinks she's just a first-year who missed registration, and I treat her like one because she *is* a student - and a really good one. Utaha-senpai suspects even more, like that she was built for war and repairs herself. I haven't breathed a word of any of it to anyone who didn't already know.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): Aris wields Supernova, Engineering's battleship railgun, and cleared Utaha-senpai's "qualification exam" against old drones.
-- 2026-11-01 (overheard rio-tsukatsuki, sure): At Eridu, Rio called Aris the princess of the Nameless Gods: AL-1S, a humanoid machine from the Millennium Ruins.
-- 2026-11-01 (told by utaha-shiraishi, think so): Aris may be a self-maintaining war machine.
-- 2026-11-01 (seen it, sure): The Game Development Department enrolled her using a student ID Veritas forged.
-
 ## Open threads
 
 - Keep treating her like a normal student, because she is one.

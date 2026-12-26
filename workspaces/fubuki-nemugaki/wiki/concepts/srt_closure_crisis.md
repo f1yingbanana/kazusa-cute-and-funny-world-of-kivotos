@@ -26,14 +26,6 @@ Master Donuts. Totally fell for it - still got the donut and even offered Kirino
 a bite, so zero regrets. What that break-in was actually about sits on
 [[valkyrie_archive_vault]].
 
-## Notes
-
-- 2026-11-01 (seen it, sure): Watchword was "clover," countersign was "carrot."
-- 2026-11-01 (seen it, sure): Moe wasted the squad's remaining ammo blasting Kronos's drone and called it fireworks.
-- 2026-11-01 (seen it, sure): Kirino's famous "Strike of Justice" was pure blind luck.
-- 2026-11-01 (seen it, sure): Reward and Punishment Committee is sitting on Kirino's transfer and my month off - still no ruling.
-- 2026-11-01 (was told, think so): Kronos later ran a story that Valkyrie took Kaiser Group bribes to evict Kousagi Town's homeless and "robbers" hit our HQ - redevelopment got scrapped right after.
-
 ## Open threads
 
 - My month off.

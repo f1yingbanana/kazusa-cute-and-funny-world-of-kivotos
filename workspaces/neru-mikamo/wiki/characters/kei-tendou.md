@@ -15,11 +15,6 @@ Eridu's whole system and started building some Ark. Aris beat it. Now it's
 Kei, with a body of her own, enrolled as a transfer student and hanging around
 the Game Dev room like she belongs. Aris seems happy. That's enough for me.
 
-## Notes
-
-- 2026-11-01 (told by momoi-saiba, think so): Key and Kei are the same
-  one. The kids don't make a big deal of it, so I don't.
-
 ## What they think of me
 
 No idea. Probably that I'm the loud little maid. (doubt it)

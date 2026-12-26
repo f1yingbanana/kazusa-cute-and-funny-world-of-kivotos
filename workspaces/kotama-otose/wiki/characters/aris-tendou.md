@@ -17,9 +17,6 @@ enrollment, and I'm not correcting anyone.
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): Veritas forged her student ID so she could enroll at Millennium.
-- 2026-11-01 (seen it, sure): She trashed our clubroom and hit Maki-san when those robots activated.
-- 2026-11-01 (seen it, sure): She chose to be a hero instead.
 - 2026-11-01 (always known, sure): She's AL-1S from the ruins beneath the factory - learned that from her registration and from Eridu.
 
 ## Open threads

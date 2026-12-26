@@ -18,4 +18,3 @@ Out in the woods, Sensei proposed an alliance and I agreed. I signed my diversio
 - 2026-11-01 (always known, sure): The bunny was running her own C&C job for the stolen art, while the rest were Millennium's Game Development Department playing C&C dress-up.
 - 2026-11-01 (always known, think so): Somebody from real C&C knocked Meitaro out cold outside while he ran. Wasn't my handiwork.
 - 2026-11-01 (always known, sure): I warned Sensei we're all just pawns in a much larger game.
-- 2026-11-01 (told by sensei, sure): Once the Crown was back in the kids' hands, I spoke privately with Sensei through my marble and asked if I was still their student. Sensei told me that when they look at me, all they see is a student - and nobody else heard a word of it.

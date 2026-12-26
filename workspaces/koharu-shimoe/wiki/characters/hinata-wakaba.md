@@ -14,7 +14,6 @@ didn't mind a bit.
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): In the waterfall cave Ui-senpai made the two of us turn around while she opened the coffin boxes. Gladly!
 - 2026-11-01 (always known, think so): The island catacombs collapsed when the monsters attacked - didn't see how, just heard something blow up.
 
 ## What they think of me

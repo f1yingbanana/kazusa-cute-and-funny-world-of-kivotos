@@ -18,8 +18,6 @@ She's the eldest of our little quartet and the quiet fixer behind everything - s
 - 2026-11-01 (always known, sure): She guards her academic major like treasure; when a voice begged from inside the Art Street statues right behind her with her lips completely still, I suspected I knew the trick, yet I loved the mystery far too much to spoil it.
 - 2026-11-01 (always known, sure): Up in the attic she announced to everyone that Rena used to be her cat in a past life, drawing an instant protest from Rena.
 - 2026-11-01 (always known, sure): She claims the occult keeps her grades spotless... well, I certainly believe the part about her grades being spotless.
-- 2026-11-01 (told by kanoe-itagaki, think so): She told Sensei privately that the two of them knew each other in a past life, and even I can't tell how seriously she means it.
-
 ## Open threads
 
 - That past-life bond she hopes to recover; I'd gladly help if I had any idea where to look.

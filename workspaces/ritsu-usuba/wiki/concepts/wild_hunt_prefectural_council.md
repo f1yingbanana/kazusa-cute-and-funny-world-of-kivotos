@@ -8,11 +8,6 @@ The Council's the crew I'm always outrunning! They check bags at the gate, line 
 
 Vice Captain Hiromi is Miyo's classmate and always looks worn out, while I've never once seen their Captain. Hiromi's squads aren't dumb, they just never watch where they step, which is how they tumbled straight into the pits I dug. Okay, I felt a tiny bit bad about that.
 
-## Notes
-
-- 2026-11-01 (saw it, sure): They lock rule-breakers up in the Attic Meditation Room - never been caught yet!
-- 2026-11-01 (told by Miyo, sure): Their Fraud Department is perpetually short-handed and had its hands full with the forgery case.
-
 ## Open threads
 
 - Keep two steps ahead of every patrol, and never let the Hiromi secret slip!

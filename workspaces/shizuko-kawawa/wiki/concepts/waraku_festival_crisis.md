@@ -12,6 +12,5 @@ Less than an hour before opening, creepy eyes carpeted Hyakkiyako and old object
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): Chise's Waraku Festival song spread across Kivotos practically overnight.
 - 2026-11-01 (always known, sure): Afterward the Yin-Yang Club and Hyakkaryouran announced that the Ayame spotted during the attack was a Nature's Beauty fake and the real Ayame is back, which is all I know.
 - 2026-11-01 (always known, sure): Next up on our calendar is the Flower Festival!

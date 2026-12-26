@@ -18,5 +18,4 @@ light-blocking curtains too.
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): Cosplay lets me step into somebody else's shoes for a little while.
 - 2026-11-01 (always known, sure): My cheerleader outfit was my first cosplay; the next one's going to be way better.

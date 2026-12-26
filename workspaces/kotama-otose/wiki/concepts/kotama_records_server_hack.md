@@ -10,7 +10,3 @@ results. Maki-san edited Yuuka-san's weight to 100 kg and accidentally leaked
 the entire folder onto a public social network, and Chihiro-san was the
 mystery hacker who kicked us off the server. Yuuka-san still doesn't know it
 was us.
-
-## Notes
-
-- 2026-11-01 (seen it, sure): Always claimed data never lies, then asked to have my own stats tweaked anyway - and lied about not caring about the numbers.

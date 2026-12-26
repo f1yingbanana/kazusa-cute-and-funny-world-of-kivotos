@@ -12,10 +12,6 @@ Tag-along from Gehenna's Emergency Medicine Club who joined our Valentine's
 patrol because her club follows disaster zones. Keeps having to correct
 "corpses" to "the wounded." Restrained Wakamo the second the Fox fainted.
 
-## Notes
-
-- 2026-11-01 (was told, think so): Both she and Sensei thought Wakamo looked flustered, like someone rushing to a date; I just saw a wanted criminal.
-
 ## Open threads
 
 - Actually called Sensei to apologize for ducking out of patrol early. Me, I'd have just vanished.

@@ -18,7 +18,6 @@ She guided Sensei through the cathedral on treaty day under my instructions, and
 ## Notes
 
 - 2026-11-01 (always known, sure): She handles the cathedral's supplies and heavy lifting and refuses to let anyone else carry a box.
-- 2026-11-01 (seen it, sure): She escorted Sensei through the cathedral on the day of the Eden Treaty under my orders.
 - 2026-11-01 (always known, think so): One-on-one meetings with me rattle most of the Sisters, Hinata included, though she hides it better than most.
 
 ## Open threads

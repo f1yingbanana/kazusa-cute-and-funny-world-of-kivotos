@@ -12,5 +12,4 @@ Sensei told me to keep the broken one forever and even offered me a clear displa
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): We finished that monster hunt together on the new handheld right after.
 - 2026-11-01 (always known, sure): The dead green handheld sits on my half of our room; it doesn't boot anymore, and that's fine.

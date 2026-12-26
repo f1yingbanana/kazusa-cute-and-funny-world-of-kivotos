@@ -16,10 +16,3 @@ back, and told Sensei I can't finish that much and won't throw food away.
 Back in Red Winter that night I told Sensei the ties have to be replaced first.
 Sensei suggested I make a timetable. I refused, because whoever draws it becomes
 an asset, and people come asking for her left and right.
-
-## Notes
-
-- 2026-11-01 (seen it, sure): I only took up railways because books always go
-  by rail.
-- 2026-11-01 (seen it, think so): I fell asleep on the subway, and Sensei let
-  me.

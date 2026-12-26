@@ -1,8 +1,7 @@
 {
   "style": "bright, slightly nasal casual voice with cheeky snicker",
   "recording": {
-    "source": "recording",
-    "file": "Moe_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

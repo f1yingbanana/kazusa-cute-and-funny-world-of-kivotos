@@ -14,13 +14,6 @@ Before that she was just an anonymous handle. At the Whirlpool Movie Village, th
 
 Whoever she is, she's somebody's student, or used to be. And I'd very much like to find out whose before she lights another fuse.
 
-## Notes
-
-- 2026-11-01 (overheard akemi-kurihama, sure): She claimed outright to have freed the Seven Prisoners, and Akemi didn't contradict a word.
-- 2026-11-01 (seen it, sure): The Mouryo at the Hyakkiyako-Gehenna exchange meeting credited their whole operation to her, with Iroha standing right beside me to hear it.
-- 2026-11-01 (my guess, think so): She plans like a chess player, profiles her targets ahead of time, and pivots cleanly without ego when a move fails - which makes her twice as dangerous.
-- 2026-11-01 (overheard akemi-kurihama, sure): Over the radio at Outlaw Beach she fed Akemi the Helmet Gang's exact muster point within earshot of Akemi's thugs and me, while repeating her claim that she broke all seven Prisoners out of the Corrections Bureau, though I have no way to verify that yet.
-
 ## Open threads
 
 - Tracking down who she really is before another cell door swings open; see [[sensei_seven_prisoners_broker]].

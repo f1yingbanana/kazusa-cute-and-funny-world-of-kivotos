@@ -1,8 +1,7 @@
 {
   "style": "warm, lively, friendly voice with casual upbeat endings",
   "recording": {
-    "source": "recording",
-    "file": "Ichika_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

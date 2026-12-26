@@ -14,7 +14,6 @@ I tracked him down afterward while he was whining that this world didn't suit hi
 
 ## Notes
 
-- 2026-11-01 (told by sensei, think so): He caused the gas explosion that wrecked the SCHALE office and put Sensei in the hospital, and used the train cannon on Abydos as bait, running four "strategies" and a hidden fifth against Sensei. Arona and Plana sensed a foreign hand and dropped the Chest's final limits to fight alongside Sensei; I only arrived at the end to drive him off while Plana cut his link to Kivotos.
 - 2026-11-01 (always known, sure): He set off the explosion at SCHALE.
 - 2026-11-01 (always known, sure): He can't come back.
 

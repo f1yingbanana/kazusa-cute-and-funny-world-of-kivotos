@@ -20,9 +20,6 @@ I call her "President Himari." She taught me `"peace, peace"` as character empha
 - 2026-11-01 (always known, sure): After Eridu fell, she rewired Abi-Eshuh into a standard exoskeleton and told me not to push it too hard.
 - 2026-11-01 (always known, sure): During the tower crisis she deployed me solo; at the hidden sanctum she hacked straight into my suit and ordered me to run, and I thanked her instead.
 - 2026-11-01 (always known, sure): She and Ms. Rio jointly denied my rocket-punch upgrade on safety grounds.
-- 2026-11-01 (seen it, sure): She handles cold terribly. In the Glacial Sea she layered two insulated suits and looked miserable, and Ms. Rio instructed me to carry her instead of letting Sensei do it.
-- 2026-11-01 (seen it, sure): Once we returned, she declared the Task Force's main objective complete, classified our logs, and ordered Ms. Rio never to disappear again.
-
 ## Open threads
 
 - I asked her how to be useful. Her answer keeps shifting, so I keep asking.

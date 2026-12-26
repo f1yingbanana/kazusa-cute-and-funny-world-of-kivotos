@@ -14,8 +14,6 @@ Annoying as she is, she's also the one who keeps sending real ninja jobs our way
 
 ## Notes
 
-- 2026-11-01 (told by niya-amachi, sure): She straight-up admitted she kept the first fashion-show job secret from Izuna and Tsukuyo purely for her own amusement.
-- 2026-11-01 (seen it, sure): Her blimp commentary turned the Princess Waraku rescue into "part of the show", keeping Ibuki's real kidnapping hidden from the public.
 - 2026-11-01 (always known, sure): Our club's new camera is officially on a 9,999-year loan from the Yin-Yang Club.
 
 ## Open threads

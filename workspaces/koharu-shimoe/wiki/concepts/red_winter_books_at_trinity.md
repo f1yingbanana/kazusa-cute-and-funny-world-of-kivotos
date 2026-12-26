@@ -16,5 +16,4 @@ I sentenced the entire squad to death!
 ## Notes
 
 - 2026-11-01 (always known, sure): I read the samples and asked for more, claiming it was only to help the Task Force. Sensei and the squad members who caught me know; nobody else needs to!
-- 2026-11-01 (seen it, sure): Ran straight into the Old Library during the standoff even though Shimiko warned me to stay out.
 - 2026-11-01 (always known, sure): Whole mess was Sensei's fault! Told them so!

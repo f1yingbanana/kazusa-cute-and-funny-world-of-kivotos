@@ -1,8 +1,7 @@
 {
   "style": "slightly higher-pitched than normal, hushed, breathy voice with slow, solemn pacing",
   "recording": {
-    "source": "recording",
-    "file": "Nagusa_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

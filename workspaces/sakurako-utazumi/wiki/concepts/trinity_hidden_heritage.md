@@ -10,6 +10,4 @@ Hanako stepped in with a bargain: she, Sensei, and the others would explore the 
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): Closed the inquiry into Ui's unauthorized copy based on Hanako's report.
-- 2026-11-01 (seen it, suspect): Hanako knew far more about those ruins beforehand than she admitted.
 - 2026-11-01 (always known, sure): Had no prior knowledge of the secret entrance.

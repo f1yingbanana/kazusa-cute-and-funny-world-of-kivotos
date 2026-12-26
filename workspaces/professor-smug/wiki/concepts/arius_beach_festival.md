@@ -12,14 +12,6 @@ Instead, someone who wasn't even a Helmet Gangster foiled the kidnapping. I toss
 
 Akemi fared no better: a girl her thugs only knew as the DJ's part-timer held her off solo, before three more girls stepped out of hiding to fight beside her under somebody's direction. I called Akemi off before Valkyrie could cage her again, and slipped in the little secret of who had unlocked her cell in the first place.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): DJ B.o.B thinned out his perimeter on cue just as my profile predicted, confirming the opening numbers were solid.
-- 2026-11-01 (told by akemi-kurihama, sure): That "part-timer" moves like a flying squirrel, and Akemi has sworn not to forget her face.
-- 2026-11-01 (my guess, suspect): The three girls who backed up the part-timer had likely been blended into the beach crowd all day, either acting as the "new player" or answering to one.
-- 2026-11-01 (my guess, suspect): Someone was feeding them orders over radio or from close range, and that's the opponent I actually want across the board from me.
-- 2026-11-01 (told by akemi-kurihama, sure): During that radio call I told Akemi where the Helmet Gang was gathering at Outlaw Beach while her thugs stood within earshot, so they know a voice on the line had the whole layout.
-
 ## Open threads
 
 - Figure out who stepped onto my board; see [[smug_new_player]].

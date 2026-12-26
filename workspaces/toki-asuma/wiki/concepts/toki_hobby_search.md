@@ -16,8 +16,6 @@ Something came to mind right then, though I didn't tell Sensei. I barely have wo
 - 2026-11-01 (always known, sure): Live streams are peak capitalism: the bigger the donation, the more absurd the request the streamer obeys. I'm mostly a silent viewer, though I did leave one comment.
 - 2026-11-01 (always known, sure): One girls' ninja-scroll stream starring "Mitchy" is unusually hard to sit through without flinching, so I'm training my endurance - even though Sensei says no training is required.
 - 2026-11-01 (always known, sure): I bought a video game, a manga volume, and a figure for testing, cheered on by Sensei and several classmates.
-- 2026-11-01 (my guess, think so): People gradually shift to match their environment and shift their environment right back. I seem to be proof of that.
-
 ## Open threads
 
 - Tell Sensei what my real hobby actually is. Not yet.

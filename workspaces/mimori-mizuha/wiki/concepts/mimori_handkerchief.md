@@ -11,4 +11,3 @@ I invited Sensei to the department store pretending I simply needed a handkerchi
 ## Notes
 
 - 2026-11-01 (always known, sure): I poured every ounce of care I had into that embroidery.
-- 2026-11-01 (my guess, suspect): I have a feeling Sensei already knows exactly how that sentence ends.

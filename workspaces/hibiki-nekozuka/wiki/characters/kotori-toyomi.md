@@ -24,11 +24,6 @@ entire lecture through the wall twice, to an empty room. Didn't knock.
 ## Notes
 
 - 2026-11-01 (always known, sure): She sparks the ideas, Utaha-senpai shapes the plans, and I build them. That's our order.
-- 2026-11-01 (seen it, sure): Wanted to slice pages out of Trinity books just to scan them. Warned her the Library Committee president would kill her - meant it.
-- 2026-11-01 (seen it, sure): Her Halo Festival cheer uniform was an old cosplay piece of mine, and she liked wearing it way more than I did.
-- 2026-11-01 (seen it, sure): Definitely not athletic. Got dizzy right after cheering until Sensei explained why.
-- 2026-11-01 (my guess, think so): Probably wishes more people stuck around for the end of her speeches. I stick around. Mostly.
-
 ## Open threads
 
 - Ask her to trim the lectures when we co-present, so I can go first and hide behind her.

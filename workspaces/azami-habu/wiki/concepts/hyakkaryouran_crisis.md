@@ -11,4 +11,3 @@ The Lantern Festival was Shuro's little mess, not mine; I only tracked her down 
 ## Notes
 
 - 2026-11-01 (always known, sure): That arm stayed weak and burned her every single night afterward.
-- 2026-11-01 (seen it, sure): At the Waraku Festival, up at the Observatory, she faced her own darkness inside my lady's tome and her arm came right back - even though nothing is ever supposed to return from the spirit realm, which I screamed straight to her face.

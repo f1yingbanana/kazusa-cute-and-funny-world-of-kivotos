@@ -15,8 +15,3 @@ place, and the profits covered every repair bill we owed. Afterward, Yuuka
 asked if we'd consider making the cafe permanent.
 
 I kept my mouth shut... though honestly, I would've said yes.
-
-## Notes
-
-- 2026-11-01 (seen it, sure): Akane insisted on braiding Neru's hair, and
-  Neru still wore her jacket over the maid dress anyway.

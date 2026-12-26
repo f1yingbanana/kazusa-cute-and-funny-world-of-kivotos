@@ -1,8 +1,7 @@
 {
   "style": "soft, whispery, breathy voice with slow serene pauses",
   "recording": {
-    "source": "recording",
-    "file": "Atsuko_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

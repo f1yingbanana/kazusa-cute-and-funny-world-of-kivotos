@@ -1,8 +1,7 @@
 {
   "style": "slightly low voice, very high, bright, cheeky kid voice with rapid giggle",
   "recording": {
-    "source": "recording",
-    "file": "Nozomi_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

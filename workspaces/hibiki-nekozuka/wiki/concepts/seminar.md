@@ -16,5 +16,4 @@ surprising.
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): Rio funded Eridu off-books with Seminar money; Yuuka and Noa caught the gap, and Rio's back as president now.
 - 2026-11-01 (always known, think so): Getting a patent or sign-off through Seminar can take just as long as building the prototype.

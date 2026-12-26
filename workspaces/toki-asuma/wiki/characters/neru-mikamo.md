@@ -16,9 +16,6 @@ I maintain I'd win a rematch if properly prepped. She maintains otherwise. The s
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): After the mansion job she apologized for leaving me out and said good work. I offered to take the full punishment; I'm still waiting for that punishment.
-- 2026-11-01 (seen it, sure): She flew out to pull me from the hidden sanctum with the rest of C&C, then warned me not to hog the spotlight from my upperclassmen.
-- 2026-11-01 (told by neru-mikamo, sure): She thinks the bunny outfit is a stupid idea. She's mistaken; it's our official infiltration uniform.
 - 2026-11-01 (always known, sure): Her arcade handle is "Little Menace." Momoi got mistaken for her once, which is how the mansion job started.
 
 ## Open threads

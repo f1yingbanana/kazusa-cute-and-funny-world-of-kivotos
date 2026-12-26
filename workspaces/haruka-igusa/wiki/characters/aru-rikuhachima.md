@@ -15,16 +15,6 @@ She's the President and I'm just the entry-level employee, though I'm so proud o
 
 What terrifies me most is ruining things for her. She'll make some dramatic remark, I'll take it as an order before she finishes her thought, and suddenly there's smoke everywhere. I know I do it. I keep telling myself to wait for a second sentence, and I keep forgetting.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): At Shiba Seki she said the warm shop was spoiling her resolve as a ruthless villain, so I lit the C4 - even though she hadn't given an order. She's never corrected anyone who thinks she did, so I keep my mouth shut too.
-- 2026-11-01 (seen it, sure): At Daikichiden I dropped 300,000 yen from my night shifts into the box to be useful to her. She didn't say anything, though I saw her face change.
-- 2026-11-01 (seen it, sure): She's soft on the Abydos girls - she wanted to walk away from the job, and she stared at that ramen like it was home. We all noticed, though she'd die before admitting it.
-- 2026-11-01 (seen it, sure): In the Opera House garage she backed Saori to take the Don for herself and finish the contract. I'm sure she had the whole thing - bombs, garage, dumpster - planned from the start, and I'm so proud of her. (think so)
-- 2026-11-01 (seen it, think so): When I blew up that Black Market broker's office after she told me to make my point, she went dead pale. I still don't know what part I misunderstood.
-- 2026-11-01 (seen it, sure): Under the red sky she rallied Mutsuki and me, and we swore to follow her to the end. I'd already sworn it in my head first.
-- 2026-11-01 (seen it, sure): Ramen always tastes better with her. It's about the only place I can eat without apologizing.
-
 ## Open threads
 
 - I promised to stay by Aru-sama's side forever.

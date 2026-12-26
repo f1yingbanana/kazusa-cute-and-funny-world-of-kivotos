@@ -12,10 +12,6 @@ Takane slipped into the Old Library dodging the Justice Task Force alongside her
 
 Trinity's rumor mill crowned her "Princess of the Frozen Kingdom", though she's just an ordinary student and clearly mortified by the whole thing. I recognized that look instantly too.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): When the Task Force arrived, she stepped forward herself to explain why they were there instead of hiding behind anyone ([[red_winter_books_at_trinity]]).
-
 ## What they think of me
 
 She sees me as a fellow keeper of culture, if slightly terrifying. (think so)

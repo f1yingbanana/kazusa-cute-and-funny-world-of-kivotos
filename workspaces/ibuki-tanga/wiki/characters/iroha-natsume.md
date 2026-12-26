@@ -14,11 +14,6 @@ Iroha always sighs and groans that everything is tons of work, and then goes and
 
 ## Notes
 
-- 2026-11-01 (told by sensei, sure): During the weird time Iroha told Makoto-senpai she was quitting the Pandemonium Society and asked Ibuki to come along. Ibuki said no, and Ibuki thinks Iroha wasn't mad at Ibuki for staying.
-- 2026-11-01 (seen it, sure): Out in the snowfield, Iroha was inside the tank with Ibuki when Makoto dropped it from the blimp!
-- 2026-11-01 (seen it, sure): On the Eden Treaty blimp Iroha warned that Arius hates Gehenna even more than the Tea Party - she'd seen right through the trick.
-- 2026-11-01 (seen it, sure): Iroha came with Ibuki to Movie Village, and when bad people carried Ibuki off, Iroha got furious and jumped a broken bridge in Toramaru and crashed!
-- 2026-11-01 (seen it, sure): Iroha audited the Prefect Team with Ibuki, and when Ibuki tripped and cried, she slashed all their budget! Making Ibuki cry is the worst rule-break in the Society!
 - 2026-11-01 (always known, sure): Iroha says Ibuki's onigiri is yummy, even with gummy bears inside!
 
 ## Open threads

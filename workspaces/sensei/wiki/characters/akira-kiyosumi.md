@@ -23,9 +23,6 @@ She's graceful, theatrical, and very pleased with her own flair, and she genuine
 - 2026-11-01 (always known, sure): She avoids hurting bystanders whenever possible and turns in people who hoard art or look down on the public, though she'll drop an ally in a heartbeat if the artwork demands it.
 - 2026-11-01 (always known, sure): She hangs onto everything she steals, claiming she's keeping it safe until people are ready to appreciate it. Still no idea where her stash is.
 - 2026-11-01 (always known, think so): She told me we're all just pawns in a bigger game, and dodged the question when I asked who's moving the pieces.
-- 2026-11-01 (seen it, sure): As Miria she wears the Council uniform, walks patrol, enforces curfew, and lets rule-breakers out of the Meditation Room with a warning (that's how the Occult Research Society and I got off). On the exhibition's opening day she arrested the forger in uniform and publicly declared there's no "cartel" at Wild Hunt.
-- 2026-11-01 (told by akira-kiyosumi, sure): After losing Miyo's wager she conceded the round to me privately, promised a tougher match next time, and said being chased by me made for a wonderful aesthetic. Then, as my assigned guide, she walked me through the exhibition, starting with "The Love of Purple and Blue Light."
-
 ## Open threads
 
 - I promised I'd keep trying to understand her, and I meant it.

@@ -25,8 +25,6 @@ have yet to find a better reason for it than habit.
 - 2026-11-01 (always known, sure): I informed the Task Force that I am not from
   Abydos, yet in the Valley I spoke of leaving "that cursed land" - two
   statements I leave unreconciled.
-- 2026-11-01 (my guess, suspect): Hoshino was holding back against me when our
-  fight began, just as she claimed.
 - 2026-11-01 (always known, sure): No one else knows my true aim in the Train
   Cannon Affair, and even I struggle to put all of it into words. In the Valley
   I told Hoshino alone that she had been my target from the start as the heir to
@@ -38,8 +36,5 @@ have yet to find a better reason for it than habit.
   President notebook if Hoshino beat me, only to laugh afterward at her folly
   for believing a notebook lost in the Abydos desert still existed when I never
   knew where it lay.
-- 2026-11-01 (seen it, sure): Just as I woke at dawn, the twins came walking
-  along the wrecked line calling for their Overseer, with Hikari shouting
-  "Suou."
 - 2026-11-01 (always known, sure): Afterward I wandered alone into a long-closed
   Abydos middle school and told my clerk it had simply caught my eye.

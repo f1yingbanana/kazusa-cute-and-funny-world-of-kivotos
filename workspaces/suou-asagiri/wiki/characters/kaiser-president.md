@@ -26,13 +26,6 @@ fell, and now sits in a hospital bed.
   that is.
 - 2026-11-01 (always known, sure): Kaiser still holds the remainder of Abydos's
   debt.
-- 2026-11-01 (seen it, sure): He entered a secret pact with Nephthys only to
-  break it at the meeting, using Kaiser PMC to crush the fund, buying every fund
-  firm for a thousand yen apiece, and locking Nephthys out. He priced the Train
-  Cannon at eighty billion yen; the butler claimed Kaiser only wanted the fund's
-  wreckage and not the weapon, though the President's talk aboard that
-  helicopter pointed elsewhere. (think so)
-
 ## Open threads
 
 - He will not overlook being thrown from his own aircraft, and Kaiser has both a

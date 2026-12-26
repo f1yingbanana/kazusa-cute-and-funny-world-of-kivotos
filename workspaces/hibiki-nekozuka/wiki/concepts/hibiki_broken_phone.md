@@ -19,5 +19,4 @@ afterward. Half meant it.
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): Motherboard shorted during charging; swapped in a fresh capacitor.
 - 2026-11-01 (always known, sure): Club rule bans self-destruct systems without higher-up sign-off.

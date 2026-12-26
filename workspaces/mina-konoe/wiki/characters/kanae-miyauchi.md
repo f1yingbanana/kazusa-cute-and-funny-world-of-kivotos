@@ -24,15 +24,6 @@ running that desk, Genryumon's insides would fall apart inside a week.
 - 2026-11-01 (always known, sure): She once sent a squad of first-years to pull
   security at an old mansion as "field experience", which turned out to be an
   illegal art auction - neither of us is forgetting that anytime soon.
-- 2026-11-01 (seen it, sure): I found out right after the meeting that she was
-  in on Rumi's valley audit scheme the whole time; she claims Rumi talked her
-  into it, and since it was for Madam's sake I let it slide. See
-  [[shanhaijing_valley_trip]].
-- 2026-11-01 (seen it, sure): While Madam and I were away in the valley she had
-  to run all of Genryumon solo, and when we got back she looked like she'd been
-  run through a wringer while insisting she did her best, which I actually
-  believe.
-
 ## Open threads
 
 - Keep that illegal auction "field experience" in my back pocket for the next

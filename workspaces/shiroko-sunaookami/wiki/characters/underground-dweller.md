@@ -13,8 +13,3 @@ someone was hitting us right where we were weakest, as if they knew Abydos
 better than we did - Ayane felt it too. Out at the oasis, Hoshino-senpai was
 arguing with someone nobody else could see. Whatever it was got beaten, and
 that's all I know.
-
-## Notes
-
-- 2026-11-01 (told by sensei, think so): Whatever it was pushed
-  Hoshino-senpai into changing, and it was beaten.

@@ -15,7 +15,6 @@ She tore down D.U.'s shopping street knocking out Valkyrie students until our pa
 ## Notes
 
 - 2026-11-01 (always known, sure): Rather than pure rage, she looked flustered, as if rushing to be somewhere, and Sensei noticed it too. [[valentine_patrol]]
-- 2026-11-01 (think so, think so): Judging by the way she looked at Sensei, I have a good idea who she was hurrying to see, though I'll keep that to myself.
 - 2026-11-01 (always known, sure): She escaped when an explosion hit the Corrections Bureau transport afterward; I wasn't on scene for the riot and called Sensei later to apologize for leaving the patrol.
 
 ## Open threads

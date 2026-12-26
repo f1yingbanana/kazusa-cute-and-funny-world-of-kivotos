@@ -8,6 +8,4 @@ Right after the red-sky crisis, a self-proclaimed Acting President hijacked the 
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): Our demonstrators swarmed straight through the Kaiser lines and knocked her Human Resources Director clean out of action, chanting our standing demands for a two- or three-day work week and pudding!
-- 2026-11-01 (seen it, sure): I publicly compared Kaya to Cherino on the megaphone, and believe me, I meant that as a brutal insult to Kaya!
 - 2026-11-01 (always known, sure): She was impeached within days and every one of her oppressive decrees got tossed out!

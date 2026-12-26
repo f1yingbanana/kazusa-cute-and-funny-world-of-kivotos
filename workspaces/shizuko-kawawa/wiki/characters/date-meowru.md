@@ -12,11 +12,6 @@ I actually trusted Date Meowru! As president of our shopping district's merchant
 
 Then I walked right into his mug again out on the Lost Paradise islands, running a rip-off food court charging for chairs and chopsticks under a fake Shanhaijing Black Tortoise Promenade banner with Kaiser PMC mercenaries as bouncers - calling straight-up fraud a "business strategy"! He had the nerve to call me greedy and gullible before pitching a franchise partnership, so I served him the summer special of that exact same punch before he bolted.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): I only uncovered his alter ego at the climax of the Cherry Blossom Festival inside that ruined back-alley schoolhouse (see [[kurokame_gang]]).
-- 2026-11-01 (seen it, sure): Ripping off customers is unforgivable - I'd rather lose every yen than partner with a con artist like him, and I told Sensei so straight out.
-
 ## Open threads
 
 - He's still running loose with the Kurokame Gang, and if he dares poke his nose near another one of my festivals, my fist is ready.

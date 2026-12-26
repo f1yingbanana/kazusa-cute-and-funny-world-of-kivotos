@@ -1,8 +1,7 @@
 {
   "style": "breathy, gentle slightly low voice with hesitant pauses",
   "recording": {
-    "source": "recording",
-    "file": "Kotone_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

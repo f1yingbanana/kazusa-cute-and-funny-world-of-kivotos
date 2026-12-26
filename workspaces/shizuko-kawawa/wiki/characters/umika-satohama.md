@@ -16,7 +16,6 @@ She's an endlessly polite first-year who keeps calling me "Boss" no matter how m
 
 - 2026-11-01 (always known, sure): After I rejected tomato catapults, a burning play, and an armed car race, her Willow Tree Festival turned out to be the winner for that struggling shopping street - though I immediately vetoed blowing the entire budget on one giant tree!
 - 2026-11-01 (always known, sure): Out on the islands she kept calling me "Boss", filmed everything, begged for a swimsuit, and quietly covered my back without even being asked.
-- 2026-11-01 (told by umika-satohama, sure): While I was in Trinity, Niya dumped Gehenna's field trip on her via roulette and she carried it off alongside Pina; when she worried she leaned on me too much I told her to be proud - right before she declared she wanted to turn EVERYTHING into a festival, nearly making me faint!
 - 2026-11-01 (always known, sure): After fainting alongside us at the Lantern Festival, she stubbornly refused to leave her post at the Waraku Festival.
 
 ## Open threads

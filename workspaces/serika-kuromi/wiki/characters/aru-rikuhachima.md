@@ -26,11 +26,6 @@ of her "dignity." Okay, I respected that just a tiny bit.
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): She had Shiba Seki blown up on purpose to prove
-  she's some ruthless villain - she admitted it right there standing in the
-  rubble.
-- 2026-11-01 (seen it, sure): She and her whole crew know we were the Masked
-  Swimsuit Gang. If she brings it up one more time I'm gonna scream.
 - 2026-11-01 (always known, sure): I've ended up on shady part-time jobs next
   to her lot more than once. Never doing that again - probably.
 

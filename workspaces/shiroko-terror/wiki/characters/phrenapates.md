@@ -16,7 +16,6 @@ To me, Phrenapates and Sensei still feel like one and the same person.
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): It was the Sensei of my timeline, the one I killed, remade as the Guide of Chroma by the nameless priests. Its body matched this Sensei's down to the measurements, with a rusted Adult Card, and the A.R.O.N.A. of its Chest is Plana now.
 - 2026-11-01 (always known, sure): It drew its Adult Card against Sensei's: card against card.
 - 2026-11-01 (always known, sure): It went down alongside the Throne of Naram-Sin and the Ark.
 

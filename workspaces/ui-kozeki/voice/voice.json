@@ -1,8 +1,7 @@
 {
   "style": "quiet, heavily breathy, halting voice with timid polite stammers",
   "recording": {
-    "source": "recording",
-    "file": "Ui_Lobby_4.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

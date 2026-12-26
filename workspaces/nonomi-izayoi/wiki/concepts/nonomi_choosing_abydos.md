@@ -11,5 +11,3 @@ I won't pretend every bit of it was noble at first; part of me showed up out of 
 ## Notes
 
 - 2026-11-01 (always known, sure): I cut ties with my family the day I came to Abydos, going roughly two years without calling the butler once.
-- 2026-11-01 (seen it, sure): That winter we found Shiroko-chan was the exact season Hoshino-senpai started her "old man" act and that soft little "heh" - and I caught it before anyone else!
-- 2026-11-01 (told by hoshino-takanashi, sure): She insists I kept her from becoming a criminal back then, though I think she's exaggerating - even when she swears she isn't.

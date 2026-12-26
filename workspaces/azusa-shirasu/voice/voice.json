@@ -1,8 +1,7 @@
 {
   "style": "quiet, breathy, understated voice with flat measured pauses",
   "recording": {
-    "source": "recording",
-    "file": "Azusa_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

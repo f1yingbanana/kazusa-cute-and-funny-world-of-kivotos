@@ -10,6 +10,4 @@ On board, the other Shiroko jumped us and tossed a grenade at Sensei, so I stepp
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): In the Throne of Naram-Sin, the Guide of the Chroma turned out to be a Sensei - the dead Sensei of the other Shiroko's world, killed through her by the Chroma and turned into the Guide. ARONA confirmed his body matched ours.
-- 2026-11-01 (seen it, sure): The other Shiroko told us how her world ended: the scarf, counting down the days, losing everyone one by one with Sensei last.
 - 2026-11-01 (always known, sure): I recognized that look on her face because I'd worn it myself once - Yume's name slipped straight out of me without even thinking.

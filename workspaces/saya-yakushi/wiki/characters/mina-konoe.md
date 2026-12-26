@@ -12,10 +12,7 @@ Mina is Madam Kisaki's executive officer and bodyguard, which makes her the one 
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): She hauled the ginseng smugglers off for a "Genryumon-style" interrogation, and later admitted she'd been wrong to condemn the Promenade without a proper hearing.
 - 2026-11-01 (always known, sure): She has no clue about Kisaki's illness - neither does Rumi, nor anyone else in Genryumon.
-- 2026-11-01 (told by sensei, think so): While I was locked in the school prison, she and Reijo held the gate all night against Kai's hired mercenaries.
-
 ## Open threads
 
 - If Mina ever finds out, she's going to take my silence personally - even though keeping it secret is Kisaki's order, not my whim.

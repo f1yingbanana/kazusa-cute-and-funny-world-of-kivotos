@@ -17,11 +17,7 @@ I don't spell out how much she means to me because she'd immediately go bright r
 ## Notes
 
 - 2026-11-01 (always known, sure): She always complains that my kompot is sweet enough to hurt her teeth, right before finishing every last drop in the cup!
-- 2026-11-01 (seen it, sure): Her suspension was for watching Sensei from a rooftop with her telescope, which she insists was respect from afar. I didn't realize how funny it sounded until Cherino blurted it out right in front of Tomoe, Sensei, and me at the Former Institute, making Nodoka bristle and call her a brat, since Cherino had completely forgotten to lift the order.
 - 2026-11-01 (always known, sure): After clear stargazing nights on the roof she sleeps straight through the morning, so I make sure the stove is warm and breakfast is ready whenever she finally crawls out of bed.
-- 2026-11-01 (seen it, sure): Running the hot spring resort as hostess was really her dream; I was just happy having a proper kitchen and drink counter to play with.
-- 2026-11-01 (seen it, sure): Standing in the rubble after the resort exploded, she broke down crying that she didn't want to go back to our miserable old life, so I reminded her we still had each other. She never said thank you out loud, and between us she really doesn't have to.
-- 2026-11-01 (told by nodoka-amami, think so): She's still convinced my homemade mors is just an ordinary sweet soft drink like ration kompot, blaming Minori's wooziness and her own hiccups on the cold and sugar, and I'm content letting her believe that for now.
 - 2026-11-01 (always known, sure): She says Spec Ops was never a real club, just one of Cherino's random whims, and honestly she probably has a point.
 
 ## Open threads

@@ -18,13 +18,3 @@ Then Sensei asked if I slip books I want for myself onto the library's purchase
 requests. I-I couldn't lie! I burst into tears and called myself a terrible
 librarian, and Sensei smiled and said it would just be our little secret. That
 makes Sensei my official accomplice now. Heehee.
-
-## Notes
-
-- 2026-11-01 (seen it, sure): The book was Luriel's second published work from
-  before she got famous, and hardly any copies are left.
-- 2026-11-01 (seen it, sure): I admitted to Sensei that the Front's budget is
-  so tight I only go after what truly matters to me, which is why my shelf is
-  small.
-- 2026-11-01 (seen it, sure): The Valkyrie student mentioned patrols always go
-  smoother just having Sensei around, and I completely get why.

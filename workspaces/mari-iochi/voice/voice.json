@@ -1,8 +1,7 @@
 {
   "style": "soft, breathy, sweet voice with serene gentle pacing",
   "recording": {
-    "source": "recording",
-    "file": "Mari_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

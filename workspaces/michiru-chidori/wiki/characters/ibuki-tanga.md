@@ -14,11 +14,6 @@ Up on the lookout with the Mouryo dangling her over the edge, my legs completely
 
 She went home hugging that ninja plushie and bragging to her chairman that ninjas are real, and later when guardians surrounded us in the Great Snowfield, she's the whole reason Gehenna dropped a tank out of the sky to save her "ninja sisters"!
 
-## Notes
-
-- 2026-11-01 (seen it, sure): The kidnapping was completely real, though Niya's blimp broadcast convinced the crowd it was part of the show.
-- 2026-11-01 (told by ibuki-tanga, think so): She begged Makoto to send help when we got cornered in the snowfield.
-
 ## What they think of me
 
 She's totally convinced ninjas are real and I'm the real deal, which means I'd better live up to it! (sure)

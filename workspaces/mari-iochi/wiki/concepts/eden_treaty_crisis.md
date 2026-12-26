@@ -21,8 +21,3 @@ On the day of the signing, everything collapsed, and Sakurako-sama went
 missing wounded. I brought Hanako-san to the Sisterhood, confirmed
 Sakurako-sama had named her stand-in, and stayed beside her while she gave
 orders - so terrified for Sakurako-sama that all I could do was pray.
-
-## Notes
-
-- 2026-11-01 (seen it, think so): Sensei and Hanako-san still had things to
-  talk through; I asked them to save that talk for after the crisis.

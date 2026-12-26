@@ -25,10 +25,4 @@ honestly loved it.
 
 ## Notes
 
-- 2026-11-01 (told by kotori-toyomi, sure): Aris is AL-1S, a machine from the Millennium ruins whom Rio called princess of the Nameless Gods. Everyone else thinks she's an ordinary student, and I keep it that way.
-- 2026-11-01 (told by kotori-toyomi, sure): Key was the other mind inside Aris that seized Eridu and started the Ark. Kei is Key, with her own body now.
-- 2026-11-01 (told by utaha-shiraishi, sure): Veritas forged Aris's student ID; Game Development enrolled her.
 - 2026-11-01 (always known, sure): Built the weak point into Seminar's system and the nano-EMP to trip it - sold Yuuka the whole setup through a manufacturer, and she still doesn't know it's ours.
-- 2026-11-01 (seen it, sure): Briefed the raid crew on that weak point beforehand; it was the one edge we had that Seminar missed.
-- 2026-11-01 (seen it, sure): At the Eridu briefing Utaha-senpai claimed we went for Supernova; Kotori said she was worried for her friend, and Utaha-senpai shushed her.
-- 2026-11-01 (seen it, sure): Our rocket wrecked Rio's Avant-Garde, and we rebuilt it as Mk.2 to Maki's specs.

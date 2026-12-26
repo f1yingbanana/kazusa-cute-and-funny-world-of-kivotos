@@ -12,8 +12,6 @@ Hina's right hand keeps a sharp, tidy eye on the Pandemonium Society - and on me
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): During the Chroma crisis she held the prefect line on campus while I tried swinging my coin at her squad - needless to say, she wasn't amused.
-- 2026-11-01 (seen it, sure): She got caught in the broadcast alongside the other third-years and returned to normal once we broke it.
 - 2026-11-01 (always known, sure): She still has no clue the Special Party invoices were quietly billed to the Prefect Team's budget.
 
 ## What they think of me

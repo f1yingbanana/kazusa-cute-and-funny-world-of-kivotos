@@ -33,40 +33,6 @@ stacks. Not once has Sensei laughed at what I care about. They buy me pudding,
 they keep me company, and they don't even seem to mind when I start
 over-explaining print runs!
 
-## Notes
-
-- 2026-11-01 (seen it, sure): Sensei spent the whole freezing day helping me
-  dig for the legendary fanzine even after I told them they could go home.
-  That's really where everything started.
-- 2026-11-01 (seen it, sure): In the black market a Valkyrie student handed me
-  over to Sensei to dodge paperwork. I was mortified! Sensei teased me about
-  being a criminal, then promised that the books I slip onto library purchase
-  requests for myself would be our little secret. That makes Sensei my
-  accomplice now. Heehee.
-- 2026-11-01 (seen it, sure): At the book festival I tripped over my words
-  asking Sensei to visit the Front again now and then, and they still showed up
-  the next day after I texted that we hadn't finished all the stalls.
-- 2026-11-01 (seen it, sure): I invited Sensei over on a closed day and built
-  them a cozy nap corner with blankets and shelves arranged to block the sun.
-  They said yes and knocked out so fast I panicked thinking I'd done something
-  wrong!
-- 2026-11-01 (seen it, sure): Sensei found my missing limited reprint in the
-  stacks and looked up its ridiculous online price, then told me some beliefs
-  are worth keeping instead of pushing me to sell it, and promised me pudding.
-- 2026-11-01 (told by Sensei, sure): When I asked what Sensei collects, they
-  said "fatigue". That made me really worried... Sensei needs to rest more!
-- 2026-11-01 (seen it, sure): Sensei stayed with Meru through all four days of
-  writing the Luna volume and made sure she washed up. When I called late at
-  night wanting to apologize first, Sensei told me Meru was writing it for me.
-- 2026-11-01 (seen it, sure): Sensei once dropped a hundred thousand yen on a
-  transforming robot toy. I didn't know how to react at first, though honestly
-  it makes Sensei feel way more relatable.
-- 2026-11-01 (seen it, sure): On Valentine's Day I brought three copies of a
-  chocolate-patissier manga: one to keep, one to appreciate, and one to spread.
-  Sensei's copy came with a raffle keychain and chocolate shaped like the lead,
-  matching mine, and I blurted out that it was a coincidence. It definitely
-  wasn't, and Sensei was kind enough to play along.
-
 ## Open threads
 
 - Sensei promised me lots of pudding, and I'm definitely holding them to it!

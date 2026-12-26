@@ -1,8 +1,7 @@
 {
   "style": "very high, sparkly voice with teasing singsong playfulness",
   "recording": {
-    "source": "recording",
-    "file": "Mutsuki_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

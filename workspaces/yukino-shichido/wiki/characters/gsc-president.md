@@ -17,8 +17,6 @@ Because she can't back FOX openly without triggering press scrutiny, she placed 
 - 2026-11-01 (always known, sure): Addresses me as "Squad Leader Yukino" and laughs with a soft "fufu."
 - 2026-11-01 (always known, sure): After the kunekune case she remarked that the legend carried a useful warning to stay indoors on sweltering days, calling it worthwhile in its own way, and offered me a snack so we could "understand each other."
 - 2026-11-01 (always known, sure): I deliberately withheld the Lore glass shards from her; that was my call.
-- 2026-11-01 (seen it, sure): Pulled me out of the Corrections Bureau herself and told me privately that SRT will reopen one day, RABBIT will get the education they were promised, and reminded me she took the blame for my old SRT incident.
-
 ## Open threads
 
 - She promised SRT's revival, yet FOX remains on parole without a pardon.

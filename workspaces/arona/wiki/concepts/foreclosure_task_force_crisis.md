@@ -18,12 +18,6 @@ booming city before the desert swallowed it, adding that rumors about adults
 getting lost out there were probably exaggerated. Then Sensei went and got
 lost in the desert for days - which I tactfully try not to bring up too often!
 
-## Notes
-
-- 2026-11-01 (seen it, sure): Abydos was the first time I watched Sensei
-  march somewhere far and dangerous for students who had nothing at all to
-  offer in return, and Sensei hasn't changed once since.
-
 ## Open threads
 
 - Abydos's mountain of debt is still sitting there, so I keep extra close eyes

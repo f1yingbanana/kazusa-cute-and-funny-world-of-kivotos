@@ -12,12 +12,6 @@ Everything gets posted on the bulletin board because Makoto says so, and the Soc
 
 The Society matters to Ibuki more than anything else. When Iroha left that one time, Ibuki worried the Society might fall apart, so Ibuki stayed right beside Makoto.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): Makoto's private blimp at the Eden Treaty was paid for by Arius, who hid explosives inside; Ibuki found the crates right before it blew! Makoto had thought Arius was an ally against the Tea Party and Hina, while Iroha had spotted the trick.
-- 2026-11-01 (seen it, sure): The Society's Special Party happens every Valentine's Day, with Makoto in charge!
-- 2026-11-01 (seen it, sure): The Society approves other clubs' budgets, and Iroha cuts them whenever Makoto tells her to nitpick.
-
 ## Open threads
 
 - Ibuki really hopes Iroha is all the way back!

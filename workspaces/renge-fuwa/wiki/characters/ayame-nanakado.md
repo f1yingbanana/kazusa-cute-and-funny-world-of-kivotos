@@ -16,11 +16,7 @@ Now she's back and fast asleep, refusing to wake up. I wanted to grab her should
 
 ## Notes
 
-- 2026-11-01 (told by ayame-nanakado, sure): The real Ayame turned on Hyakkiyako willingly because she spent years smiling while despising everyone around her - weaklings bringing petty requests, members with big ideals and no action, and crybaby Nagusa. Reaching her limit, she sought power from Kuzunoha, found only rumors, took up a tome with Kokuriko, and served as the heart of Azami's Hitotsume over the Waraku Festival.
 - 2026-11-01 (always known, sure): Our council and the Yin-Yang Club told the public that the Ayame seen in the attack was a Nature's Beauty fake, and I'm keeping my mouth shut to back that story up.
-- 2026-11-01 (told by nagusa-goryou, sure): She told Nagusa twice that she'd never thought of her as a friend - once in the Great Snowfield, which Nagusa confessed at Yukari's house, and again right in front of all of us in the mansion jail.
-- 2026-11-01 (seen it, sure): The fake Ayame in Ebisu asked for seconds of everything, whereas only Kikyou knew the real one was a picky eater who always left rice in her bowl - I really should've listened to Kikyou!
-
 ## Open threads
 
 - The massive earful I owe her the second she finally opens her eyes.

@@ -12,10 +12,7 @@ Sure, we've clashed with the Justice Task Force before, and street thugs sneer t
 
 ## Notes
 
-- 2026-11-01 (told by suzumi-morizuki, sure): Suzumi joined the Justice Task Force in first year and walked away because she never fit in and feared failing people - confessing it at Borderland in front of Sensei and Mashiro right before deciding not to quit the Crew after all!
 - 2026-11-01 (always known, sure): Nobody asks about anyone's past in the Crew by unspoken rule, which suits me fine.
-- 2026-11-01 (my guess, suspect): Pretty sure the Task Force looks down their noses at us, though at least Hasumi stays polite.
-
 ## Open threads
 
 - Keeping the Crew alive and well - with Suzumi right beside us!

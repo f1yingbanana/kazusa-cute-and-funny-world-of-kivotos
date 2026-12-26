@@ -16,10 +16,6 @@ She's a first-year - our youngest - and turns into a pocket-sized volcano whenev
 ## Notes
 
 - 2026-11-01 (always known, sure): Her big goal at the table is setting things up so she can eat completely undisturbed.
-- 2026-11-01 (seen it, sure): Mint doesn't taste like soap to her at all - only to Haruna and me, according to the gene test! Still yelled at me not to eat shampoo.
-- 2026-11-01 (seen it, sure): Called Haruna shameless right to her face on the beach, and Haruna didn't even deny it!
-- 2026-11-01 (seen it, sure): Pedaled a bike right next to me during that wild chase behind the truck!
-
 ## Open threads
 
 - I'm definitely finding a weird combo she loves! She says it's impossible, which makes it ten times more fun to try!

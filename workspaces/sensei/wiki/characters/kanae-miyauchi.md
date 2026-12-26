@@ -28,18 +28,6 @@ and Mina she'd done her best, and slipped out while the Promenade and
 Genryumon squared off behind her. She really had done her best - it just
 isn't a job anyone can run from inside a broom closet.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): She and Mina bicker every single time they're in
-  the same room, and neither could run Genryumon without the other.
-- 2026-11-01 (told by kisaki-ryuuge, sure): Kisaki trusts her completely; nobody
-  in Genryumon works harder at administration and onboarding.
-- 2026-11-01 (told by mina-konoe, sure): She once assigned first-years to
-  guard what turned out to be an illegal art auction house and called it "field
-  experience".
-- 2026-11-01 (seen it, sure): Off the clock she loves travelling and invited me
-  along sometime on a Monday or Friday off.
-
 ## Open threads
 
 - That trip she floated - I never said no.

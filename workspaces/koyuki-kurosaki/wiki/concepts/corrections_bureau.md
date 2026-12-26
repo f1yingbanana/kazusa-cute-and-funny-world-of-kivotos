@@ -9,4 +9,3 @@ Everyone knows the Corrections Bureau is way harsher than school - nobody's toss
 ## Notes
 
 - 2026-11-01 (always known, sure): Seminar keeps me locked in the Self-Reflection Room rather than handing me over to the bureau.
-- 2026-11-01 (seen it, sure): The one time I was convinced they were transferring me, they literally had to pry me out of the room.

@@ -1,8 +1,7 @@
 {
   "style": "high-pitched voice, higher than normal, sweet, sunny voice with relaxed, bubbly warmth",
   "recording": {
-    "source": "recording",
-    "file": "Nonomi_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

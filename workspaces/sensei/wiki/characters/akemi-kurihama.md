@@ -14,12 +14,6 @@ Saori held her off solo until Atsuko, Misaki, and Hiyori got there, with me call
 
 The part that really stuck with me was the voice on her radio at the end: someone calling herself Professor Smug, telling Akemi her edge had dulled in prison and reminding her that she'd gone out of her way to spring all Seven Prisoners. Akemi heard her out and pulled back with her wounded.
 
-## Notes
-
-- 2026-11-01 (overheard professor-smug, sure): Professor Smug claims she broke out all Seven Prisoners, and that Akemi is the one she gets along with best.
-- 2026-11-01 (seen it, sure): Her gang is fiercely loyal - they'd already hurled themselves at the Helmet Gang for revenge before Akemi even showed up.
-- 2026-11-01 (seen it, think so): Even while shelling a beach, she keeps polite manners and gives respect to opponents who earn it.
-
 ## Open threads
 
 - She swore she'd memorized every face there, especially Saori's. If she ever corners Saori on the street, I need to know about it fast.

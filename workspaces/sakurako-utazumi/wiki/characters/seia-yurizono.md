@@ -14,8 +14,6 @@ When the Chroma arrived, she clarified that what she knew wasn't prophecy, just 
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): She's alive; her death was staged after the attack.
-- 2026-11-01 (seen it, sure): She heard Nagisa's vow alongside Mine, Hasumi, and me.
 - 2026-11-01 (always known, sure): She lost her foresight and is steadily recovering.
 
 ## Open threads

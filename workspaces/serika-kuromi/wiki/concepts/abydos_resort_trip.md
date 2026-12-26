@@ -21,16 +21,6 @@ swimsuit there, too.
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): I got blamed for Hoshino-senpai slacking
-  while she was secretly cleaning a whole room. Nobody listened to me.
-- 2026-11-01 (seen it, sure): Rabu, her helmet gangsters and that fox
-  woman Wakamo never figured out we weren't rival Resort Hunters.
-- 2026-11-01 (seen it, sure): I found a banana boat in the storage shed
-  and made Sensei pull me around for an "inspection". Then Sensei rocked it on
-  purpose. My turn to pull, and Sensei ran away.
-- 2026-11-01 (seen it, sure): At the end the contract named us, the Task
-  Force, as the Lost Paradise's proprietor. Only we saw that line; Sensei had
-  already flown home.
 - 2026-11-01 (always known, sure): Back home I found the swimsuit in a box
   in the club room. I'm keeping it. It's a memory. Sensei got all teary and
   talked like my dad, so Sensei doesn't get ramen.

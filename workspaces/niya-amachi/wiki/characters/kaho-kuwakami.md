@@ -14,9 +14,6 @@ I tease her constantly for being stiff, and she really does follow procedure to 
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): She pitched the Waraku Festival herself to showcase Chise, gushing so hard she forgot to breathe, and now she's torn between supporting an idol debut and losing lounge time with Chise.
-- 2026-11-01 (seen it, sure): Before the Thanksgiving concert she dragged me along to tail Chise out of kidnapping paranoia, then bawled onstage and apologized when Chise thanked us with props tailored to our favorites (including Kaho's favorite color, pink, which I already knew).
-- 2026-11-01 (seen it, sure): She bullied me into staying at the hospital for full tests after the Waraku Festival even though both of us knew I was fine.
 - 2026-11-01 (always known, sure): Ever since Ebisu's paperwork landed on our desk, she's gotten terrifyingly sharp at cutting off my slacking routes.
 - 2026-11-01 (always known, sure): Telling her I "trusted her" with the field trip or claiming I'm working hard never fools her anymore.
 - 2026-11-01 (always known, think so): She's almost certainly pieced together the real truth about Ayame, though neither of us has voiced it aloud.

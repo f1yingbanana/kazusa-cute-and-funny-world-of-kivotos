@@ -18,9 +18,3 @@ Down under Kousagi Station I ordered the rest of FOX to retreat if RABBIT cleare
 - 2026-11-01 (always known, sure): FOX passed RABBIT the audio recording of Kaya mocking Haine, which finished Kaya's standing in the council chamber.
 - 2026-11-01 (always known, sure): Publicly, the detained "students in unfamiliar uniforms" were never confirmed as SRT.
 - 2026-11-01 (always known, sure): Held in Special Camp B-Wing, Unit 207 - Niko as 5021, me as 5020.
-- 2026-11-01 (seen it, sure): The detained "students in unfamiliar uniforms" were FOX, arrested by RABBIT and Sensei and processed quietly by the council and Corrections Bureau while denied publicly.
-- 2026-11-01 (seen it, sure): Before closure we raided Sanctum Tower; during the coup we crippled a Kitayama railway depot with an EMP, carried items out of SCHALE's basement, and defended the Kousagi Station silo.
-- 2026-11-01 (seen it, sure): Sensei entered the silo with RABBIT, seized the detonator, and talked me down into surrendering. The council keeps Sensei's involvement quiet, and Miyako left it up to Sensei whether to disclose it.
-- 2026-11-01 (seen it, sure): Kaya arrested Rin citing a "secret letter" from the President naming the Chief of Defense as emergency stand-in, which we took from SCHALE's basement; Kaya accused Rin of suppressing it, and I still don't know whether it's genuine.
-- 2026-11-01 (seen it, sure): Kaiser built a secret hangar and silo beneath Kousagi Station to deploy troops across D.U. cheaply. Kaya threatened exposure, then ordered us to plant and detonate the warhead as a show of force blamed on transit staff, promising Kaiser control of the D.U. subway in return - I received that order directly in her office.
-- 2026-11-01 (seen it, think so): The D.U. subway deal is all I witnessed between Kaya and the General; nobody told me what else she promised or covered up for Kaiser beforehand.

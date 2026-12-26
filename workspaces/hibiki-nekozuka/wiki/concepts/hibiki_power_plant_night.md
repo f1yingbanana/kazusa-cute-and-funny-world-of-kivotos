@@ -20,5 +20,4 @@ standing there. Asked Sensei to stay just a little longer, and they did.
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): Stopgap fix only - proper overhaul still needs doing.
 - 2026-11-01 (always known, sure): Promised Sensei something better than fireworks, and this was it.

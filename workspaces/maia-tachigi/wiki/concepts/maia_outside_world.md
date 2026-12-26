@@ -16,4 +16,3 @@ I gave up on hoping for anything better, since runaways don't get some warm happ
 
 - 2026-11-01 (always known, sure): Even now, a crowd staring or a parent pulling their kid away from us yanks me right back to that time and I can't catch my breath. It happened on the field trip until Subaru talked me through it.
 - 2026-11-01 (always known, sure): I still wake up from nightmares about those days.
-- 2026-11-01 (my guess, think so): Going back out into the city with Sensei and everyone felt completely different, so maybe the outside world isn't only scary after all.

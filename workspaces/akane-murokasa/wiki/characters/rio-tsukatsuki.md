@@ -12,12 +12,6 @@ C&C began as Seminar's agents answering to Rio, and until Eridu she was mostly j
 
 She resigned and vanished afterward, though Yuuka's since decided she should return as president. I'm not convinced she's truly sorry.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): She sent Asuna and Karin undercover to Gehenna through me, strictly off the books outside C&C.
-- 2026-11-01 (seen it, sure): She funded Eridu using Seminar money. I suspected straight away it was tucked behind Koyuki's bond mess, though I never learned if I guessed right.
-- 2026-11-01 (told by rio-tsukatsuki, think so): She stated openly at Eridu that Abi-Eshuh was built to put C&C down as well if we betrayed her. That's all I know of it.
-
 ## What they think of me
 
 A reliable pair of hands and a discreet messenger. (suspect)

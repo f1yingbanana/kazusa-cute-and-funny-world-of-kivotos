@@ -12,12 +12,6 @@ I came upon her inside my library, poring over my journal while tracking snow an
 
 When I warned her that her curtain would fall no differently than mine, she swore fiercely it never would and raised her rifle to face me alone. I felt a strange, tender pity for the delicate little flower - enough that I nearly let her walk away untouched.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): At the Observatory she sensed my tome's presence before anyone else in the group, betraying her Kadenokouji blood immediately.
-- 2026-11-01 (seen it, sure): Having read my journal in the library, she knows precisely who I was, and through her the rest of the council now shares that knowledge.
-- 2026-11-01 (told by shuro-yabuki, sure): Shuro cast her as leading actress of the Lantern Festival and conjured the Faceless Katashiro from her sorrow, only for little Yukari to tear free of it.
-
 ## Open threads
 
 - She declared to her household that they can no longer compel her to dance as miko - let us watch patiently to see how long a Kadenokouji daughter can go on refusing her crest.

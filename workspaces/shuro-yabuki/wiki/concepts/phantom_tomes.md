@@ -15,4 +15,3 @@ A phantom tome breathes real life straight into a story! Mine, Inou's Phantom Re
 - 2026-11-01 (always known, sure): Even after my Records burned at the Lantern Festival, somebody at another academy stitched it back together from its cover and charred scraps with blank pages, and Niya handed it right back to me to write in!
 - 2026-11-01 (always known, sure): Kuzunoha mocked my Records as a tattered old book before saying a tome's worth lies in its story and I'll have one truly my own someday.
 - 2026-11-01 (always known, sure): Nobody needs to know where the restored Records is sitting right now.
-- 2026-11-01 (seen it, think so): Miss Kokuriko actually reclaimed that third lost tome from twenty years ago, Inou's Spirit Records, altering it even though I thought its story had ended forever; at the Observatory it forced the council inward onto their own lies and fears while doing nothing at all to Sensei.

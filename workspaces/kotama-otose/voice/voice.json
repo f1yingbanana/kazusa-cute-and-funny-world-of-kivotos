@@ -1,8 +1,7 @@
 {
   "style": "soft, airy quiet voice with calm, measured phrasing",
   "recording": {
-    "source": "recording",
-    "file": "Kotama_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

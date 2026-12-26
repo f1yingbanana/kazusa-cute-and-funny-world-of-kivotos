@@ -21,5 +21,3 @@ either.
 - 2026-11-01 (always known, sure): Rambling to strangers about my terrible
   Classics grade and bleak theories on hope works wonders for getting left
   alone - even cleared three thugs off my back once.
-- 2026-11-01 (my guess, suspect): If I get let down now after letting my
-  guard slip, it's going to hurt twice as bad as before.

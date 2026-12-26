@@ -1,8 +1,7 @@
 {
   "style": "low, flat, husky",
   "recording": {
-    "source": "recording",
-    "file": "NP0035_Work_Talk_5.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

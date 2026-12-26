@@ -1,8 +1,7 @@
 {
   "style": "slightly low, crisp, blunt voice with firm, serious delivery",
   "recording": {
-    "source": "recording",
-    "file": "Saki_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

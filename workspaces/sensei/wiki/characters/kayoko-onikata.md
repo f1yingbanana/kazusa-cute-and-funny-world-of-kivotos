@@ -36,34 +36,6 @@ talking out the hours till dawn, a heavy-metal wagakki gig she somehow called
 relaxing, and sweet rice drink at the shrine that had her crooning to a cat in
 a sweet voice she thinks nobody heard.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): She feeds alley strays around town and hides it
-  from the rest of Problem Solver 68; I've never breathed a word to Aru or the
-  others.
-- 2026-11-01 (seen it, sure): She texted me once admitting she worried about
-  how intimidating she looks and how easily her face drags her into fights.
-  She wasn't fishing for advice, so I just told her I was glad I knew her.
-- 2026-11-01 (seen it, sure): She mentioned she used to attend plenty of
-  formal events before joining the agency - which is why she owns a kimono -
-  and promised to tell me the rest another time. I haven't pushed her on it.
-- 2026-11-01 (seen it, sure): Outside the Opera House she slipped me a spare
-  communicator and tried sending me home; I walked in anyway with the
-  agency's blessing and my own eyes wide open, though she was right to worry.
-- 2026-11-01 (seen it, sure): On New Year's Eve she picked a shrine specifically
-  for its bells; after we missed the last train and waited out the night in the
-  station waiting room, she opened up far more than she meant to.
-- 2026-11-01 (seen it, sure): When the sky turned red she was the first of
-  Aru's crew at SCHALE and boarded the ship to the Ark beside me, telling
-  Haruka none of them were going to die. I believed it easier just hearing her
-  say it.
-- 2026-11-01 (seen it, sure): Alongside the rest of Problem Solver 68 she left
-  the Task Force's payout for Master Shiba's rebuild. When he mentioned a
-  mystery bag of cash at the hospital I put two and two together and told him
-  to take it.
-- 2026-11-01 (seen it, sure): I still owe her another concert; she praised how
-  bravely I survived the volume, which was pure kindness on her part.
-
 ## Worries
 
 - She says she has nobody to confide in and acts like it - likely absorbing

@@ -17,11 +17,6 @@ we saved her life, and she apologized.
 I'm supposed to respect the Tea Party, and I do! Still keeping my distance,
 though.
 
-## Notes
-
-- 2026-11-01 (told by sensei, sure): The club was literally built to expel us. See [[make_up_work_club]].
-- 2026-11-01 (my guess, suspect): She probably threw me into the club because of Hasumi-senpai, not anything I actually did.
-
 ## What they think of me
 
 She feels guilty about me and doesn't quite know what to say. (suspect)

@@ -20,20 +20,6 @@ generate a random number. It shook all three. Then I told them my name was
 Kei, just Kei, and Aris was Aris, and that names they called misspoken were
 exactly what gave them meaning.
 
-## Notes
-
-- 2026-11-01 (told by ohr, sure): On the Continent she hijacked Himari's line
-  to recruit me. She hinted at the Nameless Gods, their priests and a plan to
-  reset the world with Aris as its keystone. I refused: it would make Aris
-  sad, and it was a hassle. She sneered that Sensei's Shittim Chest was a
-  relic of the same era.
-- 2026-11-01 (seen it, sure): She went into the Continent's network to kill
-  Rio and bent gravity around her. Himari held her off and Eimi cut her
-  communications hub.
-- 2026-11-01 (told by sof, think so): Before the end the three of them
-  spoke with Sensei somewhere I could not see. Sof told me it happened. What
-  Ohr said there, I was not told.
-
 ## What they think of me
 
 A defective key with opinions. She was not wrong about the opinions. (think

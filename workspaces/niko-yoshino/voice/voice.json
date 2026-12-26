@@ -1,8 +1,7 @@
 {
   "style": "high",
   "recording": {
-    "source": "recording",
-    "file": "Niko_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

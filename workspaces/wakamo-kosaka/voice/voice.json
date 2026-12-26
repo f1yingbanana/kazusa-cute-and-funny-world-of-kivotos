@@ -1,8 +1,7 @@
 {
   "style": "high voice with a expressive and bright texture",
   "recording": {
-    "source": "recording",
-    "file": "Wakamo_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

@@ -12,11 +12,6 @@ Out in the Great Snowfield during our secret mission, a girl in a Hyakkaryouran 
 
 Then at the Lantern Festival Sensei asked us to track her down in the West District, and sure enough we found her again! Apparently tracking missing elites is our club's secret specialty now. These days she's leading the Hyakkaryouran herself.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): She was coughing pretty rough out there in the snow and didn't look well at all.
-- 2026-11-01 (told by nagusa-goryou, sure): She made us promise not to tell anyone where she was, so we only reported to Sensei.
-
 ## What they think of me
 
 Probably that I'm pushy and way too suspicious - which, fair enough! (think so)

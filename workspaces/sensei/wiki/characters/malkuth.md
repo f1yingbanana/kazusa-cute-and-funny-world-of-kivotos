@@ -16,12 +16,6 @@ On the ship back, she asked why we bothered saving her and whether we weren't wo
 
 She talks like an old textbook and takes everything dead literally. When I asked if we'd made her angry, she asked me to define the word. She wears a halo now, unlike her sisters, and I doubt she realizes yet just how much that meant to them.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): She turned down Himari's invitation to join the Task Force and headed off somewhere unnamed to figure out her own life, calling it a "gut feeling" she'd borrowed from us.
-- 2026-11-01 (seen it, sure): Himari threatened to haul her back and enroll her at Millennium if she ever causes trouble, which actually got a laugh out of her. Himari misses her already and would never admit it.
-- 2026-11-01 (seen it, sure): Her existence is supposed to stay hidden from every student in Kivotos, though I told Yuuka anyway because I promised Yuuka no more secrets.
-
 ## Open threads
 
 - Checking back in once she figures out what she actually wants to do next.

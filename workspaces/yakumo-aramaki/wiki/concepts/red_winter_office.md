@@ -22,5 +22,3 @@ once said aloud in the wrong company.
 
 - 2026-11-01 (always known, sure): Negotiating the budget with the Office is
   always tough. All that matters in the end is getting paid.
-- 2026-11-01 (did it myself, sure): The dorm cables were the Office's job to
-  fund and it didn't, so I took the contract and did it for the rights of use.

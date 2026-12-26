@@ -16,15 +16,6 @@ mountains, the suspension bridge, the riverbank. I rode to SCHALE last,
 because Sensei had always come to me, and we walked back to Abydos together.
 It took until sunset. We finished on the playing field.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): I can go three days without sleep if I have
-  to. I planned rest stops anyway.
-- 2026-11-01 (seen it, sure): I was much more talkative than usual on the
-  walk home. I told Sensei everything I saw.
-- 2026-11-01 (seen it, sure): I've never had support like that before. My
-  heart wouldn't stop racing. Strange.
-
 ## Open threads
 
 - East to west, next time. Sensei will be my cheerleader again.

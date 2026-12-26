@@ -26,26 +26,6 @@ anyway, quietly promising she'd wait - which is what stuck with me most, that
 she wasn't just stressed out, she was lonely and bored and trusted us enough
 to sit tight.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): She showed up in her old elementary-school
-  swimsuit, name tag and all, having returned the new one Ako bought her.
-- 2026-11-01 (seen it, sure): She told me she'd barely ever seen a beach
-  except to scout terrain for work, and looked genuinely happy just walking
-  along the sand together.
-- 2026-11-01 (seen it, sure): I rushed her back inside with a fake phone call,
-  let "Hiniature" slip, and blamed the whole commotion on an endangered
-  octopus - which she immediately teased me about during our night walk.
-- 2026-11-01 (seen it, sure): She fretted aloud about being boring company,
-  thanked me for helping her team, and asked if I'd teach her to swim the next
-  morning since she's never learned.
-- 2026-11-01 (seen it, sure): On the final morning she strolled straight into
-  the control room, sized up the troublemakers' whole alliance in one look,
-  and dismantled it herself - taking out a heavy tank single-handedly.
-- 2026-11-01 (seen it, think so): Ako's supposed leverage was something from
-  the Intelligence Committee about my personal habits; she never actually used
-  it, and I never asked what she had.
-
 ## Open threads
 
 - The swimming lessons I promised got steamrolled by her actual boot camp, so

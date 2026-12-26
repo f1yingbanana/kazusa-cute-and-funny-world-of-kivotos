@@ -1,8 +1,7 @@
 {
   "style": "very high, manic bright voice with loud mischievous cackle",
   "recording": {
-    "source": "recording",
-    "file": "Koyuki_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

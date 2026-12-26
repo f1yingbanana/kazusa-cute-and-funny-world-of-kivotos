@@ -16,8 +16,6 @@ Hanako helped settle the dispute in the end, and nowadays I address Ui to her fa
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): She made an unauthorized copy of the scripture she restored for us.
-- 2026-11-01 (seen it, sure): Having her brought to the ruins at night for a warning scared her badly.
 - 2026-11-01 (always known, suspect): She suspects the Sisterhood is hiding something huge, and thinks Hinata keeps watch on her for us.
 
 ## Open threads

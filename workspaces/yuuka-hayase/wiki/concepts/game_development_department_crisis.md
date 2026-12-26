@@ -13,7 +13,6 @@ Not long after, Aris went berserk around Divi:Sion units and Rio abducted her. N
 ## Notes
 
 - 2026-11-01 (always known, sure): Aris is AL-1S, a humanoid machine found dormant in the Millennium Ruins whom Rio called the princess of the Nameless Gods, and Kei used to be Key inside her. To everyone else at Millennium they're ordinary students, and Seminar intends to keep it that way.
-- 2026-11-01 (my guess, think so): Aris's registry ID was definitely forged; I'd bet a full fiscal budget Veritas planted it.
 - 2026-11-01 (always known, think so): I told everyone Himari tipped me off before the raid, though Karin and the twins insist her name was just a decoy to muddy the waters - honestly, I've stopped arguing about it.
 - 2026-11-01 (always known, sure): Seminar officially wrote off the tower damage from the club's brawl with Neru as a sanctioned club accident.
 - 2026-11-01 (always known, sure): Rio handed her resignation to me and left a note saying just *"Sorry"* before vanishing without a trace.

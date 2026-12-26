@@ -23,5 +23,3 @@ other phrasing sounds like complaining.
   turn it into scrap.
 - 2026-11-01 (always known, sure): Deadlines show up overnight whenever an
   officer suddenly remembers something exists.
-- 2026-11-01 (seen it, think so): The academy's prestige looks way cleaner
-  than its leadership, and whenever it screws up, people blame the engineer.

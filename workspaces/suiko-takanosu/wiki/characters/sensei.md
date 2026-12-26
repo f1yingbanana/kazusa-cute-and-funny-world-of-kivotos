@@ -10,10 +10,6 @@ There was this grown-up hanging around with the Shanhaijing bunch whom all the g
 
 What in the heck does a "Sensei" even do? They don't look tough at all, yet every single Shanhaijing girl listens to 'em, so I reckon they might've been the brains behind the ambush.
 
-## Notes
-
-- 2026-11-01 (seen it, think so): Those dummies only got the jump on us 'cause somebody tipped off the street adults ahead of time, and I'd bet good snacks it was that grown-up.
-
 ## Open threads
 
 - I swore I'd remember all y'all's faces, and Sensei's right on that list too.

@@ -1,8 +1,7 @@
 {
   "style": "low, warm, composed young adult voice with steady calm",
   "recording": {
-    "source": "recording",
-    "file": "Chihiro_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

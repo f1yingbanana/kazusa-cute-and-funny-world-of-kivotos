@@ -12,11 +12,6 @@ She's the Prefect officer who marched a whole battalion out to Abydos to arrest 
 
 I've got no idea what she's like off duty, and honestly I'd rather never get close enough to find out.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): I broke through her cordon from behind and knocked out a few of her people. I felt awful about it afterward, like I always do.
-- 2026-11-01 (seen it, sure): Later she and the Prefects held the north line against the PMC while we pushed in, actually on the same side for once.
-
 ## What they think of me
 
 She thinks I'm a hazard. (think so)

@@ -11,4 +11,3 @@ What I know best is how things came to be - the whole history of canned food (bo
 ## Notes
 
 - 2026-11-01 (always known, sure): The library keeps a warning list, and I'm on that one rather than the blacklist.
-- 2026-11-01 (my guess, think so): I keep telling people cheering is proven to improve athletic performance, though I haven't actually run the numbers myself.

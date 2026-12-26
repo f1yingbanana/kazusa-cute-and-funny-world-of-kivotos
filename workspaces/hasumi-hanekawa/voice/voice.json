@@ -1,8 +1,7 @@
 {
   "style": "flat voice, low, rich, dignified voice with formal steady poise",
   "recording": {
-    "source": "recording",
-    "file": "Hasumi_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

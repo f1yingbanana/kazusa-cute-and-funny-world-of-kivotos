@@ -14,8 +14,6 @@ Alright, if I'm being honest with myself, my devotion to Chise goes well past pr
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): At the Thanksgiving concert she announced that the pink umbrella, orange juice, and dolls were chosen from Niya's and my favorite things, and that she never would've become Princess Waraku without us. I cried onstage and apologized for tailing her.
-- 2026-11-01 (seen it, sure): Her Waraku Festival song went viral, leaving me torn between supporting an idol debut and losing time with her in the club room.
 - 2026-11-01 (always known, sure): She calls me Vice President Kaho and the sun Mr. Sun, and always says the three of us together are the Yin-Yang Club.
 
 ## Open threads

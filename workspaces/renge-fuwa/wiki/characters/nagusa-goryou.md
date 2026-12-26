@@ -14,12 +14,6 @@ Everyone else followed President Ayame, whereas Kikyou and I followed Nagusa fro
 
 Now she's properly our president after beating Ayame right in front of Mentor, and her right arm is finally back to normal. She still cries way too easily while pretending she doesn't, and she refuses to relax at any festival until she's eaten a chicken skewer.
 
-## Notes
-
-- 2026-11-01 (told by nagusa-goryou, sure): Reaching into the spirit realm after Ayame cost her right arm, leaving it burning every night under those bandages for months until it finally returned whole at the Waraku Festival.
-- 2026-11-01 (seen it, sure): She once called me indomitable, and I totally pretended I hadn't heard her say it.
-- 2026-11-01 (seen it, sure): When I tried to shake Ayame awake and give her an earful, Nagusa stepped in and stopped me, insisting waking up has to be Ayame's own choice.
-
 ## Open threads
 
 - I promised her in that burning street that she'd sit still and hear me out later, and I haven't forgotten!

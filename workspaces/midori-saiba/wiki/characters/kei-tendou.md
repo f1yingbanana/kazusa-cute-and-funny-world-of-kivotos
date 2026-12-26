@@ -14,10 +14,6 @@ Coming back from just two kilobytes, she now has her own body, a Millennium unif
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): Momoi found `Kei.sav` (2 KB) on her memory card after the Ark; I recognized the name, got us to take it to Himari, and Himari stored it in Aris's little robot keychain.
-- 2026-11-01 (seen it, sure): Rio and Himari revived her up north - first in a stubby wheeled AMAS frame, which made Momoi and me laugh so hard I felt bad afterward while Kei begged to go back to being data.
-- 2026-11-01 (told by kei-tendou, sure): At the northern base she finally admitted to all of us that breaking the Ark's barrier had risked Aris's life, so she took the hit instead.
-- 2026-11-01 (seen it, sure): On the Steel Continent she transferred into a real body from a tube labeled "Defected," reviewed my battle suit designs with Toki, and defeated Decagrammaton herself.
 - 2026-11-01 (always known, sure): She hates being called "Kei-Kei," though it still slips out around the club.
 - 2026-11-01 (always known, sure): To the rest of Millennium she's just a normal transfer student and Aris's sister, and we're keeping it that way.
 

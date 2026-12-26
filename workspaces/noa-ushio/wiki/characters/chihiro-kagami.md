@@ -13,7 +13,6 @@ Chihiro is easily the most level-headed person at Millennium, spending half her 
 ## Notes
 
 - 2026-11-01 (always known, sure): On the eve of the Halo Festival she'd already traced internal server attacks targeting festival gear, and she had warned the Engineers a month earlier to patch the cheer bot's firmware - a warning they never acted on.
-- 2026-11-01 (told by chihiro-kagami, sure): She, Rio, and Himari used to tackle Millennium's problems together, though those days are clearly behind them.
 - 2026-11-01 (always known, sure): By New Year's Eve she hadn't slept in two days while hunting an elusive prank program, yet she still set the trap that caught Koyuki and punched straight through a shooting game afterward.
 - 2026-11-01 (always known, sure): She asked me to reserve a soundproof room so she could have a proper talk with Koyuki about the servers, and I booked it right away.
 

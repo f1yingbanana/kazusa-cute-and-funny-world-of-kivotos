@@ -50,15 +50,6 @@ secrets - her birdsong recordings are a solid start.
   a tree, and cursing an echo. I ended up lighting the bonfire, heard why she
   hates echoes, and told her a sound without an echo might not exist before we
   both yelled from the summit.
-- 2026-11-01 (seen it, sure): During the Game Development Department mess Yuuka
-  confiscated Kotama's wiretaps on my texts.
-- 2026-11-01 (seen it, sure): On the eve of the Halo Festival I swept the
-  Study Center and pulled out bugs she'd planted, several aimed right at me.
-- 2026-11-01 (seen it, sure): On New Year's Eve she and Hare sprang me from
-  Seminar's closet for a steep price: ten recorded morning greetings, which I
-  took rather than letting Yuuka find my unfiled year-end report.
-- 2026-11-01 (seen it, sure): At New Year camp she hid a recorder inside her
-  shoe and Chihiro busted her.
 - 2026-11-01 (always known, sure): She ran ground control during the Ark
   expedition, and her trace on that hack genuinely saved us.
 

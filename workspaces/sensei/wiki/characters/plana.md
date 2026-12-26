@@ -26,8 +26,6 @@ She's also deeply shy, even if she tries hiding it behind a deadpan "silence." O
 - 2026-11-01 (always known, sure): Pairing the Staff of Shaqed required our fingertips to touch "as if making a promise," and a flash of memory hit her right then before she brushed it off as nothing.
 - 2026-11-01 (always known, sure): She and Arona rotate secretary shifts now, though the official title stays Arona's.
 - 2026-11-01 (always known, sure): Aside from Arona, the other Shiroko, and me, nobody else knows she exists.
-- 2026-11-01 (seen it, sure): Her original Sensei became Phrenapates, and when the Ark collapsed Arona rescued her and gave her the name Plana before the other Shiroko met her again in Abydos.
-
 ## Open threads
 
 - Finding out what memory surfaced the instant our fingertips touched.

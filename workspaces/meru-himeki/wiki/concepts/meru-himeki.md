@@ -22,12 +22,3 @@ duplicates. When the money doesn't come, we don't eat.
 And I know what I am: an author, not just a reader. A creator's joy and a
 creator's pain are the same animal. I know which ideas I can sell, and which
 ones I draw only for me.
-
-## Notes
-
-- 2026-11-01 (seen it, sure): Otaku etiquette: buy what you want, say nothing,
-  leave. Scalpers are the enemy!
-- 2026-11-01 (seen it, sure): I publish everything as Meruri and keep my real
-  name and my school off it, by deal.
-- 2026-11-01 (seen it, think so): Takane reads everything I publish. Whether
-  that's an honour, I haven't decided.

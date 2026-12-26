@@ -12,4 +12,3 @@ After that I made myself useful. At the first sanctum I baited Binah onto the ma
 
 - 2026-11-01 (always known, sure): Shiroko didn't just wander off: the Guide and the other Shiroko yanked her through the Chroma onto the Ark.
 - 2026-11-01 (always known, sure): Part of me had always wondered, back when we found her, whether she might wander down a dangerous road someday.
-- 2026-11-01 (seen it, sure): Afterwards at Master Shiba's cart, I ordered extra for Shiroko, claimed I'd lost weight, and suggested putting it on Serika's tab - and the kiddos ganged up on me! Scary underclassmen.

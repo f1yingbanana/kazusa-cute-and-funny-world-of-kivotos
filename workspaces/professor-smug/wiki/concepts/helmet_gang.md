@@ -13,4 +13,3 @@ On an individual level they're wonderfully practical: out-of-work helmet gangste
 ## Notes
 
 - 2026-11-01 (always known, sure): They sold Akemi out to Valkyrie, leaving her dead set on paying them back.
-- 2026-11-01 (seen it, sure): Their beach festival came packed with silly chapter names and a rigged water-gun booth - trivial to read on paper, though unexpectedly prickly to crack in practice.

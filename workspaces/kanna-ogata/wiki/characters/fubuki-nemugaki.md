@@ -16,8 +16,6 @@ She's sharper than she wants anyone to notice. She talked RABBIT's sniper out of
 
 - 2026-11-01 (always known, sure): She picked the Public Safety Bureau under the impression she wouldn't have to do any actual work there.
 - 2026-11-01 (always known, sure): Master Donuts' limited crullers are her weakness; she actually asked me for a dozen glazed while I was bleeding on the shooting-range floor at the satellite school.
-- 2026-11-01 (seen it, sure): She jokes about the "Feral Hound" nickname right to my face and has nearly slipped up in front of civilians more than once.
-
 ## Open threads
 
 - I still owe her a dozen limited-edition crullers from Master Donuts after promising "next week" some time ago, and she clearly has no intention of letting it slide.

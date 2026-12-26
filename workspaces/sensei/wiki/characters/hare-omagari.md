@@ -25,10 +25,6 @@ I do worry about her. She codes until sunrise, lives on energy drinks, and let s
 - 2026-11-01 (always known, sure): Dragged me up a mountain chasing an anonymous challenge that turned out to be a shut planetarium - and Chihiro's sneaky prank to force Hare to exercise. We looked through the telescope anyway, and she quietly said hello to the stars.
 - 2026-11-01 (always known, sure): Asked me to sponsor her caffeine detox, so I brought a thermos of coffee that happened to be decaf.
 - 2026-11-01 (always known, sure): Handed me a limited chocolate Frenzy MAX on Valentine's Day right after wrapping up a trace on illegal weapon sales.
-- 2026-11-01 (seen it, sure): She and Kotama cornered me on New Year's Eve for ten recorded morning wake-up clips, and Hare unlocked the door to let me out - I still owe them those recordings.
-- 2026-11-01 (told by chihiro-kagami, think so): Right before the Halo Festival she, Maki, and Kotama broke into Seminar's monitoring system; Chihiro gave me the short version, and I didn't pry for the rest.
-- 2026-11-01 (seen it, sure): At the New Year camp she chewed random weeds looking for an energy-drink kick, rated camping "mid," and then sat beside me by the fire admitting she liked the quiet.
-
 ## Open threads
 
 - Those ten morning wake-up recordings.

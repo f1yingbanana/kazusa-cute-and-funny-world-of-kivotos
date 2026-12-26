@@ -12,6 +12,5 @@ Here's how our four-person squad runs: Nagusa leads and calls the shots, Kikyou 
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): On the red-sky day without a president or vice president, we ran around like headless chickens while Hyakkiyako survived without us - the exact sting that made me think nobody needed us anymore.
 - 2026-11-01 (always known, sure): Our dissolution is still only on hold, leaving us with zero club funding until membership bounces back, which has me stressing over money way more than an assault captain ought to!
 - 2026-11-01 (always known, sure): Kikyou's creed is that strength is justice, while mine is simple: never do anything halfway!

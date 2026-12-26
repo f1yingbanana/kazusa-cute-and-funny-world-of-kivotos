@@ -26,28 +26,6 @@ time, and the client actually thanked us! Then Aoba said she'd judged us too
 fast, and we ate dinner watching sunset at a wrecked station. Best part of the
 whole run!
 
-## Notes
-
-- 2026-11-01 (was there, sure): They told us what the cargo was in the
-  briefing we skipped. When Sensei asked at an empty station, we admitted it - and
-  really, cargo doesn't change the driving! Aoba got mad about that.
-- 2026-11-01 (was there, sure): Client explained at the end: just valuables
-  for a rich-people charity auction that wipes out his tax bill. He ditched
-  the Vroom Vroom guys for Highlander after they mashed his luxury sushi into
-  a seafood bowl.
-- 2026-11-01 (was there, sure): Sensei knew the guy and said he funds
-  scholarships when Aoba thought he was a villain. No idea how Sensei knows
-  him, didn't ask.
-- 2026-11-01 (was there, suspect): Before the brakes died, Aoba wondered if
-  the valuables, broken departure system, Kronos, and gangs were an art
-  money-laundering plot to frame us. Later she called it blather, though Hikari
-  watches the news a bit closer now.
-- 2026-11-01 (was there, sure): In Gehenna, Iori sniped the Black Market
-  guys off the roof. Sensei joked about licking her foot again, she went bright
-  red and helped anyway, then told Sensei to explain at the Prefect Team.
-- 2026-11-01 (was there, sure): Kronos told everyone it was treasure. Nope,
-  just boring truth. Nobody likes boring!
-
 ## Open threads
 
 - The report! Neither of us has written it - Hikari just put `"yup"` at the top.

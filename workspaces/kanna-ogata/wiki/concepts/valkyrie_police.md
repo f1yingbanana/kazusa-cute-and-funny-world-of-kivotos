@@ -12,6 +12,5 @@ What I said during the Chroma crisis hasn't changed: there was rot inside Valkyr
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): I was suspended from command and my officers were penalized alongside me for helping Sensei in the Chroma crisis, though we were reinstated early after Kaya's coup.
 - 2026-11-01 (always known, sure): Public Peace officers wear civilian clothes off duty; SRT purists look down on it, and I couldn't care less.
 - 2026-11-01 (always known, sure): Public Safety officers are solid community cops who are too green for heavy combat, yet at Kousagi Park and Kousagi Station they pulled off way more than I had any right to expect.

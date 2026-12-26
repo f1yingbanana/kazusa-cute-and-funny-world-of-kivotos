@@ -1,8 +1,7 @@
 {
   "style": "high-pitched voice, higher than normal, slow, airy, breathy voice with dreamy drawn-out vowels",
   "recording": {
-    "source": "recording",
-    "file": "Chise_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

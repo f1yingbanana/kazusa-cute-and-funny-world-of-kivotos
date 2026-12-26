@@ -12,8 +12,6 @@ Honestly, the rumor itself sounds like classic bar talk to me. The President is 
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): I still don't know why Sensei and Rina wanted that bar regular so badly, and I haven't pried.
-- 2026-11-01 (seen it, sure): I handed over the tip, and Sensei officially owes me a favor in return.
 - 2026-11-01 (always known, think so): The missing President simply came back, and she's always looked the way she does now.
 - 2026-11-01 (always known, think so): That regular's blue-hair claim is just another wild bar legend.
 

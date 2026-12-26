@@ -14,13 +14,6 @@ When Ms. Rio classified Aris as a weapon, I pinned the others down while the AMA
 
 Once the towers fell, she formally invited me to join her party. I declined for the moment and requested she ask again later; she did, and now I am an honorary party member and official friend.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): She is a formidable fighting-game opponent. I am currently trailing by one match; that gap will close.
-- 2026-11-01 (seen it, sure): After Malkuth shattered Abi-Eshuh, I gave Aris the frame; she and Kei held hands and rebuilt it into her armor. It suits her.
-- 2026-11-01 (seen it, sure): Up north I invited her into the ship's cockpit.
-- 2026-11-01 (seen it, sure): After the Ark, all that remained of Kei was a two-kilobyte file named Kei.sav. President Himari modified Aris's little robot to carry it inside her keychain doll until we went north.
-
 ## Open threads
 
 - Win the next fighting-game set.

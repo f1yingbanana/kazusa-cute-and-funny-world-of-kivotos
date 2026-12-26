@@ -14,9 +14,6 @@ She lectures me on manners and calls my habit of volunteering as rearguard a bad
 
 ## Notes
 
-- 2026-11-01 (told by eimi-izumimoto, sure): Before we headed north, she briefed me on what Decagrammaton actually was and gave me its final prophet's name: Malkuth.
-- 2026-11-01 (seen it, sure): On the Steel Continent she volunteered to bait Yesod - right after hugging Sensei first.
-- 2026-11-01 (seen it, sure): Together we intercepted Ms. Rio when she tried to slip out of the base.
 - 2026-11-01 (always known, sure): Sensei still owes her ice cream, and she keeps exact tally.
 
 ## Open threads

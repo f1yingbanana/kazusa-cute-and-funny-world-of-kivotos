@@ -8,5 +8,4 @@ We guard and study the scriptures, and I'm one of the few who read their ancient
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): An unauthorized copy exists, though the formal dispute is closed.
 - 2026-11-01 (always known, suspect): Ui likely copied it out of scholarly curiosity or pride.

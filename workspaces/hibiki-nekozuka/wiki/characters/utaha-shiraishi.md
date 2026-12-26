@@ -27,12 +27,7 @@ quiet because that was hers to admit.
 ## Notes
 
 - 2026-11-01 (always known, sure): Enforces the ban on self-destruct systems strictly, yet goes soft on me whenever I plead.
-- 2026-11-01 (seen it, sure): At the Eridu briefing she claimed we were only going for Supernova; Kotori blurted out she was worried about her friend, and Utaha-senpai insisted it was a secret.
-- 2026-11-01 (seen it, sure): Downloaded Mechagator's behavior file from an unknown source, told Chihiro "we didn't do it," then had to fess up once server logs proved otherwise.
 - 2026-11-01 (always known, sure): Sewed her sailor-style cheer uniform myself. Wears it happily and won't tell a soul she likes it.
-- 2026-11-01 (seen it, sure): During the Mirror raid Karin pinned her so I couldn't fire. Won't forget how long those seconds felt.
-- 2026-11-01 (seen it, sure): For her Trinity enka stage she picked the mirror ball, fire, and rain, and I ran the cues. Didn't reach finals, and she looked relieved.
-
 ## Open threads
 
 - Present a build without hiding behind my mortar crate, someday.

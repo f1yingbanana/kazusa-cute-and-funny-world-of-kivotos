@@ -19,11 +19,3 @@ instead of plain "Sensei": Commander (not military), Chief (not a detective),
 Master (overused), Doctor (no degree), Comrade (taken). We burned the whole
 shift without clearing a single file, though as far as I'm concerned that naming
 case is merely on hold.
-
-## Notes
-
-- 2026-11-01 (seen it, sure): Afterward I admitted I was wiped out, and when
-  Sensei insisted "Sensei" was totally fine, I just muttered "so you say, so
-  you say."
-- 2026-11-01 (my guess, suspect): I'm still mulling over a cooler title for
-  Sensei, preferably one that doesn't sound like a rank.

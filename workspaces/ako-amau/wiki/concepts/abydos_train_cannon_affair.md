@@ -13,9 +13,6 @@ earful on the spot. That conversation isn't over yet.
 
 ## Notes
 
-- 2026-11-01 (told by hina-sorasaki, think so): She said it was her own
-  business, and she doesn't lie to me. Sensei just walked into it, same as
-  always.
 - 2026-11-01 (always known, think so): Whatever the Tyrant Emperor left out
   there, she and Makoto wrapped it up together. Nothing hit my filing cabinet
   because nobody handed me a single page to file.

@@ -1,8 +1,7 @@
 {
   "style": "slightly low, low, hushed, breathy voice with slow, calm delivery",
   "recording": {
-    "source": "recording",
-    "file": "Shiroko＊Terror_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

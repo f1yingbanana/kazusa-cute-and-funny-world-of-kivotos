@@ -1,1 +1,142 @@
-{"size":[761,1535],"eyeline":0.148,"placement":{"":{"centre":0.358,"eyes":0.148}}}
+{
+  "size": [
+    761,
+    1535
+  ],
+  "eyeline": 0.148,
+  "placement": {
+    "": {
+      "centre": 0.358,
+      "eyes": 0.148,
+      "sticker": [
+        106,
+        55,
+        332
+      ]
+    }
+  },
+  "patches": {
+    "neutral": {
+      "on": "neutral"
+    },
+    "content": {
+      "on": "neutral",
+      "at": [
+        200,
+        216
+      ]
+    },
+    "happy": {
+      "on": "neutral",
+      "at": [
+        240,
+        272
+      ]
+    },
+    "angry": {
+      "on": "neutral",
+      "at": [
+        200,
+        176
+      ]
+    },
+    "annoyed": {
+      "on": "neutral",
+      "at": [
+        200,
+        176
+      ]
+    },
+    "cheeky": {
+      "on": "neutral",
+      "at": [
+        232,
+        176
+      ]
+    },
+    "crying": {
+      "on": "neutral",
+      "at": [
+        200,
+        176
+      ]
+    },
+    "disguised": {
+      "on": "neutral",
+      "at": [
+        200,
+        216
+      ]
+    },
+    "excited": {
+      "on": "neutral",
+      "at": [
+        200,
+        208
+      ]
+    },
+    "flustered": {
+      "on": "neutral",
+      "at": [
+        200,
+        176
+      ]
+    },
+    "indignant": {
+      "on": "neutral",
+      "at": [
+        192,
+        176
+      ]
+    },
+    "laughing": {
+      "on": "neutral",
+      "at": [
+        200,
+        200
+      ]
+    },
+    "scheming": {
+      "on": "neutral",
+      "at": [
+        200,
+        168
+      ]
+    },
+    "sheepish": {
+      "on": "neutral",
+      "at": [
+        200,
+        176
+      ]
+    },
+    "smug": {
+      "on": "neutral",
+      "at": [
+        200,
+        176
+      ]
+    },
+    "sulking": {
+      "on": "neutral",
+      "at": [
+        200,
+        176
+      ]
+    },
+    "surprised": {
+      "on": "neutral",
+      "at": [
+        200,
+        176
+      ]
+    },
+    "winking": {
+      "on": "neutral",
+      "at": [
+        200,
+        216
+      ]
+    }
+  }
+}

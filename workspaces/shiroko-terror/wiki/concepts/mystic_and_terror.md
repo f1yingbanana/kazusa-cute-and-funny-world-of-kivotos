@@ -14,6 +14,5 @@ The Horus, as the Dweller called it, is Gematria's "Horus of Dawn". His meddling
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): The Dweller yelled that two of the same divinity was cheating and called me Anubis, god of death. Nobody has told me for sure if that's what I am, only that what the Chroma flips can't be flipped back.
 - 2026-11-01 (always known, sure): Breaking the halo stops a Terror; that's what happened to Hoshino in my world.
 - 2026-11-01 (always known, sure): Someone changed by the Chroma can't be restored, and I'm not waiting around hoping to be.

@@ -14,10 +14,6 @@ print. She's loyal beyond reason, which makes her easy to read.
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): I told the Secretariat about Meru and Momiji's
-  Luna volume, and she and Marina waited in the snowfields with medals and a
-  demand to put Cherino in the book. They told Meru, Momiji and Sensei that I'd
-  tipped them off.
 - 2026-11-01 (always known, sure): She's who I go through when I want the
   Office's money; the Office is a strong backer of the department.
 

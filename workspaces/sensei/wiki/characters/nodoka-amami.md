@@ -21,14 +21,6 @@ She's tiny, quick to bristle, and even quicker to turn bright red. Everything sh
 - She hauls that massive telescope from cloud break to cloud break and won't set it down even for a second, though she did let me carry it once.
 - She ran the Former Institute's hot spring resort and practiced her hostess skills on me - serving corn sticks as kaiseki, steering me into the wrong bath, and spraining her ankle on an icy road so I carried her down to a foot bath afterward.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): At the resort entrance she let slip that she uses "bath maintenance" as an excuse to peek at bathing guests through her telescope, which Cherino, Tomoe, and Marina don't know about yet and I still need to shut down firmly.
-- 2026-11-01 (seen it, sure): After Nodoka busted into the private bath and fought Meru ("Meruri") over fanbook sketches of me, they cut a deal right in front of me: Nodoka stays quiet about Meru's work, and in exchange Meru draws me in whatever pose Nodoka asks without ever tracing anything back to Red Winter.
-- 2026-11-01 (seen it, sure): At the Former Institute Nodoka mocked Cherino's mustache as fake, sending Cherino into a panic, though I'd already seen the thing fall off in the Presidential Office.
-- 2026-11-01 (seen it, sure): On Valentine's Day she handed me raw cacao beans convinced she'd blown it, yet watched me chew one anyway and already plans to try again next year.
-- 2026-11-01 (my guess, think so): She wants Spec Ops brought home from exile and quietly worries it'll never happen.
-
 ## Open threads
 
 - Catching Cherino in a pudding-fed good mood to gently nudge her into lifting the suspension for good.

@@ -14,12 +14,6 @@ On the second day Ibuki went with Makoto to taste-test the party food. The Schoo
 
 When Makoto announced on the livestream that Hina had run away, Ibuki got scared the party was cancelled - until Hina showed up, played the piano on stage, and made the party real! Oh, and Ibuki only drinks cocoa!
 
-## Notes
-
-- 2026-11-01 (seen it, sure): Makoto ate tasting samples the School Lunch Club juniors made while Fuuka was away and gave a huge speech about the meaning of life and happiness; Iroha thought it was the food.
-- 2026-11-01 (seen it, sure): Makoto remembers almost none of that speech and says things like that just happen sometimes.
-- 2026-11-01 (seen it, sure): Satsuki-senpai calls Ibuki the future leader of her NK Ultra Project!
-
 ## Open threads
 
 - Ibuki wonders if the juniors' cooking is actually safe, and whether Fuuka knows!

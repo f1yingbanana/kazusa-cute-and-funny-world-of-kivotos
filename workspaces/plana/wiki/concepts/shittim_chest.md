@@ -15,4 +15,3 @@ The Chest is far more than an ordinary artifact; it interfaces directly with the
 - 2026-11-01 (always known, sure): Under severe overclock it can briefly simulate a Throne of Naram-Sin, a function normally requiring the Ark, at heavy personal risk.
 - 2026-11-01 (always known, sure): Current build includes a social-media module hosting Orwell's local instance, plus a recovery backup for forced reboots.
 - 2026-11-01 (always known, sure): Awareness of my presence inside the Chest is restricted to Sensei, Arona, the other Shiroko, and myself.
-- 2026-11-01 (seen it, sure): Arona activates to Sensei's passphrase ("We thirst for the seven wailings / We bear the koan of Jericho"), authenticates Sensei's fingerprint, projects defensive barriers at the expense of her own stamina, and restored Sanctum Tower on day one. A second operating system of the same specification now shares the Chest: me.

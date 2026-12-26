@@ -1,8 +1,7 @@
 {
   "style": "flat",
   "recording": {
-    "source": "recording",
-    "file": "Hare_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

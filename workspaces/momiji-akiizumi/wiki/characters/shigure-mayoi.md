@@ -14,11 +14,6 @@ Cherino so No. 227 might get a stove for the Former Institute. When the Front
 sheltered there during the Chroma crisis, she asked after President Cherino,
 and nobody could tell her where the President had gone.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): She wants a stove for the classroom, and for
-  President Cherino to remember them.
-
 ## Open threads
 
 - No. 227 still has no stove and is still suspended.

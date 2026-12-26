@@ -29,10 +29,6 @@ existed.
 ## Notes
 
 - 2026-11-01 (always known, sure): Security Bureau handles weapon checks and records, and gets super cranky about unreturned barricades.
-- 2026-11-01 (seen it, sure): Public Peace needs piles of paperwork signed before deploying, which is why they sat indoors on Valentine's Day.
-- 2026-11-01 (seen it, sure): Security's Director General dubbed the Master Donuts blast a terrorist attack and made us write apology essays.
-- 2026-11-01 (seen it, sure): A robber once laughed us off as "traffic-directing Public Safety" - annoyingly accurate.
-
 ## Open threads
 
 - Committee still hasn't ruled on my month off.

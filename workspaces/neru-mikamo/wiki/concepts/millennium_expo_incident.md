@@ -31,20 +31,3 @@ That week Rio kept sending me and Seia out on quiet jobs: thieves at the
 exhibits, the game kids hiding in the hall after hours, the hall's security
 going nuts after closing. In the daytime I was a guide in the plain uniform,
 because Yuuka asked.
-
-## Notes
-
-- 2026-11-01 (seen it, sure): Rio was at Millennium the whole time, in her
-  hideout, running the job. Officially she was gone. Only me, Seia and Sensei
-  knew. Seminar was only told "the data changed".
-- 2026-11-01 (seen it, sure): The accidents were a lure by Mirai Azuma, ex
-  Pseudoscience Club, to get us down to the Big Sister Room. She had a backer.
-- 2026-11-01 (seen it, sure): Koyuki: silence for silence. She hacked the
-  mainframe for us. I never told Yuuka or Noa, and I won't.
-- 2026-11-01 (seen it, sure): Seia and Rio found out about my plan with
-  Sensei when Mirai's button didn't work. Rio was mad about how long I'd sat on
-  it.
-- 2026-11-01 (my guess, think so): Seia came to prove something. To who,
-  I don't know. Maybe herself.
-- 2026-11-01 (seen it, sure): My own agents were sore at being left out.
-  Yuuka too.

@@ -30,16 +30,6 @@ record.
   actually served.
 - 2026-11-01 (always known, sure): She's currently confined alone at the
   Corrections Bureau's Special Camp awaiting trial.
-- 2026-11-01 (told by sensei, sure): Those unfamiliar uniforms belonged to
-  SRT's FOX Platoon, recruited on her empty promise to restore SRT. RABBIT
-  stopped them and handed over their recording; the council and Corrections
-  Bureau have them in custody while keeping the whole affair off public
-  records.
-- 2026-11-01 (seen it, sure): The council ended up asking RABBIT for help,
-  and Sensei played a key role in bringing Kaya down - neither of which we
-  mention aloud, since admitting we needed an academy we shut down is
-  politically awkward.
-
 ## Open threads
 
 - Her trial, which the entire Board will have to sit through.

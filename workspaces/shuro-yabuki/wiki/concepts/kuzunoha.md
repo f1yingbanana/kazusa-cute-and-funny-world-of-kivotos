@@ -13,4 +13,3 @@ Miss Kokuriko always laughed off Kuzunoha as a stale, banal rumor, and I totally
 - 2026-11-01 (always known, sure): Her temple materializes out of the ruins at twilight if you face the setting sun and exchange names, using the snowfield landmarks Nagusa memorized.
 - 2026-11-01 (always known, sure): She told me a book is worth its story rather than its cover, hinting I might earn a tome truly my own someday.
 - 2026-11-01 (always known, think so): Miss Kokuriko figured she left Nagusa where nothing could ever reach her - turns out Kuzunoha reached her anyway.
-- 2026-11-01 (seen it, sure): She warned Nagusa flatly that a changed soul can't be rewound and she'd have to face Ayame's shadow rather than deny it, hitting Nagusa like a slap across the face.

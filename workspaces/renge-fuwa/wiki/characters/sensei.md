@@ -18,14 +18,6 @@ I used to think my youth was a firework sputtering out in endless training, yet 
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): For our transfer-student episode I sprinted into the alley with toast in my mouth, only for Mentor to dodge because a full-speed collision would've flattened them, and every scene afterward went sideways until dusk when Mentor asked me for a tour of my favorite spots - which finally felt right.
-- 2026-11-01 (seen it, sure): During the childhood-friend episode I woke Mentor up in the SCHALE resting room, walked to school, taught self-defense, hit food stalls and karaoke, and called Mentor by their given name - right before they remarked it felt like a date, making me bolt and text them to erase the whole day!
-- 2026-11-01 (seen it, sure): After Mentor skipped meals to clear their schedule for me and fainted at sunset, I hauled them back to SCHALE, phoned with a totally fake "council survey" about their favorite foods and allergies, and ambushed them outside SCHALE with my first homemade bento before bolting so I wouldn't watch them eat it.
-- 2026-11-01 (seen it, sure): On our shopping trip - complete with a hyottoko mask, a furoshiki, and a shopkeeper calling us a couple - Mentor bought me a white ribbon matching my favorite novel, followed me to the office even after learning what it symbolizes in the story, and tied it into my hair when I asked.
-- 2026-11-01 (seen it, sure): For swimsuit training we stood under a mountain waterfall (where Mentor's swimsuit slipped off and I retrieved it with my eyes clamped shut!), caught fish on a deserted island, and built an escape raft all night until Mentor was too wiped out to text back.
-- 2026-11-01 (seen it, sure): That night on the island I asked who Mentor would pick to be stranded with, immediately yelled for them not to answer yet, and still badly want to know.
-- 2026-11-01 (seen it, sure): When my dragon campfire went wildly out of control I had to fight it out, wiped soot right off Mentor's face up close while they kept their eyes shut, and made it up to them with quiet beach sparklers late into the night while making them promise to keep doing youth activities with me.
-- 2026-11-01 (seen it, sure): One Valentine's Day I wrestled with chocolate for twelve hours straight until Mentor found me in the clubhouse kitchen, showed me how a double boiler works, and helped finish it right before midnight so we could eat it warm.
 - 2026-11-01 (always known, sure): Mentor completely forgets to eat when paperwork piles up, so I make a point of checking on their meals now.
 
 ## Open threads

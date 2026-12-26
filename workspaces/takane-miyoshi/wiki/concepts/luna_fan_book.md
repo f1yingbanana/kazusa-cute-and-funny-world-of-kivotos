@@ -28,21 +28,6 @@ future and named it a poignant tale of what might have been, a modern classic.
 I meant every syllable, even if I took care not to show quite how deeply it
 touched me.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): I informed Meru that I would judge the submission
-  personally, both as critic and as president.
-- 2026-11-01 (seen it, sure): I read the first half of her draft in secret at
-  the library, found myself genuinely moved, then grew indignant at its
-  direction, all under Sensei's watchful eyes.
-- 2026-11-01 (seen it, sure): I disqualified the unfinished draft chiefly to
-  conceal how badly I wanted to read the rest.
-- 2026-11-01 (seen it, sure): Meru and Momiji are now official Luna Club
-  members with next year's convention schedule in hand.
-- 2026-11-01 (seen it, sure): Yakumo tried to borrow Meru's volume for a film
-  adaptation, got driven back by the Front and Sensei, and vowed to return with
-  an offer they cannot refuse.
-
 ## Open threads
 
 - Next year's convention, which Meru and Momiji plan to attend.

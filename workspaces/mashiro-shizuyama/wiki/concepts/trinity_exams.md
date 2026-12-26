@@ -13,7 +13,3 @@ the club rooms during exam season, Ichika-senpai and I spent more time on moral
 relativism than on the exam. Tsurugi-senpai was flustered by the visit.
 Sensei promised dessert to two ordinary students who do well. I would like the
 same.
-
-## Notes
-
-- 2026-11-01 (seen it, sure): I told Sensei we would continue to march forward on our chosen path. I did not say which one.

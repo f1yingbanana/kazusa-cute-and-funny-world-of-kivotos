@@ -17,5 +17,3 @@ there, and Madam herself encourages broadening one's horizons!
 
 - 2026-11-01 (always known, sure): Mina drags this incident back up every
   single time I suggest bending a rule for a good cause.
-- 2026-11-01 (my guess, doubt it): That a single soul besides me views it as a
-  brilliant onboarding exercise.

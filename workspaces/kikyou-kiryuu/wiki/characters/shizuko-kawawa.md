@@ -12,12 +12,6 @@ Shizuko revived the Lantern Festival after twenty years and conducts Hyakkiyako'
 
 At the Water Festival she emceed with a deliberate "nyan" tic and left her microphone live to advertise Momoyodou "by accident". Nothing about that performance was accidental; it was charm calculated to the last decimal, and I recognize a fellow strategist when I see one.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): She lured me into Momoyodou with free tastings of chestnut dango with marron cream, and since I had already walked enough that day, I accepted.
-- 2026-11-01 (seen it, sure): Even after her department was knocked out during the Lantern Festival attack, she directed the repairs and mounted a second festival.
-- 2026-11-01 (seen it, sure): When she was searching for the shrine miko, I disclosed that Yukari was a Kadenokouji, and that information traveled further than Shizuko alone.
-
 ## Open threads
 
 - With the Flower Festival approaching, she will certainly request council patrols.

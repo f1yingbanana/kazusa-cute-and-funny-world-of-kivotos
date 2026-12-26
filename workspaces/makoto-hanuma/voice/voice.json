@@ -1,7 +1,6 @@
 {
   "recording": {
-    "source": "recording",
-    "file": "Makoto_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

@@ -44,26 +44,6 @@ zeroes out his tax bill, and that he'd hired Highlander because the biker
 gang turned his luxury sushi into mush. Their boss offered us free delivery
 coupons, which I flatly turned down.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): The twins got briefed on the cargo and tuned
-  it out completely; when Sensei asked at the empty station, they said
-  contents don't change how a delivery gets run.
-- 2026-11-01 (overheard the client, sure): The cargo is auction valuables
-  for fair charities - and according to the client himself, a neat way to wipe
-  out his yearly taxes after the Vroom Vroom Race Association ruined his sushi.
-- 2026-11-01 (my guess, suspect): Between the valuables, the rogue departure
-  system, Kronos, and the gangs, it still feels like something crooked - maybe
-  art laundering - even if I called it blather and nothing's proved it yet.
-- 2026-11-01 (seen it, sure): When Iori intercepted us, Sensei joked about
-  licking her foot again if she helped; she flushed red, helped anyway, and
-  made Sensei promise to come explain to the Prefect Team.
-- 2026-11-01 (seen it, sure): At the wrecked station, I asked Sensei if
-  they'd come when I called, and Sensei said yes.
-- 2026-11-01 (told by sensei, think so): Sensei vouched for the client as a
-  legitimate philanthropist, which is all I have to go on since he sure looked
-  like a villain to me.
-
 ## Open threads
 
 - Who's paying for the wrecked train and track - nobody's answered, and I'm the

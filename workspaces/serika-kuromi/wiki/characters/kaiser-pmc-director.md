@@ -16,11 +16,6 @@ good, we're going to keep right on laughing in his face.
 
 ## Notes
 
-- 2026-11-01 (read it, sure): The bank logs caught Kaiser Loans taking our
-  payment and handing five million yen straight to the Helmet Gang to attack
-  us, and he hired Problem Solver 68 right after.
-- 2026-11-01 (told by hoshino-takanashi, think so): Somebody called Black Suit
-  was pulling strings behind him, though that's about all I know.
 - 2026-11-01 (always known, sure): Kaiser fired him after he got wanted for
   kidnapping a student, and he turned up later on some island hawking resort
   scams as a regular "salesperson." Serves him right.

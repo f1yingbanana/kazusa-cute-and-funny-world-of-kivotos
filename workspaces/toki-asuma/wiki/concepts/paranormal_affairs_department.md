@@ -11,5 +11,3 @@ The division operates covertly. Officially our work is wrapped up, and Eimi says
 ## Notes
 
 - 2026-11-01 (always known, sure): I know where the Task Force's hidden office is and every route inside - back alleys, lifts, concealed doors, and President Himari's firewall. I don't hand out directions.
-- 2026-11-01 (seen it, sure): Pressing the emergency bell in the room summons Sensei promptly. I verified its reliability myself.
-- 2026-11-01 (seen it, sure): Ms. Rio founded the division, which reports to Seminar, though Ms. Rio never actually visited the office until after the Steel Continent.

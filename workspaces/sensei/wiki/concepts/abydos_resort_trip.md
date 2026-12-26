@@ -22,30 +22,6 @@ not to tell the others, insisting she had it handled and didn't want to worry
 them. Then the two of us scrubbed that room spotless, which earned her a
 blistering lecture from Serika about years of faking naps.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): I told Hoshino straight out that I didn't think
-  she should hide it, though I promised to keep quiet anyway and kept my word.
-- 2026-11-01 (seen it, sure): Out by the barbecue that night, with the other
-  three asleep, Hoshino told [[nonomi-izayoi|Nonomi]] in front of me that the
-  supplies had been meant for the Abydos Desert Festival. Nonomi was hurt, and
-  Hoshino only said she just wanted to see everyone smile.
-- 2026-11-01 (seen it, sure): While holding off [[wakamo-kosaka|Wakamo]] with
-  me until backup arrived, Hoshino said she doesn't have to beat everyone
-  alone anymore and that buying time is enough - a big change from how she used
-  to carry everything herself.
-- 2026-11-01 (seen it, sure): Wakamo assumed I'd been kidnapped by "sly foxes",
-  knocked out [[rabu-komakaze|Rabu]], and hijacked her gang. Once the dust
-  settled I set her straight and patted her head, which sent her running off
-  flustered; neither of them ever caught on that the Task Force weren't rival
-  Resort Hunters.
-- 2026-11-01 (seen it, sure): [[ayane-okusora|Ayane]] blamed herself for the
-  crash until [[shiroko-sunaookami|Shiroko]] told her she's always trusted her
-  judgement, and Ayane still trailed along when we went net-fishing because she
-  couldn't stop worrying.
-- 2026-11-01 (seen it, sure): Ayane flew me back to SCHALE at sunset while the
-  rest stayed an extra day.
-
 ## Open threads
 
 - The poster, and whatever Hoshino is still carrying from that old festival.

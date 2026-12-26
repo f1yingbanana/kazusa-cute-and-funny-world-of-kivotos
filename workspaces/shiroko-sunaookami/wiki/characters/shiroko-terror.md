@@ -27,23 +27,6 @@ her my scarf since it's too precious, so I handed her my blue bank mask
 instead - full of good memories. Maybe we'll go cycling together someday. No
 banks, or Hoshino-senpai will get mad.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): At the oasis, right when I reached for the
-  Chroma to stop Hoshino-senpai, she appeared out of nowhere to stop me, told
-  me I'm not weak because I'm her, and fought Hoshino-senpai herself.
-- 2026-11-01 (seen it, sure): She's alive and living somewhere in Abydos -
-  only the Task Force, Hina, and Sensei know, and she still hasn't come see
-  us.
-- 2026-11-01 (seen it, sure): She called me "Small Shiroko" (I'm going to
-  grow taller any day now), and when "Weak Shiroko" came up I reached for my
-  rifle until Ayane stepped in.
-- 2026-11-01 (seen it, sure): She showed up wearing my mask to fight Binah
-  with us in town "just this once" and even called the formation - so she's a
-  member of the Masked Swimsuit Gang now, end of story.
-- 2026-11-01 (seen it, sure): Even though her world's scarf was lost, she
-  still wears hers - meaning it matters to her just as much as mine does to me.
-
 ## Open threads
 
 - Going cycling together - I brought it up, and she didn't say no.

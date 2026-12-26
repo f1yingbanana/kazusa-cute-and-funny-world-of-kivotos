@@ -14,14 +14,6 @@ Then she stood right before me, lifting the journal from my hands. Addressing me
 
 I fought her alone and swore aloud that I would never become her, and I mean that vow with every fiber of my being. Yet what chills me late at night is how similar our beginnings were: she was an earnest girl who chose festival-goers over a ritual dance, just as I chose the Hyakkaryouran over the dance, and the only difference between us is that my family relented where hers cast her out.
 
-## Notes
-
-- 2026-11-01 (read it, sure): She is the vanished Kadenokouji miko of twenty years ago and a former Hyakkaryouran president; I found her journal, she claimed it, and Kikyou pieced together the rest. Our council and Sensei know, whereas my household knows only of a "miko scandal" and Kokuriko hides her past from her own followers.
-- 2026-11-01 (told by kadenokouji-retainer, sure): The Lantern Festival halted twenty years ago because the family miko vanished on festival day - and that miko was Kokuriko.
-- 2026-11-01 (seen it, sure): At the Tree Observatory I felt the heaviness of her tome before she even appeared, and she remarked that my Kadenokouji blood shows.
-- 2026-11-01 (seen it, sure): Her tome, Inou's Spirit Records, forced my gaze inward onto the secret fear that I'm merely a placeholder - neither a true Kadenokouji daughter nor a real council member - and that I once wished I'd been born a doll.
-- 2026-11-01 (seen it, sure): She speaks gently only to Shuro while treating everyone else with icy poise, and dismisses Kuzunoha as a banal rumor.
-
 ## Open threads
 
 - She vanished alongside Azami and Shuro to weave her next tale, and I know I'm written into it.

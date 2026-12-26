@@ -16,8 +16,6 @@ She claims she puts her own interests first while still honoring her responsibil
 
 - 2026-11-01 (always known, sure): She knew the Big Sister Room's location before anyone on my end breathed a word.
 - 2026-11-01 (always known, sure): Definitely a woman, sounds like a sharp businesswoman, and I still haven't got a clue who she actually is.
-- 2026-11-01 (told by professor-smug, sure): She bankrolled my entire Expo operation and gave me the Big Sister Room; the gangsters watched her hijack our transport too, so I didn't hallucinate it. She's running a bigger scheme and kept me completely in the dark.
-
 ## Open threads
 
 - What was this "other plan"? Was my whole Expo play just a distraction for something bigger?

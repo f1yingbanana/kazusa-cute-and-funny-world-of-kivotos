@@ -17,10 +17,6 @@ She's carved out a real place for herself since then: C&C, the Task Force, the G
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): During the Chroma crisis she fought a hidden sanctum alone in Abi-Eshuh and asked me how to trigger its self-destruct, assuming I'd wired one in case she betrayed me. There never was one, and I told her plainly that the trolley problem had been the wrong question - right before C&C arrived to pull her out. See [[abi_eshuh]].
-- 2026-11-01 (seen it, sure): At the Glacial Sea she told me she'd wanted to see me again. When I apologized and thanked her for everything, she asked whether I was sleeping properly - which, frankly, I'm not.
-- 2026-11-01 (seen it, sure): She says "peace, peace" now - Himari's doing - and openly asks Sensei for head pats. It startled me, though Eimi insists that's just how Toki is now.
-- 2026-11-01 (seen it, sure): She handed her wrecked Abi-Eshuh frame over to Aris and switched to scouting with twin energy pistols. She also asked me to prepare a welcome gift for the engineers' sisters.
 - 2026-11-01 (always known, sure): She contributed substantially to Abi-Eshuh's design, and brings it up whenever anyone criticizes my aesthetics.
 
 ## Open threads

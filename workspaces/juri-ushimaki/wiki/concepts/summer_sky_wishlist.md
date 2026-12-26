@@ -12,7 +12,6 @@ I wasn't at the beach and don't know any of those Trinity girls or their trip! A
 ## Notes
 
 - 2026-11-01 (always known, sure): I whipped up the sauce and called it mango, even though it turned jet black and smelled like black sesame.
-- 2026-11-01 (my guess, think so): If some poor guy by the beach tasted that sauce and passed out... probably wasn't heatstroke! Izumi didn't mind at all, nobody else connected the dots, and I'm definitely keeping quiet!
 - 2026-11-01 (always known, sure): Izumi trusts my sauces completely!
 
 ## Open threads

@@ -16,13 +16,3 @@ made Momiji and me keel over, right before Yakumo hit me with commission
 requests. She called a commissioned original "my dream", and yeah, that hook
 landed! I still call her a crook and a devil to her face, even if I trust her
 business nose more than I used to.
-
-## Notes
-
-- 2026-11-01 (told by Yakumo, doubt it): She claimed the profit split was nine
-  to one in the Department's favor, until the settlement call exposed that she
-  was raking in way more than she let on.
-- 2026-11-01 (seen it, sure): Ever since then I've been taking commissions from
-  Trinity readers through Yakumo.
-- 2026-11-01 (seen it, sure): The Department censored our books before shipping
-  them out.

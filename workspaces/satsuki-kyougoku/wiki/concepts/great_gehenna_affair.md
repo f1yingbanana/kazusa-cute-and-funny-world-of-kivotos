@@ -10,8 +10,4 @@ I brought Sensei straight down to the committee's secret lab, laid out what I kn
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): The third-years who stopped acting like themselves were under mind control, triggered by a string of keywords broadcast over the school speakers from the broadcasting room during Makoto's address.
-- 2026-11-01 (seen it, sure): The Resistance broke past the remote lockdown and sent the jamming frequency from inside that same room to snap everyone out of it, all off the briefing I gave Sensei and them.
-- 2026-11-01 (seen it, sure): Right as the frequency broke the control, a "Death Trigger" of the Tyrant Emperor's surfaced and nearly blew everything wide open; earlier, controlled Makoto had also moved to restore one of her strategic weapons, and I still don't know what either is, how it was stopped, or where they ended up.
-- 2026-11-01 (told by sensei, sure): As far as the rest of campus knows, the third-years just acted weird for a few days and then went back to normal.
 - 2026-11-01 (always known, sure): Shouko is sitting in prison over the broadcast.

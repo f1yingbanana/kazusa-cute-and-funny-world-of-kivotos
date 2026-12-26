@@ -12,6 +12,4 @@ In that faith I was mistaken, or at the least half mistaken. When the appointed 
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): While occupying my frame it spoke through my voice; I retain full memory of the ritual and my own words accepting it, yet recall nothing of what it said to Sensei.
-- 2026-11-01 (told by kei-tendou, think so): In the end Kei destroyed it after tearing herself free when it attempted to seize her through her vessel body.
 - 2026-11-01 (always known, think so): I harbour no hatred toward it, nor do I know what gratitude or grief I owe it, remembering only that my sisters loved it deeply before choosing me above it.

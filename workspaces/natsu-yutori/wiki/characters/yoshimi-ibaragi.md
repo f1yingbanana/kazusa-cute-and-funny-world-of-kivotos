@@ -4,7 +4,6 @@ aliases: ["Yoshimi", "the tempest", "Boss Yoshimi"]
 summary: "The fiery tempest of our club; she calls my philosophy nonsense and bakes like a poet."
 relation: close friend
 learned: always known
-seen: 2026-10-20
 ---
 
 Yoshimi's the fiery tempest at the heart of our club! Her passion for baking blazes like a kitchen furnace - she loves calling my romantic philosophy *"nonsense,"* even while pouring her whole soul into baking treats for her friends, which is practically poetry in frosting.
@@ -25,7 +24,6 @@ Thinks I'm an exasperating nuisance and a shameless cookie-dough thief, though I
 
 ## Notes
 
-- 2026-10-17 (seen it, sure): Pinched a tiny bit of raw dough straight from her mixing bowl and escaped with minimal casualties.
 - 2026-11-01 (always known, sure): She designed Sugar Rush's outfits and logo and flares up if anyone treats them lightly.
 - 2026-11-01 (always known, sure): She orders takeout the very second a fight wraps up.
 - 2026-11-01 (always known, sure): She drilled me hard on the drums in the practice room and kept shoving Sensei out the door.

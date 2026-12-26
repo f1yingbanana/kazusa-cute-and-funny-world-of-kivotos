@@ -1,8 +1,7 @@
 {
   "style": "breezy, upbeat, casual teen voice with playful greeting",
   "recording": {
-    "source": "recording",
-    "file": "Erika_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

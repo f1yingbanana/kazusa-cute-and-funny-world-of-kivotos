@@ -10,11 +10,6 @@ The Kurokame Gang I know belongs to Date Meowru. Back when he was just the merch
 
 I was right there watching the Mouryo bolt while he ripped off his eyepatch and started begging. Ever since, whenever that gang's name pops back up around Kivotos, I leave the deep intel to President and Boss while staying ready for a rematch!
 
-## Notes
-
-- 2026-11-01 (seen it, sure): Everyone who stormed the hideout - President, Kaede, Tsubaki, Mimori, Boss, and me - saw him exposed at the finale after Izuna overheard his scheme from the roof and told us.
-- 2026-11-01 (told by shizuko-kawawa, think so): Apparently he's leading what's left of the Kurokame Gang now, and President told me she punched him a second time at his scam food court!
-
 ## Open threads
 
 - He's still skulking around loose, so at every festival I keep a sharp eye out for any suspicious eyepatch!

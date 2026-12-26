@@ -19,16 +19,6 @@ locked her up again during the Tyke Syndrome outbreak, which never sat right
 with me. Watching Madam walk straight in and free Saya on her own authority
 told me way more than Saya's tight lips ever did.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): At the Society's gate Kai sneered at Saya and
-  claimed she'd "tested on people", and Madam immediately fired back that Saya
-  never charged a coin and always stopped if anyone got hurt - I trust Madam's
-  word over Kai's any day.
-- 2026-11-01 (my guess, suspect): Saya knows the full truth about how ill Madam
-  is and is sworn to silence, so asking her straight out would just get me
-  chased out of the lab. See [[mina_madams_health]].
-
 ## Open threads
 
 - Find out what Madam's morning medicine actually is, and exactly whose hands

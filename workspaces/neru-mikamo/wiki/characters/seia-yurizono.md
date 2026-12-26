@@ -19,18 +19,6 @@ She came to prove something. She wouldn't say what, and I didn't ask; I could
 tell. She used to see things coming, and now she doesn't, and somebody back
 home thinks that makes her useless. It doesn't.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): She and I went into the Big Sister Room for
-  Rio and found Mirai waiting. We beat her together.
-- 2026-11-01 (seen it, sure): She was hurt when Rio told her she'd be no
-  use in a fight. She swallowed it. Rio should've said it nicer.
-- 2026-11-01 (seen it, sure): She was shocked Sensei and I had planned the
-  whole thing before she ever showed up. She apologised for being stubborn.
-  Not needed.
-- 2026-11-01 (told by noa-ushio, think so): Her bad feeling is why C&C was
-  already in the air when Toki got stuck alone in the Chroma mess.
-
 ## Open threads
 
 - She invited Rio and me to an escape room at Trinity, once everything's

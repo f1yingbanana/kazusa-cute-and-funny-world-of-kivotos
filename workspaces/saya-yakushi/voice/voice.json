@@ -1,8 +1,7 @@
 {
   "style": "very high-pitched voice, much higher than normal, cheeky, boastful child voice with sharp energy",
   "recording": {
-    "source": "recording",
-    "file": "Saya_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

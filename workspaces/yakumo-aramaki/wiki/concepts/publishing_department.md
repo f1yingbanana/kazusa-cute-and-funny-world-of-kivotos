@@ -13,10 +13,6 @@ been seen since. I keep that in mind.
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): I told Meru and Sensei that the Secretariat is a
-  strong backer of the department, then asked them to forget it. It slipped out
-  at the printing house over the Volume 22 deal. I don't know how much it
-  matters, and I'd rather it stayed a rumour.
 - 2026-11-01 (always known, sure): "Publish, print, distribute."
 - 2026-11-01 (always known, sure): Takane writes the reviews and I hold the
   purse; every argument we have is about what sells.

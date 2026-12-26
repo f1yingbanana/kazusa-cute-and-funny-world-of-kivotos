@@ -16,9 +16,3 @@ tickets.
 The riot became a march on the Secretariat. When the broadcast came on I felt
 ashamed on Red Winter's behalf and offered Sensei old highlights to fill the
 silence. We watched them together.
-
-## Notes
-
-- 2026-11-01 (seen it, sure): I accused the referee of taking a bribe, in front
-  of Sensei.
-- 2026-11-01 (seen it, sure): Sensei stayed through the whole of it.

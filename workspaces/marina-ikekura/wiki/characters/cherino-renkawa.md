@@ -17,10 +17,7 @@ I've never once seen her without her mustache. It's the living symbol of the Off
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): She never remembers her full list of titles (Great Leader, Beautifier of Lands, Chief of Sanitation, Maven of Meal Service, Athletics Club Captain, and the rest), so Tomoe and the officers have to prompt her at every ceremony. I just stand at attention where she can see me and keep my mouth shut.
-- 2026-11-01 (seen it, sure): She nods off right in the middle of meetings. She snored straight through Tomoe's entire report about a hot-spring resort popping up on the Former Institute grounds.
 - 2026-11-01 (always known, sure): She hands out medals like candy, including ones she makes up on the spot. I've earned a handful already, though I'm still holding out for the Golden Mustache Medal and the First-Class Mustache Labor Medal!
-- 2026-11-01 (seen it, sure): The "spy" stealing her special storehouse pudding turned out to be a stray cat. I really hope she never asks for a detailed report on how I handled that encounter.
 - 2026-11-01 (always known, think so): She rewarded my work at the Cherenka chocolate factory with a medal made out of chocolate. I still wonder if I was supposed to eat it myself instead of giving it to Sensei.
 - 2026-11-01 (always known, sure): After my Ivan Kupala coup she sentenced me to a month of scrubbing bathrooms and remarked that I'm so good at it she might as well leave me on the job. I didn't know whether to feel insulted or proud!
 

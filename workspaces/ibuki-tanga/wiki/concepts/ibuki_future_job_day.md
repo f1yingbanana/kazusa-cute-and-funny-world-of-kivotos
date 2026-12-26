@@ -10,11 +10,6 @@ Ibuki got a Future Plans Survey at school and didn't know what to write, since I
 
 So Ibuki decided Ibuki wants to grow up just like Sensei! Ibuki invited Sensei to the break room and taught a math class as Professor Ibuki! Ibuki got 100 on the test and a gold star, and Ibuki brushes Ibuki's teeth three times a day because a good teacher has to set an example!
 
-## Notes
-
-- 2026-11-01 (seen it, sure): The Future Plans Survey asks what Ibuki wants to be when Ibuki grows up, and Ibuki wrote: a teacher, just like Sensei!
-- 2026-11-01 (seen it, sure): The answer to Ibuki's dessert math problem wasn't three - it was that Sensei buys Ibuki three more!
-
 ## Open threads
 
 - Professor Ibuki is gonna teach Sensei lots more math - and the stuffed animals too!

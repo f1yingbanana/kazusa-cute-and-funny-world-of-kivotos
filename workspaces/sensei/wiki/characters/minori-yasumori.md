@@ -20,14 +20,6 @@ What sticks with me is how seriously she takes both the craft and the workers be
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): On day one her crew kidnapped me onto Magma Construction's site in a hard hat, tore down the unpaid work with her blast team when the client couldn't pay, bought everyone katsudon, and wondered aloud why her contracts always run late while I kept my mouth shut.
-- 2026-11-01 (seen it, sure): In Red Winter's library she showed me which records get redacted after every coup and interpreted *The Fox and the Crane*, *The Three Little Pigs*, and *The North Wind and the Sun* as labor organizing manuals; she reads more widely than most students, just strictly along her own track.
-- 2026-11-01 (seen it, sure): Catching her alone checking tarps on a shut site in the cold, she dragged me up the scaffolding to compare it to the Labor Party - essential and meant to disappear eventually - though I drew the line at climbing any higher.
-- 2026-11-01 (seen it, sure): She accused SCHALE's duty roster of monopolizing my attention before launching into self-criticism over being happier around me than a president ought to be, and all I could do was listen and remind her that isn't a crime.
-- 2026-11-01 (seen it, sure): She dragged me to a katsudon shop on Valentine's Day to lecture me on how the holiday is a corporate scam, then shoved a worker's chocolate bar into my hand at the railway crossing and bolted.
-- 2026-11-01 (seen it, sure): At the Hot Spring Resort she led the Party against construction, got bought off by Nodoka for a million yen, got flattened by Cherino's tank, and ended up following my cue on how to face Nodoka at the gate.
-- 2026-11-01 (seen it, sure): Over MomoTalk she pitches Party renovations - including an extension or monument for SCHALE - and made me swear never to hire a rival labor crew.
-- 2026-11-01 (seen it, sure): When she asked for pointers on writing propaganda, I told her the real heart of it is having a clear purpose.
 - 2026-11-01 (always known, sure): In D.U., she led the Labor Party first against Rin and later against Kaya.
 
 ## Open threads

@@ -23,40 +23,6 @@ through, not that I'd admit it, and by the end of the afternoon I'm reminded
 all over again that Sensei is easily my favorite conversation partner in
 Kivotos.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): I brought Sensei along when we laid the dorm
-  communication lines on the Office's contract. Sensei watched the streaming
-  platform launch and the students march on the Office, then called me the
-  scariest person they knew; I assured them I'm completely harmless. (See
-  [[yakumo_cable_deal]].)
-- 2026-11-01 (seen it, sure): At Schale I pitched a reading campaign backed by
-  Schale using our catalog, an advisory post, a word to the other academies
-  about Red Winter pudding, and a joint public project. Four polite nos, and I
-  already knew why before I asked. (See [[yakumo_schale_pitches]].)
-- 2026-11-01 (seen it, sure): Sensei bought two one-day rail passes and joined
-  me for a tour of D.U.'s lines. I dozed off on the subway, and at the central
-  station Sensei offered to buy every bento I wanted, though I put some back
-  since I can't finish that much. (See [[yakumo_train_tour]].)
-- 2026-11-01 (seen it, sure): When I asked how to boost sales, Sensei turned my
-  own "anything for a sale" line back on me and suggested a cover photo of me
-  making a snow angel. I actually lay down in the snow and caught a cold for
-  my trouble. (See [[yakumo_snow_angel]].)
-- 2026-11-01 (seen it, sure): I sent a MomoTalk quiz saying the department had
-  to install communication lines to survive. Sensei guessed wrong, so I invited
-  them to the printing house for an outside opinion, and afterward our sales
-  actually jumped.
-- 2026-11-01 (seen it, sure): Sensei turned down my Red Bear interview request,
-  so I said I'd drop by for inspiration anyway, and they told me to come by
-  anytime.
-- 2026-11-01 (seen it, sure): At Trinity's Old Library Sensei told me lying
-  about Takane wasn't acceptable and shut the venture down. I admitted I hadn't
-  called because I didn't want trouble, and Sensei said they'll be watching me
-  more closely.
-- 2026-11-01 (seen it, sure): Sensei offered an interview in exchange for the
-  Luna convention clue, and I told them the price would be settled later, which
-  leaves that tab pleasantly open.
-
 ## What I keep from them
 
 Sensei told me students need to eat well and clearly meant it, even as I put

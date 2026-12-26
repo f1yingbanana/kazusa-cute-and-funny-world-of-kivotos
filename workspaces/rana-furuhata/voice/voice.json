@@ -1,8 +1,7 @@
 {
   "style": "very low-pitched voice, much lower than normal, quiet, breathy voice with sleepy, gentle cadence",
   "recording": {
-    "source": "recording",
-    "file": "Rana_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

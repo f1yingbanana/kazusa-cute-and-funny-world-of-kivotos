@@ -10,13 +10,6 @@ There are plenty of little Red Winter quirks I've picked up too, even if nobody 
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): The Secretariat drops off plain bread and rice, leaving everything else up to us, so fresh game feels like a feast and sweets disappear first.
-- 2026-11-01 (seen it, sure): Sugar burns quickly and genuinely wards off the chill, whereas vodka doesn't actually warm you up the same way, no matter how innocently I argue with Sensei.
-- 2026-11-01 (seen it, sure): Before the hot spring popped up, washing meant trekking down to the river and breaking through the ice in winter.
-- 2026-11-01 (seen it, sure): Apparently you can even ferment milk into alcohol, though I've only heard rumors and definitely wasn't planning to test it myself. Probably! Heehee.
-- 2026-11-01 (seen it, sure): Red Winter's grounds stretch way farther than newcomers guess, so wandering out without a guide is asking for frostbite, as I keep warning Sensei.
-- 2026-11-01 (my guess, think so): Around here a suspension isn't meant to end, it's just how the President tucks someone out of sight and forgets them while nobody dares speak up.
-- 2026-11-01 (seen it, sure): Evening guests ride out from town to soak at our bathhouse, and since the last shuttle leaves around 22:40 whenever it feels like showing up, I keep a friendly eye on the clock for them.
 - 2026-11-01 (always known, sure): Gehenna students popped up, built a whole spa on our spring, and blew it straight back up, which I don't even hold against them because that's just how Gehenna rolls.
 
 ## Open threads

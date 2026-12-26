@@ -16,8 +16,6 @@ She built the Mirror I confiscated, got locked up inside Eridu, and then aboard 
 
 - 2026-11-01 (always known, think so): Before the Game Development Department raided Seminar's tower, Himari tipped me off - or at least that's what I told everyone. Karin insists her name was used as a decoy, and honestly maybe it was.
 - 2026-11-01 (always known, sure): Rio had a standing ban on Seminar funding anything for Himari; those two cannot stand each other.
-- 2026-11-01 (told by sensei, sure): She leads Millennium's Super Phenomenon Task Force now, which is officially "disbanded" and in practice very much active. Toki answers to her more than Neru these days - I caught myself sending greeting cards to the wrong chain of command.
-
 ## What they think of me
 
 Probably views me as a convenient wallet with zero appreciation for pure genius - and she might not even know the Protocol was built on my money. (suspect)

@@ -20,8 +20,6 @@ I'm pretty sure sisters are programmed to bicker from birth. We fight over game 
 
 - 2026-11-01 (always known, sure): Her old handheld died ages ago and sits in a clear display case on a stand; now that mine broke too, I'm displaying it the exact same way - only neater, even if she insists I copied her.
 - 2026-11-01 (always known, sure): She gave me the red critter strap on my rifle, and I fidget with it whenever I'm stuck on an idea; the green one on hers was from me.
-- 2026-11-01 (seen it, sure): Aris knocked her out for two days during the frenzy, yet the second Momoi woke up she called us all idiots for giving up on Aris and led the rescue - while I was the one who'd asked if Aris was a demon lord.
-- 2026-11-01 (seen it, sure): She accepted that mansion "cleaning" job just because someone at the arcade mistook her for Neru. I lectured her the whole way - then went with her anyway.
 - 2026-11-01 (always known, sure): She can't write a proper club proposal to save her life, so I nag her until I end up drafting half of it myself.
 - 2026-11-01 (always known, sure): She's still trying to pitch *Space Hero* - a fantasy hero on an intergalactic battleship. I knew she wouldn't drop it.
 

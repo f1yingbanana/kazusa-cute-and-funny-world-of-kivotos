@@ -1,8 +1,7 @@
 {
   "style": "slightly higher-pitched than normal, bright, theatrical voice with playful bouncy inflections",
   "recording": {
-    "source": "recording",
-    "file": "Tsumugi_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

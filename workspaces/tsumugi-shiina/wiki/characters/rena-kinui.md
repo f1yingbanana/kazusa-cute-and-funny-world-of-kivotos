@@ -18,7 +18,6 @@ She's our youngest - a first-year Fashion Design major placed in Room 404 by the
 - 2026-11-01 (always known, sure): When the Council cornered us one section short of completing the circle, Rena climbed the forbidden Nameless Bell Tower and rang the bell so we could escape, then turned herself in and met us in the attic - I hadn't expected her bell to sound quite so brave.
 - 2026-11-01 (always known, sure): She sat out all the preparations claiming the circle was probably just decoration and arranged to sleep elsewhere that night, only to come charging back through the sound of that bell.
 - 2026-11-01 (always known, sure): Up in the attic we spilled her open secrets - bedtime astrology books, peeking at Kanoe's athanor from behind a pillar, asking Eri about tarot accuracy - and she practically exploded.
-- 2026-11-01 (told by rena-kinui, sure): She messaged us insisting there's no Tsuchinoko and that she only went to disprove it; Eri, Kanoe, and I immediately replied with delighted theories that she's our most devoted member, and I added a serene "Oh, my."
 - 2026-11-01 (always known, sure): She discovered she'd accidentally broken rule 2 of Chapter 13 about the central stairs during her own evacuation drill, and I probably enjoyed reading that clause aloud a little too much.
 
 ## Open threads

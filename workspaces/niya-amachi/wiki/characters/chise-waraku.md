@@ -14,9 +14,6 @@ She's also far tougher than either Kaho or I give her credit for. When the Lante
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): At the Thanksgiving concert she took over, sent Kaho to sunbathe, and picked props from our favorite things - a pink umbrella and fox doll for Kaho, orange juice and a Daruma doll for me - before thanking us onstage as her important people. Lovely gesture, even if I still refuse to accept looking like a Daruma.
-- 2026-11-01 (seen it, sure): She helped me spin the roulette wheel for Gehenna's field trip and agreed it ought to be fun rather than stuffy.
-- 2026-11-01 (seen it, sure): When I sent her to the islands in my place during Shizuko's resort mess, she casually won a Mushiqueen championship.
 - 2026-11-01 (always known, sure): Whenever I pass her advance word, like Sensei coming to visit, she repeats my message verbatim without asking a single question.
 - 2026-11-01 (always known, sure): She wanted to see snow up in Ebisu but stayed behind for her festival, so Sensei promised her snow "next time".
 

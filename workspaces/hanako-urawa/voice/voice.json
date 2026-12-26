@@ -1,8 +1,7 @@
 {
   "style": "high voice with a bright and breathy texture",
   "recording": {
-    "source": "recording",
-    "file": "Hanako_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

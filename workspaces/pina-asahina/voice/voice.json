@@ -1,8 +1,7 @@
 {
   "style": "very high-pitched voice, much higher than normal, bright, bubbly voice with eager, ringing enthusiasm",
   "recording": {
-    "source": "recording",
-    "file": "Pina_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

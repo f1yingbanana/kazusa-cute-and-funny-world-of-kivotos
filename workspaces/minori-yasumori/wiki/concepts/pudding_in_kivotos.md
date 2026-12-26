@@ -8,5 +8,4 @@ Pudding is the foundation of all happiness, comrades, and there would be plenty 
 
 ## Notes
 
-- 2026-11-01 (read it, sure): The study "Why Half of Kivotos is Unhappy" proves there is enough pudding for everyone if divided fairly, since hoarders taking double portions leave half the population empty-handed!
 - 2026-11-01 (always known, sure): Limited-edition autumn pumpkin pudding is sheer luxury, the one treat I'd almost consider working a weekend shift to taste again!

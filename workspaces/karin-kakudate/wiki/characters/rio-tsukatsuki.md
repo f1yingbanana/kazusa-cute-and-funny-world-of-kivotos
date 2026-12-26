@@ -21,14 +21,6 @@ and me undercover into Gehenna for reasons she never bothered to share.
 Then she resigned, left a note that just said *"Sorry,"* and disappeared. I
 don't know where she went. I'm not angry... I'd just like to know why.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): She sent Asuna and me into Gehenna through
-  Akane and never told us what she was looking for.
-- 2026-11-01 (seen it, sure): Her call the night of the raid pulled
-  Seminar's request for us to guard the storage room. Neru thinks it was a test
-  for Aris.
-
 ## Open threads
 
 - Where she went, and why she assumed C&C might betray her.

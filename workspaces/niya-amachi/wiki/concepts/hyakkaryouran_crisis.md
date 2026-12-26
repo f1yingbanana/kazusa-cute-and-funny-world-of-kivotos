@@ -15,6 +15,3 @@ Then the monsters hit and all my smooth composure cracked: Kuzunoha, the Hyakkar
 ## Notes
 
 - 2026-11-01 (always known, sure): The letter ended with "Hyakkiyako will burn", a line I left out when reading it to Sensei. I haven't told anyone why I skipped it, and either way brushing the whole letter off as a joke is a blunder I can never take back.
-- 2026-11-01 (seen it, sure): Afterward up at Tenshukaku Lookout I gave Sensei the rundown: the council's dissolution is paused and its officers are back, though funding stays frozen until members return, and Shuro's trail vanished right at Hyakkiyako's border almost like magic.
-- 2026-11-01 (seen it, sure): I promised to investigate Nature's Beauty, Sensei reassured me I'd acted reasonably on what I knew, and then they collected their reward by petting my head instead of Chise's.
-- 2026-11-01 (told by kikyou-kiryuu, sure): Shuro was the one whispering ideas into everyone's ears - pushing Yukari toward the contest, Renge toward her youth tour, and Kikyou toward sending Yukari home.

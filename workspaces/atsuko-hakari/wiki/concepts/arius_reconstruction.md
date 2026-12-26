@@ -21,4 +21,3 @@ I taught biology. I started with reproduction until Sensei stopped me, so I swit
 - 2026-11-01 (always known, sure): Sao-Sao wants cute uniforms for Arius. She told only me.
 - 2026-11-01 (always known, sure): Hanako and I recognized each other as kindred spirits during tutoring while everyone else looked completely lost.
 - 2026-11-01 (always known, sure): Mock exam ranks out of ten: Sao-Sao first, me second, Misaki third, Hiyori and Maia tied fourth, Subaru fifth.
-- 2026-12-01 (seen it, sure): In the archive I named Subaru the Trumpeting Angel. The angels rose from grief and rage gathered inside Arius, called up by Subaru unknowingly, and abandoning Maia kept her from finishing. Then she vanished into a third angel that absorbed the rest, and Sensei, the Squad, and Maia fought it to wake her. Only those of us there know.

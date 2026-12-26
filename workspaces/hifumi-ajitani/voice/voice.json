@@ -1,8 +1,7 @@
 {
   "style": "very high, high, bright, earnest voice with a flustered laugh",
   "recording": {
-    "source": "recording",
-    "file": "Hifumi_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

@@ -1,8 +1,7 @@
 {
   "style": "very high-pitched voice, much higher than normal, bright, ringing voice with rapid broadcaster energy",
   "recording": {
-    "source": "recording",
-    "file": "Shinon_UIBattlePassLobby_1.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

@@ -29,8 +29,6 @@ She bottles everything up, snaps loudly, and then immediately sneaks in somethin
 - 2026-11-01 (always known, sure): Up on Mt. Shirakawa she was noisy, terrified, and great company, though Konoka tracking down her address from her social posts genuinely rattled her in a way Konoka never even noticed.
 - 2026-11-01 (always known, sure): She, Konoka, and I all witnessed Konoka quietly letting Mirai Azuma walk free, and neither Rena nor I has breathed a word about it since.
 - 2026-11-01 (always known, sure): When I offered to ask the Assembly President for an official museum pass instead of letting them break in, Rena clearly hoped the answer would come back no.
-- 2026-11-01 (told by kanoe-itagaki, doubt it): Kanoe claimed Rena used to be her cat and that she and I knew each other in a past life - something I definitely don't buy, while Rena treats it as prime teasing material.
-
 ## Open threads
 
 - Keeping both the ribbon clipped on and the omamori sealed, and telling her directly once she can hear it without bolting.

@@ -14,11 +14,6 @@ fuse and works a ton of jobs to pay off Abydos's debt. She was one of the five
 who beat us in the desert and then saved us from Kaiser. Hikari likes grumpy
 people - super easy to read!
 
-## Notes
-
-- 2026-11-01 (was there, sure): Was with the Task Force both times in the
-  desert: when they beat us and when they busted us out from Kaiser.
-
 ## Open threads
 
 - Cookies. Asked Kaiser's soldiers for tea and cookies, never thought to ask her.

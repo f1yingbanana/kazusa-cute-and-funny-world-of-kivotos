@@ -1,8 +1,7 @@
 {
   "style": "slightly low",
   "recording": {
-    "source": "recording",
-    "file": "Chinatsu_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

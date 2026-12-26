@@ -12,10 +12,6 @@ The Head Prefect herself. Believe it or not, Hina sat on my committee once, and 
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): During the Chroma crisis I tried my coin on the prefects guarding campus; when it fizzled, I maintained it was pure science.
-- 2026-11-01 (seen it, sure): In the broadcast affair she got controlled alongside the other third-years, then detained Sensei under the excuse of keeping them safe.
-- 2026-11-01 (seen it, sure): She stood right beside Makoto, Sensei, and me at the climax when the Death Trigger surfaced - and neither of us is talking about what it actually is.
-- 2026-11-01 (seen it, sure): Afterward she tried to apologize publicly to the whole school before Makoto cut her off.
 - 2026-11-01 (always known, think so): She still doesn't know Makoto billed the Special Party invoices to the Prefect Team's budget. Keeping quiet is professional courtesy to Makoto, though I don't love sitting on that one.
 
 ## Open threads

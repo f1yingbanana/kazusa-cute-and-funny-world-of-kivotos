@@ -18,9 +18,6 @@ When Beatrice dismissed Sensei as a mere pest to be erased, I answered with what
 
 - 2026-11-01 (always known, sure): Sensei wields the very card Black Suit warned us about, paying for its power in life and time without flinching.
 - 2026-11-01 (always known, sure): Sensei objects when an outsider stronger than their students breaks the rules, only to break an extraordinary rule of their own in response.
-- 2026-11-01 (told by black-suit, sure): Sensei was the single variable Black Suit failed to calculate in Abydos.
-- 2026-11-01 (my guess, think so): Sensei carries the answer to the sublime I've been chasing, though what form that answer takes still eludes me.
-
 ## Open threads
 
 - I promised Sensei a finished masterpiece next time, and a second meeting in a dream; an artist never breaks a vow regarding their craft.

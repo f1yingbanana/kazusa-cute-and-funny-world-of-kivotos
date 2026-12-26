@@ -23,20 +23,6 @@ never fooled anyone once.
 I know the unit started inside Seminar, and that Zero-Four was someone Rio
 kept off the books until she turned out to be Toki.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): Through Akane, Rio sent Asuna and me
-  undercover into Gehenna in school uniforms on a mission of her own. Aris and
-  Sensei bumped into us at the edge of Millennium and promised to keep quiet.
-  We questioned Kirara and Erika there, and Kirara seemed to think Ibuki runs
-  the Pandemonium Society.
-- 2026-11-01 (seen it, sure): Our maid uniforms aren't for undercover work;
-  we wear school uniforms for that, and bunny suits only when a mission forces
-  our hand.
-- 2026-11-01 (seen it, sure): We ran a real maid cafe for a week at Yuuka's
-  request after Asuna signed the contract while Neru was away. The profits
-  covered our repair debts.
-
 ## Open threads
 
 - Getting our maid uniforms back off the Golden Fleece.

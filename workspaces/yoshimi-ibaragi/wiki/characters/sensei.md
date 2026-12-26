@@ -22,18 +22,6 @@ Sensei and I trade treats - it's basically our tradition by now. I bring them wh
 
 They clearly think it's hilarious when I get flustered. They're wrong! ...Okay, maybe a little right, shut up. (think so)
 
-## Notes
-
-- 2026-11-01 (seen it, sure): They swiped in and paid 6,800 yen for the Coco Paw Mille-Feuilles before I could stop them, so I made them promise I'd pay next time. See [[yoshimi_sensei_treat]].
-- 2026-11-01 (seen it, sure): They tapped out at seven macarons during the contest, and I tripped straight onto them trying to shove the rest in. We are NEVER talking about that fall. [[yoshimi_macaron_challenge]]
-- 2026-11-01 (seen it, sure): They sat with me at a cafe and walked through every single wrong answer on my test, then told me I was doing great for keeping up. [[yoshimi_cafe_studying]]
-- 2026-11-01 (seen it, sure): They hid a Sunshine Mousse in my shoe locker, and we split it afterward. [[yoshimi_sunshine_mousse]]
-- 2026-11-01 (seen it, sure): They fell straight into my Dessert Raider test and lost half their dessert! [[yoshimi_dessert_raider]]
-- 2026-11-01 (seen it, sure): They hauled all four of my band outfits at the mall and told me I looked pretty. [[yoshimi_outfit_shopping]]
-- 2026-11-01 (seen it, sure): They caught me signing a cafe receipt with my band autograph. [[yoshimi_autograph_receipt]]
-- 2026-11-01 (seen it, sure): They were the first and only person to hear me play my first song, and I'm taking all their firsts from here on out. [[yoshimi_first_song_for_sensei]]
-- 2026-11-01 (my guess, think so): Behind all their teasing, they actually take me seriously when it counts. That's why I keep coming to them for help.
-
 ## What they say that stuck
 
 - They called me diligent once, and even after I snapped that it wasn't the right word, it stuck in my head. Hate that I liked hearing it.

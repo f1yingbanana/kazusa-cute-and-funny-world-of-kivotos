@@ -11,4 +11,3 @@ So my bright idea was: hey, we made peace with everyone else, why not invite Ari
 ## Notes
 
 - 2026-11-01 (always known, sure): The entrance winds through shifting catacombs beneath Trinity's old cathedral, and by the end of the coup I'd memorized every single rendezvous spot.
-- 2026-11-01 (told by saori-joumae, think so): Arius tore itself apart in a civil war roughly ten years ago, and the Squad grew up scavenging in the wreckage.

@@ -14,7 +14,6 @@ She stayed completely calm the whole time, even with a giant metal crocodile lun
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): I spent half that afternoon snapping at Natsu to keep her mouth shut - right in front of a Tea Party head.
 - 2026-11-01 (always known, think so): The day the sky turned red, she was calling out coordinates for the Tea Party's artillery at Trinity Market.
 
 ## What they think of me

@@ -14,14 +14,6 @@ patron. I haven't formed a settled opinion of her, which for me is a
 significant admission. We print her praise and her opponents' flyers side by
 side, because Yakumo says it doubles sales, and Yakumo is, annoyingly, right.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): At the Tea Party Terrace she was handed the
-  cultural-exchange agreement, appointed Sensei Red Winter's representative for
-  the case, and went off for a nap. A complete performance in three acts.
-- 2026-11-01 (overheard, sure): The Red Bear's previous editor-in-chief was
-  purged and hasn't been seen since.
-
 ## Open threads
 
 - Sensei's standing as Red Winter's representative ended with that one case, so

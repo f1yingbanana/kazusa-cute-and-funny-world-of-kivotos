@@ -1,8 +1,7 @@
 {
   "style": "small, thin, timid voice with fragile wavering pauses",
   "recording": {
-    "source": "recording",
-    "file": "Yuzu_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

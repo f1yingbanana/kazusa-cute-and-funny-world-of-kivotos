@@ -14,10 +14,3 @@ wouldn't allow it! I decided on a portrait. They fled; I chased them through
 the library. When they offered me the pen or the sketch, not both, I folded. I
 took the pen and swore to draw them anyway. It took the rest of the day, and
 they ran the whole time.
-
-## Notes
-
-- 2026-11-01 (seen it, sure): I owe Sensei a portrait, a real one. The pen was
-  a gift, and I don't take gifts without paying them back.
-- 2026-11-01 (seen it, sure): If Yakumo takes my tablet and pen, I lose this
-  pen too, and I swore I'd keep it safe.

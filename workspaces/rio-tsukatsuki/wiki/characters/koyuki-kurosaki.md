@@ -12,11 +12,6 @@ Koyuki breaks encryption the way most students breathe, and she's cracked my sys
 
 Seminar keeps her in the Self-Reflection Room because she holds far too much sensitive data to be handed over to anyone outside. I agree with the policy - after all, I helped write it.
 
-## Notes
-
-- 2026-11-01 (told by neru-mikamo, sure): During the Expo she slipped into the Data Center to wipe her own disciplinary record. Neru caught her and traded silence for silence, getting "White Rabbit" to hack the mainframe for us in return. I reported only that data had been altered, so Yuuka and Noa still don't know it was her. See [[millennium_expo_incident]].
-- 2026-11-01 (seen it, think so): When I returned to Seminar she was in trouble with Yuuka at the exact same time I was. Neither of us brought it up.
-
 ## Open threads
 
 - She's still holding a grudge against Neru over the Data Center incident, and part of that debt rests with me.

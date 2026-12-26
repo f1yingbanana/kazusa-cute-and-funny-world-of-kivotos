@@ -14,8 +14,6 @@ When she poured Momoyodou's cash and other clubs' donations straight into the Oc
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): She revived the Lantern Festival after twenty years, went hunting for Yukari herself when chaos broke out, and rebuilt the whole festival afterward.
-- 2026-11-01 (seen it, sure): I landed Gehenna's field trip on her department by roulette while she was away at Trinity; her deputies pulled it off, and she returned to find Umika head over heels for running festivals.
 - 2026-11-01 (always known, sure): Momoyodou is my official sweets-inspection stop, where she happily overcharges me and I happily let her.
 
 ## Open threads

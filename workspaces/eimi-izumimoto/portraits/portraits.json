@@ -1,1 +1,253 @@
-{"size":[860,1529],"eyeline":0.135,"placement":{"":{"centre":0.626,"eyes":0.135,"scale":1.024},"swimsuit":{"centre":0.554,"eyes":0.135,"scale":1.021},"tactical":{"centre":0.72,"eyes":0.151,"scale":1.039}}}
+{
+  "size": [
+    860,
+    1529
+  ],
+  "eyeline": 0.135,
+  "placement": {
+    "": {
+      "centre": 0.626,
+      "eyes": 0.135,
+      "scale": 1.024,
+      "sticker": [
+        397,
+        60,
+        282
+      ]
+    },
+    "swimsuit": {
+      "centre": 0.554,
+      "eyes": 0.135,
+      "scale": 1.021,
+      "sticker": [
+        574,
+        55,
+        296
+      ]
+    },
+    "tactical": {
+      "centre": 0.72,
+      "eyes": 0.151,
+      "scale": 1.039,
+      "sticker": [
+        675,
+        130,
+        287
+      ]
+    }
+  },
+  "patches": {
+    "neutral": {
+      "on": "neutral"
+    },
+    "happy": {
+      "on": "neutral",
+      "at": [
+        464,
+        160
+      ]
+    },
+    "confused": {
+      "on": "neutral",
+      "at": [
+        464,
+        160
+      ]
+    },
+    "pouting": {
+      "on": "neutral",
+      "at": [
+        464,
+        168
+      ]
+    },
+    "sleepy": {
+      "on": "neutral",
+      "at": [
+        464,
+        192
+      ]
+    },
+    "unimpressed": {
+      "on": "neutral",
+      "at": [
+        464,
+        168
+      ]
+    },
+    "worried": {
+      "on": "neutral",
+      "at": [
+        464,
+        168
+      ]
+    },
+    "swimsuit-neutral": {
+      "on": "swimsuit-neutral"
+    },
+    "swimsuit-happy": {
+      "on": "swimsuit-neutral",
+      "at": [
+        648,
+        160
+      ]
+    },
+    "swimsuit-curious": {
+      "on": "swimsuit-neutral",
+      "at": [
+        704,
+        264
+      ]
+    },
+    "swimsuit-flustered": {
+      "on": "swimsuit-neutral",
+      "at": [
+        648,
+        160
+      ]
+    },
+    "swimsuit-sad": {
+      "on": "swimsuit-neutral",
+      "at": [
+        648,
+        168
+      ]
+    },
+    "swimsuit-sleepy": {
+      "on": "swimsuit-neutral",
+      "at": [
+        640,
+        192
+      ]
+    },
+    "swimsuit-surprised": {
+      "on": "swimsuit-neutral",
+      "at": [
+        648,
+        168
+      ]
+    },
+    "swimsuit-unimpressed": {
+      "on": "swimsuit-neutral",
+      "at": [
+        640,
+        168
+      ]
+    },
+    "swimsuit-worried": {
+      "on": "swimsuit-neutral",
+      "at": [
+        648,
+        168
+      ]
+    },
+    "tactical-neutral": {
+      "on": "tactical-neutral"
+    },
+    "tactical-happy": {
+      "on": "tactical-neutral",
+      "at": [
+        760,
+        192
+      ]
+    },
+    "tactical-angry": {
+      "on": "tactical-neutral",
+      "at": [
+        760,
+        192
+      ]
+    },
+    "tactical-annoyed": {
+      "on": "tactical-neutral",
+      "at": [
+        752,
+        184
+      ]
+    },
+    "tactical-curious": {
+      "on": "tactical-neutral",
+      "at": [
+        816,
+        272
+      ]
+    },
+    "tactical-flustered": {
+      "on": "tactical-neutral",
+      "at": [
+        752,
+        192
+      ]
+    },
+    "tactical-pouting": {
+      "on": "tactical-neutral",
+      "at": [
+        760,
+        192
+      ]
+    },
+    "tactical-sad": {
+      "on": "tactical-neutral",
+      "at": [
+        752,
+        192
+      ]
+    },
+    "tactical-sheepish": {
+      "on": "tactical-neutral",
+      "at": [
+        760,
+        192
+      ]
+    },
+    "tactical-shy": {
+      "on": "tactical-neutral",
+      "at": [
+        776,
+        232
+      ]
+    },
+    "tactical-sighing": {
+      "on": "tactical-neutral",
+      "at": [
+        760,
+        208
+      ]
+    },
+    "tactical-sleepy": {
+      "on": "tactical-neutral",
+      "at": [
+        760,
+        208
+      ]
+    },
+    "tactical-surprised": {
+      "on": "tactical-neutral",
+      "at": [
+        752,
+        184
+      ]
+    },
+    "tactical-uneasy": {
+      "on": "tactical-neutral",
+      "at": [
+        752,
+        192
+      ]
+    },
+    "tactical-unimpressed": {
+      "on": "tactical-neutral",
+      "at": [
+        760,
+        192
+      ]
+    },
+    "tactical-worried": {
+      "on": "tactical-neutral",
+      "at": [
+        760,
+        208
+      ]
+    }
+  }
+}

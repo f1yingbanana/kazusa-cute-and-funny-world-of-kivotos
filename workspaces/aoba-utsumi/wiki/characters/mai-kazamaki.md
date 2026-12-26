@@ -17,11 +17,6 @@ clipped their chopper and she started screaming about media suppression, I
 almost felt bad for her... we were both getting shot at for messes we didn't
 start.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): She and Shinon were the ones who turned our
-  quiet freight run into everyone's favorite live circus.
-
 ## What they think of me
 
 Nothing at all - we never even exchanged a word. (sure)

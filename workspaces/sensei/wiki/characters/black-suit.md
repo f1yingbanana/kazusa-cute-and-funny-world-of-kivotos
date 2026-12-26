@@ -16,18 +16,6 @@ I've gone back to him since. When the Chroma hit, he met me up on SCHALE's roof 
 
 He keeps his word right down to the fine print, though that's very different from being safe to shake hands with.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): He wanted Hoshino as a test subject to see if Terror could be forced out of a living student, with Shiroko - "the wolf god" - lined up as his backup.
-- 2026-11-01 (seen it, sure): He immediately conceded Hoshino's withdrawal form was invalid without my signature as her advisor; he abides by whatever rules are actually on the table.
-- 2026-11-01 (told by black-suit, sure): He had Kaiser excavating the Abydos desert for what turned out to be Utnapishtim's Ship, though back then he only cared about locking Hoshino into a contract.
-- 2026-11-01 (told by black-suit, sure): Gematria disbanded "until the time is right," and he survived the Chroma's strike on them.
-- 2026-11-01 (told by black-suit, doubt it): He claims I once wielded unfathomable power over all of Kivotos and threw it away, though I have zero memory of anything like that.
-- 2026-11-01 (told by black-suit, doubt it): He insists the future's locked in and thinks I should've gone back and eliminated Shiroko - not happening.
-- 2026-11-01 (told by black-suit, sure): That contract signed all of Hoshino's rights as a student over to him for Gematria's experiments, with Kaiser building a lab inside Abydos's old main building. I voided it in his office over the missing advisor signature and turned Gematria down twice before drawing the card. Hoshino learned the full story underground when we reached her, and the Task Force got the gist from the rescue.
-- 2026-11-01 (seen it, sure): Right after Yume died, he offered to wipe half of Abydos's debt if Hoshino dropped out and joined his corporation, and she turned him down for two straight years - I saw that in a vision of her past during the Train Cannon affair.
-- 2026-11-01 (told by black-suit, sure): During the Chroma crisis he said the red sky was sealed the moment "the wolf god" entered this world, gave me the route to Utnapishtim's Ship once for free, and warned me it could cost my life.
-
 ## Open threads
 
 - "Gematria will be watching you." I assume they still are.

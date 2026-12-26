@@ -15,8 +15,3 @@ along with half the block and the robber. Director General called it a
 terrorist attack and made us write apology essays.
 
 Honestly, I felt like I aged five years that week.
-
-## Notes
-
-- 2026-11-01 (seen it, sure): Shooting the flour was my idea, which is why Kirino calls me her trigger woman.
-- 2026-11-01 (seen it, sure): The chain rebuilt the branch eventually.

@@ -19,8 +19,3 @@ about the show.
 
 Admitted afterward I'd just wanted to impress Sensei, and Sensei said I always
 do. Still holding onto that line.
-
-## Notes
-
-- 2026-11-01 (seen it, sure): The missile switch was sitting right among the others on the console.
-- 2026-11-01 (my guess, think so): The Tower doesn't know who launched it. Still owe it an apology anyway.

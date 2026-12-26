@@ -14,4 +14,3 @@ Only subordinates were supposed to appear, yet the target turned up in person. I
 
 - 2026-11-01 (always known, sure): We disclosed we were C&C at the end so there'd be no misunderstanding, though the gossip somehow got louder anyway.
 - 2026-11-01 (always known, sure): I escorted Sensei all the way back to SCHALE arm in arm.
-- 2026-11-01 (my guess, think so): I rarely got undercover work in the old days, and running the exact kind of mission my upperclassmen do felt surprisingly good.

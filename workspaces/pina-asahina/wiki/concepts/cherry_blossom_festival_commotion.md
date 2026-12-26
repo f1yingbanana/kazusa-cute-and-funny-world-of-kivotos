@@ -12,12 +12,6 @@ I stood as department muscle through the entire storm. When the Mouryo hurled fi
 
 We tracked down the ruined schoolhouse by asking shopkeepers all along the shopping street. Bursting through the door, we found out the shady Employer was none other than our merchants' guild president slapping on an eyepatch and a dramatic stage name! Izuna had already crashed through the roof to swear loyalty to Boss, the Mouryo scattered, and President planted a glorious punch straight on his jaw!
 
-## Notes
-
-- 2026-11-01 (seen it, sure): Date Meowru secretly hired both the Mouryo and Izuna under his alter ego to grab the festival's cash and squeeze our department off the planning committee (more on my Kurokame Gang page).
-- 2026-11-01 (seen it, sure): Almost none of his hundred-odd reserve Mouryo showed up to fight because they went off enjoying the festival stalls instead - honestly the sweetest thing about Hyakkiyako!
-- 2026-11-01 (seen it, sure): We pinpointed the hideout by asking local shopkeepers along the street who'd spotted the guild president slipping in and out with Mouryo.
-
 ## What I got wrong
 
 I beat myself up thinking I'd failed Boss by letting them get snatched, when Boss had walked into the trap deliberately after messaging President first! I swore I'd never take my eyes off Boss again, though knowing Boss, they'll probably pull a stunt like that again anyway!

@@ -13,10 +13,7 @@ Then I tossed all the veggies in together with a blowtorch to speed things up, t
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): Sensei told me to stick to the recipe and I promised I would - then improvised anyway!
 - 2026-11-01 (always known, sure): Another time I texted Sensei that I'd mixed vinegar, sugar, salt, and mayo for a sauce and it exploded! Sensei offered to watch me cook so we could spot where things go sideways.
-- 2026-11-01 (my guess, think so): My biggest flaw is trying to get creative and rush everything - that's usually when the explosions start!
-
 ## Open threads
 
 - Follow one recipe strictly from start to finish without improvising a single step!

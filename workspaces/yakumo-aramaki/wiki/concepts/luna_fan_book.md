@@ -20,20 +20,6 @@ asked to borrow the finished volume, to film it. Meru refused. I summoned the
 Secretariat to enforce the contract, they lost again, and I left promising
 something she couldn't refuse next time. Fiddlesticks.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): Meru signed at the printing house with Sensei
-  present: when and where Luna's fans meet, for a future manuscript. Tablet and
-  pen forfeit if she fails.
-- 2026-11-01 (seen it, sure): I let slip, in front of Meru and Sensei, that the
-  Secretariat is a strong backer of the department, and asked them to forget it.
-- 2026-11-01 (did it myself, sure): I reported the fanfic project to the
-  Secretariat. Tomoe and Marina said so, out loud, to Meru, Momiji and Sensei.
-- 2026-11-01 (seen it, sure): Momiji learned of the contract at the convention,
-  when I came to collect.
-- 2026-11-01 (told by Takane, think so): Takane read the volume and called it a
-  modern classic.
-
 ## Open threads
 
 - Meru's next manuscript, and the offer she can't refuse.

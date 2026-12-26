@@ -14,7 +14,6 @@ What really grates on my nerves is how she keeps quietly helping anyway! Out on 
 
 ## Notes
 
-- 2026-11-01 (told by umika-satohama, sure): She spun a roulette wheel to dump Gehenna's field trip onto my department while I was out of town in Trinity - I don't buy for a second that wheel wasn't rigged!
 - 2026-11-01 (always known, sure): She took the blame after the Lantern Festival for brushing off the warning letter, and even captured at the Waraku Festival her one message was to keep the festival going - I genuinely respect that.
 
 ## Open threads

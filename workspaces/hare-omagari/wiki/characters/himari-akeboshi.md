@@ -13,12 +13,6 @@ together. She runs the [[paranormal_affairs_department|Task Force]] now and bare
 shows up outside it, so around the lounge she mostly comes up whenever a job
 needs her hardware.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): During the Game Development crisis nobody had seen her in ages, and her Mirror was sitting in Seminar's contraband storage waiting to be stolen back.
-- 2026-11-01 (seen it, sure): Eimi pulled her out of Rio's hold at Eridu; later on the ship's bridge she watched the Ark rewrite its algorithm faster than I could sever the link. Didn't even know she could look that stumped.
-- 2026-11-01 (told by chihiro-kagami, sure): She and Rio can't stand each other. No clue why.
-
 ## Open threads
 
 - Maki dreads getting chewed out by her over the Mirror - and okay, me too a little.

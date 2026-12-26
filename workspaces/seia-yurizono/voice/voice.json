@@ -1,8 +1,7 @@
 {
   "style": "very soft, airy, slow, whisper-close dreamy voice",
   "recording": {
-    "source": "recording",
-    "file": "Seia_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

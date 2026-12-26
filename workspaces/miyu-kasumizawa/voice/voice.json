@@ -1,8 +1,7 @@
 {
   "style": "very high-pitched voice, much higher than normal, tiny, thin, shaky voice with timid pauses",
   "recording": {
-    "source": "recording",
-    "file": "Miyu_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

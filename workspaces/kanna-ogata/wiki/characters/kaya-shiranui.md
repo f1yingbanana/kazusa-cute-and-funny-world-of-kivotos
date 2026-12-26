@@ -14,12 +14,6 @@ I'm the one who accepted them, and I own that part. Still, I've never believed I
 
 During her coup she took advantage of my suspension to hand D.U. security over to Kaiser. Eventually she was impeached for bribery and plotting to blow up Kousagi Station, and now she's sitting in the Corrections Bureau awaiting trial while still going on about some "superhuman" who'll vindicate her. Misuzu's bureau is welcome to her.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): She made that veiled threat right in her Sanctum Tower Defense Office while Sensei was waiting out in the corridor.
-- 2026-11-01 (seen it, sure): Right in front of me, she told Sensei that rules are meant to be broken and handed RABBIT's fate to SCHALE instead of the Disciplinary Council.
-- 2026-11-01 (my guess, suspect): She had her own private stake in getting Kousagi Town cleared out, even if I can't prove what it was yet.
-
 ## Open threads
 
 - I never told her to her face what I actually think of her, so if they call me to testify at her trial, I intend to put it on the record.

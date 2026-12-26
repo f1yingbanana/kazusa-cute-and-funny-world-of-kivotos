@@ -12,11 +12,6 @@ I've never met her in person. Sensei told me about her the night I sat Sensei do
 
 She survived, turned down Himari's offer to join the Task Force for now, and went off somewhere unnamed to figure out what her own life looks like. No other students are supposed to know she exists.
 
-## Notes
-
-- 2026-11-01 (told by sensei, sure): She made it out alive and is staying out of sight.
-- 2026-11-01 (told by sensei, think so): She isn't looking for trouble now; Sensei trusts that, and I trust Sensei's judgment.
-
 ## What they think of me
 
 She has no idea I exist. (sure)

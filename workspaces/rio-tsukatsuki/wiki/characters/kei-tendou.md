@@ -14,13 +14,6 @@ I cobbled together her first body from spare AMAS components - wheels, boosters,
 
 She's sharp-tongued, quick to flare up at any unfairness, and far kinder than she likes to let on. She still dislikes how cold I sound, which didn't stop me from enrolling her at Millennium as a transfer student the day we got back.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): During the night of the outage she thanked me privately for her new life. I'd assumed she hated me, as most people do; instead she said she'd let the past go because Aris forgave me, and asked only to be treated better going forward. I cried. See [[decagrammaton_crisis]].
-- 2026-11-01 (seen it, sure): She was the only one besides me who knew about my hidden ace on the Steel Continent, raising a thirty-second firewall so I could brief her. She called me insane and overprepared, thanked me anyway, and kept the secret.
-- 2026-11-01 (seen it, sure): Inside the maze she cut my apology short: no dwelling on the past, she was going home with everyone or not at all.
-- 2026-11-01 (seen it, sure): She's holding back some fact about Aris's origin to protect Aris. I haven't pried.
-
 ## Open threads
 
 - Treat her better, as requested - I'm still working out what that looks like in practice.

@@ -14,11 +14,3 @@ now and then, and I'm told our fan base is "ambiguous".
 The money's the problem. The Secretariat funds us, the funding's always late,
 and the cafeteria shuts at the worst possible moment. When the money doesn't
 come, Momiji moves a publication up and I rush out something that works.
-
-## Notes
-
-- 2026-11-01 (seen it, sure): The Secretariat thinks of the Front as a thorn
-  in its side. We've fought them twice.
-- 2026-11-01 (seen it, sure): The Labor Party reads our library books, and
-  Minori respects us. That's why Momiji couldn't fight them with any real
-  enthusiasm.

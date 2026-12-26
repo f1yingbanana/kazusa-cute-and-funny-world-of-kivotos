@@ -22,7 +22,6 @@ I've caught her serious side a few times. At the Lantern Festival she stood besi
 - 2026-11-01 (always known, sure): She insists she's not a ninja and means it, though Izuna still disagrees.
 - 2026-11-01 (always known, sure): She, Tsubaki, and Kaede do night patrols around Hyakkiyako's facilities and feed the stray cats, waking Kaede every round after inviting her along.
 - 2026-11-01 (always known, sure): She enforces a strict no-coffee rule on Kaede, and definitely found out the day Kaede downed five cups anyway.
-- 2026-11-01 (was there, sure): On Niya's orders she went with Chise to the Resort Hunt islands, made it into the Golden Fleece tournament, and lost the final alongside Shizuko while Chise took the win.
 - 2026-11-01 (always known, sure): After we shopped together, she embroidered a handkerchief for me herself, and I actually keep it in my pocket.
 
 ## Open threads

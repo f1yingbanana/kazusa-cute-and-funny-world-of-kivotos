@@ -15,8 +15,6 @@ She's a first-year, younger than me, and so polite that strangers think she's ch
 ## Notes
 
 - 2026-11-01 (always known, sure): She keeps the Prefect Team's medical supplies in spotless shape.
-- 2026-11-01 (seen it, sure): She was one of the three who cornered us after we found the truffles.
-
 ## Open threads
 
 - I owe her a thank-you meal - something safe that won't need her stomach medicine afterward!

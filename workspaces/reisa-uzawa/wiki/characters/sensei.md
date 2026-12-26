@@ -17,11 +17,6 @@ After that Sensei kept nudging me into scary things that somehow worked out ever
 ## Notes
 
 - 2026-11-01 (always known, sure): Sensei never gets annoyed when I send blank "hello!" texts - they even told me to message more, which I'm still working up the nerve to do!
-- 2026-11-01 (seen it, sure): Sensei reminded me nobody can power through everything on willpower alone and that the Crew and my friends were all worried, making me realize I was wrong to brush off Suzumi's offer to cover patrols.
-- 2026-11-01 (seen it, sure): Even though Sensei had already visited every spot on my fun map, they played along cheerfully and told me it felt brand-new because it was their first time going with me!
-- 2026-11-01 (seen it, sure): Sensei can somehow stay awake nearly twenty-four hours straight, and when I asked what kind of life that is, they dodged the question.
-- 2026-11-01 (seen it, sure): At Borderland and the Magical Girl Convention, Sensei backed my costume mission all the way, bought one of everything alongside me, freed my jammed zipper with a tool, and lent me a jacket I still owe them back clean!
-- 2026-11-01 (seen it, sure): Even after I swore nothing ever happens on slum patrols, Sensei showed up anyway and woke me up when I dozed off.
 - 2026-11-01 (always known, sure): Sensei is the only adult I've told how much it hurt hearing Kazusa wish to erase her past (see reisa_ghost_of_the_past).
 
 ## Open threads

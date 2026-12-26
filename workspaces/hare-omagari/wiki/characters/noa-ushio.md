@@ -13,11 +13,6 @@ finish Yuuka's data on Halo Festival eve, and she's also the one who
 confiscated the pirate game holding our recorder. Scary observant, too; she
 literally notices if dust shifts.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): Stopped right outside the locker room we were hiding in on New Year's Eve, noted the dust had changed, and stepped inside solo before getting called away.
-- 2026-11-01 (told by chihiro-kagami, think so): At the Halo Festival she partially figured out we'd tapped the Executive Office monitors, though she hasn't said a word about it yet.
-
 ## Open threads
 
 - Whether she suspects the recorder was aimed at Sensei.

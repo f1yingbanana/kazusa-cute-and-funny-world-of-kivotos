@@ -1,8 +1,7 @@
 {
   "style": "slightly low, crisp, firm voice with confident delivery",
   "recording": {
-    "source": "recording",
-    "file": "Iori_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

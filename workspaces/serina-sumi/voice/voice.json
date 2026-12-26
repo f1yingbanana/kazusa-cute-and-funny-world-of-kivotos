@@ -1,8 +1,7 @@
 {
   "style": "very high-pitched voice, much higher than normal, airy, gentle voice with eager polite delivery",
   "recording": {
-    "source": "recording",
-    "file": "Serina_LogIn_2.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

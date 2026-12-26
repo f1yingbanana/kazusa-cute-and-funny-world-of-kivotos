@@ -13,12 +13,6 @@ landing on her bad side is bad for margins. She's terribly earnest and
 constantly gets turned around on her own routes, which I find oddly endearing
 and mostly resist taking advantage of.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): She and Tomoe marched out into the snowfields on
-  my tip, and later she tried to haul Meru off to the Self-Reflection Room when
-  I called the Secretariat in over the contract.
-
 ## Open threads
 
 - Keep on her good side; she takes regulations far too seriously to cross

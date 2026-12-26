@@ -1,8 +1,7 @@
 {
   "style": "slightly low voice with a flat and bright texture, cool, crisp, even-toned voice with formal measured delivery",
   "recording": {
-    "source": "recording",
-    "file": "Toki_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

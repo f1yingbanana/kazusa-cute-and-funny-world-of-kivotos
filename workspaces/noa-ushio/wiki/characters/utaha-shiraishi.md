@@ -13,7 +13,6 @@ Whenever Seminar orders equipment from the Engineering Department, Utaha ships i
 ## Notes
 
 - 2026-11-01 (always known, sure): Past deliveries to Seminar include a coffee machine fitted with a diamond drill that punched through our wall, and a vacuum cleaner with a mounted flamethrower.
-- 2026-11-01 (seen it, sure): For the Halo Festival I requested an all-terrain cheer bot built sturdily and delivered on time; she sent composite armor, tank treads, and a 15 mm machine gun I certainly didn't order, then showed up in a sailor uniform to cheer for it herself.
 - 2026-11-01 (always known, sure): During the Chroma crisis her club isolated the mind-interfering signal, which I relayed straight to the front.
 
 ## Open threads

@@ -16,9 +16,6 @@ Her security looks super clever on paper, except her passwords are total pushove
 ## Notes
 
 - 2026-11-01 (always known, sure): Her bond-issuance system was what I slipped past when I forged Millennium bonds.
-- 2026-11-01 (seen it, sure): Disarmed the password system on her fortress city and helped Yuuka-senpai and Noa-senpai drop the barriers while Rio was away.
-- 2026-11-01 (my guess, suspect): That Data Center file Neru-senpai and I cracked at the Expo went straight to Rio, and she only told Seminar the data changed without naming me. Pretty sure she knows it was me.
-
 ## Open threads
 
 - Told her straight up her passwords were weak - really wanna poke at her new ones!

@@ -23,13 +23,6 @@ to my work with SCHALE and the Maid Club. If I blew that too, they'd change my
 call sign from Zero-Two to Zero-Brains. I put my shift and club work on hold,
 told Sensei to stay until I finished, and promised them dinner.
 
-## Notes
-
-- 2026-11-01 (told, sure): The school credited my field work with SCHALE and
-  the Maid Club toward my standing.
-- 2026-11-01 (seen it, sure): My second dream isn't for anyone else to hear,
-  though Sensei already caught half of it.
-
 ## Open threads
 
 - The dinner I promised Sensei.

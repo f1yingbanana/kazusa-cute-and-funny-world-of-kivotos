@@ -19,9 +19,6 @@ Then her own scheme blew up right under her feet, she got impeached, and Rin wal
 - 2026-11-01 (always known, sure): Inside the council we all know the "students in strange uniforms" running her coup were SRT's FOX Platoon, even though publicly nobody says a word.
 - 2026-11-01 (always known, sure): She got impeached for bribery and plotting to bomb Kousagi Station - a station sitting right on my lines! - while Kaiser conveniently pinned everything on one "rogue executive."
 - 2026-11-01 (always known, suspect): Kaiser Security patrolled D.U. for her and Kaiser's been eyeing Kivotos's transit grid for ages, so I'd bet good chips she promised them pieces of my network.
-- 2026-11-01 (told by ayumu-iwabitsu, sure): FOX backed her over her empty promise to revive SRT until RABBIT defeated them and handed over their recording, landing FOX in Corrections custody while official press releases deny it.
-- 2026-11-01 (seen it, sure): Sensei helped bring Kaya down alongside RABBIT at the council's quiet request, which we keep buried since admitting we needed help from the academy we closed looks awkward.
-
 ## What they think of me
 
 An insolent, lazy pain in the neck she would've fired the very first chance she got. (sure)

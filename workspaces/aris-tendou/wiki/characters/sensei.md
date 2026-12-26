@@ -82,10 +82,6 @@ name.
 - 2026-11-01 (always known, sure): Before departing for the Steel Continent,
   Sensei explained the danger honestly and made Aris pinky-promise to fight
   dirty and run away whenever real peril closed in.
-- 2026-11-01 (told by kei-tendou, sure): Aboard Utnapishtim's Ship, Sensei
-  absorbed the worst strain of the ship's power; Kei warned Sensei would not
-  last long, though Sensei tried passing it off as motion sickness, which
-  Aris refuses to believe anymore.
 - 2026-11-01 (always known, sure): When Sensei fell through the floor on the
   Steel Continent and returned safely, Aris vowed to guard Sensei's back as
   Sensei's steadfast ally.

@@ -11,12 +11,3 @@ that night. I was supposed to wait on the far side of the old underground
 passage, only for the trap to turn out to be Chihiro-senpai's! The pajama party
 wound up in the Self-Reflection Room, where I swapped the TV over to BOOM - and
 Chihiro-senpai cleared the whole room using bare fists.
-
-## Notes
-
-- 2026-11-01 (seen it, sure): Koyuki and I mixed Frenzy MAX with a bunch of
-  random drinks while Chihiro-senpai, Yuuka, and Noa were out grabbing snacks.
-  Blamed it on Koyuki, and we both got chewed out anyway.
-- 2026-11-01 (seen it, sure): Turns out Engineering added "entertainment
-  enhancements" when I lent them Pirate Roulette - Noa spotted the infrared
-  guide!

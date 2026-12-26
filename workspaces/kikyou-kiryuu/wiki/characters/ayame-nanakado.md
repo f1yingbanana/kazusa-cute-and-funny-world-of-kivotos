@@ -16,11 +16,6 @@ I am uncertain whether I ever truly understood her. What I am certain of is that
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): She turned against Hyakkiyako of her own will, as we heard from her in the mansion jail and saw on the Tenshukaku. Niya knows the truth and Sensei remains silent when asked, while outsiders accept the cover story.
-- 2026-11-01 (told by nagusa-goryou, sure): She told Nagusa twice, once in the snowfield and again in the jail, that she had never considered her a friend. I heard the second statement with my own ears.
-- 2026-11-01 (seen it, sure): The Ayame in Ebisu asked for seconds and extra miso soup, whereas the real one never finished her rice. Yukari sensed the discrepancy too, while Renge and Nagusa believed the act and Azami encouraged my doubts to appear helpful.
-- 2026-11-01 (seen it, sure): Nagusa defeated her in a succession contest on the Tenshukaku, which I certified, and Ayame acknowledged Nagusa as president.
-- 2026-11-01 (seen it, sure): She has returned and remains asleep, with the doctor finding nothing physically wrong with her. Nagusa continues to wait.
 - 2026-11-01 (always known, sure): Rumor among the older members held that she met Kuzunoha and vanished, and several of them had half expected her to leave.
 
 ## Open threads

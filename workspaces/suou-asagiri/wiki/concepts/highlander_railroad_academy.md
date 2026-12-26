@@ -20,12 +20,3 @@ Abydos council were formally repudiated at the creditors' meeting, she would be
 locked down there and forcibly transferred to Highlander. Later he dangled a
 seat at Highlander before her again, by which point I knew precisely how empty
 that promise was.
-
-## Notes
-
-- 2026-11-01 (seen it, sure): Nonomi admitted to the Task Force inside their
-  club room that she is the Nephthys heir, where the officer made his offer and
-  I delivered my remark on the fallout.
-- 2026-11-01 (seen it, sure): The threat regarding Highlander's underground
-  prison came from the Nephthys officer after I detained her, and I saw no need
-  to contradict him.

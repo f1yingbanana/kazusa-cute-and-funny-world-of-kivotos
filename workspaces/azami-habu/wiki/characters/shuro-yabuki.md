@@ -17,7 +17,6 @@ Then, as if that weren't insulting enough, she scribbled childish nonsense about
 - 2026-11-01 (always known, sure): Right after the Lantern Festival I found her throwing a tantrum in a ruin, warned her my lady had lost faith in her and would toss her into the spirit realm unless she produced a new ghost story, and lent her my tome.
 - 2026-11-01 (always known, sure): Outside the mansion door she faked tears to lure Sensei aside, only for the spirits to turn on her for real - I remarked she probably deserved the spirit realm, and Sensei ran after her anyway.
 - 2026-11-01 (always known, sure): I know exactly what that child means to my lady; Shuro has no clue, and she certainly won't hear it from me.
-- 2026-11-01 (seen it, sure): Shuro has asked Miss Kokuriko whether a Phantom Fable born from a ghost story can really have a mind of its own and what happens if her rumor fades, and my lady stayed silent; I threw that secret in her face once at the Observatory and got rebuked for it.
 - 2026-11-01 (always known, think so): My lady's circle suspects my tome sent those spirits snapping at Shuro by the mansion gate - and I see no reason to confirm or deny it.
 
 ## Open threads

@@ -11,7 +11,3 @@ She had me hauled into the Security Council's interrogation room right when I th
 When Marina unveiled me, Cherino declared the mascot ugly and drooly and ordered it purged straight to the Former Institute! Hearing her trash the Former Institute made me snap and speak up, blowing my cover on the spot! Cherino purged Marina right beside me, so we launched a revolt together, setting off three separate coups and purges in one frantic week before the Secretariat finally calmed back down!
 
 I pray nobody else ever finds out I wore that thing, because Marina, Cherino, Tomoe, and me knowing is already four people too many!
-
-## Notes
-
-- 2026-11-01 (seen it, sure): The absolute nerve of it is that Marina had been confiscating Peroro plushies across Red Winter as "unfit for the school" right before pulling this stunt!

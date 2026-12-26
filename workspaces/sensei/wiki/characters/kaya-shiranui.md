@@ -53,17 +53,6 @@ breaks my heart a little at the same time.
   clearance during Kaiser's occupation and admitted it straight out.
 - 2026-11-01 (always known, think so): Nobody ever confirmed whether that
   "secret letter" naming her Acting President was real.
-- 2026-11-01 (seen it, sure): The "students in unfamiliar uniforms" behind her
-  coup were SRT's FOX Platoon, backing her for a promise to reopen SRT. RABBIT
-  fought them and handed over their recording, which the council and
-  Corrections Bureau hold under wraps while the official line denies it.
-- 2026-11-01 (seen it, sure): Both the council calling on RABBIT and my own
-  part in bringing Kaya down are kept off the record, since admitting help from
-  a closed academy creates headaches.
-- 2026-11-01 (seen it, sure): Kaya lied to Haine that Rin had financed FOX's
-  raid on Sanctum Tower; the FOX recording played at her arrest caught Kaya
-  laughing about Haine behind her back.
-
 ## Open threads
 
 - Her trial: she's a student, and a student who makes awful choices is still

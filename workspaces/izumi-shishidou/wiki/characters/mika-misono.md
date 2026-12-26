@@ -12,12 +12,6 @@ Mika's that bright-voiced, pink-haired Trinity girl throwing a beach party! She 
 
 Turned out the crate we handed her was her own hijacked truck's order! Mika figured it out right away - Hasumi blew up, and Mika told her to let it drop. Honestly thought that was super grown-up of her!
 
-## Notes
-
-- 2026-11-01 (seen it, sure): Our Society hijacked her barbecue truck, so the crate we gave her was literally her own barbecue set!
-- 2026-11-01 (seen it, sure): She owes the Society better ingredients within three days.
-- 2026-11-01 (seen it, sure): Told everybody she reminded me of the Head Prefect, and everyone turned to stare at her!
-
 ## Open threads
 
 - Still owes us those fancy ingredients! Definitely wanna be there when she pays up!

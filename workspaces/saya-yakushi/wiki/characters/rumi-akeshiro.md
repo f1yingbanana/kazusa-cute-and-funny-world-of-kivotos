@@ -12,9 +12,6 @@ Rumi bribed me with stir-fried knife-cut noodles and cheese meatballs to explain
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): She manages the Promenade like her own stove: warm, sharp, always smiling, and never forgetting a face or a favor owed.
-- 2026-11-01 (seen it, sure): At the post-ginseng banquet I was so torn between lab work and her spread that I seriously considered brewing a cloning elixir so two Sayas could handle both!
-- 2026-11-01 (overheard, suspect): I'm pretty sure she figured out "Shunling" and "Kiki" in the valley were Shun and Kisaki - she hasn't said a word, yet she definitely has that knowing look.
 - 2026-11-01 (always known, sure): Rumi doesn't know Madam Kisaki is ill, and I'm super careful never to drop a hint near her.
 
 ## Open threads

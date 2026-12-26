@@ -1,1 +1,402 @@
-{"size":[722,1533],"eyeline":0.142,"placement":{"armor":{"centre":0.633,"eyes":0.156,"scale":1.033},"bandaged":{"centre":0.448,"eyes":0.141,"scale":1.017},"bunny":{"centre":0.478,"eyes":0.192,"scale":1.079},"":{"centre":0.448,"eyes":0.142,"scale":1.017},"school":{"centre":0.477,"eyes":0.151,"scale":1.027},"tactical":{"centre":0.362,"eyes":0.163,"scale":1.042},"visor":{"centre":0.633,"eyes":0.156,"scale":1.033}}}
+{
+  "size": [
+    722,
+    1533
+  ],
+  "eyeline": 0.142,
+  "placement": {
+    "armor": {
+      "centre": 0.633,
+      "eyes": 0.156,
+      "scale": 1.033,
+      "sticker": [
+        829,
+        152,
+        253
+      ]
+    },
+    "bandaged": {
+      "centre": 0.448,
+      "eyes": 0.141,
+      "scale": 1.017,
+      "sticker": [
+        195,
+        84,
+        257
+      ]
+    },
+    "bunny": {
+      "centre": 0.478,
+      "eyes": 0.192,
+      "scale": 1.079,
+      "sticker": [
+        87,
+        166,
+        250
+      ]
+    },
+    "": {
+      "centre": 0.448,
+      "eyes": 0.142,
+      "scale": 1.017,
+      "sticker": [
+        196,
+        85,
+        255
+      ]
+    },
+    "school": {
+      "centre": 0.477,
+      "eyes": 0.151,
+      "scale": 1.027,
+      "sticker": [
+        82,
+        81,
+        292
+      ]
+    },
+    "tactical": {
+      "centre": 0.362,
+      "eyes": 0.163,
+      "scale": 1.042,
+      "sticker": [
+        112,
+        116,
+        261
+      ]
+    },
+    "visor": {
+      "centre": 0.633,
+      "eyes": 0.156,
+      "scale": 1.033,
+      "sticker": [
+        829,
+        152,
+        253
+      ]
+    }
+  },
+  "patches": {
+    "armor-neutral": {
+      "on": "armor-neutral"
+    },
+    "armor-happy": {
+      "on": "armor-neutral",
+      "at": [
+        888,
+        256
+      ]
+    },
+    "armor-determined": {
+      "on": "armor-neutral",
+      "at": [
+        888,
+        256
+      ]
+    },
+    "armor-sheepish": {
+      "on": "armor-neutral",
+      "at": [
+        880,
+        256
+      ]
+    },
+    "armor-sleepy": {
+      "on": "armor-neutral",
+      "at": [
+        880,
+        264
+      ]
+    },
+    "armor-surprised": {
+      "on": "armor-neutral",
+      "at": [
+        880,
+        256
+      ]
+    },
+    "armor-worried": {
+      "on": "armor-neutral",
+      "at": [
+        880,
+        256
+      ]
+    },
+    "bandaged-neutral": {
+      "on": "bandaged-neutral"
+    },
+    "bandaged-sad": {
+      "on": "bandaged-neutral",
+      "at": [
+        256,
+        184
+      ]
+    },
+    "bandaged-sheepish": {
+      "on": "bandaged-neutral",
+      "at": [
+        256,
+        184
+      ]
+    },
+    "bandaged-sleepy": {
+      "on": "bandaged-neutral",
+      "at": [
+        256,
+        192
+      ]
+    },
+    "bandaged-smug": {
+      "on": "bandaged-neutral",
+      "at": [
+        256,
+        176
+      ]
+    },
+    "bandaged-surprised": {
+      "on": "bandaged-neutral",
+      "at": [
+        264,
+        184
+      ]
+    },
+    "bandaged-worried": {
+      "on": "bandaged-neutral",
+      "at": [
+        264,
+        184
+      ]
+    },
+    "bunny-neutral": {
+      "on": "bunny-neutral"
+    },
+    "bunny-happy": {
+      "on": "bunny-neutral",
+      "at": [
+        144,
+        256
+      ]
+    },
+    "bunny-sad": {
+      "on": "bunny-neutral",
+      "at": [
+        144,
+        256
+      ]
+    },
+    "bunny-sheepish": {
+      "on": "bunny-neutral",
+      "at": [
+        144,
+        256
+      ]
+    },
+    "bunny-sleepy": {
+      "on": "bunny-neutral",
+      "at": [
+        152,
+        272
+      ]
+    },
+    "bunny-smug": {
+      "on": "bunny-neutral",
+      "at": [
+        152,
+        256
+      ]
+    },
+    "bunny-surprised": {
+      "on": "bunny-neutral",
+      "at": [
+        144,
+        256
+      ]
+    },
+    "bunny-worried": {
+      "on": "bunny-neutral",
+      "at": [
+        152,
+        256
+      ]
+    },
+    "neutral": {
+      "on": "neutral"
+    },
+    "happy": {
+      "on": "neutral",
+      "at": [
+        280,
+        176
+      ]
+    },
+    "sad": {
+      "on": "neutral",
+      "at": [
+        256,
+        184
+      ]
+    },
+    "sheepish": {
+      "on": "neutral",
+      "at": [
+        256,
+        184
+      ]
+    },
+    "sleepy": {
+      "on": "neutral",
+      "at": [
+        256,
+        192
+      ]
+    },
+    "smug": {
+      "on": "neutral",
+      "at": [
+        256,
+        176
+      ]
+    },
+    "surprised": {
+      "on": "neutral",
+      "at": [
+        272,
+        184
+      ]
+    },
+    "worried": {
+      "on": "neutral",
+      "at": [
+        264,
+        184
+      ]
+    },
+    "school-neutral": {
+      "on": "school-neutral"
+    },
+    "school-happy": {
+      "on": "school-neutral"
+    },
+    "school-sad": {
+      "on": "school-neutral",
+      "at": [
+        152,
+        184
+      ]
+    },
+    "school-sheepish": {
+      "on": "school-neutral",
+      "at": [
+        152,
+        184
+      ]
+    },
+    "school-sleepy": {
+      "on": "school-neutral",
+      "at": [
+        152,
+        200
+      ]
+    },
+    "school-smug": {
+      "on": "school-neutral"
+    },
+    "school-surprised": {
+      "on": "school-neutral",
+      "at": [
+        168,
+        184
+      ]
+    },
+    "school-thinking": {
+      "on": "school-neutral",
+      "at": [
+        152,
+        176
+      ]
+    },
+    "school-worried": {
+      "on": "school-neutral",
+      "at": [
+        160,
+        184
+      ]
+    },
+    "tactical-neutral": {
+      "on": "tactical-neutral"
+    },
+    "tactical-happy": {
+      "on": "tactical-neutral",
+      "at": [
+        192,
+        216
+      ]
+    },
+    "tactical-sad": {
+      "on": "tactical-neutral",
+      "at": [
+        176,
+        216
+      ]
+    },
+    "tactical-sheepish": {
+      "on": "tactical-neutral",
+      "at": [
+        176,
+        216
+      ]
+    },
+    "tactical-sleepy": {
+      "on": "tactical-neutral",
+      "at": [
+        176,
+        232
+      ]
+    },
+    "tactical-smug": {
+      "on": "tactical-neutral",
+      "at": [
+        176,
+        208
+      ]
+    },
+    "tactical-surprised": {
+      "on": "tactical-neutral",
+      "at": [
+        176,
+        216
+      ]
+    },
+    "tactical-worried": {
+      "on": "tactical-neutral",
+      "at": [
+        176,
+        216
+      ]
+    },
+    "visor-neutral": {
+      "on": "visor-neutral"
+    },
+    "visor-happy": {
+      "on": "visor-neutral",
+      "at": [
+        920,
+        312
+      ]
+    },
+    "visor-shouting": {
+      "on": "visor-neutral",
+      "at": [
+        920,
+        304
+      ]
+    },
+    "visor-worried": {
+      "on": "visor-neutral",
+      "at": [
+        920,
+        296
+      ]
+    }
+  }
+}

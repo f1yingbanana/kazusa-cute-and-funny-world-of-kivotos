@@ -1,8 +1,7 @@
 {
   "style": "high, expressive",
   "recording": {
-    "source": "recording",
-    "file": "Noa_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

@@ -17,7 +17,6 @@ slightly, like the walls might be reporting back to her.
 ## Notes
 
 - 2026-11-01 (always known, sure): Yuuka-san seized the Mirror and my wiretaps in the same sweep days before the GDD needed it; I suspect Himari-san let it get confiscated on purpose so Veritas could grab it later, and Chihiro-san seems to agree.
-- 2026-11-01 (seen it, sure): At Eridu she escaped Rio-san's custody with Eimi-san's help and prepped the Mirror so Chihiro-san could lock Rio-san out of the city network.
 - 2026-11-01 (always known, sure): She still calls Chihiro-san `"Chii-chan"` over comms.
 
 ## Open threads

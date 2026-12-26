@@ -1,8 +1,7 @@
 {
   "style": "calm, crisp, formal young adult woman voice",
   "recording": {
-    "source": "recording",
-    "file": "Rin_RaidLobby_In_2.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

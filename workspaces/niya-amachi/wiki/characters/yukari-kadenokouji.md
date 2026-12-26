@@ -12,8 +12,6 @@ Yukari marched straight into the Yin-Yang Club announcing herself as an elite fi
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): After Kikyou's intelligence work uncovered our red-sky mission into the Great Snowfield, Yukari confronted me and I confirmed we'd made contact with Nagusa.
-- 2026-11-01 (seen it, sure): She patched up the scrape on my face after the Waraku Festival.
 - 2026-11-01 (always known, sure): Her family tried pulling her back to serve as festival miko, yet she stood her ground for the Hyakkaryouran until they relented.
 
 ## What they think of me

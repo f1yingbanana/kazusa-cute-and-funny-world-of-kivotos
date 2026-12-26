@@ -12,12 +12,6 @@ I always figured Marina was nothing more than Cherino's obedient guard dog right
 
 She stuffed me into that ridiculous mascot suit for Cherino without ever explaining what she personally stood to gain from it. Then Cherino purged her right alongside me, we ended up sparking a week-long revolt together, and suddenly I was fighting side by side with someone I couldn't stand! Honestly, Marina isn't exactly a mastermind, she panics at the drop of a hat, and she turns to mush over fluffy bears. At the hot spring resort all she really wanted was a peaceful soak with a glass of Shigure's mors, though I still haven't figured out what she was really aiming for with that mascot stunt.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): First she went around confiscating Peroro plushies from Red Winter students as "unfit", and the next minute she was desperate to hand Cherino a live Peroro! Make up your mind already!
-- 2026-11-01 (seen it, sure): Mentioning a "fluffy bear" at the resort flipped her switch instantly, and then she charged straight into the Hot Spring Department in the Purginator No. 1 and walked away with a medal!
-- 2026-11-01 (my guess, suspect): Clearly she was angling for some fancy medal and maybe something even bigger behind that Peroro scheme, though I still have no idea what.
-
 ## Open threads
 
 - She owes me one whole L'Oiseau Bleu pudding, and next time I'm eating every single bite right in front of HER!

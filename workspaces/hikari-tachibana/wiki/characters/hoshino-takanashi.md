@@ -15,11 +15,6 @@ the person everyone was running toward. Now she's Abydos's president. Wrecking
 the cannon made Hikari a little sad, though Hoshino probably isn't sad about
 that part. Hard to tell.
 
-## Notes
-
-- 2026-11-01 (was there, sure): We drove the Task Force across the desert
-  after her, and the Overseer was in the Valley with her too.
-
 ## Open threads
 
 - Should ask Sensei if she's doing okay. Probably is!

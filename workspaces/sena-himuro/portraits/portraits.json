@@ -1,1 +1,114 @@
-{"size":[835,1535],"eyeline":0.184,"placement":{"":{"centre":0.57,"eyes":0.184,"scale":1.004},"sundress":{"centre":0.455,"eyes":0.145,"scale":0.959}}}
+{
+  "size": [
+    835,
+    1535
+  ],
+  "eyeline": 0.184,
+  "placement": {
+    "": {
+      "centre": 0.57,
+      "eyes": 0.184,
+      "scale": 1.004,
+      "sticker": [
+        339,
+        145,
+        273
+      ]
+    },
+    "sundress": {
+      "centre": 0.455,
+      "eyes": 0.145,
+      "scale": 0.959,
+      "sticker": [
+        372,
+        78,
+        260
+      ]
+    }
+  },
+  "patches": {
+    "neutral": {
+      "on": "neutral"
+    },
+    "content": {
+      "on": "neutral",
+      "at": [
+        408,
+        264
+      ]
+    },
+    "happy": {
+      "on": "neutral",
+      "at": [
+        408,
+        248
+      ]
+    },
+    "annoyed": {
+      "on": "neutral",
+      "at": [
+        424,
+        248
+      ]
+    },
+    "serious": {
+      "on": "neutral",
+      "at": [
+        408,
+        248
+      ]
+    },
+    "sheepish": {
+      "on": "neutral",
+      "at": [
+        408,
+        248
+      ]
+    },
+    "surprised": {
+      "on": "neutral",
+      "at": [
+        424,
+        248
+      ]
+    },
+    "sundress-neutral": {
+      "on": "sundress-neutral"
+    },
+    "sundress-content": {
+      "on": "sundress-neutral",
+      "at": [
+        464,
+        200
+      ]
+    },
+    "sundress-happy": {
+      "on": "sundress-neutral",
+      "at": [
+        488,
+        184
+      ]
+    },
+    "sundress-annoyed": {
+      "on": "sundress-neutral",
+      "at": [
+        488,
+        184
+      ]
+    },
+    "sundress-serious": {
+      "on": "sundress-neutral",
+      "at": [
+        464,
+        184
+      ]
+    },
+    "sundress-sheepish": {
+      "on": "sundress-neutral",
+      "at": [
+        480,
+        184
+      ]
+    }
+  }
+}

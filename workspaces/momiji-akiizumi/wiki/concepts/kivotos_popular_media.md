@@ -12,11 +12,3 @@ complete except for one volume I'm still hunting, "Jason and the Caramel
 Factory", and "Ishmael", which sold only 3,200 copies and is a classic now.
 Comic Center (Komisen) is the big fair where small clubs sell. Ahem! What makes
 a book valuable to me is being read, not its price.
-
-## Notes
-
-- 2026-11-01 (seen it, sure): The festival's limited copies of "Jason and the
-  Caramel Factory" had the author's foreword cut out for the autograph. That's
-  an atrocity!
-- 2026-11-01 (seen it, sure): Ishmael has 135 chapters and sold 3,200 copies
-  in the first printing.

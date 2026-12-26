@@ -13,4 +13,3 @@ What I simply cannot stomach is watching a Mimesis reduced to blunt weaponry str
 ## Notes
 
 - 2026-11-01 (always known, think so): Beatrice crafted Barbara, the Council's Saintess, by her own coarse methods - boasting it outgunned the artificial angels, which was pure brute function with zero art.
-- 2026-11-01 (told by black-suit, sure): During the raid, the Guide walked off with my Mimesis alongside the rest of Gematria's secrets.

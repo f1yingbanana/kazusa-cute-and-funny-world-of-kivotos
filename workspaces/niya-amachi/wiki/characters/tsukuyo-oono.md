@@ -12,7 +12,6 @@ Tsukuyo apologizes just for taking up oxygen, yet turns right around and deliver
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): At the New Year fashion show she spotted a bomb planted in the crowd, sprinted straight off the runway to disarm it, and told Michiru she was coming home to the club - easily the best fashion show Hyakkiyako has ever staged.
 - 2026-11-01 (always known, sure): She's a recognized magazine model now while still staying right where she belongs in the Ninjutsu Research Club.
 
 ## What they think of me

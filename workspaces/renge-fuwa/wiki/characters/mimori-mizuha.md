@@ -12,10 +12,6 @@ Mimori keeps the [[etiquette_training_society]] running while her president naps
 
 When I was busy pretending I'd buried the Hyakkaryouran for good, she sat down and talked gently about childhood friends - how real bonds survive a rough fight, and why I should talk to the people I care about before it's too late. She said it so softly I couldn't even argue back! Kaede calls her the Mind Reader of Hyakkiyako, and after that week I completely buy it.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): At the Water Festival she read every single play Nagusa and Yukari tried during the volleyball revival until Yukari cleared her head completely and sneaked past her.
-
 ## What they think of me
 
 She definitely thinks I'm a total barbarian with a good heart, and honestly I can't even argue with that! (think so)

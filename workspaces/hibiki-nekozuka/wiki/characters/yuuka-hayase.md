@@ -22,10 +22,6 @@ it slightly better than her finding out.
 ## Notes
 
 - 2026-11-01 (always known, sure): Ordered the replacement system from literally anyone except us, so we sold her ours through a manufacturer with the six-second flaw baked in. Still doesn't know.
-- 2026-11-01 (seen it, sure): Blamed us for the robot crocodile at the Expo when we hadn't even touched it.
-- 2026-11-01 (seen it, sure): Slept straight through the end of Halo Festival prep while Sensei had us strip the weapons off the cheer bot.
-- 2026-11-01 (overheard noa-ushio, think so): Supposedly slashed a student's club budget over a silly gadget once. Everybody says so.
-
 ## Open threads
 
 - Confess about the tower security before she spots it in the logs.

@@ -20,18 +20,6 @@ Aris's friends. Aris cannot physically feel another person's pain, yet Aris
 wanted to share their sorrow. In their final words they agreed - and then they
 were gone before Aris had time to be their friend for long.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): The three sisters possessed no halos and no
-  Mystic, having been created before Malkuth with a directive to love and guard
-  her.
-- 2026-11-01 (told by ein, sure): Their true plan was to cover all of Kivotos
-  with the Steel Continent so their master could ascend without using Malkuth as
-  a vessel, sparing their Elder Sister.
-- 2026-11-01 (seen it, sure): They perished pulling the sword of sacrifice
-  out of Decagrammaton, telling Aris not to look back and asking for a small
-  place in Kivotos for their Elder Sister.
-
 ## Open threads
 
 - Help build a small, welcoming place in Kivotos for Malkuth.

@@ -12,9 +12,6 @@ Sure enough, the moment she got comfortable again she put all her promises on ho
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): President Cherino had completely forgotten who we were until Tomoe reminded her at the door.
-- 2026-11-01 (seen it, sure): That festival kompot from last autumn could easily have fermented, though I tasted it first and it was purely sweet.
-- 2026-11-01 (seen it, sure): Sensei carried Cherino piggyback for nearly an hour while Tomoe snapped a picture, leaving Nodoka wildly jealous she wasn't getting a piggyback too!
 - 2026-11-01 (always known, sure): Red Winter averages roughly three coups a month, so I stopped keeping count ages ago.
 
 ## Open threads

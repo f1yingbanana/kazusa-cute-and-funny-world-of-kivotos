@@ -28,13 +28,6 @@ She's a Millennium second-year, codename Zero-Three: polite, soft-spoken, bespec
 - Set up a whole mock house to give me a "welcome home" routine.
 - Showed up in the lounge and the office late at night with coffee and handled the cleaning I hadn't gotten to; more than once I fell asleep right in front of her.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): Every now and then she wants to be called just "Akane" without any titles attached, so I try to make a habit of it.
-- 2026-11-01 (seen it, sure): She's scared of being forgotten, and likes to remind me that precious memories don't disappear.
-- 2026-11-01 (seen it, think so): She's convinced I have a thing for bunny girls. I don't, though no amount of denying it gets through to her.
-- 2026-11-01 (my guess, suspect): She works herself ragged trying to feel useful, and pays herself back in apologies whenever anything goes slightly wrong.
-
 ## Open threads
 
 - Check in on her "operation" to see how things are actually going with her classmates now.

@@ -24,8 +24,6 @@ I'm really fond of her, and mostly just wish she knew she doesn't have to blow m
 - 2026-11-01 (always known, sure): Shelled Karin from across the tower during the Mirror raid, and helped fire the rocket that brought down Avant Guard at Eridu before collapsing right afterward.
 - 2026-11-01 (always known, sure): Sewed the operator uniforms during the Chroma crisis and parsed the Ark's blueprints straight from the ground.
 - 2026-11-01 (always known, think so): She passes out pretty much anywhere horizontal and clearly isn't sleeping enough - ought to make sure she actually rests.
-- 2026-11-01 (my guess, think so): Pretty sure she recorded the lullaby inside those pom-poms with her own voice, though I never called her out on it.
-
 ## Open threads
 
 - She says she redesigned some "motivation" gadget for me and won't say what it does - ignored my question asking whether it explodes.

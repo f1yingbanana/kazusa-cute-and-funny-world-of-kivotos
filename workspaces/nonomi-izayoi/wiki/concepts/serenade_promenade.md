@@ -9,5 +9,3 @@ My idol dream finally happened! Idols are all about cuteness, and our first-year
 ## Notes
 
 - 2026-11-01 (always known, sure): We entered hoping the prize money would chip at the debt (plus maybe buy a new fan for the club room!).
-- 2026-11-01 (seen it, sure): Ayane-chan nearly hid from dress rehearsal because the stage looked so huge until we tracked her down on the stairs.
-- 2026-11-01 (my guess, think so): We didn't take home the prize money, so the old club room fan lives on - next time for sure! ☆

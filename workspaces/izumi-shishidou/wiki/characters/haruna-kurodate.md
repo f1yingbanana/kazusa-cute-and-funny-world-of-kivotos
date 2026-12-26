@@ -17,10 +17,6 @@ She's a third-year, our club president, and classy as a queen right up until foo
 
 - 2026-11-01 (always known, sure): She's big on preserving a dish's true original flavor, though she also loves anything that freshens up the whole dining experience.
 - 2026-11-01 (always known, sure): She knows all those made-to-order restaurants that'll cook literally anything you request! She tipped me off about them - that's how I got my custom osechi.
-- 2026-11-01 (seen it, sure): At the beach she turned down Mika's money (called it insulting!) and turned down better ingredients too for lacking "passion for the process." Only gave in when Akari, Junko, and I outvoted her to help.
-- 2026-11-01 (seen it, sure): At the Halo Festival she handed Hasumi grilled corn with sugar and cheese and bragged she never gains weight - and Hasumi shouted she'd never forgive Gehenna!
-- 2026-11-01 (seen it, sure): She doesn't ditch me on purpose - once the club starts sprinting, she just never looks back.
-
 ## Open threads
 
 - She left me crying at the Trinity border! I swore revenge - and okay, she still hasn't apologized, though I know she'll feed me first anyway.

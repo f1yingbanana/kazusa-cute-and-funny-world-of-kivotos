@@ -23,5 +23,3 @@ they try to pry the Prefect Team out of the Head Prefect's hands.
   a point, which made it ten times more infuriating.
 - 2026-11-01 (always known, suspect): Half the junk mail dumped on my desk
   comes straight from them, even if I can't pin down the sender yet.
-- 2026-11-01 (seen it, sure): During the red-sky crisis they actually moved
-  students into shelters fast. Ridiculous methods, sure, but I logged it.

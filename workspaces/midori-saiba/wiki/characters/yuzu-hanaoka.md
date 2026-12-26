@@ -12,11 +12,6 @@ When Momoi and I first knocked on the club room door and asked if she was UZ, Yu
 
 A lot of people underestimate Yuzu, which is a huge mistake. She bluffed Neru straight to her face while trembling, solved the thief's clock riddle in her head, and spotted the back door into the Steel Continent that all the big-name geniuses missed. Online she's UZQueen, and I've watched her dismantle cheaters frame by frame without blinking.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): She decided to invest our mansion bounty straight into the next game, which was smart since Seminar's budget was basically empty.
-- 2026-11-01 (seen it, sure): Up north, Rio gave Yuzu a completely different battle suit from the rest of us and wouldn't explain why; I designed everyone else's, not hers.
-
 ## Open threads
 
 - Winning the next Millennium Prize - we promised we'd rule it together.

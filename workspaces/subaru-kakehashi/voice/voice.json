@@ -1,8 +1,7 @@
 {
   "style": "low, cool, breathy voice with measured, stoic delivery",
   "recording": {
-    "source": "recording",
-    "file": "Subaru_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

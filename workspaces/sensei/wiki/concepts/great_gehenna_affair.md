@@ -26,37 +26,6 @@ was: the Tyrant Emperor's NK Ultra Project, mind control piped straight
 through the broadcasting room. I pulled the underclassmen together into a
 Resistance, and Hina locked me in a cell "for my own safety".
 
-## Notes
-
-- 2026-11-01 (seen it, sure): Down in the Intelligence Committee's secret lab
-  Satsuki walked me through the Tyrant Emperor's era, saying she suspects
-  remnants of some outside faction are still active and that a jamming
-  frequency might snap the control.
-- 2026-11-01 (seen it, sure): Makoto came down to my cell, and then Shouko
-  showed up too; whatever got said through those bars stays with me.
-- 2026-11-01 (seen it, sure): The Hot Springs Department tunneled straight into
-  my cell while Iori and Chinatsu fought Makoto and Hina using their own
-  leaders' lessons. The jamming broke the spell, Shouko turned out to be
-  working for the Tyrant Emperor, and right at the end a "Death Trigger" came
-  up alongside Makoto's controlled plan to restore one of the Emperor's
-  weapons - neither of which I can talk about publicly.
-- 2026-11-01 (seen it, sure): Mayumi and Caren beat themselves up over it
-  afterward, and I told them feeling that guilt just proved how much they'd
-  grown.
-- 2026-11-01 (seen it, sure): Makoto cut off Hina before she could apologise
-  to the whole school and shouldered the blame herself, so I left Makoto one
-  homework assignment: stay true to herself. Hina had to face her own darker
-  side and I helped pull her back up, though that part's hers to tell if she
-  ever wants to.
-- 2026-11-01 (told by satsuki-kyougoku, sure): The third-years acting out of
-  character were under mind control triggered by a string of keywords broadcast
-  over the PA from the [[gehenna_broadcasting_room|broadcasting room]] during
-  Makoto's schoolwide address, which the Resistance broke by getting past the
-  remote lockdown and blasting a jamming frequency from that same room. The
-  rest of Gehenna just thinks the seniors were off their heads for a few days
-  before snapping back, while [[iroha-natsume|Iroha]],
-  [[ibuki-tanga|Ibuki]], Mayumi, and Caren lived through the middle of it.
-
 ## Open threads
 
 - I rubber-stamped a reform that got weaponised into all of this, caught a bad

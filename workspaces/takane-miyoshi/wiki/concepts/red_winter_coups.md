@@ -11,10 +11,3 @@ cold dorms, the labour, the pudding ration and my team's loss. Sensei, who had
 heard the phrase somewhere, called it Red Winter's morning greeting. I wondered
 where Sensei had heard it, and felt a pang of guilt as a student. I could have
 shown Sensei a gentler side of the school.
-
-## Notes
-
-- 2026-11-01 (seen it, sure): The Secretariat declared martial law in the area
-  around the arena.
-- 2026-11-01 (seen it, sure): I steered Sensei to a compilation of old games
-  until the noise stopped.

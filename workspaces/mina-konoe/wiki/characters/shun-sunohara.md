@@ -19,15 +19,6 @@ doors. I never asked questions about those two mysteriously familiar little
 kids who popped up during the Tyke Syndrome outbreak and again in the valley,
 figuring Madam will fill me in if I ever need to know.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): Out in the valley she stood up and announced
-  Madam right in front of the Peep Syndicate, leaving me scrambling to shout
-  the Genryumon creed right behind her.
-- 2026-11-01 (my guess, suspect): "Shunling" and "Kiki" were clearly Shun and
-  Madam shrunk down by one of Saya's elixirs, though nobody's confirmed it and
-  I haven't pried.
-
 ## Open threads
 
 - Still wondering how a random little kid in the valley happened to share

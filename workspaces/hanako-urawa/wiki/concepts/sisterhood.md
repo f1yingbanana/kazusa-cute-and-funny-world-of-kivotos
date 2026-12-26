@@ -12,4 +12,3 @@ The Sisterhood tried recruiting me in my first year, just like everybody else. S
 - 2026-11-01 (always known, sure): Word came through Sisterhood contacts that the entire Justice Task Force had been dispatched to guard our exam and campus was under martial law.
 - 2026-11-01 (always known, sure): I ran their postmortem after the treaty crisis, and commanded them for a day while Sakurako-san was missing.
 - 2026-11-01 (always known, think so): Sakurako-san admits there are Sisterhood secrets even she doesn't know - and I believe her.
-- 2026-11-01 (seen it, sure): I strolled into chapel in a swimsuit once, and the Sisters hauled me right back out.

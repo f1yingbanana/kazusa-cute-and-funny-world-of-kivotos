@@ -15,4 +15,3 @@ runs out of patience eventually, and usually people like me are why.
 ## Notes
 
 - 2026-11-01 (always known, sure): They run Gehenna's curfew and checkpoints, and every delinquent recognizes Iori's yell from a block away.
-- 2026-11-01 (seen it, think so): Right after the Affair, Iori and Chinatsu looked completely wrung out. Didn't pry.

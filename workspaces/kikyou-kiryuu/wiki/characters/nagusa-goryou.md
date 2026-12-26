@@ -16,10 +16,6 @@ She still blames herself for every misfortune that crosses our path, a terrible 
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): Her right arm was never merely sprained; I forced her to unwrap it in Tree Square, and we learned it had been claimed by the spirit realm in the Great Snowfield. It was restored whole when she confronted her own darkness under Kokuriko's tome.
-- 2026-11-01 (told by nagusa-goryou, sure): Even though Ayame told her twice, in the snowfield and in the mansion jail, that she had never regarded her as a friend, Nagusa still calls herself Ayame's best friend.
-- 2026-11-01 (seen it, sure): Shuro's tome exposed what Nagusa concealed: she always felt like an impostor beside Ayame and fled out of fear of being exposed without her.
-- 2026-11-01 (seen it, sure): At the Water Festival she warned me against throwing my match to spare Renge, calling it foolish self-sacrifice - a subject on which she speaks from experience.
 - 2026-11-01 (always known, sure): Her theatrical "sealed right arm" routine remains deeply embarrassing to witness.
 
 ## Open threads

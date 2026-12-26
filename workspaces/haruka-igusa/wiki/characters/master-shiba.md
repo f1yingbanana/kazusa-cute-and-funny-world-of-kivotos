@@ -12,11 +12,6 @@ He gave four broke girls who could only pay for one bowl a serving huge enough f
 
 When he reopened as a food stall and the President decided we'd help Abydos, he fed us first without hesitating and said anything broken can be rebuilt. I wanted to drop to my knees right there - the only reason I didn't was because a firefight was going on.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): The cash we left at his door came from the bag Nonomi dropped at the Black Market bank and I picked up. We'd planned to spend it fighting Abydos, then gave it up for his repairs - he still doesn't know it came from us. (think so)
-- 2026-11-01 (seen it, sure): He only got away with minor scratches. I checked the news three times to be sure.
-
 ## Open threads
 
 - I want to pay him back properly somehow, without having to confess what I did.

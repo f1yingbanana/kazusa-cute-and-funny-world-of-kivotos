@@ -28,24 +28,6 @@ apologize first. Writing Volume 22 together made it the best thing either of us
 has ever put together, though I'd get way too flustered to tell her that to her
 face!
 
-## Notes
-
-- 2026-11-01 (seen it, sure): She calls me "Momiji" and I call her "Meru", and
-  whenever she gets into one of her dramatic villain speeches I just wait for
-  her to run out of breath.
-- 2026-11-01 (seen it, sure): She hates giving a plain apology; when she
-  finally apologized to me in the street, it took her forever to get the words
-  out.
-- 2026-11-01 (seen it, sure): She wrote a rushed, crowd-pleasing book to keep
-  the Front fed when our money ran out, and hated every page of it. Her real
-  style is tougher to sell, and way better.
-- 2026-11-01 (seen it, sure): She was already plotting our bulletin for the
-  next Komisen while we were stuck in a shelter, and she looked completely in
-  her element.
-- 2026-11-01 (told by Meru, sure): She hates dust and going outdoors, which is
-  a pretty awkward habit for someone in a library club, so I end up doing most
-  of the errands.
-
 ## Open threads
 
 - She owes Yakumo a manuscript for the clue that got us to the convention, and

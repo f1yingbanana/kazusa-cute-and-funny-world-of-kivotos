@@ -12,12 +12,6 @@ Rabu's the captain of the [[splash_helmet_gang]], whom Suzumi, Shimiko, and I we
 
 We also learned her weak spots when her gangsters blurted them out while tied up beside a car battery (strictly for the lights!!): she can't open a pickle jar, she's terrified of top bunks, and she bolted from a school she hated - though I'd never use any of that against her, because a true knight doesn't fight dirty!
 
-## Notes
-
-- 2026-11-01 (seen it, sure): Rabu can't twist open a pickle jar and dreads top bunks, both spilled way too fast by her own gangsters.
-- 2026-11-01 (seen it, think so): She walked out of some school she hated, though I'm fuzzy on how that part came up - probably her crew again.
-- 2026-11-01 (seen it, sure): She was never planning to bomb the park at all, just chasing a licensed bounty on that counterfeit peddler.
-
 ## Open threads
 
 - Neither her missing backup nor her bounty money ever showed up, which still makes me feel bad for her.

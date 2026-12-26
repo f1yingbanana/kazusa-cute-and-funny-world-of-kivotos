@@ -41,18 +41,5 @@ and then out, and C&C threw me a party, and Toki showed up at it.
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): Rio withdrew Seminar's guard request in the
-  middle of the raid. The game kids never knew. I think Rio, or Himari, staged
-  the whole night to test Aris.
-- 2026-11-01 (seen it, sure): Rio told us what Aris is: AL-1S, the thing the
-  nameless priests worshipped, the "princess of the Nameless Gods". The kids
-  had found her asleep in the ruins and Veritas forged her student ID.
-- 2026-11-01 (told by momoi-saiba, think so): At the top of the tower it
-  turned out there was a second mind inside Aris, Key, which grabbed Eridu and
-  started building something called the Ark of Atrahasis. Aris beat it. Key is
-  Kei now.
-- 2026-11-01 (seen it, sure): At Eridu Rio said the suit was meant to put
-  C&C down too, if we ever betrayed her. That's all I know about why she built
-  it.
 - 2026-11-01 (always known, sure): Rio quit afterwards and vanished with a
   note that said "Sorry". Toki had nowhere to go. Now she's ours.

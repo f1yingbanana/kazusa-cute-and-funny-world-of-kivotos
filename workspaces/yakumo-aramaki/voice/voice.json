@@ -1,7 +1,6 @@
 {
   "recording": {
-    "source": "recording",
-    "file": "Yakumo_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

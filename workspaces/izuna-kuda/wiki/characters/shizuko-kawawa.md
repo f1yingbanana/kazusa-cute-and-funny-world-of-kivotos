@@ -12,10 +12,6 @@ Back at the Cherry Blossom Festival, Shizuko of the [[festival_operations_depart
 
 That summer she hired Izuna as an escort part-timer for Momoyodou's beach shack, where we drove off thugs five times in one day before my lord even got there. When her resort contract turned out to be a scam, she owned up in front of everybody without running away, so Izuna stood right behind her - and she punched Izuna's old client a second time on that trip! Her smile's sweet as candy right up until somebody tries cheating her customers.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): At the exchange meeting she and Pina guarded the first gate and teased us, then cheered us on after we broke through.
-
 ## What they think of me
 
 She thinks Izuna's a solid bodyguard, maybe just a tiny bit loud! (think so)

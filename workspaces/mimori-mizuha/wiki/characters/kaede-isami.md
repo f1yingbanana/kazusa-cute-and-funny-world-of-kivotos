@@ -17,8 +17,6 @@ She does need a couple of firm house rules: no fire without Tsubaki or me right 
 - 2026-11-01 (always known, sure): She chased Izuna down the shopping street beside me the day we met Sensei, and I was the one who ran out of breath first.
 - 2026-11-01 (always known, sure): At the Valentine patrol she couldn't free the chocolate fossils from their block and sculpted an "Ultimate Chocosaur" instead; Tsubaki and I kept her safely away from the stove, and her spirits bounced right back.
 - 2026-11-01 (always known, sure): While I was away on discipline training during Gehenna's visit, she tried holding down the club room solo until Tsubaki phoned Sensei.
-- 2026-11-01 (my guess, think so): Ever since moving to the city, she's quietly feared being useless to us.
-
 ## Open threads
 
 - Keep my promise to wake her for every single night patrol, even when she's curled up sound asleep.

@@ -27,11 +27,6 @@ scared to see her wounds afterward. At the catacombs entrance she showed up in
 that ceremonial dress from the old council - and goodness, I couldn't imagine
 ever wearing something like that myself!
 
-## Notes
-
-- 2026-11-01 (seen it, sure): She's the one who decided the Sisterhood would
-  stop staying completely out of Trinity's affairs.
-
 ## Open threads
 
 - Her enthusiasm sometimes piles extra trouble onto Hinata-senpai and me,

@@ -21,9 +21,6 @@ rebuilt version anyway, and honestly didn't care whose design it started as.
 ## Notes
 
 - 2026-11-01 (always known, sure): Avant-Garde was hers; Engineering rebuilt it as Mk.2 using Maki's weapon specs.
-- 2026-11-01 (seen it, sure): Her password system at Eridu was the toughest wall Veritas hit during the Chroma crisis.
-- 2026-11-01 (my guess, doubt it): A stray AMAS helped defend Millennium and nobody claimed it. Don't believe in ghosts.
-
 ## Open threads
 
 - Ask what Avant-Garde's armor plating was actually made of.

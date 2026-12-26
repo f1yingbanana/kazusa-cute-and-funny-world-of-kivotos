@@ -12,6 +12,4 @@ Since our committee decides what circulates in Trinity, the Tea Party would love
 
 - 2026-11-01 (always known, sure): Shimiko and I guard Arius records suppressed by the Tea Party and Sisterhood, opening them only for Sensei and Atsuko ([[arius_history]]).
 - 2026-11-01 (always known, sure): The campus rumor about forbidden books in our basement is true enough; several were confiscated by the Justice Task Force and wound up with us, and they're still books.
-- 2026-11-01 (told by chieru, sure): Chieru asked whether Shimiko remembered any news articles about "Perorodzilla", and I passed it along without knowing anything else.
 - 2026-11-01 (always known, sure): Food is strictly banned in the libraries except for coated chocolate beads on shift, since they don't melt onto pages.
-- 2026-11-01 (seen it, sure): We authorized the Red Winter books with minor adjustments so they stopped counting as contraband ([[red_winter_books_at_trinity]]).

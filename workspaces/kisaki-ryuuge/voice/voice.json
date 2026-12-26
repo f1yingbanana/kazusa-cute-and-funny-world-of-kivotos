@@ -1,8 +1,7 @@
 {
   "style": "bright, slow, poised, slightly breathy regal teen voice",
   "recording": {
-    "source": "recording",
-    "file": "Kisaki_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

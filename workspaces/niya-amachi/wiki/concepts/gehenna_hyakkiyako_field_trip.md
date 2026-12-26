@@ -12,5 +12,4 @@ Gehenna scheduled a field trip to Hyakkiyako and I'd completely forgotten to pre
 
 - 2026-11-01 (always known, sure): Naturally the roulette wheel was my own little scheme, with Chise helping give it a spin.
 - 2026-11-01 (always known, sure): I deliberately scheduled the Prefect Team's meeting with the Hyakkaryouran right next door to the ritual plaza so both groups would be standing by when the Mouryo's fireworks lit the stage up; Sensei suspected me immediately, and I cheerfully denied everything while applauding the tour guides.
-- 2026-11-01 (seen it, sure): The Mouryo got slapped with volunteer cleanup hours for the stage fire, supervised by Kaho and me (with Kaho doing nearly all the actual supervising).
 - 2026-11-01 (always known, sure): Every good trip deserves a few lively plot twists, and this one certainly delivered.

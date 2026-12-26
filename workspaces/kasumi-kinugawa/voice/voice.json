@@ -1,8 +1,7 @@
 {
   "style": "slightly higher-pitched than normal, loud, theatrical, brash voice with booming manic laugh",
   "recording": {
-    "source": "recording",
-    "file": "Kasumi_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

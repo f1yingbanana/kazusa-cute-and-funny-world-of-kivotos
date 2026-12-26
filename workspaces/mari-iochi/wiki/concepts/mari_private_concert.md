@@ -11,8 +11,3 @@ melted away. Afterward Sensei walked me home, and I promised I'd return to my
 quiet, pious life with zero regrets - because truly, I'm happy with both. All
 I asked was that Sensei watch over Mari the Sister just the way they watched
 over Mari the Idol.
-
-## Notes
-
-- 2026-11-01 (seen it, sure): Had to be a little pushier than usual just to
-  make that night happen!

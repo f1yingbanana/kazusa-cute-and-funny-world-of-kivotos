@@ -15,8 +15,6 @@ Ibuki thinks Haruna is the kindest neighbor in the dorm and loves when she bring
 ## Notes
 
 - 2026-11-01 (always known, think so): Haruna knows where every yummy shop in Gehenna is, and says taiyaki is the absolute best.
-- 2026-11-01 (told by makoto-hanuma, suspect): Makoto says never go to restaurants with Haruna... maybe because of the explosions?
-
 ## Open threads
 
 - Ibuki wants to go try that taiyaki again once Makoto says it's okay!

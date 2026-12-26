@@ -35,25 +35,6 @@ call it a plan.
 She's back now, president of Seminar again, after whatever went on with the
 Task Force up north. Yuuka chewed her out and kept her. Good.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): At Eridu she said it to my face: that suit
-  of hers was built, among other things, to put C&C down if we ever turned on
-  her. I was "an excellent tool" and a risk. Fine. I turned on her anyway.
-- 2026-11-01 (seen it, sure): Mid-raid on Seminar's storage, the first
-  night the game kids came, she phoned and called our guard job off. I still
-  think she or Himari staged that whole night to test Aris.
-- 2026-11-01 (seen it, sure): During the Expo she was at Millennium, in
-  secret, running the whole thing from her hideout with me and Seia. Nobody
-  else knew. She stayed a week after, to watch the Expo, once she'd asked me if
-  that was all right.
-- 2026-11-01 (told by rio-tsukatsuki, sure): She means to destroy that Big
-  Sister system of hers. She said so.
-- 2026-11-01 (seen it, sure): She gave me silent knee pads and a stun gun
-  for a job at the Expo. I kept them.
-- 2026-11-01 (seen it, sure): She makes fun of my height. I make fun of
-  her social skills. We're even.
-
 ## Open threads
 
 - Rio still owes Toki a real talk. If she won't, I'll drag her to it.

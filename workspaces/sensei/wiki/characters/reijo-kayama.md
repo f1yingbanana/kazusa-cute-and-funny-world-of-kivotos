@@ -20,16 +20,6 @@ Then there was the errand where I couldn't leave her waiting alone at SCHALE and
 
 She shoulders way too much without asking for relief - the Promenade's safety, Rumi's risky stunts, and her own awkward shyness - and I'd like her to get an afternoon now and then that belongs entirely to her.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): She trains in the park most mornings, rests weekends, skips rain and snow, practices iron palm, and brought me a fist-shaped chocolate on Valentine's Day.
-- 2026-11-01 (seen it, sure): She almost never admits wanting anything for herself, apologizing immediately after confessing she wanted to be protected.
-- 2026-11-01 (seen it, sure): She helped me track down the real ginseng smuggler, forced Genryumon into a proper apology, and clearly didn't feel an apology alone settled the score.
-- 2026-11-01 (seen it, sure): She guided me through the Moonlight Festival, held the Eastern Alchemy Society's gate all night beside Mina when the outbreak hit, and helped carry Kisaki out on my word.
-- 2026-11-01 (seen it, sure): She was quietly in on Rumi's valley "audit," though I kept it to myself once I figured it out.
-- 2026-11-01 (seen it, think so): Her marksmanship started out poor, and even after drilling herself up to average she still frets over it.
-- 2026-11-01 (seen it, think so): Her academic grades are a sore subject she'd much rather steer away from.
-
 ## Open threads
 
 - Dropping by the Promenade like I promised, keeping in mind her warning to temper expectations around the restaurant.

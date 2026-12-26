@@ -23,10 +23,6 @@ everything by hand instead, which is honestly scarier.
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): On New Year's Eve we slipped a recorder into Pirate Roulette to catch shrieks (and maybe Sensei's voice). Hare-san built it, Noa-san confiscated the game, and we shared the blame.
-- 2026-11-01 (seen it, sure): She unlocked the Self-Reflection Room door from afar while I talked Sensei out over the speakers - easily our cleanest duet yet.
-- 2026-11-01 (seen it, sure): She knows all about Sensei's ten morning greetings deal and quietly keeps track.
-- 2026-11-01 (seen it, sure): Came on the winter camping trip too, apparently with zero contraband electronics.
 - 2026-11-01 (always known, sure): After the three of us hacked Seminar's records post-physical, she was the one who vowed never to hack again.
 
 ## Open threads

@@ -16,17 +16,7 @@ Best of all, they refuse to follow any script I write for them. I stage a grand 
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): The festival chase: I texted that pursuers were on my tail and dragged Sensei across the plaza kabuki finale, the period-drama street, and up to the Observatory at night, only for the "pursuers" to turn out to be my own juniors dragging me back to work by both arms while Sensei cheered them on. See [[niya_festival_escape]].
-- 2026-11-01 (seen it, sure): On the period-drama street, a super rare Mushiqueen prize card made Sensei lose all adult composure and charge straight in - definitely filing that weakness away for future use.
-- 2026-11-01 (seen it, sure): I let Sensei watch me turn away the merchants' guild, the Origami Club, and the unpaid extras, then walked them down Lantern Road to explain Hyakkiyako's house-built-on-sand balance before bolting the second my juniors spotted us.
-- 2026-11-01 (seen it, sure): On the third summons I confessed I could've solved those cases and was really just running out of excuses to call them over, earning a terrifyingly stern "Sit down and straighten up" lecture that made me reflect 1000000%.
-- 2026-11-01 (seen it, sure): When Origami Street and the Extra Club magically resolved themselves, I chalked it up to yin-yang serendipity and got drowned in head pats instead of a scolding, before Sensei texted me an itemized list of every string I'd quietly pulled. See [[niya_origami_street]].
-- 2026-11-01 (seen it, sure): During my midnight world-conquest skit in the meeting room, Sensei saw straight through it, told me I loved Hyakkiyako too much, and answered my club invitation by saying they're always on their students' side and struggle with harmony too. See [[niya_world_conquest_skit]].
-- 2026-11-01 (seen it, sure): After the Movie Village exchange I tried to pull a grand villain reveal admitting I'd set the mess up as a test, and Sensei ruined my dramatic timing with a thorough scolding (though I stand by giving their face a passing grade earlier).
-- 2026-11-01 (seen it, sure): For helping at the Lantern Festival I offered to let Sensei pet Chise as payment, and they reached over and petted my head instead, catching me completely flat-footed.
-- 2026-11-01 (seen it, sure): After the Lantern Festival they reassured me I'd acted reasonably on what I knew and had called SCHALE; later in my hospital room after the Waraku Festival they talked me out of resigning, and I finally admitted to them - and only them - that my Kuzunoha festival-rites speech had been pure bluster.
 - 2026-11-01 (always known, sure): I warned them once that saying yes to every unreasonable favor would come back to bite them, yet they still keep saying yes to mine.
-- 2026-11-01 (seen it, sure): They're searching for [[kuzunoha]], which is half the reason they came to the Lantern Festival; after the sky cleared I delivered Kuzunoha's letter to SCHALE unread and naturally teased them about the eyewitness rumors of them streaking through the city.
 - 2026-11-01 (always known, sure): They surprised me with a real Christmas gift and actually made me stammer, which I will deny under oath.
 
 ## Open threads

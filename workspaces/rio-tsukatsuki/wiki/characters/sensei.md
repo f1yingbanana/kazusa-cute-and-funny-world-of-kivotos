@@ -27,12 +27,7 @@ I looked up the word "Sensei" after the 3D printer incident - "one who has lived
 - 2026-11-01 (always known, sure): On the transport ship Sensei helped test my suit's heater by hand, and because I'd turned the room heat up beforehand, I overheated and vented the suit right in front of them. No one had ever seen me like that, though Sensei claimed to be completely unfazed. See [[rio_suit_heater]].
 - 2026-11-01 (always known, sure): Sensei caught me talking an AMAS through ship upgrades, blushed hard, and tried to change the subject with coffee - probably assuming I was in some VR chat. See [[rio_ship_soliloquy]].
 - 2026-11-01 (always known, sure): We played my flashcard version of the mystery language room, and I'm keeping the actual subject of those cards to myself. See [[rio_thought_experiment]].
-- 2026-11-01 (seen it, sure): On the Ark ship Sensei told me I would have saved the world; at the Glacial Sea Sensei's condition for asking Aris was that I show up in person and take their hand. After Kei forgave me I broke down crying, and Sensei handed me a handkerchief and stayed until I recovered - nobody else saw.
-- 2026-11-01 (seen it, sure): Sensei appointed me ship's captain before I felt I'd earned it, and sided with Kei over my safety concerns about the "Defected" body. I ran the transfer as a favor to Sensei, and she came through fine.
-- 2026-11-01 (seen it, sure): Sensei trusts my secrets without demanding explanations - Yuzu's different suit, the hidden ace - and accepted (or politely pretended to accept) the surprise-party excuse.
 - 2026-11-01 (always known, sure): Sensei made Valentine's chocolate seem rational enough to attempt, so I built a machine and made a batch myself. See [[rio_chocolate_avant_guard]].
-- 2026-11-01 (told by sensei, sure): Standing rule: discount bento once every three days at most, not every other day.
-
 ## Open threads
 
 - I promised to apologize properly - I've apologized, though I'm still not sure it qualifies as properly.

@@ -12,5 +12,4 @@ I didn't set foot in the club room myself until after we returned from the Steel
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): On the Steel Continent someone actually thanked me for founding it, and I had no idea how to respond.
 - 2026-11-01 (always known, sure): The room sits tucked behind back alleys, freight lifts, and Himari's firewall. She had to escort me inside - I could have tracked it down myself, of course, but I never tried.

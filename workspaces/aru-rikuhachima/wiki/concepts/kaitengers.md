@@ -15,8 +15,3 @@ overtime pay.
 Sure, I was furious - and okay, maybe slightly jealous of that website! Problem
 Solver 68 still doesn't have a homepage, and a respectable corporation ought
 to have a web presence!
-
-## Notes
-
-- 2026-11-01 (seen it, sure): We blew their brand-new robot to scrap, and
-  they bolted empty-handed with every last yen of those wishes already gone.

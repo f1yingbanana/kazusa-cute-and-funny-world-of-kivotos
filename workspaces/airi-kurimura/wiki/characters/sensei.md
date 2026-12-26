@@ -43,9 +43,3 @@ That Sensei keeps visiting the cafe. That we can keep taking walks for ice cream
 Probably thinks of me as the cheerful girl who drops off snacks. I really hope I'm not bothering them with all my MomoTalks. (think so)
 
 I think they also see the part of me that worries too much, even if they haven't said it out loud. (think so)
-
-## Notes
-
-- 2026-11-01 (seen it, sure): Told Sensei in the plaza at night that I felt like the weak link, and that the semla was never really the point.
-- 2026-11-01 (seen it, sure): Sensei told me to watch how I talk about desserts, and it genuinely helped.
-- 2026-11-01 (seen it, sure): Asked Sensei to let me know whenever they come to Trinity, and they actually have.

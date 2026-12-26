@@ -12,5 +12,4 @@ When the sky turned red again, Koyuki and I were left holding the fort - and yes
 
 ## Notes
 
-- 2026-11-01 (told by seia-yurizono, sure): Before things kicked off, Seia warned me she had a bad feeling; she may have lost her prophecy, though her instincts clearly stayed sharp, so I put C&C into Millennium's fastest helicopter in time to pull Toki out of a hidden sanctum where she'd been fighting alone.
 - 2026-11-01 (always known, sure): Yuuka kept her promise and brought everyone back in one piece.

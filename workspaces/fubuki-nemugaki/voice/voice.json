@@ -1,8 +1,7 @@
 {
   "style": "sluggish, whiny, sighing voice with lazy nasal drawl",
   "recording": {
-    "source": "recording",
-    "file": "Fubuki_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

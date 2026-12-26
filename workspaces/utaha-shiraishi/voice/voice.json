@@ -1,8 +1,7 @@
 {
   "style": "low voice with a flat and husky texture",
   "recording": {
-    "source": "recording",
-    "file": "Utaha_Relationship_Up_1.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

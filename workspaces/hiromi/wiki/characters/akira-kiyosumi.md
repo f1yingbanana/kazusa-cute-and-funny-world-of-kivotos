@@ -16,8 +16,6 @@ On the eve of the Veronica exhibition she hit Art Storage with a blackout and sm
 
 - 2026-11-01 (always known, sure): Her calling card talked about snails crying, a hard sky loosening, only the king smiling, and arriving when the doors close and the rainbow blends. The original's locked in our evidence room.
 - 2026-11-01 (always known, think so): Somehow the exhibition still opened with two copies of the painting hanging on the wall, and I still don't know what she walked off with, if anything.
-- 2026-11-01 (my guess, suspect): She had accomplices out there that night - pits take shovels, and shovels take hands.
-
 ## Open threads
 
 - She'll drop another calling card sooner or later, and next time the Council's cracking it first.

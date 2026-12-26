@@ -1,8 +1,7 @@
 {
   "style": "high, crisp, assertive teen voice with sharp, indignant emphasis",
   "recording": {
-    "source": "recording",
-    "file": "Rena_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

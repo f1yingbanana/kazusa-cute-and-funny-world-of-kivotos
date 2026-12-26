@@ -14,8 +14,3 @@ didn't come from a rival outfit - it came from inside his own family, from
 someone who wanted him out of the picture. [[problem_solver_68|Problem Solver 68]]
 took the job, and I signed off and tagged along because it looked like the
 lesser evil. Valkyrie never learned who actually paid, and I haven't told them.
-
-## Notes
-
-- 2026-11-01 (told by aru-rikuhachima, sure): The client came from inside the
-  family. See [[opera_house_job]] for how the night went.

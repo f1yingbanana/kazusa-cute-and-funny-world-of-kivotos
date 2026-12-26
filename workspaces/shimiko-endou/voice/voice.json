@@ -1,8 +1,7 @@
 {
   "style": "very high, expressive",
   "recording": {
-    "source": "recording",
-    "file": "Shimiko_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

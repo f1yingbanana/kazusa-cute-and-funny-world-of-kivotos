@@ -16,7 +16,6 @@ still think they were.
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): She and Caren asked about our old speaker mishap, while Shouko - their negotiator - listened closest of all.
 - 2026-11-01 (always known, think so): Word is she cleans up the Trigger-Happy Zone herself.
 - 2026-11-01 (always known, think so): She and Caren tried talking Makoto around, got turned down, and beat themselves up over it. Honestly, I don't think that's on them.
 

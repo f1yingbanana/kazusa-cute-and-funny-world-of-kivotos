@@ -16,8 +16,3 @@ bitten. I panicked a little. I'm fine now.
 
 That actually felt like a proper day off, and I asked Sensei to teach me more
 about how to do that.
-
-## Notes
-
-- 2026-11-01 (seen it, sure): Nerve pain, stiff neck, chronic fatigue: Sensei
-  claims I'm overdue for rest. I didn't realize I was even tired.

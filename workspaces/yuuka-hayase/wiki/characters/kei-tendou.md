@@ -12,10 +12,6 @@ Kei strolled into the Seminar office with Rio and the others after the Steel Con
 
 I know exactly what she used to be. Up at the top of Eridu's tower, that second presence inside Aris called itself Key, hijacked the city, and started building the Ark of Atrahasis before Noa and I killed the power. Sensei filled me in on the rest: she sacrificed herself on the Ark to save Aris, survived as two kilobytes inside a keychain, and got a real body out on the Steel Continent. As far as Millennium's records are concerned, she's simply Aris's new classmate - and that's how it's staying.
 
-## Notes
-
-- 2026-11-01 (told by sensei, sure): Her current body is a prototype from the Steel Continent, and not a flawless one; Sensei backed her decision to take it.
-
 ## Open threads
 
 - I promised both her and Aris a real place at Millennium, and Seminar keeps its word.

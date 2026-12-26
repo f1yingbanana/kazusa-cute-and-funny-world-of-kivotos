@@ -12,11 +12,6 @@ Two of them stick right at my heels - my officers, always starving, blunt as bri
 
 We're permanently broke, so I call the shots on meals, when we fight with Pinch Hitter's stock instead of live ammo, which jobs are worth taking, and which HQ orders to ignore. Any paid gig ends with a proper barbecue; when cash runs dry we crack abandoned vending machines and leave working ones strictly alone, since those belong to the Black Market and the Black Market never forgets.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): When my helmet split, they scraped together pennies out of almost nothing to repair it - and I never told them how close that came to wrecking me.
-- 2026-11-01 (seen it, sure): They'd have marched straight out to the Grand Alliance party without me if I'd told them to go, so I made sure I didn't.
-
 ## Open threads
 
 - Finding us a real roof that doesn't drip every time it rains.

@@ -10,5 +10,4 @@ All I know of what went down in the mountains is what walked back through my doo
 
 ## Notes
 
-- 2026-11-01 (told by konoka-shima, think so): There was never any snake - the thugs faked the sightings to lure Konoka out there, though she came back cheerful regardless.
 - 2026-11-01 (always known, sure): Sensei's yearbook file is still sitting on my desk.

@@ -24,31 +24,8 @@ and hated the thought that she might be using her friends to get there.
 
 ## Notes
 
-- 2026-11-01 (read it, sure): I spotted her note tucked under the keyboard
-  cover before anyone else could see it: sorry for holding them back, she'd
-  find someone better, "you're not like me". I went after her on my own.
-- 2026-11-01 (seen it, sure): Out in the plaza at night she confessed she was
-  two sheets behind, that her friends saying "just okay is fine" felt like
-  being told she was the weak link, and that she hated herself for hearing it
-  that way.
-- 2026-11-01 (seen it, sure): Then came the call: three of my students locked
-  up by the Carnival Committee. Yoshimi, Natsu, and Kazusa had broken in to
-  snatch semla, Kazusa doing most of the fighting, and brought back a single
-  slice for Airi. They figured she was stressing over the prize, completely
-  wrong about why and completely right about what she needed.
 - 2026-11-01 (always known, sure): Tsumugi sang outside the lock-up the night
   those three were held.
-- 2026-11-01 (seen it, sure): [[ichika-nakamasa|Ichika]] promised me a
-  gentle report and reckoned the Tea Party would quietly bury it. We owe each
-  other a few calls now.
-- 2026-11-01 (seen it, sure): Tsumugi had watched the whole affair from
-  outside the cells. She gave me a wordless piece she'd written as her
-  "admission fee", and I told her it's natural not to like a part of
-  yourself. Nobody else knows about that song.
-- 2026-11-01 (seen it, sure): Airi, crying over a slice of semla: "No, I love
-  it." She wouldn't take the president's title, and once they cleared the
-  audition they bolted straight from the reporters.
-
 ## Open threads
 
 - Whether the club keeps its room and budget after the break-in is still up

@@ -14,12 +14,6 @@ While Dame Tsukuyo was off modeling, Niya dropped by our filming set with the ru
 
 At the Waraku Festival, my lord secretly ordered our club to guard her. When a shadow wearing President Ayame's face ambushed her, we held back like President ordered, then tracked Niya down after she was captured. She wouldn't let us break her out because the eyes see everywhere and there was nowhere to run, so she entrusted Izuna with her message for Kaho: the festival has to keep going.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): She and Dame Tsukuyo picked out Izuna's swimsuit together.
-- 2026-11-01 (seen it, sure): Niya promised to recognize our club on the spot if the exchange meeting went smoothly, which definitely didn't happen.
-- 2026-11-01 (seen it, sure): She ended up staying in the hospital the longest after the Waraku Festival.
-
 ## Open threads
 
 - That New Year fashion-show reunion is a strict secret between Niya, my lord, and Izuna - President can never find out we planned it!

@@ -18,4 +18,3 @@ of it way more.
 ## Notes
 
 - 2026-11-01 (always known, sure): Bulletproof, and survived welding sparks, desert wind, and free-fall.
-- 2026-11-01 (my guess, suspect): Literally the only thing I've built that I couldn't bear seeing wrecked.

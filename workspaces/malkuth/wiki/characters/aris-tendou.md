@@ -12,11 +12,6 @@ My sisters knew her as the princess of the Nameless Gods, AL-1S. She names herse
 
 Before the end, she had asked my sisters to become her friends, and when I collapsed she was among those who lifted me and carried me aboard.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): Aboard the ship she assured me that only I may decide who I am, regardless of how I began or what any other voice decrees.
-- 2026-11-01 (seen it, sure): She bestowed her own family name upon Kei, reasoning with simple conviction that families share a name.
-
 ## What they think of me
 
 A companion she arrived too late to befriend upon the Continent, yet still hopes to welcome as a friend someday. (think so)

@@ -68,16 +68,6 @@ over-explains everything, and insists "it's not what you think".
 - She keeps a mental tab for everything: dinner for library tutoring, a favour
   for the rooftop. I wish she'd drop the ledger.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): Her sharpest gift is a sniper's eye that doesn't
-  need equations to hit.
-- 2026-11-01 (seen it, sure): She almost never says "friend" without walking
-  it back, and once called me "master" as a joke that I pretended not to
-  catch.
-- 2026-11-01 (seen it, think so): She secretly loves cute things and would die
-  before letting C&C find out.
-
 ## Open threads
 
 - Dinner once her make-up exams wrap up - she promised to treat me.

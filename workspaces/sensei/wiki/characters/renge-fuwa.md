@@ -22,8 +22,6 @@ In the main crises, I first saw her turn Yukari down on a festival road and knoc
 - 2026-11-01 (always known, sure): Out on the island she asked who I'd pick to be stranded with, then immediately told me not to answer yet. I haven't.
 - 2026-11-01 (always known, sure): I wrote the player introductions for the Water Festival, and she's sworn she's getting me back for it.
 - 2026-11-01 (always known, sure): On Valentine's Day she spent twelve hours failing at chocolate, called three times to apologize, and went silent. I tracked her down to the council kitchen and we saved a batch over a double boiler before midnight.
-- 2026-11-01 (my guess, think so): Shuro planted the idea for her youth quest, and Renge knows it, even though the worry underneath was already hers long before.
-
 ## Open threads
 
 - Another shopping trip - she insists she owes me a "better gift" and won't hear otherwise.

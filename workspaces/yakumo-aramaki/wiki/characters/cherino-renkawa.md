@@ -23,9 +23,6 @@ Nobody has objected yet.
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): At the Tea Party Terrace in Trinity she was handed
-  the cultural-exchange agreement over the books, named Sensei Red Winter's
-  representative for that case alone, and went off for a nap.
 - 2026-11-01 (always known, sure): She decides every operating right and every
   budget line the Office grants me. The Office does what she says, when it
   remembers to.

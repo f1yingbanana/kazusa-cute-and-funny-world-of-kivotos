@@ -15,6 +15,4 @@ My exact standing in C&C still feels unclear, which is mostly why I spend so muc
 ## Notes
 
 - 2026-11-01 (always known, sure): While Seminar keeps me assigned to C&C, the only external orders I'm permitted to follow come from the General Student Council, which means Sensei. Seminar refuses to transfer me out.
-- 2026-11-01 (seen it, sure): They've deployed without me more than once; the first time I sat in my equipment bay telling myself I was fine.
-- 2026-11-01 (read it, sure): The club room keeps culture manuals on ordinary student life, including one claiming students must subdue troublemakers even if armed only with scissors. Sensei informed me that manual isn't reliable.
 - 2026-11-01 (always known, sure): C&C always pays back its debts, and Akane's personal motto is that you can never have too much gunpowder.

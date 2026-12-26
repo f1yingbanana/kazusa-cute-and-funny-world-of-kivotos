@@ -33,38 +33,6 @@ makes it worse.
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): Sensei isn't strong in a straight fight, which
-  doesn't matter much when they're the best I've seen at finding another way to
-  win.
-- 2026-11-01 (seen it, sure): They sat with me in the library drilling
-  make-up questions, and I promised dinner after the second round. I still
-  haven't made good on that.
-- 2026-11-01 (seen it, sure): At Cafe Maidramatic!, while I was working as
-  Catherine, Sensei walked in and asked for a "special request" I'm not
-  repeating. I did it once, swore it was the last time at the cafe, and then
-  added that somewhere private I might consider it... I still wish I hadn't
-  said that part out loud.
-- 2026-11-01 (seen it, sure): On the sniper's roof in the bunny suit I
-  couldn't move off my target, and Sensei saw me from behind. I told them to
-  leave, though I wasn't actually angry.
-- 2026-11-01 (seen it, sure): Because Sensei kept asking why I wore that
-  outfit, I assumed they wanted to try it on and invited them to my room.
-  Turns out they were asking about *me* - nobody had ever asked about my
-  interests before. I changed into it for them anyway, and I liked it.
-- 2026-11-01 (seen it, sure): Sensei bought me new fishnet stockings after
-  mine tore - plus ten extra pairs - and said they looked right on me. I keep one
-  pair saved in a drawer, though I've never told Sensei why.
-- 2026-11-01 (seen it, sure): Sensei taught me how to take a real day off:
-  street food, cleaning the Schale office together, and walking to a closed
-  school. They're the only one who knows my small secrets about the crossing,
-  the park, and the stair railings.
-- 2026-11-01 (seen it, sure): Aboard the Golden Fleece, Sensei told Neru no
-  and she actually listened. I thanked Sensei for keeping her in check, even
-  if I still don't know how they manage it.
-- 2026-11-01 (seen it, sure): On Valentine's Day at the cafe I made Sensei
-  chocolate omurice, they asked for a love spell, and my "moe moe" came out as
-  a shriek. I'm almost certain Sensei took photos of Catherine, and I told them
-  to delete every last one.
 - 2026-11-01 (always known, think so): Sensei's voice is calming. It actually
   helps me remember test answers.
 

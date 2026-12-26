@@ -1,18 +1,24 @@
 {
-  "name": "cute-and-funny-world-of-kivotos",
+  "name": "kivotos",
   "displayName": "cute and funny world of kivotos",
-  "version": "0.8.6",
+  "version": "0.8.7",
   "description": "Set in the new region of kivotos, kivotos was made from the union of thousands of academies. The academies are divided into mostly independent districts. The General Student Council acted as a governing board to manage the academies before their president's disappearance. You are set to become the new teacher of all those students in the world of Kivotos that need your aid and the new advisor of the private investigation club set by the president before her disappearance.",
-  "author": "breados17",
-  "homepage": "https://openrp.ai/kazusa",
   "repository": {
     "type": "git",
-    "url": "https://github.com/f1yingbanana/kazusa-cute-and-funny-world-of-kivotos.git"
+    "url": "https://github.com/openrp-worlds/kazusa-cute-and-funny-world-of-kivotos.git"
   },
   "private": true,
   "kazusa": {
+    "madeWith": "0.12.0",
     "cover": "shared/backdrops/view-kivotos/day.webp",
     "systemAgent": "arona",
+    "defaultCharacters": [
+      "airi-kurimura",
+      "kazusa-kyouyama",
+      "natsu-yutori",
+      "yoshimi-ibaragi",
+      "sensei"
+    ],
     "defaultUserCharacter": "sensei",
     "renames": {
       "black_market": "black_market_district",
@@ -28,30 +34,6 @@
       "trinity_general_school": "trinity_school",
       "twilight_temple": "twilight_temple_grounds"
     },
-    "config": {
-      "welcome": [
-        "Sensei! Welcome to Kivotos! ♪ I'm ARONA, and I look after everything here from the Shittim Chest.",
-        "The characters you picked are active (if you kept the default, that's the four girls of the After-School Sweets Club), but time is paused, so nobody is spending any tokens yet. Press play by the clock at the top of the screen when you're ready for the day to begin.",
-        "Want more students around, or fewer? Open Characters, press ⋯ and choose Who's active, or just ask me! Everyone who's active thinks and spends tokens, so a small group lasts longer.",
-        "To talk to a student, find her in Characters and press Message; her replies land in Chats. You can play as Sensei, as any student, or as nobody and just watch: click your name at the bottom of the screen. See where everyone is in World, and follow what happens in Timeline.",
-        "If you'd like anything changed, just ask me! I can add students, change who they are or build new places. Where should we start, Sensei?"
-      ],
-      "user": {
-        "id": "user:sensei",
-        "name": "Sensei"
-      },
-      "world": {
-        "title": "Kivotos",
-        "summary": "Students, schools, and one very busy Sensei."
-      }
-    },
-    "defaultCharacters": [
-      "airi-kurimura",
-      "kazusa-kyouyama",
-      "natsu-yutori",
-      "yoshimi-ibaragi",
-      "sensei"
-    ],
     "plugins": {
       "load": {
         "paths": [
@@ -87,6 +69,23 @@
             ]
           }
         }
+      }
+    },
+    "config": {
+      "welcome": [
+        "Sensei! Welcome to Kivotos! ♪ I'm ARONA, and I look after everything here from the Shittim Chest.",
+        "The characters you picked are active (if you kept the default, that's the four girls of the After-School Sweets Club), but time is paused, so nobody is spending any tokens yet. Press play by the clock at the top of the screen when you're ready for the day to begin.",
+        "Want more students around, or fewer? Open Characters, press ⋯ and choose Who's active, or just ask me! Everyone who's active thinks and spends tokens, so a small group lasts longer.",
+        "To talk to a student, find her in Characters and press Message; her replies land in Chats. You can play as Sensei, as any student, or as nobody and just watch: click your name at the bottom of the screen. See where everyone is in World, and follow what happens in Timeline.",
+        "If you'd like anything changed, just ask me! I can add students, change who they are or build new places. Where should we start, Sensei?"
+      ],
+      "user": {
+        "id": "user:sensei",
+        "name": "Sensei"
+      },
+      "world": {
+        "title": "Kivotos",
+        "summary": "Students, schools, and one very busy Sensei."
       }
     }
   }

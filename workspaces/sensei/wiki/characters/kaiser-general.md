@@ -36,16 +36,8 @@ though I'm betting he can.
 
 - 2026-11-01 (always known, sure): Kaiser PMC tried cracking the Shittim Chest
   while holding me and burned out eight data centres for their trouble.
-- 2026-11-01 (told by miyako-tsukiyuki, sure): He despises SRT and told RABBIT
-  as much to their faces.
 - 2026-11-01 (always known, think so): With the Kaiser President still in
   hospital, he's the one holding Kaiser's guns.
-- 2026-11-01 (seen it, sure): I know about the Kousagi Station bomb plot - an
-  A.N.T.I.O.C.H. warhead sitting in a Kaiser silo meant to terrify Kivotos.
-  What I don't know is why Kaiser had a silo under that station at all,
-  whether the General dug it, or what Kaya promised him for it. All I saw
-  were his troops in the streets and the warhead itself.
-
 ## Open threads
 
 - Kaiser has never been held to account for Sanctum Tower or the coup.

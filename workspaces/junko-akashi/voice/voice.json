@@ -1,8 +1,7 @@
 {
   "style": "very high, expressive, high, expressive voice shifting from sulky to eager",
   "recording": {
-    "source": "recording",
-    "file": "Junko_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

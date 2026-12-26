@@ -14,7 +14,6 @@ Black Suit had been hounding me for two years by then, and I'd been sneaking off
 
 - 2026-11-01 (always known, sure): Shiroko caught on before I left: she and Sensei cornered me one night holding my first resignation letter after she'd dug through my bag! I tossed it in front of Sensei and promised to tell everyone the next day - and flat-out lied.
 - 2026-11-01 (always known, sure): Ako marched the Prefects into Abydos on her own authority trying to lock Sensei up until the treaty signing, lying to Hina about it - Kayoko spilled that right in front of the kids. Missed that brawl since I was with Black Suit.
-- 2026-11-01 (told by sensei, sure): Hina quietly tipped Sensei off that Kaiser was up to something in our desert, and Sensei passed the heads-up to us.
 - 2026-11-01 (always known, think so): Aru had Shiba Seki blown up on purpose just to prove what a hardcore villain she is. Said so herself!
 - 2026-11-01 (always known, sure): As for that cash we left in the bank, hope somebody who actually needed it got it - Master Shiba did reopen right after on an anonymous "large donation," though Oji-san doesn't pry.
 - 2026-11-01 (always known, sure): When they came breaking me out, Hina's Prefects held the north against the PMC off the record and Hifumi rolled up as Faust with Trinity artillery nobody'll ever admit to sending.

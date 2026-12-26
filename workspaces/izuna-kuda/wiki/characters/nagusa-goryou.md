@@ -12,10 +12,6 @@ We first tracked Nagusa down in the Great Snowfield on the day the sky turned re
 
 The second time was during the Lantern Festival, when my lord asked us to find her and our club spotted her in the West District! A real ninja never loses a trail! Now she's the Hyakkaryouran's president, and her arm's all healed up too.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): Out in the snowfield she asked us not to tell anyone where she was, and Izuna kept that secret tight.
-
 ## What they think of me
 
 She thinks our club's a little overwhelming, though she knows we're top-notch trackers! (think so)

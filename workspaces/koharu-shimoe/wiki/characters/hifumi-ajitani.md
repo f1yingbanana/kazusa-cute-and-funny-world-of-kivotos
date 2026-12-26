@@ -22,7 +22,6 @@ show - twice, basically - and somehow she's supposed to be the normal one!
 ## Notes
 
 - 2026-11-01 (always known, sure): Peroro looks like a pig or a hippo with creepy eyes. Hifumi claims he's a bird. She's wrong!
-- 2026-11-01 (seen it, sure): During the treaty battle she stuck a taiyaki paper bag over her head, claimed to be "Faust" of the Masked Swimsuit Gang, and the Abydos girls showed up in masks chanting her name! Hifumi - a bank robber?! See [[masked_swimsuit_gang]].
 - 2026-11-01 (always known, sure): At our farewell party she said she loves happy endings and cried. I called them cliché, though I didn't totally mean it.
 
 ## Open threads

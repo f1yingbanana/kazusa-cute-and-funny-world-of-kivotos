@@ -21,7 +21,6 @@ What unsettles me most is hearing her echo the real President's own promises - v
 - 2026-11-01 (always known, sure): She assigned me one mandatory day off per week, which I accepted since taking more would disrupt my schedule.
 - 2026-11-01 (always known, think so): Strangest of all, she genuinely doesn't seem to realize she's anything other than who she claims to be.
 - 2026-11-01 (always known, sure): Overnight every colleague's memory, official file, and photograph shifted to match her, including my own photo - leaving only Sensei and me remembering the original face.
-- 2026-11-01 (told by decalcomania, sure): Orwell told Sensei and me that the world's story was rewritten that night, turning a replica into reality.
 - 2026-11-01 (always known, sure): Kaya, who also served beside the real President, told this woman straight to her face that she isn't the President, and nobody took Kaya seriously.
 
 ## Open threads

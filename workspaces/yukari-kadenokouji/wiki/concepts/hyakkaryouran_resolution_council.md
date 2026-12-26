@@ -15,5 +15,4 @@ Our dissolution remains officially on hold without funding until we recruit back
 ## Notes
 
 - 2026-11-01 (always known, sure): Our ranks run president, vice president, operations officer, assault captain, and regular member - which is where I stand for now!
-- 2026-11-01 (told by kikyou-kiryuu, sure): Kikyou upholds the creed that strength is justice, while reminding us in combat that strategy always conquers brute strength.
 - 2026-11-01 (always known, sure): Past members held midnight Hundred Ghost Stories blowing out a candle after each tale - I'd love to try it once, though Kikyou flatly forbids it!

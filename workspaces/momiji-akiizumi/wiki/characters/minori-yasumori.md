@@ -21,16 +21,6 @@ puddings, and somehow they both marched alongside President Cherino and tied
 her to a stake at different points. Still, they genuinely care about books, so
 it's hard for me to stay mad at them for long.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): She asked us to rewrite our Luna volume around
-  the workers' struggle, and even though I owe the Labor Party for using the
-  library, I couldn't agree to that.
-- 2026-11-01 (seen it, sure): Her party printed the yogurt-lid flyer making fun
-  of President Cherino, which she said was to teach the moustache a lesson.
-- 2026-11-01 (seen it, sure): The war she declared on the Front is still just
-  on paper so far.
-
 ## Open threads
 
 - Figure out how to make peace with the Labor Party, hopefully by lending them a

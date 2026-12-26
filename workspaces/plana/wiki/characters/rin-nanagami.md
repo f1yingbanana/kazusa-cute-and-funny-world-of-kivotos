@@ -16,8 +16,6 @@ The night we paired the Staff of Shaqed, she tailed Sensei to Sanctum Tower. I d
 
 - 2026-11-01 (always known, sure): She unlocked the President's sealed chest via voiceprint and recovered the Staff of Shaqed.
 - 2026-11-01 (always known, sure): She listened to Orwell's proposal alongside Sensei and agreed to proceed.
-- 2026-11-01 (seen it, sure): Her direct knowledge stops at the local instance inside the Chest and Sensei's agreement with Orwell; everything else she heard herself at the bar.
-
 ## Open threads
 
 - She knows nothing about Arona, me, how the Chest operates, or my proof about the President. Disclosing any of it is Sensei's decision, not mine.

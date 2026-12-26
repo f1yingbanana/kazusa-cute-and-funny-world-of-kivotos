@@ -21,19 +21,6 @@ Golden Fleece she came back with bunny guard outfits in everyone's exact size,
 and when I asked where she got my measurements, she changed the subject. I'm
 still waiting for an answer.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): Akane takes the orders from Rio, and she's the
-  one who sent Asuna and me into Gehenna.
-- 2026-11-01 (seen it, sure): Out of pure habit, she blew the systems office
-  on the Golden Fleece with C4 on a thirty-second timer. The crew still thinks
-  it was terrorists.
-- 2026-11-01 (seen it, sure): At Plaza after Aris was taken, Akane and I
-  worked out that Rio had phoned only Neru because she knew Neru would push
-  back. Akane was the only one of us who'd even heard of Zero-Four.
-- 2026-11-01 (seen it, sure): After Neru's party, she made Toki snacks and
-  offered her Frenzy MAX. ...I'll admit, I was curious about that drink.
-
 ## Open threads
 
 - Our maid uniforms in the locker on the Golden Fleece. She didn't promise to

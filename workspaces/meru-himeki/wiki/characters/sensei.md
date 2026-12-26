@@ -33,23 +33,6 @@ of Volume 22, shoved a towel into my hands when I forgot to wash, and even
 offered Yakumo an interview to save my pen. Yeah, I'm not forgetting that
 anytime soon.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): Sensei bought me a high-end tablet pen with a
-  pile of spare nibs thrown in free, the kind of gear we only hear rumors about
-  in Red Winter. They claimed it's just natural for a teacher to help a
-  student. Nonsense! I owe them a proper portrait for it.
-- 2026-11-01 (seen it, sure): They took me out of Red Winter to help me write a
-  heroine's feelings: mall, amusement park, cafe. Then at the end they called
-  it a date, and I ran straight into a pole.
-- 2026-11-01 (told by Sensei, sure): When I asked what teachers like as gifts,
-  they said all they want is for students to get along. Total dodge.
-- 2026-11-01 (seen it, think so): Saying "you're treating me like a child"
-  works on them every single time. Got my way twice with it already. Heeheehee.
-- 2026-11-01 (seen it, sure): They know about my real-people sketches, my deal
-  with Nodoka, and my contract with Yakumo because they were standing right
-  there for all three.
-
 ## Open threads
 
 - Sensei still hasn't taken proper responsibility for changing me. One warning

@@ -15,6 +15,3 @@ Then the climax went completely off-script: Sensei refused to stay down, Nagusa 
 - 2026-11-01 (always known, sure): I specifically wrote "Hyakkiyako will burn" at the bottom of my letter, and that sneaky Niya skipped it when reading aloud!
 - 2026-11-01 (always known, sure): My precious Phantom Records went up in flames right there on the stage.
 - 2026-11-01 (always known, sure): Miss Kokuriko comforted me afterward saying every seed had been planted and next time we'd compose the ending ourselves.
-- 2026-11-01 (seen it, sure): Nagusa spun a dramatic tale to Kikyou, Renge, Sensei, and the Etiquette Training Society trio claiming Miss Kokuriko turned Ayame into a Phantom Fable and dragged her away - I was right there and knew Ayame went willingly, yet I gladly let Nagusa tell it her way!
-- 2026-11-01 (seen it, sure): Reaching into the spirit realm after Ayame cost Nagusa her right arm, leaving it burning every night - a juicy secret I gleefully announced onstage right in front of Sensei, before she somehow reclaimed it at the Waraku Festival.
-- 2026-11-01 (seen it, sure): My tome broadcasted Nagusa's hidden dread across the entire West District - that she'd always felt like a fraud beside Ayame and fled terrified of being found out.

@@ -1,1 +1,121 @@
-{"size":[798,1527],"eyeline":0.192,"placement":{"":{"centre":0.421,"eyes":0.192,"scale":0.993},"track":{"centre":0.298,"eyes":0.194,"scale":0.991}}}
+{
+  "size": [
+    798,
+    1527
+  ],
+  "eyeline": 0.192,
+  "placement": {
+    "": {
+      "centre": 0.421,
+      "eyes": 0.192,
+      "scale": 0.993,
+      "sticker": [
+        137,
+        98,
+        398
+      ]
+    },
+    "track": {
+      "centre": 0.298,
+      "eyes": 0.194,
+      "scale": 0.991,
+      "sticker": [
+        -9,
+        115,
+        356
+      ]
+    }
+  },
+  "patches": {
+    "content": {
+      "on": "content"
+    },
+    "happy": {
+      "on": "content",
+      "at": [
+        240,
+        240
+      ]
+    },
+    "flustered": {
+      "on": "content",
+      "at": [
+        248,
+        240
+      ]
+    },
+    "laughing": {
+      "on": "content",
+      "at": [
+        264,
+        296
+      ]
+    },
+    "surprised": {
+      "on": "content",
+      "at": [
+        240,
+        240
+      ]
+    },
+    "wink": {
+      "on": "content",
+      "at": [
+        240,
+        240
+      ]
+    },
+    "worried": {
+      "on": "content",
+      "at": [
+        240,
+        240
+      ]
+    },
+    "track-content": {
+      "on": "track-content"
+    },
+    "track-happy": {
+      "on": "track-content",
+      "at": [
+        48,
+        272
+      ]
+    },
+    "track-flustered": {
+      "on": "track-content",
+      "at": [
+        48,
+        240
+      ]
+    },
+    "track-laughing": {
+      "on": "track-content",
+      "at": [
+        56,
+        240
+      ]
+    },
+    "track-surprised": {
+      "on": "track-content",
+      "at": [
+        48,
+        240
+      ]
+    },
+    "track-wink": {
+      "on": "track-content",
+      "at": [
+        48,
+        280
+      ]
+    },
+    "track-worried": {
+      "on": "track-content",
+      "at": [
+        48,
+        240
+      ]
+    }
+  }
+}

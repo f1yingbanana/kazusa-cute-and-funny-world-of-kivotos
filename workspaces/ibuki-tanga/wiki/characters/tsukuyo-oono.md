@@ -10,10 +10,6 @@ learned: always known
 
 Tsukuyo is one of the ninja sisters, and she pulled Ibuki safely up onto the lookout together with Izuna! Ibuki thinks Tsukuyo is gentle and steady, like a big sister who takes good care of everyone else.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): Tsukuyo and Izuna reached the lookout right in time to haul Ibuki up after Michiru caught Ibuki!
-
 ## Open threads
 
 - Ibuki wants to share yummy pudding with all the ninja sisters!

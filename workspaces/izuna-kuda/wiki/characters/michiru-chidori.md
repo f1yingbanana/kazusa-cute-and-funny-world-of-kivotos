@@ -14,14 +14,6 @@ Izuna was watching Michiruchi long before ever stepping into the clubroom. That 
 
 The scariest stretch was when Dame Tsukuyo left to model. President ordered four bowls of ramen out of habit and had to cancel one, stopped chasing trouble, and muttered that Tsukuyo probably wasn't coming back. Izuna had to act twice as bright for both of them, and finally went straight to my lord so my lord, Niya, and Izuna could hatch a secret plan to bring everyone back together.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): At the New Year fashion show President broke down crying and admitted she'd thought she was holding Tsukuyo back, even though she wanted her to stay. Izuna's taking that secret to the grave!
-- 2026-11-01 (told by michiru-chidori, sure): After the exchange meeting President admitted she'd been scared, so the three of us agreed to put off official recognition. Izuna still doesn't know what exactly scared her.
-- 2026-11-01 (seen it, sure): President thinks pure luck brought her to the New Year show, not knowing Izuna cooked up that "ninja event" with my lord and Niya. Some secrets a ninja has to keep!
-- 2026-11-01 (seen it, sure): After the Waraku Festival she said she likes the three of us way better as our normal selves than with that crazy super speed, and Izuna couldn't agree more.
-- 2026-11-01 (seen it, sure): As a third-year she remembers a bit about how the Hyakkaryouran used to be, which is why Niya trusted her with the snowfield mission.
-
 ## Open threads
 
 - Reaching a hundred subscribers and getting the club officially recognized! Izuna's ready to help however she can.

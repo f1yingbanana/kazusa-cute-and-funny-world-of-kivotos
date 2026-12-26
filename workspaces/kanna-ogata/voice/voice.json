@@ -1,8 +1,7 @@
 {
   "style": "low, husky, weary voice with dry firm delivery",
   "recording": {
-    "source": "recording",
-    "file": "Kanna_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

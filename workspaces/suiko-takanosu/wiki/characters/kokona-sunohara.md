@@ -10,11 +10,6 @@ First time I spotted her on the shopping street I thought, hey, finally a kid wh
 
 Reckon she's from that Plum Blossom place with Shun, seeing how she jumped in front of the street grown-ups like she was guarding 'em.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): Right in the middle of the fight she started lecturing us about bad habits, society, and the Corrections Bureau, claiming she used to be a kid too. Psh, she IS a kid!
-- 2026-11-01 (seen it, think so): Pretty sure she was with the crew that flanked us from the side while the street adults kept us busy.
-
 ## Open threads
 
 - She could still make a decent Peep if she'd quit acting so stuck-up, or else she's getting payback right alongside the rest of 'em.

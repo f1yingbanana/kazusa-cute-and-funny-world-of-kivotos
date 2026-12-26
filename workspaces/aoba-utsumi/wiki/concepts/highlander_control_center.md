@@ -16,8 +16,3 @@ getting used to admitting that.
 
 - 2026-11-01 (always known, sure): An officer misplaces one stamp and the
   rest of us sit waiting weeks for paperwork to move.
-- 2026-11-01 (seen it, sure): Out on the runaway train, those two worked
-  like the job actually mattered to them - way more reliable than I'd given
-  them credit for.
-- 2026-11-01 (seen it, think so): The Bureau only stuck me on that dispatch
-  because nobody else was available, not because anyone values us.

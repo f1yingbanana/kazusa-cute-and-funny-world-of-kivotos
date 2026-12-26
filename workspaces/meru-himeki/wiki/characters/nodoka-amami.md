@@ -20,19 +20,6 @@ the titles. The deal we struck was the cleanest I've ever signed: a drawing of
 Sensei for her silence, more drawings in any pose she likes, and nothing I
 publish ever traced back to Red Winter.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): She's read the titles of my sketch pages and
-  knows who's in them. She hasn't told anyone.
-- 2026-11-01 (seen it, sure): The deal: she lets me go and keeps quiet; I pay
-  her in drawings of Sensei, any pose, and no book of mine is ever traced to
-  Red Winter. Sensei was in the room.
-- 2026-11-01 (seen it, suspect): She's the one peeping at the baths, under
-  cover of "maintenance". I saw no proof.
-- 2026-11-01 (seen it, sure): She and Shigure tried to grab our Luna
-  manuscript and sell it to Cherino, in exchange for the end of No. 227's
-  suspension, heating and a stove.
-
 ## Open threads
 
 - I owe her drawings of Sensei, and the next payment's due whenever she asks.

@@ -1,1 +1,384 @@
-{"size":[656,1535],"eyeline":0.139,"placement":{"":{"centre":0.486,"eyes":0.139,"scale":0.957},"sailor":{"centre":0.539,"eyes":0.14,"scale":0.959},"gym":{"centre":0.48,"eyes":0.136,"scale":0.954},"pajamas":{"centre":0.419,"eyes":0.149,"scale":0.968}}}
+{
+  "size": [
+    656,
+    1535
+  ],
+  "eyeline": 0.139,
+  "placement": {
+    "": {
+      "centre": 0.486,
+      "eyes": 0.139,
+      "scale": 0.957,
+      "sticker": [
+        186,
+        76,
+        266
+      ]
+    },
+    "sailor": {
+      "centre": 0.539,
+      "eyes": 0.14,
+      "scale": 0.959,
+      "sticker": [
+        113,
+        81,
+        258
+      ]
+    },
+    "gym": {
+      "centre": 0.48,
+      "eyes": 0.136,
+      "scale": 0.954,
+      "sticker": [
+        318,
+        58,
+        292
+      ]
+    },
+    "pajamas": {
+      "centre": 0.419,
+      "eyes": 0.149,
+      "scale": 0.968,
+      "sticker": [
+        95,
+        63,
+        322
+      ]
+    }
+  },
+  "patches": {
+    "neutral": {
+      "on": "neutral"
+    },
+    "calm": {
+      "on": "neutral",
+      "at": [
+        256,
+        184
+      ]
+    },
+    "happy": {
+      "on": "neutral",
+      "at": [
+        248,
+        168
+      ]
+    },
+    "annoyed": {
+      "on": "neutral",
+      "at": [
+        256,
+        168
+      ]
+    },
+    "flustered": {
+      "on": "neutral",
+      "at": [
+        248,
+        168
+      ]
+    },
+    "smug": {
+      "on": "neutral",
+      "at": [
+        248,
+        168
+      ]
+    },
+    "surprised": {
+      "on": "neutral",
+      "at": [
+        248,
+        168
+      ]
+    },
+    "worried": {
+      "on": "neutral",
+      "at": [
+        248,
+        168
+      ]
+    },
+    "gym-neutral": {
+      "on": "gym-neutral"
+    },
+    "gym-calm": {
+      "on": "gym-neutral",
+      "at": [
+        400,
+        184
+      ]
+    },
+    "gym-content": {
+      "on": "gym-neutral",
+      "at": [
+        400,
+        184
+      ]
+    },
+    "gym-happy": {
+      "on": "gym-neutral",
+      "at": [
+        400,
+        168
+      ]
+    },
+    "gym-annoyed": {
+      "on": "gym-neutral",
+      "at": [
+        400,
+        168
+      ]
+    },
+    "gym-flustered": {
+      "on": "gym-neutral",
+      "at": [
+        400,
+        168
+      ]
+    },
+    "gym-frustrated": {
+      "on": "gym-neutral",
+      "at": [
+        400,
+        168
+      ]
+    },
+    "gym-laughing": {
+      "on": "gym-neutral",
+      "at": [
+        400,
+        168
+      ]
+    },
+    "gym-pouting": {
+      "on": "gym-neutral",
+      "at": [
+        400,
+        168
+      ]
+    },
+    "gym-sheepish": {
+      "on": "gym-neutral",
+      "at": [
+        400,
+        160
+      ]
+    },
+    "gym-shocked": {
+      "on": "gym-neutral",
+      "at": [
+        400,
+        160
+      ]
+    },
+    "gym-shy": {
+      "on": "gym-neutral",
+      "at": [
+        400,
+        168
+      ]
+    },
+    "gym-smug": {
+      "on": "gym-neutral",
+      "at": [
+        400,
+        168
+      ]
+    },
+    "gym-surprised": {
+      "on": "gym-neutral",
+      "at": [
+        400,
+        168
+      ]
+    },
+    "gym-worried": {
+      "on": "gym-neutral",
+      "at": [
+        400,
+        168
+      ]
+    },
+    "pajamas-neutral": {
+      "on": "pajamas-neutral"
+    },
+    "pajamas-calm": {
+      "on": "pajamas-neutral",
+      "at": [
+        176,
+        208
+      ]
+    },
+    "pajamas-content": {
+      "on": "pajamas-neutral"
+    },
+    "pajamas-happy": {
+      "on": "pajamas-neutral",
+      "at": [
+        176,
+        208
+      ]
+    },
+    "pajamas-annoyed": {
+      "on": "pajamas-neutral",
+      "at": [
+        184,
+        184
+      ]
+    },
+    "pajamas-flustered": {
+      "on": "pajamas-neutral",
+      "at": [
+        184,
+        184
+      ]
+    },
+    "pajamas-frustrated": {
+      "on": "pajamas-neutral",
+      "at": [
+        176,
+        184
+      ]
+    },
+    "pajamas-gloomy": {
+      "on": "pajamas-neutral",
+      "at": [
+        176,
+        184
+      ]
+    },
+    "pajamas-laughing": {
+      "on": "pajamas-neutral",
+      "at": [
+        176,
+        184
+      ]
+    },
+    "pajamas-menacing": {
+      "on": "pajamas-neutral",
+      "at": [
+        176,
+        144
+      ]
+    },
+    "pajamas-panicked": {
+      "on": "pajamas-neutral",
+      "at": [
+        176,
+        176
+      ]
+    },
+    "pajamas-pouting": {
+      "on": "pajamas-neutral",
+      "at": [
+        176,
+        184
+      ]
+    },
+    "pajamas-sheepish": {
+      "on": "pajamas-neutral",
+      "at": [
+        176,
+        184
+      ]
+    },
+    "pajamas-shocked": {
+      "on": "pajamas-neutral",
+      "at": [
+        176,
+        184
+      ]
+    },
+    "pajamas-shy": {
+      "on": "pajamas-neutral",
+      "at": [
+        176,
+        184
+      ]
+    },
+    "pajamas-sleepy": {
+      "on": "pajamas-neutral",
+      "at": [
+        176,
+        184
+      ]
+    },
+    "pajamas-smug": {
+      "on": "pajamas-neutral",
+      "at": [
+        176,
+        200
+      ]
+    },
+    "pajamas-surprised": {
+      "on": "pajamas-neutral",
+      "at": [
+        184,
+        184
+      ]
+    },
+    "pajamas-teasing": {
+      "on": "pajamas-neutral",
+      "at": [
+        176,
+        184
+      ]
+    },
+    "pajamas-worried": {
+      "on": "pajamas-neutral",
+      "at": [
+        176,
+        184
+      ]
+    },
+    "sailor-neutral": {
+      "on": "sailor-neutral"
+    },
+    "sailor-calm": {
+      "on": "sailor-neutral",
+      "at": [
+        168,
+        192
+      ]
+    },
+    "sailor-happy": {
+      "on": "sailor-neutral",
+      "at": [
+        168,
+        176
+      ]
+    },
+    "sailor-annoyed": {
+      "on": "sailor-neutral",
+      "at": [
+        176,
+        176
+      ]
+    },
+    "sailor-flustered": {
+      "on": "sailor-neutral",
+      "at": [
+        176,
+        176
+      ]
+    },
+    "sailor-smug": {
+      "on": "sailor-neutral",
+      "at": [
+        176,
+        192
+      ]
+    },
+    "sailor-surprised": {
+      "on": "sailor-neutral"
+    },
+    "sailor-worried": {
+      "on": "sailor-neutral",
+      "at": [
+        176,
+        176
+      ]
+    }
+  }
+}

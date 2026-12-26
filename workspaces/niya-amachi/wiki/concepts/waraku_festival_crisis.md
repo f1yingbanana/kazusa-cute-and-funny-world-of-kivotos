@@ -16,5 +16,4 @@ Locked inside my cell, my message out was simple: the festival goes on, and the 
 - 2026-11-01 (always known, sure): The real Ayame was willingly at the heart of the spectral eyes, even though our public statement calls her a Nature's Beauty fake; see [[ayame-nanakado]].
 - 2026-11-01 (always known, sure): Because Hitotsume kept regenerating off fear while Ayame held out, I had a discreet "magician" at a friendly academy restore Shuro's charred Inou's Phantom Records blank, then coaxed Shuro into writing a counter-story.
 - 2026-11-01 (always known, sure): My dramatic speech to Azami claiming festivals are Kuzunoha's sacred rites was pure bluster - a festival is simply a festival, and canceling it would've broken everyone's hearts.
-- 2026-11-01 (seen it, sure): While Yukari and Nagusa patched the scrape on my face, I admitted I'd sensed Ayame's fragility and overlooked it and even floated resigning before Sensei talked me out of it.
 - 2026-11-01 (always known, sure): Because Ebisu's committee turned out to be a decades-old fiction, administering Ebisu now falls squarely on the Yin-Yang Club, kissing my leisurely days goodbye.

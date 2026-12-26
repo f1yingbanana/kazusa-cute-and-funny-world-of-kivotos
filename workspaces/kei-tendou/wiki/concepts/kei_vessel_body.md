@@ -25,11 +25,6 @@ line, and it has no serial number. Nobody makes parts for it.
   mine.
 - 2026-11-01 (always known, sure): When a core activated inside it, I was
   nauseous every time.
-- 2026-11-01 (told by sensei, sure): Sensei suggested lubricant for the
-  joints. It is a cleaning spray. I told Sensei to read the label.
-- 2026-11-01 (my guess, suspect): Nobody knows how long a defected vessel
-  lasts. I would rather find out by living in it than by being careful.
-
 ## Open threads
 
 - A ribbon. To tie my hair back. That is a practical matter.

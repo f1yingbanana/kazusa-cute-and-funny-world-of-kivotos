@@ -13,11 +13,6 @@ The fact that he raised Nonomi-chan is the sole reason I kept it to glaring! He 
 
 At the very end he admitted he couldn't let go of his dream of bringing Nephthys and Abydos back together, apologized, and told us how to reach the Valley and what he knew about Suou after Nonomi told him goodbye. Well... at least he came clean at the finish.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): Nephthys had cut a secret deal with Kaiser, and Kaiser betrayed them at the meeting - he admitted as much.
-- 2026-11-01 (told by nonomi-izayoi, sure): Nephthys's real plan was letting SCHALE and the fund grind each other down so they could swoop in for the cannon.
-
 ## What they think of me
 
 Just a stubborn obstacle standing between him and his young lady. (think so)

@@ -14,16 +14,6 @@ She's a third-year, easily Trinity's sharpest reader of ancient texts, and she c
 
 She's quietly hilarious too, in a bone-dry, pessimistic way nobody gives her enough credit for - once she even offered me her sincere condolences for getting stuck helping someone like her.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): That cake errand was payback for dumping an impossible restoration on her even though she hates sweets, so next time I'm bringing an iced Americano. We met the night of the ceremony, and she welcomes visits now; see [[old_cathedral_scripture_ceremony]].
-- 2026-11-01 (seen it, sure): She tried giving me the only key to the Old Library so I could let myself in anytime, and I handed it right back since it's her home. Now I text ahead before coming over, and she scrambles to tidy up before swearing up and down she didn't.
-- 2026-11-01 (seen it, sure): She pitched being "pen pals" inside a tome the size of a paving stone; it sits in the Old Library now as our shared guest book where we trade notes on what we've read, and she actually cried when I picked that one specifically.
-- 2026-11-01 (seen it, sure): I kept her company one afternoon while she translated scripts nobody else can read until she finished and conked out at her table, so I draped a blanket over her and locked up on my way out. She mentioned having certain expectations of me she can't quite put into words yet, promising to tell me when she's ready.
-- 2026-11-01 (seen it, sure): Out on the ruin island she told me to scold her whenever she goes too far, so I did once over how she treated Hinata, and she promised to try being kinder. She also hid down at the far end of the beach before showing me a little cafe she'd built out in the forest - I'm the only person who knows where it is.
-- 2026-11-01 (seen it, sure): She stood off the Justice Task Force at the Old Library door with her rifle over those Red Winter books until Shimiko shut her down with a single sentence - Shimiko's about the only person Ui's genuinely a little scared of.
-- 2026-11-01 (seen it, sure): I phoned her from Arius and she blew up over being treated like a walking encyclopedia, then turned right around and handed us the committee's banned files on Porta Pacis along with the sharpest theory anyone had about the trumpets. I tried paying her back in coffee coupons, which Shimiko immediately vetoed.
-
 ## What worries me
 
 She practically lives inside that library - sleeping on a cot, living off whatever Shimiko drops by, pulling all-nighters with the shutters bolted. She's still convinced the Sisterhood sends Hinata to spy on her and the Tea Party is itching to seize her shelves, and whenever panic sets in she reaches straight for her rifle. I just want her to have a few more people she lets past the door, and a few less reasons to barricade it.

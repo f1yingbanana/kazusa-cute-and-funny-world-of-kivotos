@@ -19,7 +19,6 @@ At the end of the day, she's the one person at Valkyrie bold enough to go behind
 - 2026-11-01 (always known, sure): She wrote my name onto the water park lifeguard roster while I was away and the sheet was sitting on my desk; by the time I confronted her and she admitted she wanted me to rest, the approval and budget were already locked in.
 - 2026-11-01 (always known, sure): She dug through my enrollment file on a slow day, saw Public Safety was my first choice, and pitched the lifeguard assignment as a second shot at it.
 - 2026-11-01 (always known, sure): Afterward she passed out free water-park wristbands as a reward while nursing a cold; I told her I wasn't interested.
-- 2026-11-01 (told by kirino-nakatsukasa, think so): While I was out, she ordered the whole bureau to swim two hundred laps in the training pool and invented omens to dodge it herself, so the officers threw her in. Serves her right.
 - 2026-11-01 (always known, sure): She loves gyudon and tonkotsu ramen buried under way too much garlic.
 
 ## Open threads

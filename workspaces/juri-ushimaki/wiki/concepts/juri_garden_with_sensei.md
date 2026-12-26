@@ -13,7 +13,6 @@ Then Sensei called me incredible! Flustered me completely - I shoved a hat, arm 
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): Sensei noticed my face was red and asked if it was the heat. Told them yep, totally the heat!
 - 2026-11-01 (always known, sure): On a hotter weekend later it was so sweltering I apologized for the weather itself, ran off flustered, and promised we'd pick a cooler day for gardening!
 - 2026-11-01 (always known, suspect): Pretty sure the heat wasn't the whole reason my face felt like that...
 

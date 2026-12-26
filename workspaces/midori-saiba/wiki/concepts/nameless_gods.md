@@ -8,5 +8,4 @@ I don't understand all the ancient theory behind the Nameless Gods the way Rio a
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): Rio laid it all out in our club room, and I saw Key reveal herself firsthand at the top of Eridu's tower.
 - 2026-11-01 (always known, sure): To everyone else at Millennium, Aris and Kei are just ordinary students, and we're keeping it that way.

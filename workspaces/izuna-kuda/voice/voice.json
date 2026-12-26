@@ -1,8 +1,7 @@
 {
   "style": "extremely high-pitched voice, far higher than normal, brisk, excitable voice with chirpy bursts",
   "recording": {
-    "source": "recording",
-    "file": "Izuna_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

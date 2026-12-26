@@ -15,9 +15,6 @@ Back when Beatrice mocked my passion and threatened to walk out with her estate,
 ## Notes
 
 - 2026-11-01 (always known, sure): He had the Kaiser Group excavate the Abydos Desert hunting for a physical Ark, and gracefully conceded the miscalculation once Golconde proved it was a phenomenon rather than an object.
-- 2026-11-01 (seen it, sure): He insisted Beatrice's "estate" in Arius was indispensable to the overall plan, overruling my protests over her barbarism.
-- 2026-11-01 (seen it, sure): Whenever disaster strikes and he lets out that low "heehee", it means he's quietly delighted by the phenomenon unfolding in front of him.
-
 ## Open threads
 
 - I asked what enterprise he plans to chase next and got only a chuckle in reply, so I'm still waiting for both an answer and his summons.

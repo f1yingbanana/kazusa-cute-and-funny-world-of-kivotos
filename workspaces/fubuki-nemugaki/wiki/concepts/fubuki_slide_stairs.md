@@ -10,7 +10,3 @@ froze completely solid. Luckily Kirino was visibly terrified of the drop too,
 so nobody noticed me sweating, and I swapped Kanna in when it actually
 mattered. Honestly, Mechagator was less scary than those stairs. Never
 climbing them again - if anyone asks, it's the heat.
-
-## Notes
-
-- 2026-11-01 (seen it, sure): Still haven't breathed a word about it to Kirino.

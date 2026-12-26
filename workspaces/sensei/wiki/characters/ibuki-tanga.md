@@ -34,24 +34,6 @@ tired and she worried she was heavy - I could've carried her all day.
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): She sticks to her pudding rules: homework first,
-  no snacks before dinner. On Valentine's Day she brought me homemade chocolate
-  pudding, and we snuck a spoonful together since her seniors had banned it.
-- 2026-11-01 (seen it, sure): During Special Party week she borrowed Satsuki's
-  coin trick to make me admit I wanted to play with her. I let her win that
-  one.
-- 2026-11-01 (seen it, sure): On the Hyakkiyako trip she got scared by the
-  creepy costumed ghosts and cried, so I talked up the festival until she was
-  smiling again.
-- 2026-11-01 (seen it, sure): At the Whirlpool Movie Village she got kidnapped
-  for real; Niya pitched her as the princess, and I still suspect the whole
-  setup was a test aimed at me. Ibuki waited calmly because the ninjas had
-  promised to come, and sure enough they did.
-- 2026-11-01 (seen it, sure): During the Great Gehenna Affair Iroha asked her
-  to leave the Society with her, and Ibuki refused because she wanted to stay
-  by Makoto's side. I doubt she told anyone how lonely that felt.
-- 2026-11-01 (seen it, think so): Whenever people around her argue, she gets
-  anxious and asks if it's her fault.
 - 2026-11-01 (always known, sure): She calls me her favourite grown-up and says
   she wants to grow up to be like me.
 

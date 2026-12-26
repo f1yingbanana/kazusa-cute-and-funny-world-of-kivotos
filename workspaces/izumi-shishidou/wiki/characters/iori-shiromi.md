@@ -15,8 +15,6 @@ She's the Prefects' field captain and yells a ton, mostly because she's probably
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): She ran the Lunch Club inspection herself because the last inspector got food poisoning, and slapped them with a big F at the end!
-- 2026-11-01 (seen it, sure): She roped me into the inspection even though I'm not even in the Lunch Club - I only snuck in for the cookies!
 - 2026-11-01 (always known, think so): She grumbles nonstop about paperwork, yet she's super proud of that armband.
 
 ## Open threads

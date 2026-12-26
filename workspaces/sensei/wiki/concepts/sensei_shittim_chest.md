@@ -21,30 +21,6 @@ the classroom now and trade off my schedule. Running two at once is more
 than the Chest was designed for, which explains why ARONA naps so much. I
 asked them to look out for each other, and mostly they do.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): The Chest protects me the way a halo protects
-  a student: it ate the blast at the treaty signing, blocked Decagrammaton,
-  and filtered out nerve gas that should've dropped me on the spot.
-- 2026-11-01 (seen it, sure): Plana dragged me clear of the gas explosion at
-  SCHALE at some real cost to herself, and brushed it off without saying much.
-- 2026-11-01 (seen it, sure): The Chest has another release, Perez Uzzah,
-  which I triggered against the Underground Dweller; it's run smoother ever
-  since. It also has a monochrome optimisation mode, and it once flew
-  Utnapishtim.
-- 2026-11-01 (told by plana, think so): Plana says the Chest can touch the
-  essence of Kivotos across every world, and any true President would know
-  what it is. The new President had never even heard of it.
-- 2026-11-01 (seen it, sure): The crafting chamber down in the basement
-  answers only to the Chest's keeper, and through it I could reach Sanctum
-  Tower directly.
-- 2026-11-01 (my guess, sure): When something genuinely scares me (sending
-  students into live fire on a hunch, wondering what sort of adult that makes
-  me), ARONA and Plana are the only ones I tell, and they read it off my face
-  anyway.
-- 2026-11-01 (seen it, sure): Once I asked ARONA about Gematria, and when
-  she asked why, I said "nothing". She knew better immediately.
-
 ## Open threads
 
 - Why ARONA was waiting for me, and how I already knew the password.

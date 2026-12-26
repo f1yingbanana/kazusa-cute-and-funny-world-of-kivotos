@@ -10,5 +10,4 @@ What actually saved me was a club rule: a student can't leave her club without h
 
 ## Notes
 
-- 2026-11-01 (told by sensei, think so): Somebody over at Trinity - Seia - figured out the Arius mess ran on the treaty the exact same way Black Suit's ran on my contract, and snapped the moment it was voided. Contracts and commandments hold Kivotos together, she said.
 - 2026-11-01 (always known, sure): Promises are the other half of it. Pinky-promised Yume I'd look after our juniors, and that's one promise I'm keeping.

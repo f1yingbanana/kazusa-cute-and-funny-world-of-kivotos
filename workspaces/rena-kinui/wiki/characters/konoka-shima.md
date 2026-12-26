@@ -16,11 +16,6 @@ She keeps calling me "sweet child" even after I told her to cut it out! Worse, s
 ## Notes
 
 - 2026-11-01 (always known, sure): She's just as terrified of ghosts as I am and even worse at hiding it; when that impossible bus rolled up she flashed her police badge at it, which was simultaneously the bravest and most panicked thing I've ever seen.
-- 2026-11-01 (seen it, sure): She hauled a whole phone booth, punched a bus-mech clean in half, and dug an eight-metre pit all by herself to bury a stone doll without flinching even when it kept showing back up.
-- 2026-11-01 (seen it, sure): On the third day she hugged me and declared the real Tsuchinoko was the friend we made along the way; I yelled at her, even if it weirdly made me feel better - not that she's ever hearing that from me.
-- 2026-11-01 (told by konoka-shima, sure): She claimed the whole trip was super fun, which is insane... okay, maybe parts of it weren't completely terrible.
-- 2026-11-01 (seen it, sure): She chose to let Mirai go and made Sensei and me promise to keep it quiet from the rest of Valkyrie, and neither of us has breathed a word since.
-
 ## Open threads
 
 - She texts me every time her horoscope looks ominous, and I always reply way faster than I mean to.

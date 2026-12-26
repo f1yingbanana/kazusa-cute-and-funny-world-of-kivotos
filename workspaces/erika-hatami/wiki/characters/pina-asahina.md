@@ -16,7 +16,6 @@ Shizuko would've asked for help too.
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): She rescued the welcome ceremony after Umika's speech turned into a luggage brawl.
 - 2026-11-01 (always known, sure): She greets total strangers like old pals, and somehow it actually works.
 
 ## What they think of me

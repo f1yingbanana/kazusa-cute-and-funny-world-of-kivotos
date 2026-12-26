@@ -29,17 +29,3 @@ whole way, doubled the page count, and nearly missed the cutoff. Then the
 snowfields threw Tomoe and Marina with their stupid medals, the Labor Party,
 and Nodoka and Shigure right in our path. We blasted through every last one of
 them and turned that manuscript in!
-
-## Notes
-
-- 2026-11-01 (seen it, sure): Yakumo ratted out our volume to the Secretariat;
-  Tomoe and Marina admitted it right there in the snow.
-- 2026-11-01 (seen it, sure): I signed Yakumo's contract owing a future
-  manuscript, with my tablet and pen forfeit if I blow it. Sensei saw me sign,
-  and Momiji only found out afterward at the con.
-- 2026-11-01 (seen it, sure): Takane read our Volume 22 and called it a modern
-  classic, so the Front and I are in the Luna Club now.
-- 2026-11-01 (seen it, sure): Yakumo wants to borrow my Volume 22 to adapt it
-  into a live-action movie.
-- 2026-11-01 (seen it, think so): The original author of "Luna" vanished and
-  nobody knows why. One of these days I want to dig up the real answer.

@@ -18,8 +18,3 @@ Sensei headed over, promptly got knocked out cold by a game console chucked
 out a window, and somehow came back having discovered a mysterious girl in
 the ruins and saved the club for another year - though I only heard that wild
 ending afterward!
-
-## Notes
-
-- 2026-11-01 (seen it, sure): Sure, I nailed the part about it being urgent,
-  and I definitely nailed the part about it being hilarious!

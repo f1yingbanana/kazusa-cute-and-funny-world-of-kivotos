@@ -22,4 +22,3 @@ Then came the disguised "volunteers," the trumpets I couldn't hear, the angels, 
 - 2026-11-01 (always known, think so): Over pecan pie Atsuko hinted that somebody on the council secretly wants new, cuter uniforms, without letting slip who.
 - 2026-11-01 (always known, sure): Plenty of my juniors still bristle at owing Trinity and Gehenna for patching us up, and honestly I'm no different, which is why I told Serina I need time.
 - 2026-11-01 (always known, sure): Arius students now take exams in old Trinity school buildings lent out by the Tea Party, where I landed rank five out of ten.
-- 2026-12-01 (told by atsuko-hakari, sure): Down in the archive Atsuko told me I was the Trumpeting Angel, unconsciously raising the angels from Arius's piled-up grief and rage before banishing Maia kept me from finishing, until I became a third angel absorbing the rest. Only the Squad, Maia, and Sensei were down there to hear it.

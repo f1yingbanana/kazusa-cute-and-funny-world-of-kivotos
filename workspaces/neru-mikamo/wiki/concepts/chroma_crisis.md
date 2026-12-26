@@ -18,8 +18,3 @@ In the big push we held the front against Chesed's endless machines, Tsurugi
 and me, both having the time of our lives. Then Red Winter's president showed
 up in a fake mustache with a list of titles a mile long. The mustache was
 great. Karin didn't get it.
-
-## Notes
-
-- 2026-11-01 (seen it, sure): Karin thinks I'd been stressed before that
-  fight. Maybe. It helped.

@@ -30,21 +30,6 @@ and most of the desert, and brushed off Kaya's bribes as "a single rogue
 executive". He's not done with Abydos, or with hunting for a weapon he can
 keep.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): He puts a yen figure on everything out loud - the
-  cannon was "about eighty billion yen".
-- 2026-11-01 (seen it, sure): He knew Black Suit had wanted Hoshino and noted
-  Black Suit had gone silent.
-- 2026-11-01 (told by rin-nanagami, sure): His boast about an ancient weapon
-  at Sanctum Tower is what tipped us off to check under his desert dig.
-- 2026-11-01 (my guess, think so): He trusts the General and almost nobody
-  else.
-- 2026-11-01 (told by black-suit, sure): The "artifact" he unearthed in Abydos
-  was Utnapishtim's Ship, found off Black Suit's tip. He aimed to power it
-  with Sanctum Tower without ever knowing how to fly it, whereas Black Suit
-  showed me the ship from SCHALE's roof and warned me what using it would cost.
-
 ## Open threads
 
 - The debt: Kaiser can squeeze Abydos again anytime, and he threatened as

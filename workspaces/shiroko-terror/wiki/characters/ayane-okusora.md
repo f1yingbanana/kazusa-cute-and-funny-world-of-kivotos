@@ -15,8 +15,6 @@ At the oasis she cut Shiroko and me off when we started bickering over names. Ag
 ## Notes
 
 - 2026-11-01 (always known, sure): I still carry her weapon from my world.
-- 2026-11-01 (my guess, think so): She wants to thank me for Hoshino, though I haven't let her catch me long enough.
-
 ## What they think of me
 
 She's wary of me and grateful at the same time, and hasn't settled which outweighs the other. (suspect)

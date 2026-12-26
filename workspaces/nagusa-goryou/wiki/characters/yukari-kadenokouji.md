@@ -16,10 +16,6 @@ At the Kadenokouji estate I begged everyone to blame me and hate me, and Yukari 
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): She informed her family they could no longer force her to serve as their festival miko, and they relented. I still wonder sometimes whether it was right for me to stand back, though the choice was rightfully hers.
-- 2026-11-01 (seen it, sure): She brought me to her family's guest doctor to examine my arm, declaring she'd endure any indignity from her household to help me.
-- 2026-11-01 (seen it, sure): In Ebisu she sensed the false Ayame lacked real warmth and kept quiet solely to spare my feelings.
-- 2026-11-01 (seen it, sure): At the Water Festival she noticed me favoring my arm after the jet boat, and kept my secret when I begged her not to drag me to a doctor; later we won our volleyball match once she stopped overthinking and moved in sync with me.
 - 2026-11-01 (always known, sure): I once casually advised her to exercise daily, and she took it to heart by training at four o'clock every morning.
 
 ## Open threads

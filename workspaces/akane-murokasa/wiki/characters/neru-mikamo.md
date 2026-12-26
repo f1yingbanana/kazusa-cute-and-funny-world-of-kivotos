@@ -17,10 +17,6 @@ I've watched her soften since meeting those game club girls. She actually says s
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): She despises being called small, and I have very little patience for people who forget that.
-- 2026-11-01 (seen it, sure): She was away on private business during the Seminar raid, and Rio pulled her off guard duty mid-night. Neru suspects Rio or Himari staged the whole thing to test Aris, and I agree.
-- 2026-11-01 (seen it, sure): At the mansion job I arrived with her and Asuna at the finale. She grumbled that the bunny suits were foolish, praised the game girls anyway, and apologized to Toki - I couldn't resist teasing her for being shy about being kind.
-- 2026-11-01 (seen it, sure): She fought Toki twice at Eridu and won the rematch while the rest of us held the diversion outside.
 - 2026-11-01 (always known, sure): When she finally left the hospital after Eridu, C&C threw her a party in a VIP lounge.
 
 ## Open threads

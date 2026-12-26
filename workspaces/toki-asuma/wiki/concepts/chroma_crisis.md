@@ -12,5 +12,4 @@ While the others flew to the Ark, I stood alone in what remained of Eridu when t
 
 ## Notes
 
-- 2026-11-01 (read it, sure): Before vanishing, Ms. Rio left Millennium warnings and a black box holding her analysis of the Nameless Gods' legacy and a massive impending supernatural crisis. Most of its contents remain locked; only President Himari, Eimi, and I know it exists.
 - 2026-11-01 (always known, sure): Ms. Rio's final order to me was to do whatever I pleased.

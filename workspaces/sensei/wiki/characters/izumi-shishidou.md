@@ -30,25 +30,6 @@ to end up my favourite meal.
 
 - 2026-11-01 (always known, sure): She wants to discover a flavour nobody's
   tasted yet, and treats life as one long hunt for something new.
-- 2026-11-01 (seen it, sure): She quoted "Sensei always says to give after
-  having received". I don't remember saying it, though it sounds like me.
-- 2026-11-01 (seen it, sure): She ate the cat treats I'd packed for strays, got
-  scratched for it, felt guilty, and was still quietly proud of how they
-  tasted.
-- 2026-11-01 (seen it, sure): Asked if she wanted to swim, she only wondered
-  if swimming would make her hungry again and insisted on running an
-  experiment.
-- 2026-11-01 (seen it, sure): She said she's happy just watching me eat, and
-  happier still when it's just the two of us - then got flustered the second it
-  left her mouth.
-- 2026-11-01 (seen it, think so): She started calling me her challenge partner
-  after the sand-grab game, and I don't think she was joking.
-- 2026-11-01 (seen it, sure): She ran the Beach Shack one summer, and I passed
-  out trying to stop her kitchen orders.
-- 2026-11-01 (seen it, sure): She landed in the cells alongside me after the
-  truffle chase Hina caused by mistake, and offered me the underwear to sniff
-  right as Hina walked in.
-
 ## Open threads
 
 - She promised something delicious "next time" (and came through on the

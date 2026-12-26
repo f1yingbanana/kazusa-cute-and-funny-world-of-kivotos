@@ -15,8 +15,6 @@ She also maintains directories of every club in Hyakkiyako, and I'm certain if I
 ## Notes
 
 - 2026-11-01 (always known, sure): Her president is Niya, which explains half the morning knocking.
-- 2026-11-01 (told by kaede-isami, think so): Following Gehenna's field trip, she and Niya supervised the Mouryo's volunteer cleanup hours.
-
 ## What they think of me
 
 She probably suspects I drew the easier club president to look after - and honestly she might have a point, though I'd never trade Tsubaki for anyone. (think so)

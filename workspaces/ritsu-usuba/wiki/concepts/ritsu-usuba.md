@@ -16,4 +16,3 @@ As for the other academies, I don't know much yet, though I'd love to explore th
 
 - 2026-11-01 (always known, sure): I can carry a LOT, and the off-cut marble pile up at the quarry is totally free!
 - 2026-11-01 (always known, sure): The Assembly assigns dorm rooms with zero appeals, and I lucked out big time getting Room 402.
-- 2026-11-01 (learned it myself, think so): Approved outings with Sensei are the only trips outside where I don't have to invent a marble excuse!

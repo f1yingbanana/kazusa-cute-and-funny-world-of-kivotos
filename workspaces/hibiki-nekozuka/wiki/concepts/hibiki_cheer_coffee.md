@@ -16,7 +16,3 @@ Offered to build a high-pressure flavor-concentration rig first; Sensei said
 normal coffee was plenty. Brewed the best non-optimized cup of coffee Sensei's
 ever going to taste. For the record, that rumor about Sensei staying late
 alone with a student in a cheerleader uniform wasn't my fault.
-
-## Notes
-
-- 2026-11-01 (seen it, sure): It's the prototype cheer uniform I sewed for field day.

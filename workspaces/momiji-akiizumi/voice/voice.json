@@ -1,8 +1,7 @@
 {
   "style": "high, light, airy voice with earnest eager energy",
   "recording": {
-    "source": "recording",
-    "file": "Momiji_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

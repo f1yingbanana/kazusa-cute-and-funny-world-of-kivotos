@@ -15,13 +15,6 @@ genuinely earnest. I have seldom felt so immediately at ease with a stranger.
 Word has it she once set a building ablaze over overdue books, and frankly, I
 do not doubt the rumor for a second.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): She hid Yakumo and me when the Justice Task Force
-  closed in, and even opened fire when they forced their way inside.
-- 2026-11-01 (seen it, sure): She treated me as a fellow devotee of the printed
-  word rather than a peddler.
-
 ## Open threads
 
 - Pay a quiet, civilized return visit to the Old Library with no Task Force

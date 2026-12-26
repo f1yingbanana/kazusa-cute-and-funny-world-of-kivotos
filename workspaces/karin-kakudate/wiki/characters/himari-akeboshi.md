@@ -14,11 +14,6 @@ tower. I doubt that was really her; it makes more sense that someone borrowed
 her name to throw us off. When we found her in Eridu's Quarantine Facility, she
 took over the shutdown right away without a word of thanks.
 
-## Notes
-
-- 2026-11-01 (told, doubt it): Yuuka says Himari warned her about the raid,
-  while the twins say it was a ruse using her name. I can't tell either way.
-
 ## What they think of me
 
 I don't think she's spent any time forming an opinion of me. (doubt it)

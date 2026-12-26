@@ -14,12 +14,3 @@ else. I want an original work of mine on a menu like that. So far my work's
 mostly derivative. Then I said too much, something about a thing stronger than
 a sketchable moment trying to get out of my head, and I fled before I could
 finish the sentence.
-
-## Notes
-
-- 2026-11-01 (seen it, sure): Only Sensei knows I want a collaboration cafe for
-  my own original work.
-- 2026-11-01 (seen it, sure): Sensei knows what figurines are. I didn't see
-  that coming.
-- 2026-11-01 (seen it, think so): I don't know what I was about to say about
-  the new thing in my head. I'd rather keep not knowing.

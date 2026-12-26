@@ -14,8 +14,6 @@ Chiaki laughs a whole bunch, and Ibuki laughs right along with her. She has more
 
 ## Notes
 
-- 2026-11-01 (told by sensei, think so): During the weird time Chiaki looked sad about how much the Society had changed, and carried word to the underclassmen that war was getting close.
-- 2026-11-01 (seen it, sure): At the beach Chiaki snapped tons of photos of Ibuki, so Ibuki got lots of pictures too!
 - 2026-11-01 (always known, sure): When Makoto offered Sensei half of Kivotos, Chiaki laughed and filmed the whole thing.
 
 ## Open threads

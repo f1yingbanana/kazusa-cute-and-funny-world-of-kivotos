@@ -1,8 +1,7 @@
 {
   "style": "very high, bright, high, shaky, breathy voice bursting into squeaky excitement",
   "recording": {
-    "source": "recording",
-    "file": "Nodoka_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

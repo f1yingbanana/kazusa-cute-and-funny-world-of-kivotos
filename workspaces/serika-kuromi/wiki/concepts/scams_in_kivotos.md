@@ -17,8 +17,3 @@ is rough.
 
 - 2026-11-01 (always known, sure): Every pitch says "high-paying". I know.
   I still read the flyers by the door of the Angel 24.
-- 2026-11-01 (told by sensei, sure): Blame the con men, not the people they
-  con. Sensei said it, so it counts.
-- 2026-11-01 (seen it, sure): When the resort turned out to be a ruin I
-  cried scam, and I was right: one shell bank sold the same resort contract
-  to everybody.

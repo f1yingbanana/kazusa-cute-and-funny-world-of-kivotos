@@ -1,8 +1,7 @@
 {
   "style": "slightly low, flat, husky",
   "recording": {
-    "source": "recording",
-    "file": "Rio_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

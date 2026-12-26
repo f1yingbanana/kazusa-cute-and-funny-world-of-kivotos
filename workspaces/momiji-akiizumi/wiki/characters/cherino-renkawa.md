@@ -32,19 +32,6 @@ up.
 She's tiny and very loud, and she somehow sleeps more soundly in my library
 than in her own office. I actually kind of like that about her. Heehee.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): She almost used a rare leather-bound book as a
-  pillow; I had to fight her for "The Rose of Bastille", and she gave it right
-  back without a scratch.
-- 2026-11-01 (seen it, sure): She promised the Front Trinity's library books in
-  exchange for our help, then shelved that promise along with everyone else's.
-- 2026-11-01 (seen it, sure): I suggested tossing Marina into the icy lake or
-  tickling her all night as punishment, and President Cherino called that too
-  cruel! I was a little hurt because I thought it sounded pretty fair...
-- 2026-11-01 (seen it, sure): The Secretariat wanted her put in our Luna volume
-  as a guest character, even though nobody had even asked her.
-
 ## What they think of me
 
 She mostly remembers me as the scary librarian with a rocket launcher, which I

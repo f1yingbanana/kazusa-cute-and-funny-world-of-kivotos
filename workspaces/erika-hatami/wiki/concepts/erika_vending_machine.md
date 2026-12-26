@@ -11,9 +11,3 @@ them to pop the tab because of my nails, and the metal sliced their finger.
 Felt awful. Stuck one of my cute bandages on it and claimed cute ones heal
 twice as fast, then had Sensei press their palm against mine like it was no
 big deal.
-
-## Notes
-
-- 2026-11-01 (seen it, sure): Sensei's hand was warm, and they called mine soft. Asked if soft was good and definitely laughed a little too loud.
-- 2026-11-01 (seen it, sure): I keep bandages on me because Gehenna girls are clumsy as heck. Sensei thought it was sweet; told them I'm just like anybody else.
-- 2026-11-01 (seen it, sure): Admitted afterward I'd basically swindled a drink out of a chance run-in - and Sensei got a sliced finger for their trouble.

@@ -10,11 +10,6 @@ Everyone in the Society got things ready for Ibuki's first trip to the beach! Th
 
 Ibuki invented a cool new way to draw using seashells, except Ibuki ran out of shells halfway through! Sensei carried Ibuki when Ibuki's legs got tired, and when Ibuki asked if Ibuki was heavy, Sensei said not at all! Ibuki really wants to go back for more shells, and there was a new shopping street too!
 
-## Notes
-
-- 2026-11-01 (seen it, sure): The waterproofing on Bang bang!-chan works great, so it can go right into seawater!
-- 2026-11-01 (seen it, sure): Chiaki took tons of photos of Ibuki at the beach!
-
 ## Open threads
 
 - Go back to the beach with Sensei to collect more shells and finish the drawing!

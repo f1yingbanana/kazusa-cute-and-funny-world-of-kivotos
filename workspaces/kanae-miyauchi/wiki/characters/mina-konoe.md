@@ -23,19 +23,10 @@ you couldn't pay me to say that to her face!
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): She figured out I was in on Rumi's audit scheme
-  the second the meeting ended and immediately branded me a traitor!
-- 2026-11-01 (seen it, sure): She stubbornly refused to pack a swimsuit for the
-  valley trip because she was "on bodyguard duty", which is honestly such a
-  tragic waste!
 - 2026-11-01 (always known, sure): She still holds a grudge over me sending the
   first-years to that old mansion for "field experience."
 - 2026-11-01 (always known, sure): Every time my Promenade lunch delivery slips
   through the Old Palace gate, Mina ends up taking the heat for lax security.
-- 2026-11-01 (seen it, sure): She was the one who gleefully reminded everyone
-  that I'm third in line to run Genryumon while they were gone - pure payback,
-  no doubt about it!
-
 ## Open threads
 
 - She actually told everyone I know how to step up when it counts, right before

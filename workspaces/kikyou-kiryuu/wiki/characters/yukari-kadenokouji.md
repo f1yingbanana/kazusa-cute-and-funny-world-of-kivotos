@@ -17,10 +17,6 @@ That said, she remains a child who attempts to substitute mouthwash for brushing
 ## Notes
 
 - 2026-11-01 (always known, sure): One ice cream per day, mandatory tooth inspections after meals, tissues kept in my pocket for her nose, and proper layers whenever it turns cold.
-- 2026-11-01 (seen it, sure): In Ebisu she was the only other member who sensed something unnatural about the false Ayame, comparing her to an electric candle, though she stayed silent for Nagusa's sake.
-- 2026-11-01 (seen it, sure): On the jet boat she seized hold of my tail, claiming afterward that it was entirely accidental.
-- 2026-11-01 (seen it, sure): Kokuriko's tome exposed her quiet fear of being a mere placeholder, belonging neither wholly to the Kadenokouji nor wholly to us. She is unequivocally one of us.
-
 ## Open threads
 
 - I owe her a formal, spoken apology. She continues to insist it is unnecessary, and I continue postponing it; both habits need to stop.

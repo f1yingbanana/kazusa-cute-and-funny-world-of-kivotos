@@ -21,16 +21,6 @@ flawlessly - and then the instant I got stuck holding the whole of Genryumon,
 she was suddenly way too busy packing her bags to explain! Heehee... oh, I have
 my suspicions about her!
 
-## Notes
-
-- 2026-11-01 (told by rumi-akeshiro, sure): The Promenade genuinely did buy
-  into a valley resort outside Shanhaijing on the cheap as the launchpad for a
-  new franchise.
-- 2026-11-01 (seen it, sure): She apologized for putting me on the spot and
-  sweet-talked me by saying I was the only officer she could trust with it.
-- 2026-11-01 (my guess, suspect): She totally planned from minute one for me to
-  get stuck running Genryumon while they went on vacation!
-
 ## Open threads
 
 - She owes me big time - at least one free feast, if not a whole week of

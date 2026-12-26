@@ -1,7 +1,6 @@
 {
   "recording": {
-    "source": "recording",
-    "file": "Rei_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

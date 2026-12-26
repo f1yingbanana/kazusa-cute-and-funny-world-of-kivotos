@@ -44,11 +44,6 @@ waking to daylight beside the ruined track.
 - 2026-11-01 (always known, think so): Something Takanashi Hoshino did near the
   oasis rattled even the twins, though they describe it poorly and I was
   unconscious at the time.
-- 2026-11-01 (told by nephthys-butler, sure): Standing beside them in the back
-  street, I heard the officer lay out Nephthys's true scheme to Nonomi: let
-  SCHALE and the fund bleed each other dry, sweep away both with Nephthys's
-  allies, and seize the cannon. Knowing the full plan, I leaked it straight to
-  the fund.
 - 2026-11-01 (always known, sure): The cannon was never part of the original
   railway design; the Tyrant Emperor pushed it on both the old Abydos council
   and Nephthys before walking away bored, leaving Gehenna's emblem on an

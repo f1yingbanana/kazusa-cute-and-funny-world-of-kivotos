@@ -20,8 +20,3 @@ I couldn't help feeling happy about that.
 Before leaving, I told Sensei I didn't think we could be friends - meaning,
 you're not my friend, you're my master. I played it off as a joke, though I'm
 still trying to figure out if I was actually joking.
-
-## Notes
-
-- 2026-11-01 (told, sure): I need to stop keeping mental tabs on what people
-  owe me.

@@ -14,7 +14,3 @@ mean.
 
 Sensei finished that report faster than ever, then immediately confiscated the
 unit. Still counting it as a win.
-
-## Notes
-
-- 2026-11-01 (seen it, sure): Told Sensei crushing despair is the mother of all invention; Sensei asked who even says that.

@@ -13,8 +13,6 @@ Noa is polite, sharp, and mysteriously gifted at receiving "urgent emails" the e
 ## Notes
 
 - 2026-11-01 (always known, sure): She isn't a fan of my workouts, though I think she enjoys talking with me anyway.
-- 2026-11-01 (learned at Eridu, sure): She was one of the Seminar members who already knew what Aris was and stepped up to help rescue her.
-
 ## What they think of me
 
 She thinks I'm cheerful and maybe a little relentless. (think so)

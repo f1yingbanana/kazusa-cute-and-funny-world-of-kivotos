@@ -24,25 +24,6 @@ the shot - though she doesn't remember any of it. At Eridu I hacked nonstop
 while everybody fought, and Engineering bolted my weapon designs onto the
 rebuilt Avant Guard Mk.2 that crashed straight into the tower!
 
-## Notes
-
-- 2026-11-01 (seen it, sure): Aris isn't a normal student. She's AL-1S, a
-  machine dug up from the ruins, and Rio called her the princess of the
-  Nameless Gods. Veritas forged the ID that got her enrolled, so everyone else
-  just thinks she's a regular transfer kid.
-- 2026-11-01 (seen it, sure): Kei was Key, the other mind inside Aris that
-  hijacked Eridu and started building the Ark of Atrahasis. Saw Key show up
-  right at the top of the tower.
-- 2026-11-01 (told by chihiro-kagami, think so): What I heard about the
-  Mirror: Himari-senpai let her own Mirror get confiscated on purpose so it'd be
-  parked in Seminar's storage. Still don't know why, and there's definitely
-  more to it.
-- 2026-11-01 (my guess, suspect): Bet Himari-senpai wanted to test who Aris
-  really was. I blurted out that she "already knew everything," and nobody
-  argued with me!
-- 2026-11-01 (seen it, sure): Spotted a folder called "Key" inside the
-  G.BIBLE that I couldn't crack. It's written in no language from this era.
-
 ## Open threads
 
 - What that Key folder actually says and whether it ties straight back to Aris.

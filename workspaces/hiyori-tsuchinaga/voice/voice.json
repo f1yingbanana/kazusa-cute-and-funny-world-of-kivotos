@@ -1,8 +1,7 @@
 {
   "style": "slightly high, expressive, high, thin, shaky voice with nervous laughs",
   "recording": {
-    "source": "recording",
-    "file": "Hiyori_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

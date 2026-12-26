@@ -15,11 +15,6 @@ The next day I marched into their club room and the Sweets Gang told me she'd se
 ## Notes
 
 - 2026-11-01 (always known, sure): Kazusa used to be Cath Palug in middle school before quitting, and the After-School Sweets Gang was her club backing her up - something Sensei and Suzumi only confirmed after I'd fought her plenty back then and never won.
-- 2026-11-01 (told by natsu-yutori, sure): The Gang told me completely straight-faced that Kazusa sealed Cath Palug and wiped out every thug around, and I haven't had any reason to doubt it!
-- 2026-11-01 (seen it, sure): Rumors are tearing through the outskirts slums that Cath Palug formed the After-School Sweets Gang to reclaim her throne - a mess I set off and can't take back.
-- 2026-11-01 (seen it, sure): Neither the Task Force nor Valkyrie showed up out in the slums that night, since we were deliberately far outside both patrols.
-- 2026-11-01 (my guess, suspect): Street thugs won't drop a rumor like that easily, meaning somebody else is bound to come hunting Kazusa again.
-
 ## Open threads
 
 - Stamping that rumor out - or at least making sure nobody else gets ambushed over it!

@@ -10,5 +10,4 @@ Then Sensei reminded me that I trust my comrades wholeheartedly and scrub the cl
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): The Council members stationed at remote posts look up to some grand version of me I'm terrified of failing to live up to.
 - 2026-11-01 (always known, sure): I trust every last one of my subordinates unconditionally, and to their credit they've marched right behind me in every single coup!

@@ -1,8 +1,7 @@
 {
   "style": "middle-pitched, clear, easygoing voice with relaxed casual flow",
   "recording": {
-    "source": "recording",
-    "file": "Otogi_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

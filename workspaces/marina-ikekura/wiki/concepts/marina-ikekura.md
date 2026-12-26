@@ -12,7 +12,5 @@ Our trip to Shanhaijing taught me a thing or two as well, especially about how t
 
 ## Notes
 
-- 2026-11-01 (my guess, sure): Spies are hiding all over the academy, and the fact that I haven't caught one yet only proves how cunning they are!
 - 2026-11-01 (always known, sure): I hand out sentences to rulebreakers and scrub the washroom floors myself, so I know Red Winter's discipline from both ends.
 - 2026-11-01 (always known, think so): President Cherino's mustache is completely real and stands as the sacred symbol of the Office's authority. I've never doubted it for a second!
-- 2026-11-01 (told by sensei, sure): Sensei corrected me that President Cherino is shorter than I am and in her third year, meaning the Red Bear's printed stats were dead wrong!

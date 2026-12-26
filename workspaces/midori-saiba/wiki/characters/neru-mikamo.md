@@ -14,8 +14,6 @@ Nowadays she drops into our club room to play fighting games on my FlyStation an
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): She showed up at the mansion at the very end with Akane and Asuna, claimed she'd known we were posing as C&C all along, and praised us awkwardly instead of chewing us out.
-- 2026-11-01 (seen it, sure): At the Expo she caught us sneaking around the Exhibition Hall after hours to patch our game and gave us an earful.
 - 2026-11-01 (always known, sure): Everyone at the arcade calls her "the Little Menace," and people keep mistaking Momoi for her.
 
 ## Open threads

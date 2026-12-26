@@ -1,8 +1,7 @@
 {
   "style": "calm, low, flat",
   "recording": {
-    "source": "recording",
-    "file": "Hina_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

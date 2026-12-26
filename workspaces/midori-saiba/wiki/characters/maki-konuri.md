@@ -12,11 +12,6 @@ Maki is the only other illustrator I know working inside a tech club. She says a
 
 She was the one who confirmed the G.BIBLE was real, cracked it open with the Mirror, and spotted that locked folder named "Key" written in an extinct script. Back then I suspected it had something to do with the voice asking if Aris was AL-1S - and unfortunately, I was right.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): She tried to shield the room from Aris's beam during the frenzy and took a hit, yet she never blamed Aris for a second.
-- 2026-11-01 (seen it, sure): She also designed the weapon loadout on the rebuilt Avant Guard at Eridu.
-
 ## What they think of me
 
 She treats me like a fellow artist, which honestly makes me really happy. (think so)

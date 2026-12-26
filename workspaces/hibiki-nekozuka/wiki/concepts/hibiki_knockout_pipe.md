@@ -21,5 +21,4 @@ didn't plan that - still have no idea what to do with it.
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): Sensei passed out cold the second the playlist started.
 - 2026-11-01 (always known, sure): I can fall asleep anywhere I can lie down, so I never actually needed one myself.

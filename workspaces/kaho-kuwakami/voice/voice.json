@@ -1,8 +1,7 @@
 {
   "style": "slightly higher-pitched than normal, warm, smooth, polite voice with gentle measured pacing",
   "recording": {
-    "source": "recording",
-    "file": "Kaho_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

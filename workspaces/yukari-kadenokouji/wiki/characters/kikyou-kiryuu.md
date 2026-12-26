@@ -18,12 +18,6 @@ She still fusses over me endlessly: one ice cream a day, tooth inspections after
 
 - 2026-11-01 (always known, sure): She scolded me thoroughly the very first time I tried to join the council.
 - 2026-11-01 (always known, sure): Her intelligence network uncovered the Yin-Yang Club's secret trip to the Great Snowfield, giving me my starting lead to search for Nagusa.
-- 2026-11-01 (seen it, sure): She can't swim and fears water past her waist; I'd assumed she just disliked beaches until she sank in the obstacle race and we pulled her out, and now she's learning diligently with Renge and Sensei.
-- 2026-11-01 (seen it, sure): On the jet boat I grabbed frantically for support and accidentally seized her tail - I've apologized profusely more than once!
-- 2026-11-01 (seen it, sure): Up in Ebisu she spotted the false Ayame right away (knowing the real one always left rice) and unmasked Azami at the mansion door.
-- 2026-11-01 (my guess, think so): She detests heavy metal and claims loud noises don't bother her, though Renge proved otherwise with a single sudden scream!
-- 2026-11-01 (seen it, sure): Beneath Kokuriko's tome she blamed her own sharp words for breaking the council.
-
 ## Open threads
 
 - I can tell she still feels she owes me a formal apology, even though none is needed; instead I keep inviting her to join our fun, determined that one day she'll say yes without frowning!

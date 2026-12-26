@@ -17,7 +17,3 @@ Ichika-san from the Justice Task Force was the one on duty at the cells that nig
 ## What they think of me
 
 Probably thinks our club is trouble that keeps wandering back onto her shift. (think so)
-
-## Notes
-
-- 2026-11-01 (told by sensei, sure): She told Sensei the Tea Party would probably bury the whole break-in.

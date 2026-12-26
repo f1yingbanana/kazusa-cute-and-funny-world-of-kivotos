@@ -1,8 +1,7 @@
 {
   "style": "very high-pitched voice, much higher than normal, soft, breathy, poised voice with gentle unhurried delivery",
   "recording": {
-    "source": "recording",
-    "file": "Akane_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

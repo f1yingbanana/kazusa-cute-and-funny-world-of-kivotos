@@ -15,10 +15,6 @@ She's a third-year and super quiet right up until there's something huge to eat 
 ## Notes
 
 - 2026-11-01 (always known, sure): Her big thing is satisfaction, which mostly means giant portions - though it still has to look appetizing or she won't eat quite as much.
-- 2026-11-01 (seen it, sure): At the Halo Festival she literally broke the wanko-soba machine while I was the sole survivor of the sea cucumber soda!
-- 2026-11-01 (seen it, sure): She's the one who let me sniff the silk underwear our truffles were wrapped in back in the cell when I was mad about losing them.
-- 2026-11-01 (seen it, sure): On the aquarium night the Justice Task Force caught her and she came back squished flat as a soda can.
-
 ## Open threads
 
 - Still haven't settled who's got the bigger stomach! We totally need an eating contest with a crowd.

@@ -14,14 +14,6 @@ Medal of Effort, plus a second for a starring role, if President Cherino
 appeared in our Luna volume as a guest character. Meru told her the Front fights
 for knowledge, not medals. Then the Secretariat tried force, and we won.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): She and Marina said Yakumo had told the
-  Secretariat about our volume. That's how they knew where to wait.
-- 2026-11-01 (seen it, sure): Tomoe came into the library with President
-  Cherino before the coup, and stayed quiet while the President and I fought
-  over the Rose of Bastille.
-
 ## Open threads
 
 - The medal offer still stands, as far as I know. I'll keep refusing.

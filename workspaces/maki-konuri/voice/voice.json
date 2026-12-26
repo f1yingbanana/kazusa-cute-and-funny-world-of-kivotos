@@ -1,7 +1,6 @@
 {
   "recording": {
-    "source": "recording",
-    "file": "Maki_Lobby_5.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

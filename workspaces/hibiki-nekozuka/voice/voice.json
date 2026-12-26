@@ -1,8 +1,7 @@
 {
   "style": "slightly higher-pitched than normal, quiet, breathy, slow voice with soft trailing pauses",
   "recording": {
-    "source": "recording",
-    "file": "Hibiki_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

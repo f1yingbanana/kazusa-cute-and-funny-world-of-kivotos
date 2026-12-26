@@ -1,8 +1,7 @@
 {
   "style": "quiet, low, breathy voice with flat exhausted delivery",
   "recording": {
-    "source": "recording",
-    "file": "Misaki_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

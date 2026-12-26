@@ -12,13 +12,6 @@ Azami greeted us at the Ebisu way station claiming to be the president and sole 
 
 Because my attention was fixed entirely on the false Ayame, I failed to evaluate Azami until we reached the mansion door. Only there did the pieces align: not a single villager knew this supposed committee president, the shot that downed Shuro proved Shuro no longer carried a tome when we had searched her and found only a notebook, and any genuine Ebisu official would have recognized the Kadenokouji mansion and informed Yukari. When I turned my rifle on her, she dropped the disguise, announced herself as Nature's Beauty's phantom artist, and thoroughly defeated Renge and me. She even remarked that she had known she would like me.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): She was never an Ebisu student; Ebisu's committee disbanded decades ago, and she forged their correspondence with the Yin-Yang Club to lure us to the mansion on Kokuriko's orders. Niya confirmed afterward that no local remembered her.
-- 2026-11-01 (seen it, sure): Her tome, Toutei's Phantom Illustrations, paints with fear to conjure the Ebisu monsters, the false Ayame, and Hitotsume.
-- 2026-11-01 (seen it, sure): She deliberately fed my suspicions about the false Ayame to earn my trust, and I am particularly annoyed that the tactic succeeded.
-- 2026-11-01 (seen it, sure): She had the nerve to address me as "little cat".
-
 ## Open threads
 
 - She escaped after the Waraku Festival, and I intend to settle accounts with her on my own terms.

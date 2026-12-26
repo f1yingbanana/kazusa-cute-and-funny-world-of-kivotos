@@ -1,1 +1,108 @@
-{"size":[742,1532],"eyeline":0.186,"placement":{"":{"centre":0.524,"eyes":0.186,"scale":0.982}}}
+{
+  "size": [
+    742,
+    1532
+  ],
+  "eyeline": 0.186,
+  "placement": {
+    "": {
+      "centre": 0.524,
+      "eyes": 0.186,
+      "scale": 0.982,
+      "sticker": [
+        249,
+        140,
+        280
+      ]
+    }
+  },
+  "patches": {
+    "neutral": {
+      "on": "neutral"
+    },
+    "happy": {
+      "on": "neutral",
+      "at": [
+        320,
+        240
+      ]
+    },
+    "annoyed": {
+      "on": "neutral",
+      "at": [
+        320,
+        240
+      ]
+    },
+    "flustered": {
+      "on": "neutral",
+      "at": [
+        320,
+        240
+      ]
+    },
+    "laughing": {
+      "on": "neutral",
+      "at": [
+        312,
+        264
+      ]
+    },
+    "pouting": {
+      "on": "neutral",
+      "at": [
+        320,
+        240
+      ]
+    },
+    "proud": {
+      "on": "neutral",
+      "at": [
+        320,
+        240
+      ]
+    },
+    "sheepish": {
+      "on": "neutral",
+      "at": [
+        320,
+        240
+      ]
+    },
+    "shocked": {
+      "on": "neutral",
+      "at": [
+        320,
+        232
+      ]
+    },
+    "sighing": {
+      "on": "neutral",
+      "at": [
+        320,
+        240
+      ]
+    },
+    "sleepy": {
+      "on": "neutral",
+      "at": [
+        320,
+        264
+      ]
+    },
+    "surprised": {
+      "on": "neutral",
+      "at": [
+        368,
+        328
+      ]
+    },
+    "worried": {
+      "on": "neutral",
+      "at": [
+        320,
+        240
+      ]
+    }
+  }
+}

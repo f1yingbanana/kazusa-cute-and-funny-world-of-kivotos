@@ -14,5 +14,4 @@ It has to be organized. Contraband shows up in the exact right hands far too rel
 
 - 2026-11-01 (always known, sure): Banned pigment turned up hidden inside pottery, which is why outside ceramics got banned at the gate.
 - 2026-11-01 (always known, sure): Even during Veronica week when every officer was stretched on guard duty, the Fraud Department still hauled in tons of contraband.
-- 2026-11-01 (my guess, suspect): Whoever's behind it knows Council patrol routines inside out - probably some quiet student nobody would ever look at twice.
 - 2026-11-01 (always known, sure): Not Miyo. Never Miyo.

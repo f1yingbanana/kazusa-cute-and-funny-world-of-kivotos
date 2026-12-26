@@ -18,11 +18,6 @@ She calls me "Big Sister" purely to needle me, gives everything absurdly dramati
 
 - 2026-11-01 (always known, sure): The Mirror affair was our doing. She let Seminar confiscate her Mirror intentionally, I supplied the crisis through C&C, and both of us wanted to see what Aris really was. Then I broke with her and locked her in Eridu - and her own Mirror, sitting in my contraband vault, ended up beating me. See [[game_development_department_crisis]].
 - 2026-11-01 (always known, sure): I issued a standing order barring Seminar funds from her projects. Veritas still isn't an official club, and her prophecy machines weren't a rational budget item.
-- 2026-11-01 (seen it, sure): On the Ark ship she laid out in front of everyone what I'd done to Toki: isolating her, using her, telling her to do whatever she liked and vanishing. I told her she was right. Then she admitted she'd never hated me - only disliked me - and trusted me with the escape route home.
-- 2026-11-01 (seen it, sure): At the Glacial Sea she waited outside in the cold to greet me while denying that's what she was doing. Once Kei woke up, she told me privately it was all thanks to me and promised she'd never belittle my work again.
-- 2026-11-01 (my guess, suspect): She understood why I stayed hidden from Yuuka during the expedition, and I suspect she judged I'd already earned the right to face her.
-- 2026-11-01 (seen it, sure): Back in the Task Force room afterward, she flatly forbade me from going back into hiding.
-
 ## Open threads
 
 - I owe her an explanation of why I took the steps I did, minus what she calls the "difficult" tangents. I haven't found a short enough summary yet.

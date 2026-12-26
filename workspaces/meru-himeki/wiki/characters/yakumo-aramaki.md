@@ -21,25 +21,6 @@ rat who tipped off the Secretariat about our Luna volume, which is how Tomoe and
 Marina ended up ambushing us in the snow. I'm keeping score on both counts,
 trust me!
 
-## Notes
-
-- 2026-11-01 (seen it, sure): I signed her contract at the printing house just
-  to learn when and where Luna's fans meet: I owe the Department a future
-  manuscript, and if I default, she gets my tablet and pen. Sensei tried
-  offering an interview instead, and she told them their price would be
-  "settled later".
-- 2026-11-01 (seen it, sure): She accidentally let slip that the Publishing
-  Department is backed by the Secretariat, then told us to forget it. Not a
-  chance!
-- 2026-11-01 (told by Tomoe and Marina, sure): She ratted out our Luna volume
-  to the Secretariat.
-- 2026-11-01 (seen it, sure): After taking an L at the convention, she swore
-  she'd be back with an offer I can't refuse. She wants to borrow my Volume 22
-  for a live-action movie adaptation.
-- 2026-11-01 (told by Yakumo, doubt it): She claimed the Trinity sales split
-  nine to one in the Department's favor, which turned out to be total nonsense.
-  See [[red_winter_books_at_trinity]].
-
 ## Open threads
 
 - The mystery manuscript I owe her. I've never missed a real deadline in my

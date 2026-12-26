@@ -10,6 +10,4 @@ Later Nagusa opened up to Sensei, Kikyou, Renge, and our club about what happene
 
 ## Notes
 
-- 2026-11-01 (told by Nagusa, think so): Kokuriko turned Ayame into a Phantom Fable out in the Great Snowfield and carried her off into the spirit realm.
-- 2026-11-01 (shown by Shuro's tome, sure): Nagusa always felt like an impostor beside Ayame and fled out of fear of being exposed alone.
 - 2026-11-01 (always known, think so): Rumors around town claim Ayame went to meet Kuzunoha or just walked out, though I know what Nagusa actually told us.

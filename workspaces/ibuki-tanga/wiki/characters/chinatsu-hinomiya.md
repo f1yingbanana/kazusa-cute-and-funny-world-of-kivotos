@@ -14,7 +14,6 @@ Ibuki thinks Chinatsu is super brave even though she's quiet. Ibuki really doesn
 
 ## Notes
 
-- 2026-11-01 (told by sensei, think so): During the weird time Chinatsu and Iori went into the main building and fought Makoto-senpai and Hina to bring them back - Chinatsu wanted to bring her old senior back no matter what.
 - 2026-11-01 (always known, sure): Chinatsu's a Prefect, yet she still smiles at Ibuki's bears!
 
 ## Open threads

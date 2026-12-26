@@ -15,10 +15,6 @@ At Outlaw Beach she cut in to tell me to run - and announced straight into an op
 ## Notes
 
 - 2026-11-01 (always known, sure): She unlocked the cells for all seven of us. That secret stays strictly with me.
-- 2026-11-01 (seen it, sure): She sold my girls a plan against the Helmet Gang for their own cash, watched two ambushes flop, and then summoned me. I was her real play from the start.
-- 2026-11-01 (my guess, suspect): She isn't doing any of this out of kindness for me; she simply enjoys playing the board.
-- 2026-11-01 (seen it, sure): She spoke to me and my girls on the radio at the beach, and they heard her plain as day - just as she'd tipped me off on the gathering. That adult standing near the girls who beat me seemed to hear it too.
-
 ## Open threads
 
 - I owe her my freedom, though I haven't decided what price tag comes attached to that debt.

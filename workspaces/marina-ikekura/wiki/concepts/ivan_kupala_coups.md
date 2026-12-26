@@ -14,9 +14,5 @@ I dropped to my knees and confessed everything: the cans, the broken bust, the s
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): I tripped over empty cans in the new building's hallway and smashed the bust, and even though I blamed the Beautification Board for leaving litter around, I've never actually checked who dropped them.
 - 2026-11-01 (always known, sure): The real motive for my coup was sheer terror of being purged, which I confessed straight to President Cherino when she retook the Office and later admitted to Sensei too.
-- 2026-11-01 (seen it, sure): I finally got a taste of presidential power, and discovered it comes with a very soft cushion in a very small chair!
-- 2026-11-01 (seen it, sure): Minori immediately marched the Labor Party against me the moment word got out that I'd taken the chair.
 - 2026-11-01 (always known, sure): President Cherino gave me a month of washroom duty and commented that I did it too well, and I'm still scrubbing tiles before dawn to this day.
-- 2026-11-01 (my guess, suspect): Sometimes I wonder if President Cherino thought my coup was over something else entirely, because she looked strangely calm when I confessed!

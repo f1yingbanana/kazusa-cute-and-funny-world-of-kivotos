@@ -16,7 +16,3 @@ I told Sensei the truth: I joined because the uniform was cute, and stayed
 because I grew fond of it. At first it was just cute; now it means pride in
 serving Millennium. My joining may have come from a misunderstanding, yet I'm
 still grateful for the memories and teammates I've gained since then.
-
-## Notes
-
-- 2026-11-01 (told, sure): Neru, Asuna, and Akane are the reason I stayed.

@@ -1,8 +1,7 @@
 {
   "style": "quiet, soft, flat middle voice with slow, measured pauses",
   "recording": {
-    "source": "recording",
-    "file": "Shiroko_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

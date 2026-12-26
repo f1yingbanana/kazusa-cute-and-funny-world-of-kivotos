@@ -20,12 +20,6 @@ ages. Then Yuuka stopped it and made us play rock-paper-scissors. I threw rock.
 She threw paper. So C&C jumped out of a plane and went in down a vent
 instead, and she got the front.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): In the big assault on the sanctums we held
-  the front together against Chesed's lot, and she was having as much fun as I
-  was.
-
 ## Open threads
 
 - Rematch. Settle it for real.

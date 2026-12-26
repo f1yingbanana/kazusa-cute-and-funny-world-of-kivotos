@@ -1,8 +1,7 @@
 {
   "style": "very high-pitched voice, much higher than normal, bright, theatrical voice with dramatic flair and giggle",
   "recording": {
-    "source": "recording",
-    "file": "Niya_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

@@ -17,8 +17,3 @@ ice cream, and I promised to brush right after.
 Mental strength lost 0–100. So I climbed straight into Sensei's lap and
 conked out till the shift ended. Sensei couldn't budge an inch and didn't
 complain once!
-
-## Notes
-
-- 2026-11-01 (was there, sure): Curry's still a solid strategy. Just gotta
-  eat it before taking fatal damage, not after!

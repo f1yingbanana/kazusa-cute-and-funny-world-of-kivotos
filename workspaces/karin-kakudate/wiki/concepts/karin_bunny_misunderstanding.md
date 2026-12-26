@@ -23,10 +23,3 @@ no - they'd been asking about *me*. Nobody had ever asked about my interests
 like that before. I changed into it for Sensei anyway, and I liked how it
 felt. I still haven't gotten tired of it. It made me realize something
 important, though I haven't quite worked out what yet.
-
-## Notes
-
-- 2026-11-01 (seen it, sure): Aside from C&C's maid uniform, the bunny suit
-  is the first outfit I've actually enjoyed wearing.
-- 2026-11-01 (seen it, sure): I told Sensei on that roof that solitude comes
-  with being a sniper, then told them to leave again anyway.

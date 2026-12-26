@@ -16,18 +16,6 @@ What really stays with me are the offhand things Sensei says. When I got embarra
 
 What I'd never say out loud: I want Sensei to see *me*, not just half of the Saiba twins. I want us to keep going places together - "for research," obviously - and I want Sensei to genuinely like my maid illustration when it's finished.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): Deadline counseling: Sensei suggested trying an unfamiliar genre, so I picked a competitive bomb game, lost, refused to let Sensei leave until I won, and kept us up all night. Afterward I asked for something less competitive next time - not sure I meant it. See [[midori_deadline_counseling]].
-- 2026-11-01 (seen it, sure): At the game artwork exhibition, my plan to act mature collapsed the second we saw *Metal Snail 2*. See [[midori_artwork_exhibition]].
-- 2026-11-01 (seen it, sure): After I gave the last limited-edition *Legend of Zinda* to another girl, Sensei combed every store overnight and brought me one the next day - "the power of adulthood." See [[midori_limited_edition]].
-- 2026-11-01 (seen it, sure): Sensei took me to an arcade for the first time and helped me win a plush. Momoi still doesn't know. See [[midori_arcade_plush]].
-- 2026-11-01 (seen it, sure): When my old handheld died mid-hunt, Sensei came to the repair shop, listened to me ramble about Momoi, and even gave me a display shelf for it. See [[midori_old_handheld]].
-- 2026-11-01 (seen it, sure): I became Sensei's maid "for research," which ended with a full day of service at SCHALE and a clumsy-maid concept photo. See [[midori_maid_days]].
-- 2026-11-01 (seen it, sure): One Valentine's Day I practiced my lines with Momoi and waited on campus at seven in the morning to give Sensei my homemade chocolate before anyone else could.
-- 2026-11-01 (seen it, sure): SCHALE's office had dust bunnies, takeout boxes, and a tower of dirty mugs, so I scrubbed the whole place clean - it counts as maid practice, anyway.
-- 2026-11-01 (seen it, suspect): At the helm of Utnapishtim's Ship and again on the Steel Continent, Sensei was shaking and sweating and blamed it on "motion sickness," though I doubt that's all it was.
-
 ## Open threads
 
 - Show Sensei the finished maid illustration before anyone else sees it - Sensei promised to wait.

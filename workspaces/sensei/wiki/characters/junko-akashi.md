@@ -20,35 +20,6 @@ a restaurant notebook and trusts her own palate over every review online. I
 respect that, and even more I notice how much she just wants somebody sitting
 across the table while she eats.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): She works weekends at L'Oiseau Bleu and brings
-  home unsold cakes. When I bought her a Mont Blanc once, she swore she'd work
-  twice as hard to pay me back.
-- 2026-11-01 (seen it, sure): She tried faking luxury seafood with pudding, soy
-  sauce, avocado and tangerines, then raged at the internet for lying. I ate
-  my share anyway.
-- 2026-11-01 (seen it, sure): She insisted real gourmets don't touch cup ramen,
-  then polished off three cups in a row.
-- 2026-11-01 (seen it, sure): She tried stretching her stomach with dried kelp
-  and made herself sick. I rubbed her back, and she has no idea how much that
-  worried me.
-- 2026-11-01 (seen it, sure): She split a drink with me in the Chinese quarter
-  and yelled at me over a joke about sharing one straw, though I'm pretty sure
-  she wanted to say yes.
-- 2026-11-01 (seen it, sure): She sold me a look at her foodie notebook for
-  the price of dinner, and made me swear never to tell anyone she only picks
-  places Haruna hasn't blown up yet. Secret's safe with me.
-- 2026-11-01 (seen it, sure): On New Year's I ordered the entire menu at her
-  shop and we ate through it together. She punched me for it, and I still had
-  a great time.
-- 2026-11-01 (seen it, sure): At the Halo Festival she tripped right at the
-  start of the relay, picked herself back up, and won it for Gehenna anyway.
-- 2026-11-01 (seen it, sure): When I brought Mika to the Society's beach camp,
-  Junko voted to help once she heard why - only for the crate they handed us
-  to turn out to be Mika's own stolen order. Junko called Haruna shameless for
-  that.
-
 ## Open threads
 
 - Take her out somewhere new like I promised; she definitely won't let me

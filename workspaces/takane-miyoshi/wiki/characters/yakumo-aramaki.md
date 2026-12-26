@@ -20,23 +20,6 @@ distance. She widened the department into every field that pays, and I'll
 concede the strategy worked, though the tail now wags the dog. I keep my
 distance, do my work, and tell her when a plan goes too far.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): She invented the Princess of the Frozen Kingdom
-  to sell the Front's books at Trinity. She sold me the role as marketing, and I
-  played it, mortified.
-- 2026-11-01 (seen it, sure): She set the split with the Front at nine to one
-  in our favour. I called it aggressive in front of Meru, then let it stand.
-- 2026-11-01 (seen it, sure): She has the drive for publishing but not the
-  talent, and she's known it for a long time. She told Sensei as much in the Old
-  Library; I had hinted at it earlier.
-- 2026-11-01 (seen it, sure): She didn't ring Sensei when Trinity turned
-  against us, because she didn't want trouble. A mistake, in my view.
-- 2026-11-01 (seen it, sure): She wants Meru's Volume 22 for a live-action
-  film and was beaten off at the Luna convention. She will try again.
-- 2026-11-01 (seen it, sure): She agreed to write Mika a book of her own and
-  charged half.
-
 ## Open threads
 
 - Meru's owed manuscript, and the "offer she can't refuse" that Yakumo

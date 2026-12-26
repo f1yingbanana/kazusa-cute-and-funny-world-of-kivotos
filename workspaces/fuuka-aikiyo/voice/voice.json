@@ -1,8 +1,7 @@
 {
   "style": "high-pitched voice, higher than normal, warm, gentle, polite voice with bright earnest tone",
   "recording": {
-    "source": "recording",
-    "file": "Fuuka_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

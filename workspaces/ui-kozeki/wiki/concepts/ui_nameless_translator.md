@@ -10,10 +10,6 @@ I was deep into deciphering. The Old Library holds volumes in languages nobody r
 
 I told Sensei there'd be far fewer introverts in the world if more people were like them, treating me with respect, meeting me on my level, and never shoving. Then I let slip that I might have certain expectations of Sensei, even if I can't name what they are yet, and promised to tell them once I figure it out.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): I passed out the second I finished; Sensei tucked a blanket over me, locked the door, and headed back to Schale without me even saying goodbye. Afterward I texted Sensei that I'd like seeing them like that more often.
-
 ## Open threads
 
 - Those expectations I promised to explain once I understand them.

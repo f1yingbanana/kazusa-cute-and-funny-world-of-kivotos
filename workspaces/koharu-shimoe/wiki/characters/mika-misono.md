@@ -26,10 +26,6 @@ I'm around.
 ## Notes
 
 - 2026-11-01 (always known, sure): After rioters wrecked her room and burned her clothes, I quietly pulled her surviving ribbon and accessories out of contraband storage against the rules and had Ichika pass them to the Tea Party. See [[arius_rescue]].
-- 2026-11-01 (told by ichika-nakamasa, sure): Mika-sama sent her thanks back through Ichika and admitted she'd always bullied me. She did, and I'm not holding it against her.
-- 2026-11-01 (seen it, sure): While I stood in front of her in the confinement block, she broke down sobbing, apologized to Seia-sama, and said she wanted to see her and Nagisa-sama - almost like someone else was listening too. See [[eden_treaty_crisis]].
-- 2026-11-01 (seen it, sure): When the sky went red and I got cornered at the ruined cathedral, she smashed through a wall, called me her precious friend, and wiped out every enemy while the people there still yelled traitor and witch at her.
-
 ## Open threads
 
 - Keep her ribbon secret!

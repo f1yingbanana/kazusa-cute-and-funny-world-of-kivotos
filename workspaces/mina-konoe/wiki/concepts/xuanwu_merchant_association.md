@@ -17,15 +17,6 @@ I used to peg them as profiteers undermining Shanhaijing's traditions, whereas
 now I see them as part of the same city, just like Madam says. Not that I'm
 handing them a speech about it anytime soon.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): Some of our Genryumon hotheads once camped at
-  their tables for hours over a single plate of eggs to drive off customers - I
-  didn't order it, and I'm not proud that I didn't shut it down sooner.
-- 2026-11-01 (seen it, sure): They threw our Red Winter guests a banquet so
-  massive it nearly floored the Great Leader, equal parts high hospitality and
-  a culinary ambush.
-
 ## Open threads
 
 - Drill some basic table manners into our rank-and-file before they walk into

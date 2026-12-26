@@ -14,11 +14,7 @@ We've only really spoken properly once, right in the thick of the Lantern Festiv
 
 ## Notes
 
-- 2026-11-01 (was there, sure): Nagusa confided to Sensei, Kikyou, Renge, Kaede, Mimori, and me that in the Great Snowfield, Nature's Beauty president Kokuriko turned Ayame into a Phantom Fable and drew her into the spirit realm while Nagusa stood powerless.
-- 2026-11-01 (was there, sure): Shuro's tome laid bare her secret fear that she always felt like an impostor beside Ayame and ran away terrified of being exposed alone - something nobody should ever be forced to show against their will.
 - 2026-11-01 (always known, think so): I keep spotting her patrolling the river path and high rooftops after midnight looking completely exhausted - exactly how I'd look if I stopped napping.
-- 2026-11-01 (was there, think so): Most of the Hyakkaryouran still assume Ayame met Kuzunoha or simply vanished, and I'm never going to breathe a word of what Nagusa told us.
-
 ## Open threads
 
 - If she ever asks for backup on the night watch, I'll say yes without blinking.

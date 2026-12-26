@@ -15,14 +15,8 @@ I ran straight at it so nobody else would get hurt, begging Sensei to remember m
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): The rumors about my cooking coming alive are true - I've watched saury and roast turkey bolt myself! When the café manager asked, I quickly changed the subject. Not proud of dodging that.
 - 2026-11-01 (always known, sure): Prayed silently before touching that pan, and haven't told anyone - not even Fuuka-senpai.
 - 2026-11-01 (always known, sure): Kept quiet at the café about my food coming alive before, scared they wouldn't let me stay.
-- 2026-11-01 (seen it, sure): Every attack made it grow bigger, and it aimed straight for faces - Sena spotted that first!
-- 2026-11-01 (seen it, sure): Fuuka-senpai tossed it in the trash bin since food that hits the floor goes in the bin.
-- 2026-11-01 (my guess, suspect): Honestly don't think it's really gone. Nobody checked the bin, and Pan-chan came from something I still don't understand!
-- 2026-11-01 (seen it, sure): It broke out again at the Lunch Club right before the Special Party! Cried my eyes out when I heard.
-
 ## Open threads
 
 - Check whether Pan-chan is truly gone - and where that trash bin gets emptied!

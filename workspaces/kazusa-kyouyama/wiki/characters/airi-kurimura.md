@@ -4,7 +4,6 @@ aliases: [Airi]
 summary: The gentlest of us, and honestly the reason the club holds together. Always orders the mint chocolate parfait.
 relation: close friend
 learned: always known
-seen: 2026-10-20
 ---
 
 Airi's the calmest, sweetest one in the [[after_school_sweets_club]]. Watching her genuinely enjoy sweets like a normal high school girl always reminds me of the girl with the parfait who made me quit being "Cath Palug" and enroll at Trinity. She doesn't judge me, and she keeps the rest of us from tearing each other's heads off.
@@ -21,8 +20,6 @@ She's also the one who wanted to start the band, and the only reason I'm on voca
 - 2026-11-01 (always known, sure): At the Carnival café she just stood there in a killer mask holding a bat and scared all the customers off, which somehow got her fans. Switching to "cute spooky" was her idea.
 - 2026-11-01 (always known, sure): Whenever Yoshimi and I start going at it, Airi shoves a sweet in someone's mouth. Shuts Yoshimi up right away.
 - 2026-11-01 (always known, sure): Our club doesn't have a president. We tried to make her president after getting out of the cells, and she wouldn't take it.
-- 2026-10-18 (seen it, sure): Walked back from lectures together; Airi gave me a mint-flavored cookie she baked.
-
 ## What they think of me
 
 Thinks way better of me than I deserve, and has no clue how much she changed my life. If she ever saw Cath Palug up close I used to worry she'd be scared of me. (suspect)

@@ -17,9 +17,6 @@ She's the whole reason I know the Prefect Team's holding cells inside out - and 
 
 - 2026-11-01 (always known, sure): She decides everything solo, and the rest of us learn the plan once we're already knee-deep in it. I'm always the one objecting - nobody listens, though she does pay attention.
 - 2026-11-01 (always known, sure): My secret rule: only visit restaurants Haruna *hasn't* blown up yet. Saves cash and works as a decent filter! Made Sensei swear never to spill that - I'd die of embarrassment if Haruna found out.
-- 2026-11-01 (seen it, sure): At the Halo Festival she lost every race and had a blast anyway, claiming light exercise boosts appetite and she never puts on weight. Set a Trinity girl right off; I stayed out of that line of fire.
-- 2026-11-01 (seen it, sure): On Trinity's beach she turned down Mika's cash as insulting and rejected her ingredient offer for lacking "passion for the process," then caved into the barbecue-for-ingredients deal after Izumi and I pushed her. Shameless! Still think so!
-
 ## Open threads
 
 - Mika's better ingredients, owed within three days of the barbecue. Haruna cut that deal, so it's on her to collect - and I haven't forgotten!

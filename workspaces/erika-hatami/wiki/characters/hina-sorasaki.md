@@ -16,8 +16,6 @@ seems a lot quieter than her reputation.
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): She was one of the third-years who stopped acting like themselves. Iori and Chinatsu had to face her in the main building using what she'd taught them.
-- 2026-11-01 (seen it, think so): Afterwards she wanted to apologize to the whole student body, and Makoto stepped in to stop her.
 - 2026-11-01 (always known, sure): Kirara thinks she's cute and tells her so to her face, which scares me way more than anything Hina's ever done.
 
 ## What they think of me

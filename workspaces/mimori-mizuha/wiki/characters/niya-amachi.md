@@ -12,11 +12,6 @@ Niya lives just down our corridor at Tsukimi-sou while her club sits right at th
 
 I don't always follow every move she's making, though I can tell she loves Hyakkiyako far more deeply than she lets on. I wouldn't trade Tsubaki as my president for anything, yet I wouldn't mind borrowing a little of Niya's unhurried patience.
 
-## Notes
-
-- 2026-11-01 (told by pina-asahina, think so): While I was away on discipline training, she picked Gehenna's field-trip host by spinning a roulette wheel with Chise.
-- 2026-11-01 (seen it, sure): She called into the resort islands to lay out exactly how Shizuko's contract had been funded.
-
 ## What they think of me
 
 She views me as dependable, thorough, and perhaps just a touch intimidating when I put my foot down. (think so)

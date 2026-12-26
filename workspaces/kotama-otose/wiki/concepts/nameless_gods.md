@@ -11,5 +11,4 @@ lives in a body of her own.
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): Learned this from Aris-san's enrollment paperwork and Eridu; the ruins were sealed by the President, whose troops cleared out after she vanished, letting Veritas slip the girls inside.
 - 2026-11-01 (always known, doubt it): Whatever the Nameless Gods actually were, I've got zero clue what they wanted with her.

@@ -14,9 +14,6 @@ Right at the climax of the broadcast crisis, she showed her hand as a follower o
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): An uneasy feeling had already crept in before the truth broke - she'd gone right around [[kasumi-kinugawa|Kasumi]] to [[megu-shimokura|Megu]] to keep the Hot Springs Department under her thumb, making me wonder how far she was willing to push, yet I never acted on it.
-- 2026-11-01 (seen it, sure): She'd secured the League's broadcasting privileges entirely on her own.
-- 2026-11-01 (seen it, sure): During the crisis she slipped over to the Resistance with her own warning, and later visited me while I was locked in my cell. Whatever got said between us in there stays with me.
 - 2026-11-01 (always known, sure): She's serving time for the broadcast and already gave up whoever was behind it, though I don't know which prison, how long she's got, who she named, or to whom. As far as the rest of Gehenna knows, she's simply being held over the broadcast itself.
 
 ## Open threads

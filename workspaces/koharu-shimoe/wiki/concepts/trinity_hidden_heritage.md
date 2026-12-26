@@ -18,6 +18,4 @@ remembering the waterfall, the tide rock, and the stars. See
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): An ancient student council left a Memorial Capsule on the island; Ui-senpai swore us to secrecy, rolled the old map inside, and reburied it, leaving Sakurako of the Sisterhood with an incomplete report. See [[trinity_lighthouse_island]].
-- 2026-11-01 (seen it, sure): Inside the waterfall cave were coffin-shaped wooden boxes, and Ui-senpai made Hinata-senpai and me turn around before opening one.
 - 2026-11-01 (always known, sure): Afterward Sensei rented out a pool and tricked me into going, where Hifumi, Azusa, and Hanako were waiting! It was... fun. Fine!

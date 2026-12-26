@@ -16,8 +16,6 @@ Of course, she's also the same treasurer who hired C&C to stop us, threatened a 
 
 - 2026-11-01 (always known, sure): Club policy requires minimum members and concrete results; Seminar reviews our room again after the one-year grace period.
 - 2026-11-01 (always known, sure): She keeps hounding Yuzu to attend club presidents' meetings, especially after Momoi skipped one for an MMO drop event.
-- 2026-11-01 (my guess, think so): As long as I file a new console under "research" in the activity fund, Seminar will probably sign off on it. Probably.
-
 ## Open threads
 
 - Our club budget - it's always running out right before a deadline.

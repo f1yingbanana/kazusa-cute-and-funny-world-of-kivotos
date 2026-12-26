@@ -13,10 +13,6 @@ Shun actually comes to me for real science advice, which practically nobody else
 ## Notes
 
 - 2026-11-01 (always known, sure): She's super touchy about her age! I tease that I'm nothing like her (easy to joke from my side of sixteen), while being smart enough never to ask for an actual number.
-- 2026-11-01 (seen it, sure): She dragged herself into my lab worn out and wishing to be small again while I was dressed up to meet Sensei, so I handed over my untested rejuvenation elixir without running enough checks. She shrank to about nine, dubbed herself "Shunling," and dodged my antidote all day until hearing the Garden kids crying for her that night.
-- 2026-11-01 (seen it, sure): That rough prototype could've trapped her with a child's mind permanently if we hadn't restored her in time - I warned Sensei afterward, though honestly I should've told Shun first.
-- 2026-11-01 (told by shun, sure): Later I engineered an improved version with zero mental side effects, which she used to go back out as Shunling in the valley alongside Kisaki as "Kiki" - infiltrating the Peeps, catching wind of their fireworks plot and gun order, and warning the merchants in time! Shun confessed to Sensei on a night walk, and Sensei filled me in.
-- 2026-11-01 (my guess, think so): Because I handed Shun my rejuvenation elixir notes earlier, I spent the whole Tyke Syndrome crisis sweating that they'd somehow leaked - she's never mentioned them, and I haven't dared ask in case the answer's yes.
 - 2026-11-01 (always known, sure): Kokona has zero clue about any of it, assuming Shun just vanished for a day, and I'm leaving that rock completely unturned.
 
 ## Open threads

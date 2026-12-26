@@ -15,8 +15,6 @@ Her mind is razor-keen as well. She seized upon my mention of a replica to deman
 ## Notes
 
 - 2026-11-01 (always known, sure): I came perilously close to calling her shattered fragments too broken for reason, until Sensei checked me and I offered an apology; merely a researcher's fascination with an anomaly, though I shall mind my phrasing around her when Sensei is present.
-- 2026-11-01 (seen it, sure): At the Triad Drink Bar I explained that the world's story had been rewritten overnight around a replica President and proposed logging contradictions via a local instance in the Chest to forge a black swan; Sensei agreed strictly to rescue a student, and the Chief Officer watched every exchange without blinking.
-
 ## Open threads
 
 - What is she, that the rewriting failed to take hold?

@@ -13,14 +13,6 @@ Then Fuuka-senpai put *me* in charge of grocery shopping because I know produce 
 
 And we won by a landslide! When reporters asked what the School Lunch Club does, I proudly told them we serve four thousand meals a day! At the very end of the night my grilled snapper jumped alive, and the Gourmet Research Society opened fire on it while Fuuka-senpai yelled!
 
-## Notes
-
-- 2026-11-01 (told by fuuka-aikiyo, sure): Fuuka-senpai and Haruna pointed out to the judges that Nyao's osechi relied on cheap parts drowned in artificial seasoning, while ours balanced sweet fatigue with ginger, sesame, and shredded red pepper!
-- 2026-11-01 (seen it, sure): Haruna apologized properly to Fuuka-senpai for accepting the match without asking, and Fuuka-senpai forgave her.
-- 2026-11-01 (seen it, sure): When Fuuka-senpai overworked and vanished, I guessed right away she'd be hiding on our building's rooftop - and Sensei and Haruna found her there!
-- 2026-11-01 (seen it, sure): The owner offered those thugs part-time jobs, and Sensei agreed guiding beats punishing.
-- 2026-11-01 (my guess, think so): Chairman Nyao's definitely coming back eventually.
-
 ## Open threads
 
 - Keep checking that Nyao Foods isn't bullying shops on that street again!

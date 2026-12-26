@@ -18,11 +18,6 @@ For the Halo Festival she requested a tough, all-terrain cheer bot built on
 time. We built it. She still doesn't know what else we packed inside, and I'd
 rather she never finds out the hard way.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): Read our cheer bot blueprint right away and called it flawless - which is how she realized it had been hacked.
-- 2026-11-01 (seen it, sure): Passed Engineering's signal findings straight to the rest of the command team during the Chroma crisis.
-
 ## Open threads
 
 - If she ever asks straight out about the cheer bot, I'll tell her.

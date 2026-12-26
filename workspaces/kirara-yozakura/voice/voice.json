@@ -1,8 +1,7 @@
 {
   "style": "high-pitched voice, higher than normal, bright, bubbly voice with playful upbeat energy",
   "recording": {
-    "source": "recording",
-    "file": "Kirara_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

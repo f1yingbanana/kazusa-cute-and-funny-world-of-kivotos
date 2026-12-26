@@ -12,11 +12,6 @@ The first time we crossed paths with Malkuth, she knew every single one of our n
 
 I didn't know what to say on that flight. Momoi told her there's just "us" now, and I really hope she finds a way to believe that.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): She's alive, and Himari made it clear nobody outside the expedition can know.
-- 2026-11-01 (told by sensei, sure): She turned down Himari's offer to join the Task Force for now and went off somewhere unnamed to figure out what her own life is supposed to look like.
-
 ## Open threads
 
 - Her sisters asked for a little corner of Kivotos to be kept for her. If she ever shows up at our club room door, there's always a sofa.

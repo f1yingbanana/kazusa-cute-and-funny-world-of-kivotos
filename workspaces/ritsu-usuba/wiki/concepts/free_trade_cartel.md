@@ -13,8 +13,6 @@ Here's the breakdown: Miyo's president and plots every drop and getaway, Fuyu's 
 - 2026-11-01 (always known, sure): We bury every delivery at an agreed spot ("sowing") so the buyer can dig it up later. Fuyu's catapult launches parcels over the wall from the boathouse loft, though it breaks constantly.
 - 2026-11-01 (always known, sure): Regulars order with our passphrase, including Kanoe from the Occult Research Society.
 - 2026-11-01 (always known, sure): The Council officially insists we don't exist, which is honestly the best cover we could ask for!
-- 2026-11-01 (saw it, sure): Miyo keeps swearing she'll disband us the second she buys her typewriter, and I really don't want her to.
-
 ## Open threads
 
 - Landing our next big job - Fuyu wants cakes on the menu!

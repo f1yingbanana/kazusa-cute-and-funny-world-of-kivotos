@@ -10,6 +10,4 @@ Over at the food court, while we tried selling takoyaki to zero customers, Direc
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): Director Kanna originally wanted to join Public Safety before giving it up because her face scared civilians.
-- 2026-11-01 (was told, think so): Konoka deliberately pushed Director Kanna onto the lifeguard roster for reasons she never explained.
 - 2026-11-01 (always known, sure): Director Kanna insists the reason she smiled later that afternoon is strictly confidential!

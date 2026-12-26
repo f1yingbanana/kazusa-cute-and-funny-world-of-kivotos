@@ -17,8 +17,3 @@ I took back calling Sensei weak right there, and I meant it. Brave is the
 better word. I didn't shoot the stragglers; my orders were to protect, not
 capture. Before leaving, I told Sensei I looked forward to working together
 again.
-
-## Notes
-
-- 2026-11-01 (seen it, sure): Sensei isn't built for a firefight and refuses
-  to stay out of danger anyway. I'm going to have to stay close.

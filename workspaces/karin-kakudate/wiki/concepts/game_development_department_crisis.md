@@ -24,24 +24,6 @@ At Eridu I sniped Toki when she blocked us while C&C drew the city's fire so
 the club could reach the tower. Neru took down Toki's suit, we threw a party
 after, and Rio resigned with a note that just said *"Sorry."*
 
-## Notes
-
-- 2026-11-01 (seen it, sure): Aris isn't a normal student. She's AL-1S, a
-  humanoid machine dug out of the Millennium ruins, enrolled with an ID Veritas
-  forged; Kei was Key, the other mind inside her that seized Eridu and started
-  building the Ark of Atrahasis. The school thinks they're ordinary students,
-  and I'm not correcting anyone.
-- 2026-11-01 (seen it, sure): Rio withdrew Seminar's guard request halfway
-  through the raid. Neru suspects she or Himari staged the night to test Aris,
-  and the club doesn't know.
-- 2026-11-01 (told, doubt it): Yuuka claims Himari tipped her off about the
-  raid, while the twins say it was a trick using Himari's name. I can't tell
-  who's right.
-- 2026-11-01 (seen it, sure): Rio sent Asuna and me undercover into Gehenna
-  through Akane. Aris and Sensei stumbled across us and promised to keep quiet.
-- 2026-11-01 (seen it, sure): None of us had ever met Zero-Four until Toki
-  joined openly.
-
 ## Open threads
 
 - What Rio was hunting for in Gehenna. Neither Asuna nor I ever found out.

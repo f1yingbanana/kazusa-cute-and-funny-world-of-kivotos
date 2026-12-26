@@ -20,12 +20,6 @@ for her. I pitched her on joining Public Safety - zero real work, free donuts,
 minimal human contact - and she told me she'd rather go back to the bugs. Can't
 fault her honesty.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): She's their sniper; during questioning she admitted fearing tickling, looping songs, and being forgotten.
-- 2026-11-01 (seen it, sure): Quietest of the four, and honestly someone I wouldn't mind having at the desk next to mine.
-- 2026-11-01 (seen it, think so): At Kousagi Station she and the rest came backing up Miyako and headed down into the silo with her.
-
 ## Open threads
 
 - My offer at Public Safety's still open, even if she's never taking it.

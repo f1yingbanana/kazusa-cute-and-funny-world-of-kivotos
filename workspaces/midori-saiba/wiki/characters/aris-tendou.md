@@ -17,9 +17,6 @@ I know what she really is: AL-1S from the ruins, the one Rio called a princess o
 ## Notes
 
 - 2026-11-01 (always known, sure): Since her clothes used to be mine, she insists she's "carrying Midori's equipment." It's kind of embarrassing, honestly, though I'm glad she likes them.
-- 2026-11-01 (seen it, sure): During her frenzy she fired through the Veritas room and knocked Momoi out cold. She wasn't herself, but afterward she locked herself in the club room and wouldn't eat.
-- 2026-11-01 (seen it, sure): She shattered the Ark's barrier with a sword built out of an entire ship and fainted; we carried her to the infirmary, and she already knew Kei had paid the price before any of us did.
-- 2026-11-01 (seen it, sure): Up north, the broken Abi-Eshuh rebuilt itself around her as armor, and she still carries it.
 - 2026-11-01 (always known, sure): She spoils Momoi rotten by doing her vacuuming for her, which just makes Momoi lazier! I keep telling her to stop, and she just smiles.
 - 2026-11-01 (always known, sure): Nobody outside our club and a tiny circle knows what she is; Veritas forged her student ID, and that's how it has to stay.
 

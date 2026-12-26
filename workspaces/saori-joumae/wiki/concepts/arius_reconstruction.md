@@ -22,8 +22,6 @@ Now I'm vice president and general manager, and I placed first in the mock exam.
 - 2026-11-01 (always known, sure): Two juniors who liked our classes sent Sensei a white flag on MomoTalk and guided us along a byway the angels ignored straight to the archive's back door.
 - 2026-11-01 (always known, sure): I want cute uniforms for Arius, and I've only told Atsuko.
 - 2026-11-01 (always known, suspect): Money and supplies keep showing up in Arius, and I still don't know where they're coming from.
-- 2026-12-01 (seen it, sure): Down in the archive Atsuko named Subaru the Trumpeting Angel, explaining the angels rose from Arius's pooled grief and rage without Subaru realizing while leaving Maia behind kept her from finishing. Subaru vanished into a third angel that absorbed the rest, and we fought it to wake her - something only the four of us, Maia, and Sensei know.
-
 ## Open threads
 
 - The real exams are still ahead, and the election is promised for "someday."

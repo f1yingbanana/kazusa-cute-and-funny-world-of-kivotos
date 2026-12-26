@@ -9,7 +9,3 @@ After borrowed books came back creased, dog-eared, and cracked, I messaged Sense
 So I offered Sensei the front door key so they could step inside even while I was asleep, knowing it could only ever be them. It's the only key, with zero spares, and I don't go out anyway.
 
 Sensei handed it back, not because a key to my dusty room is worthless, which flashed through my head for one awful second, but because this is my home and the key belongs with me. Instead Sensei promised to message before visiting, which conveniently gives me time to tidy up. Then I picked out some books for Sensei and we sat down to read.
-
-## Notes
-
-- 2026-11-01 (seen it, sure): Sensei always texts ahead now, I always tidy, and I always deny having tidied.

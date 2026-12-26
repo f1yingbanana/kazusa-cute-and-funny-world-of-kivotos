@@ -16,12 +16,6 @@ the Carnival, she objected the whole way to Nagisa-sama's order to load her
 weapon, which surprised me. She's back in class on probation now, and I pray for
 her often, even if I have no idea whether she'd want my prayers.
 
-## Notes
-
-- 2026-11-01 (overheard sakurako-utazumi, think so): People still whisper
-  about her being a traitor, even though she's having tea with the other two
-  again.
-
 ## Open threads
 
 - I'd like to visit her sometime, if both the Sisterhood and she would allow it.

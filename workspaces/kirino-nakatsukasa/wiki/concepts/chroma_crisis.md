@@ -10,6 +10,4 @@ What happened with Sensei is something I'll never forget. Director Kanna never b
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): Director Kanna's cooperation with Kaiser was completely an act to pull Sensei's tablet out of the vault and break them free.
-- 2026-11-01 (seen it, sure): Even while we were catching our breath, Fubuki asked for a dozen glazed donuts from Master Donuts and Kanna told her there was a pile waiting in her office.
 - 2026-11-01 (always known, sure): I volunteered immediately for the D.U. evacuation shifts.

@@ -16,5 +16,3 @@ to, and Yuuka keeps her on a short leash.
 
 - 2026-11-01 (always known, sure): Budget and paperwork are Seminar's job.
   I've told Yuuka so. She disagrees.
-- 2026-11-01 (seen it, sure): Seminar called my fight with Aris in the old
-  building a "sanctioned club accident", and I'd bet C&C's name helped.

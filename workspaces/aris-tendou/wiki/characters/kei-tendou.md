@@ -45,10 +45,6 @@ better.
   club. Kei saves it for special occasions.
 - 2026-11-01 (always known, sure): Aris keeps Kei's old keychain as a prized
   souvenir.
-- 2026-11-01 (seen it, sure): Kei can conceal things from the world for a few
-  seconds; she and Rio once hid an entire conversation and claimed they were
-  discussing a dish for a surprise party.
-
 ## Open threads
 
 - Discover a second "appeal attribute" for Kei besides tsundere.

@@ -1,8 +1,7 @@
 {
   "style": "high, sharp, assertive voice with brisk confident delivery",
   "recording": {
-    "source": "recording",
-    "file": "Kurumi_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

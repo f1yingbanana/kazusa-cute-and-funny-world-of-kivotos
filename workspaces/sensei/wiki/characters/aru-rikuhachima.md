@@ -14,17 +14,6 @@ She works overtime playing the hard-boiled outlaw boss: long red coat, sniper ri
 
 My favorite part is how often she gives herself away without meaning to. The couple's parfait, the sushi meetup she swore up and down was a business dinner, the fancy banquet she bluffed her way into and had to be carried out of - and then the night she lost her wallet, sent me home while she kept hunting alone, and broke down asking me to follow her to the bottom of hell when I doubled back anyway. The wallet had been a gift from her three staff when she first became boss, and seeing her face when she told me that is something I'm not likely to forget.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): Back at the library she drilled me on persuasion with mock interviews, hiring me twenty-four times in twelve hours.
-- 2026-11-01 (seen it, sure): After War of Loyalty 3 she declared that real leadership comes down to grit and conviction; when I told her she's already that kind of leader, she refused to buy it and smiled anyway.
-- 2026-11-01 (seen it, sure): At the Opera House she tried to distract me with a tour so I wouldn't spot the actual job. I went along and trusted her anyway, and now she insists she owes me with interest.
-- 2026-11-01 (seen it, sure): Covered her tailor's bill when the Prefects froze her account, and she paid every yen back the same day her card unlocked even though I told her not to bother.
-- 2026-11-01 (seen it, sure): Took her out for ramen to decompress after a long day of scam pitches; she grumbled about business for ten minutes, then spent the rest of the night bragging about her staff.
-- 2026-11-01 (seen it, sure): Pulled six straight curses at an omikuji booth and declared war on the stall, right before I drew a great blessing about the person standing next to me - which she caught immediately.
-- 2026-11-01 (seen it, sure): At Daikichiden she tossed her offering in at light speed and prayed with tears in her eyes, later letting slip her wish had really been a fear. I didn't pry.
-- 2026-11-01 (told by mutsuki-asagi, think so): Apparently she nearly cried when Kayoko flew up to the Ark with me, though she denies it loudly.
-
 ## Worries
 
 - Money. She blows cash she doesn't have trying to look like the big-shot boss in her head, and anyone with a slick sales pitch can talk her into buying junk.

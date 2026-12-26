@@ -16,7 +16,6 @@ against Seminar. Never thought I'd experience that.
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): She got locked in the Self-Reflection Room for blowing Seminar's budget and lured Sensei over with sold-out Mushiqueen cards.
 - 2026-11-01 (always known, sure): During the Chroma crisis she was confined for forging Millennium bonds and temporarily released to crack Rio-san's Eridu security, working alongside Veritas and Seminar.
 
 ## Open threads

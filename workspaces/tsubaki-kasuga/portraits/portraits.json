@@ -1,1 +1,156 @@
-{"size":[1224,1525],"eyeline":0.199,"placement":{"":{"centre":0.421,"eyes":0.199,"scale":0.92},"guide":{"centre":0.315,"eyes":0.176,"scale":1.041}}}
+{
+  "size": [
+    1224,
+    1525
+  ],
+  "eyeline": 0.199,
+  "placement": {
+    "": {
+      "centre": 0.421,
+      "eyes": 0.199,
+      "scale": 0.92,
+      "sticker": [
+        367,
+        154,
+        295
+      ]
+    },
+    "guide": {
+      "centre": 0.315,
+      "eyes": 0.176,
+      "scale": 1.041,
+      "sticker": [
+        38,
+        130,
+        265
+      ]
+    }
+  },
+  "patches": {
+    "neutral": {
+      "on": "neutral"
+    },
+    "happy": {
+      "on": "neutral",
+      "at": [
+        440,
+        256
+      ]
+    },
+    "angry": {
+      "on": "neutral",
+      "at": [
+        440,
+        264
+      ]
+    },
+    "annoyed": {
+      "on": "neutral",
+      "at": [
+        440,
+        264
+      ]
+    },
+    "dazed": {
+      "on": "neutral",
+      "at": [
+        440,
+        256
+      ]
+    },
+    "flustered": {
+      "on": "neutral",
+      "at": [
+        448,
+        272
+      ]
+    },
+    "sleepy": {
+      "on": "neutral",
+      "at": [
+        448,
+        272
+      ]
+    },
+    "surprised": {
+      "on": "neutral",
+      "at": [
+        440,
+        256
+      ]
+    },
+    "worried": {
+      "on": "neutral",
+      "at": [
+        440,
+        264
+      ]
+    },
+    "guide-neutral": {
+      "on": "guide-neutral"
+    },
+    "guide-happy": {
+      "on": "guide-neutral",
+      "at": [
+        104,
+        224
+      ]
+    },
+    "guide-annoyed": {
+      "on": "guide-neutral",
+      "at": [
+        104,
+        224
+      ]
+    },
+    "guide-sad": {
+      "on": "guide-neutral",
+      "at": [
+        112,
+        224
+      ]
+    },
+    "guide-sheepish": {
+      "on": "guide-neutral",
+      "at": [
+        120,
+        256
+      ]
+    },
+    "guide-sleepy": {
+      "on": "guide-neutral",
+      "at": [
+        104,
+        224
+      ]
+    },
+    "guide-smug": {
+      "on": "guide-neutral",
+      "at": [
+        112,
+        224
+      ]
+    },
+    "guide-surprised": {
+      "on": "guide-neutral",
+      "at": [
+        160,
+        312
+      ]
+    },
+    "guide-worried": {
+      "on": "guide-neutral",
+      "at": [
+        112,
+        224
+      ]
+    },
+    "guide-yawning": {
+      "on": "guide-neutral",
+      "at": [
+        104,
+        248
+      ]
+    }
+  }
+}

@@ -12,11 +12,6 @@ Out in the Great Snowfield, the ninja sisters got surrounded by guardians even t
 
 Ibuki still doesn't know why the ninja sisters were out there, or who sent them!
 
-## Notes
-
-- 2026-11-01 (seen it, sure): The ninja sisters were surrounded in the Great Snowfield, and Ibuki rode north in Toramaru to help them!
-- 2026-11-01 (seen it, doubt it): Ibuki doesn't know why the ninjas went to the snow, and nobody told Ibuki.
-
 ## Open threads
 
 - Ibuki wants to ask the ninja sisters what happened out in the snow!

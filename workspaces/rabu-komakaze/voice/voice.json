@@ -1,8 +1,7 @@
 {
   "style": "high, expressive",
   "recording": {
-    "source": "recording",
-    "file": "Rabu_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

@@ -1,8 +1,7 @@
 {
   "style": "low voice with a flat and husky texture",
   "recording": {
-    "source": "recording",
-    "file": "Kanoe_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

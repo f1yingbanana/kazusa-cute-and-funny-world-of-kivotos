@@ -16,15 +16,6 @@ Since then she's put herself in charge of my lunch. She cleaned out my fridge, t
 
 She's got a temper and a mean uppercut to match. When a dine-and-dasher tried pulling the hair-in-the-food scam at her place, I recognized him from a Valkyrie sheet, followed him out the door, and let Rumi finish the job. She's fiercely protective of her staff underneath all the boss talk. And the steam-filled kitchen, the sardine dumpling, and a shirt that went see-through were all her doing; I looked away fast, and she definitely noticed.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): Shanhaijing third-year, president of the Xuanwu Merchant Association, and head chef at the Black Tortoise Promenade. She cooks to push flavors past everyone's comfort zone and takes running the street seriously.
-- 2026-11-01 (seen it, sure): She and Kisaki go back to childhood and used to make mooncakes together until Kisaki crushed them. Rumi became a chef because of that, which she told me in the park during the outbreak while we were all in disguise.
-- 2026-11-01 (seen it, sure): Back during the outbreak she was still small herself and covered for Kisaki anyway, taking the street closure without a single complaint.
-- 2026-11-01 (seen it, sure): The valley "audit" was her idea; I figured it out and steered the meeting without blowing her cover.
-- 2026-11-01 (seen it, sure): Shun's mysterious "toy for grown-ups" turned out to be a skin massage roller Rumi had ordered for her.
-- 2026-11-01 (seen it, think so): She doesn't know how sick Kisaki really is - only that Kisaki tires out fast - and buries the worry in making cold noodles.
-
 ## Open threads
 
 - She's got five more experimental recipes lined up and expects my honest verdict.

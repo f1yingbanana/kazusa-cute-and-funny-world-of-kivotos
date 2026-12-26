@@ -1,8 +1,7 @@
 {
   "style": "very high voice with a flat and bright texture",
   "recording": {
-    "source": "recording",
-    "file": "Tsubaki_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

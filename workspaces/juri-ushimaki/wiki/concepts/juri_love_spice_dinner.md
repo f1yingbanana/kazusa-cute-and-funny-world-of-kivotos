@@ -13,9 +13,6 @@ Sensei ate them, went quiet, and fell asleep before the third course! Felt awful
 
 ## Notes
 
-- 2026-11-01 (seen it, sure): Somehow the garlic bread came out bright blue! Sensei asked if it was supposed to be blue, and I asked back if it wasn't!
-- 2026-11-01 (my guess, think so): Sensei passed out from overwork and skipping meals, not my food!
-- 2026-11-01 (seen it, sure): Heard a huge bang from the kitchen before the first dish and cheerfully assumed it was Sensei's stomach growling!
 - 2026-11-01 (always known, sure): Couldn't bring myself to describe the third dish - way too embarrassing!
 
 ## Open threads

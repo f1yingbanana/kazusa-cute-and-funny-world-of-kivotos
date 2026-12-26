@@ -15,8 +15,6 @@ All through her coup I had to grit my teeth, call her "Acting President," and br
 - 2026-11-01 (always known, sure): She used to call me "Chief of Staff" too.
 - 2026-11-01 (always known, sure): Under her policies, D.U. citizens needed ten separate forms of ID just to withdraw cash - so people started robbing banks instead.
 - 2026-11-01 (always known, sure): She's awaiting trial at the Corrections Bureau.
-- 2026-11-01 (told by sensei, sure): The students in unfamiliar uniforms backing her coup were FOX Platoon, working for her in exchange for reviving SRT; the council keeps it off the record and publicly denies it while the Corrections Bureau holds them.
-- 2026-11-01 (told by sensei, sure): Sensei's role in taking her down - and the fact that we leaned on RABBIT from the school we closed - stays quiet to avoid embarrassment.
 - 2026-11-01 (always known, sure): Rin was framed, plain and simple; I don't believe a word of that alleged letter.
 
 ## What they think of me

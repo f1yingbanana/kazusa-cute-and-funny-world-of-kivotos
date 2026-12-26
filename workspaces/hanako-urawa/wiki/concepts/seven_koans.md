@@ -8,5 +8,4 @@ The moment Azusa quoted the fifth koan at boot camp - whether anyone can ever pr
 
 ## Notes
 
-- 2026-11-01 (told by sensei, sure): Sensei's answer to the fifth koan: you can't prove it, so you simply have to have faith in people.
 - 2026-11-01 (always known, sure): I once asked the club what separates a swimsuit from underwear if nobody can prove which one you're wearing. Azusa caught the koan immediately.

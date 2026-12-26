@@ -32,11 +32,6 @@ Sakurako-sama and Captain Mine think every copy is gone; only Sensei has that
 last one. Looking back, it wasn't regret that made me tear the others - it was
 stubborn pride.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): Antique Seraphim only performed that once, by
-  my own strict rule.
-
 ## Open threads
 
 - One photograph is still in Sensei's hands, and I honestly don't know whether

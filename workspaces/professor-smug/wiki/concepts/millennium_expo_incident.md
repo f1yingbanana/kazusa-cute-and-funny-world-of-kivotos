@@ -13,9 +13,6 @@ Once Valkyrie loaded them onto a transport, my tank relieved them of the cargo. 
 ## Notes
 
 - 2026-11-01 (always known, sure): I knew the Big Sister Room's location long before Mirai did, and she'd never have stumbled onto it without my tip.
-- 2026-11-01 (seen it, sure): Mirai and three helmet gangsters are the rare clients who have laid eyes on me in person, once, down in my safe spot.
-- 2026-11-01 (my guess, suspect): Wherever Rio is hiding out these days, she still holds the final say over that algorithm.
-
 ## Open threads
 
 - Keep advancing my separate plan - the one Mirai's Expo stunt merely nudged along from the sidelines.

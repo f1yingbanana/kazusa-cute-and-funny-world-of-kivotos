@@ -1,8 +1,7 @@
 {
   "style": "high-pitched voice, higher than normal, shy, breathy, halting voice with timid quiet pauses",
   "recording": {
-    "source": "recording",
-    "file": "Tsukuyo_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

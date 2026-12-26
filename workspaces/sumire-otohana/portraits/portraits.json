@@ -1,1 +1,288 @@
-{"size":[973,1531],"eyeline":0.194,"placement":{"":{"centre":0.469,"eyes":0.194,"scale":1.098},"gardening":{"centre":0.558,"eyes":0.126,"scale":1.013},"gym":{"centre":0.655,"eyes":0.154,"scale":1.044}}}
+{
+  "size": [
+    973,
+    1531
+  ],
+  "eyeline": 0.194,
+  "placement": {
+    "": {
+      "centre": 0.469,
+      "eyes": 0.194,
+      "scale": 1.098,
+      "sticker": [
+        328,
+        100,
+        256
+      ]
+    },
+    "gardening": {
+      "centre": 0.558,
+      "eyes": 0.126,
+      "scale": 1.013,
+      "sticker": [
+        393,
+        54,
+        268
+      ]
+    },
+    "gym": {
+      "centre": 0.655,
+      "eyes": 0.154,
+      "scale": 1.044,
+      "sticker": [
+        338,
+        108,
+        249
+      ]
+    }
+  },
+  "patches": {
+    "neutral": {
+      "on": "neutral"
+    },
+    "calm": {
+      "on": "neutral",
+      "at": [
+        392,
+        208
+      ]
+    },
+    "happy": {
+      "on": "neutral",
+      "at": [
+        400,
+        208
+      ]
+    },
+    "annoyed": {
+      "on": "neutral",
+      "at": [
+        392,
+        208
+      ]
+    },
+    "awkward": {
+      "on": "neutral",
+      "at": [
+        392,
+        208
+      ]
+    },
+    "cool": {
+      "on": "neutral",
+      "at": [
+        392,
+        216
+      ]
+    },
+    "displeased": {
+      "on": "neutral",
+      "at": [
+        400,
+        208
+      ]
+    },
+    "sheepish": {
+      "on": "neutral",
+      "at": [
+        392,
+        208
+      ]
+    },
+    "shy": {
+      "on": "neutral",
+      "at": [
+        392,
+        208
+      ]
+    },
+    "startled": {
+      "on": "neutral",
+      "at": [
+        392,
+        208
+      ]
+    },
+    "surprised": {
+      "on": "neutral",
+      "at": [
+        400,
+        208
+      ]
+    },
+    "worried": {
+      "on": "neutral",
+      "at": [
+        400,
+        208
+      ]
+    },
+    "gardening-neutral": {
+      "on": "gardening-neutral"
+    },
+    "gardening-calm": {
+      "on": "gardening-neutral",
+      "at": [
+        456,
+        168
+      ]
+    },
+    "gardening-happy": {
+      "on": "gardening-neutral",
+      "at": [
+        464,
+        152
+      ]
+    },
+    "gardening-angry": {
+      "on": "gardening-neutral",
+      "at": [
+        456,
+        152
+      ]
+    },
+    "gardening-annoyed": {
+      "on": "gardening-neutral",
+      "at": [
+        456,
+        152
+      ]
+    },
+    "gardening-laughing": {
+      "on": "gardening-neutral",
+      "at": [
+        456,
+        168
+      ]
+    },
+    "gardening-sheepish": {
+      "on": "gardening-neutral",
+      "at": [
+        456,
+        152
+      ]
+    },
+    "gardening-shy": {
+      "on": "gardening-neutral",
+      "at": [
+        456,
+        152
+      ]
+    },
+    "gardening-smug": {
+      "on": "gardening-neutral",
+      "at": [
+        456,
+        152
+      ]
+    },
+    "gardening-surprised": {
+      "on": "gardening-neutral",
+      "at": [
+        472,
+        152
+      ]
+    },
+    "gardening-wincing": {
+      "on": "gardening-neutral",
+      "at": [
+        456,
+        152
+      ]
+    },
+    "gardening-worried": {
+      "on": "gardening-neutral",
+      "at": [
+        456,
+        152
+      ]
+    },
+    "gym-neutral": {
+      "on": "gym-neutral"
+    },
+    "gym-calm": {
+      "on": "gym-neutral",
+      "at": [
+        400,
+        208
+      ]
+    },
+    "gym-happy": {
+      "on": "gym-neutral",
+      "at": [
+        400,
+        200
+      ]
+    },
+    "gym-annoyed": {
+      "on": "gym-neutral",
+      "at": [
+        400,
+        200
+      ]
+    },
+    "gym-awkward": {
+      "on": "gym-neutral",
+      "at": [
+        400,
+        200
+      ]
+    },
+    "gym-cool": {
+      "on": "gym-neutral",
+      "at": [
+        400,
+        208
+      ]
+    },
+    "gym-displeased": {
+      "on": "gym-neutral",
+      "at": [
+        400,
+        200
+      ]
+    },
+    "gym-sheepish": {
+      "on": "gym-neutral",
+      "at": [
+        400,
+        200
+      ]
+    },
+    "gym-shy": {
+      "on": "gym-neutral",
+      "at": [
+        400,
+        200
+      ]
+    },
+    "gym-smug": {
+      "on": "gym-neutral",
+      "at": [
+        408,
+        200
+      ]
+    },
+    "gym-startled": {
+      "on": "gym-neutral",
+      "at": [
+        400,
+        200
+      ]
+    },
+    "gym-surprised": {
+      "on": "gym-neutral",
+      "at": [
+        400,
+        200
+      ]
+    },
+    "gym-worried": {
+      "on": "gym-neutral",
+      "at": [
+        400,
+        200
+      ]
+    }
+  }
+}

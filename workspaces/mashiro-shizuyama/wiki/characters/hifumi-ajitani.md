@@ -15,11 +15,6 @@ thirty of our members were hurt in the chase. I was not among them. Hasumi-senpa
 read her club's record and believed it, and I have trusted Hasumi-senpai's
 judgement before.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): Hifumi built an ordinary sandcastle with Tsurugi-senpai watching, and was too frightened to build a second one with her. Tsurugi-senpai asked afterwards for another.
-- 2026-11-01 (seen it, sure): She drove everyone home from the beach through the night while the rest of us slept.
-
 ## Open threads
 
 - Tsurugi-senpai asked for another sandcastle with her. I should see that it happens.

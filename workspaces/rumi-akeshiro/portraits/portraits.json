@@ -1,1 +1,73 @@
-{"size":[522,1534],"eyeline":0.162,"placement":{"":{"centre":0.543,"eyes":0.162,"scale":1.06}}}
+{
+  "size": [
+    522,
+    1534
+  ],
+  "eyeline": 0.162,
+  "placement": {
+    "": {
+      "centre": 0.543,
+      "eyes": 0.162,
+      "scale": 1.06,
+      "sticker": [
+        144,
+        103,
+        279
+      ]
+    }
+  },
+  "patches": {
+    "content": {
+      "on": "content"
+    },
+    "happy": {
+      "on": "content",
+      "at": [
+        208,
+        208
+      ]
+    },
+    "annoyed": {
+      "on": "content",
+      "at": [
+        208,
+        200
+      ]
+    },
+    "excited": {
+      "on": "content",
+      "at": [
+        208,
+        208
+      ]
+    },
+    "sad": {
+      "on": "content",
+      "at": [
+        208,
+        216
+      ]
+    },
+    "shy": {
+      "on": "content",
+      "at": [
+        216,
+        208
+      ]
+    },
+    "smug": {
+      "on": "content",
+      "at": [
+        208,
+        200
+      ]
+    },
+    "surprised": {
+      "on": "content",
+      "at": [
+        208,
+        208
+      ]
+    }
+  }
+}

@@ -1,8 +1,7 @@
 {
   "style": "high, high, bright, cheerful young teen voice with polite lilt",
   "recording": {
-    "source": "recording",
-    "file": "Airi_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

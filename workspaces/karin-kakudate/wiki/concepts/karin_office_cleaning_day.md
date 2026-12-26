@@ -15,8 +15,3 @@ down alone ever could.
 
 I sent a text later apologizing for getting snappy, and told Sensei to call me
 anytime they need a hand. Cleaning's my specialty, after all.
-
-## Notes
-
-- 2026-11-01 (seen it, sure): I relax a lot easier once I know the room is
-  actually clean.

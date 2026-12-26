@@ -14,15 +14,6 @@ at the old main campus ruins he screamed about tormenting us for years while
 we kept laughing - then we flattened him there. Now he's wanted and still
 hasn't been caught.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): Stygian Bank logs showed Kaiser Loans taking
-  our cash straight to the Kata-Kata Helmet Gang, five million yen at a time,
-  to attack us.
-- 2026-11-01 (seen it, think so): They held Hoshino-senpai in an underground
-  lab beneath the old campus for experiments, though I only know the broad
-  strokes.
-
 ## Open threads
 
 - He swore he'd make us pay, and he's still running loose somewhere.

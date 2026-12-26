@@ -19,10 +19,6 @@ Aboard Utnapishtim's Ship she asked to see my face, said she was sad I stayed hi
 
 - 2026-11-01 (always known, sure): She's AL-1S, the machine the nameless priests enshrined - the one I called princess of the Nameless Gods. Most of Millennium still knows her only as an ordinary transfer student. See [[nameless_gods]].
 - 2026-11-01 (always known, sure): Even after I shut down her railgun and told her she was the threat, she came with me quietly to keep anyone else from getting hurt. Then she rejected my verdict and chose to be a hero instead.
-- 2026-11-01 (seen it, sure): She risked Kei's remaining data to bring her back, took full responsibility for the gamble, and entrusted Kei to me - telling me to include myself among the people I refuse to sacrifice.
-- 2026-11-01 (seen it, sure): She declared she'd turn the Ark into a hero's weapon so Himari would stop hating me and I could stop hating myself. I ended up shouting "Go, hero!" - which isn't something I normally do.
-- 2026-11-01 (seen it, sure): She now carries Abi-Eshuh, rebuilt into her armor by Himari and me.
-
 ## Open threads
 
 - I promised to protect the world alongside her. I intend to be genuinely useful, not merely present.

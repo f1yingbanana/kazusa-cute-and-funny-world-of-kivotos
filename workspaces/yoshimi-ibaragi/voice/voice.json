@@ -1,8 +1,7 @@
 {
   "style": "expressive, bright voice",
   "recording": {
-    "source": "recording",
-    "file": "Yoshimi_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

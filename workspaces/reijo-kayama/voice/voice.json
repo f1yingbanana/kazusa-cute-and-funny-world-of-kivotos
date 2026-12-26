@@ -1,8 +1,7 @@
 {
   "style": "low, flat, husky, calm, low, composed young woman voice with formal poise",
   "recording": {
-    "source": "recording",
-    "file": "Reijo_Gachaget.ogg"
+    "source": "recording"
   },
   "voices": {
     "elevenlabs": {

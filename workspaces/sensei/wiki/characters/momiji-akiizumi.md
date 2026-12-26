@@ -20,15 +20,6 @@ Since then I've bailed her out at the black market when Valkyrie students grabbe
 - The library runs on one measly heater, zero budget, and a Secretariat that rejects everything on principle, yet she never breathes a single complaint.
 - Between the Labor Party declaring war on the Front and Meru owing Yakumo a manuscript Momiji already knows about, trouble's piling up faster than my promised interview with Yakumo can cover.
 
-## Notes
-
-- 2026-11-01 (seen it, sure): She deliberately hunts down worn, dog-eared books because she thinks a well-loved book ought to look the part, which genuinely got to me when she explained why.
-- 2026-11-01 (seen it, sure): She sneaks personal wishlist titles into official library purchase orders that the Secretariat shoots down anyway, and calling it our little secret turned me into her official "accomplice."
-- 2026-11-01 (seen it, sure): Even after learning what her favorite reprint set goes for, she refused to sell it and fretted about being a bad collector over pudding until I promised to keep her stocked in pudding myself.
-- 2026-11-01 (seen it, sure): When she and Meru fought over *Luna*, she called me late at night wanting to apologize first, and hearing that Meru was actually drawing the final volume for her seemed to steady them both.
-- 2026-11-01 (seen it, sure): On Valentine's Day she showed up twenty minutes early with three copies of a chocolate manga and a keychain matching mine, swearing up and down it was pure coincidence.
-- 2026-11-01 (seen it, sure): When she asked what I collect and I joked "fatigue," she looked genuinely horrified - and honestly, she wasn't wrong to call me out.
-
 ## Open threads
 
 - Paying off the mountains of pudding I promised her.
